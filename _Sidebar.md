@@ -76,6 +76,7 @@
     + [IOA Exclusions](IOA-Exclusions)
     + [IOC](IOC)
     + [IOCs](IOCs) <small>_(deprecated)_</small>
+    + [IT Automation](IT-Automation)
     + [Kubernetes Protection](Kubernetes-Protection)
     + [MalQuery](MalQuery)
     + [Message Center](Message-Center)
