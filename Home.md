@@ -90,6 +90,7 @@ There are currently 94 Service Classes defined that provide an interface to indi
 | IOA Exclusions | [IOAExclusions](IOA-Exclusions) | CrowdStrike Falcon Indicators of Attack Exclusions |
 | IOC | [IOC](IOC) | CrowdStrike Falcon Custom Indicators of Compromise v2 |
 | IOCs &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IOCs](IOCs) &nbsp;&nbsp;![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Custom Indicators of Compromise |
+| IT Automation | [IT Automation](IT-Automation) | CrowdStrike IT Automation Collection |
 | Kubernetes Protection | [KubernetesProtection](Kubernetes-Protection) | CrowdStrike Falcon Kubernetes Protection |
 | MalQuery | [MalQuery](MalQuery) | CrowdStrike Falcon Malquery |
 | Message Center | [MessageCenter](Message-Center) | CrowdStrike Message Center |
