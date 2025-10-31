@@ -17,6 +17,13 @@
 | <table><tr><td colspan='2'>__[GetEntityIDsByQueryPOSTV2](#getentityidsbyquerypostv2)__</td></tr><tr><td>PEP8</td><td>[get_release_notes](#getentityidsbyquerypostv2)</td></tr></table> | Get entity IDs by query (v2). |
 | <table><tr><td colspan='2'>__[QueryReleaseNotesV1](#queryreleasenotesv1)__</td></tr><tr><td>PEP8</td><td>[query_release_note_ids](#queryreleasenotesv1)</td></tr></table> | Queries for release-notes resources and returns IDs. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### CombinedReleaseNotesV1
 Queries for release-notes resources and returns details.
@@ -355,8 +362,8 @@ Return the release notes for the IDs in the request.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Release note IDs to be retrieved |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | Release note IDs to be retrieved |
 
 #### Usage
 

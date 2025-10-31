@@ -48,6 +48,13 @@
 | <table><tr><td colspan='2'>__[ITAutomationSearchTaskGroups](#itautomationsearchtaskgroups)__</td></tr><tr><td>PEP8</td><td>[search_task_groups](#itautomationsearchtaskgroups)</td></tr></table> | Search task groups |
 | <table><tr><td colspan='2'>__[ITAutomationSearchTasks](#itautomationsearchtasks)__</td></tr><tr><td>PEP8</td><td>[search_tasks](#itautomationsearchtasks)</td></tr></table> | Search tasks |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 ### ITAutomationGetAssociatedTasks
 Retrieve tasks associated with the provided file ID
 
@@ -88,11 +95,11 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.get_associated_tasks(id="string",
-                                      filter="string",
-                                      sort="string",
-                                      offset=integer,
-                                      limit=integer
-                                      )
+                                       filter="string",
+                                       sort="string",
+                                       offset=integer,
+                                       limit=integer
+                                       )
 print(response)
 ```
 
@@ -106,11 +113,11 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationGetAssociatedTasks(id="string",
-                                                filter="string",
-                                                sort="string",
-                                                offset=integer,
-                                                limit=integer
-                                                )
+                                                 filter="string",
+                                                 sort="string",
+                                                 offset=integer,
+                                                 limit=integer
+                                                 )
 print(response)
 ```
 
@@ -124,12 +131,12 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationGetAssociatedTasks",
-                          id="string",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           id="string",
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -172,10 +179,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.combined_scheduled_tasks(filter="string",
-                                          sort="string",
-                                          offset=integer,
-                                          limit=integer
-                                          )
+                                           sort="string",
+                                           offset=integer,
+                                           limit=integer
+                                           )
 print(response)
 ```
 
@@ -189,10 +196,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationCombinedScheduledTasks(filter="string",
-                                                    sort="string",
-                                                    offset=integer,
-                                                    limit=integer
-                                                    )
+                                                     sort="string",
+                                                     offset=integer,
+                                                     limit=integer
+                                                     )
 print(response)
 ```
 
@@ -206,11 +213,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationCombinedScheduledTasks",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -235,17 +242,17 @@ Start a new task execution from the provided query data in the request and retur
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary |
-| __discover_new_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Flag indicating if this task can discover new hosts |
-| __discover_offline_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Flag indicating if this task can discover offline hosts |
-| __distribute__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Flag indicating if this task is distributed |
-| __expiration_interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task expiration interval |
-| __guardrails__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Task guardrails (limiters) |
-| __osquery__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | OS Query content |
-| __output_parser_config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Output parser configuration |
-| __queries__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Queries to perform |
-| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Execution target |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary |
+| __discover_new_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this task can discover new hosts |
+| __discover_offline_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this task can discover offline hosts |
+| __distribute__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this task is distributed |
+| __expiration_interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task expiration interval |
+| __guardrails__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Task guardrails (limiters) |
+| __osquery__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | OS Query content |
+| __output_parser_config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Output parser configuration |
+| __queries__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Queries to perform |
+| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Execution target |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
 
 #### Usage
 
@@ -258,54 +265,16 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "discover_new_hosts": boolean,
-    "discover_offline_hosts": boolean,
-    "distribute": boolean,
-    "expiration_interval": "string",
-    "guardrails": {
-        "run_time_limit_millis": integer
-    },
-    "osquery": "string",
-    "output_parser_config": {
-        "columns": [
-            {
-                "name": "string"
-            }
-        ],
-        "default_group_by": boolean,
-        "delimiter": "string"
-    },
-    "queries": {
-        "linux": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "mac": {
-            "action_type": "string",
-            "args": "string", 
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "windows": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        }
-    },
-    "target": "string"
-}
-
-response = falcon.run_live_query(body=body)
+response = falcon.run_live_query(discover_new_hosts=boolean,
+                                 discover_offline_hosts=boolean,
+                                 distribute=boolean,
+                                 expiration_interval="string",
+                                 guardrails={"key":"value"},
+                                 osquery="string",
+                                 output_parser_config={"key":"value"},
+                                 queries={"key":"value"},
+                                 target="string"
+                                 )
 print(response)
 ```
 
@@ -318,54 +287,16 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "discover_new_hosts": boolean,
-    "discover_offline_hosts": boolean,
-    "distribute": boolean,
-    "expiration_interval": "string",
-    "guardrails": {
-        "run_time_limit_millis": integer
-    },
-    "osquery": "string",
-    "output_parser_config": {
-        "columns": [
-            {
-                "name": "string"
-            }
-        ],
-        "default_group_by": boolean,
-        "delimiter": "string"
-    },
-    "queries": {
-        "linux": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "mac": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "windows": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        }
-    },
-    "target": "string"
-}
-
-response = falcon.ITAutomationRunLiveQuery(body=body)
+response = falcon.ITAutomationRunLiveQuery(discover_new_hosts=boolean,
+                                           discover_offline_hosts=boolean,
+                                           distribute=boolean,
+                                           expiration_interval="string",
+                                           guardrails={"key":"value"},
+                                           osquery="string",
+                                           output_parser_config={"key":"value"},
+                                           queries={"key":"value"},
+                                           target="string"
+                                           )
 print(response)
 ```
 
@@ -468,10 +399,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.get_task_executions_by_query(filter="string",
-                                              sort="string",
-                                              offset=integer,
-                                              limit=integer
-                                              )
+                                               sort="string",
+                                               offset=integer,
+                                               limit=integer
+                                               )
 print(response)
 ```
 
@@ -485,10 +416,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationGetTaskExecutionsByQuery(filter="string",
-                                                      sort="string",
-                                                      offset=integer,
-                                                      limit=integer
-                                                      )
+                                                       sort="string",
+                                                       offset=integer,
+                                                       limit=integer
+                                                       )
 print(response)
 ```
 
@@ -502,11 +433,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationGetTaskExecutionsByQuery",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -549,10 +480,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.get_task_groups_by_query(filter="string",
-                                          sort="string",
-                                          offset=integer,
-                                          limit=integer
-                                          )
+                                           sort="string",
+                                           offset=integer,
+                                           limit=integer
+                                           )
 print(response)
 ```
 
@@ -566,10 +497,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationGetTaskGroupsByQuery(filter="string",
-                                                  sort="string",
-                                                  offset=integer,
-                                                  limit=integer
-                                                  )
+                                                   sort="string",
+                                                   offset=integer,
+                                                   limit=integer
+                                                   )
 print(response)
 ```
 
@@ -583,11 +514,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationGetTaskGroupsByQuery",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -630,10 +561,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.get_tasks_by_query(filter="string",
-                                    sort="string",
-                                    offset=integer,
-                                    limit=integer
-                                    )
+                                     sort="string",
+                                     offset=integer,
+                                     limit=integer
+                                     )
 print(response)
 ```
 
@@ -647,10 +578,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationGetTasksByQuery(filter="string",
-                                             sort="string",
-                                             offset=integer,
-                                             limit=integer
-                                             )
+                                              sort="string",
+                                              offset=integer,
+                                              limit=integer
+                                              )
 print(response)
 ```
 
@@ -664,11 +595,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationGetTasksByQuery",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -760,24 +691,24 @@ New policies are always added at the end of the precedence list for the provided
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Policy name. Max: 100 characters |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Policy description. Max: 500 characters |
-| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Execution host platform. Allowed values: Windows, Linux, Mac |
-| __enable_script_execution__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Enable or disable script execution |
-| __enable_python_execution__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Enable or disable Python execution |
-| __enable_os_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Enable or disable OS Query |
-| __execution_timeout__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the timeout value for executions |
-| __execution_timeout_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Execution timeout unit. Allowed values: Hours, Minutes |
-| __cpu_throttle__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the CPU throttle value |
-| __cpu_scheduling__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Sets priority to determine the order in which a query process will run on a host's CPU |
-| __memory_pressure_level__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Sets memory pressure level to control system resource allocation during task execution |
-| __memory_allocation__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the memory allocation value |
-| __memory_allocation_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Memory allocation unit. Allowed values: MB, GB |
-| __concurrent_host_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the maximum number of concurrent hosts |
-| __concurrent_task_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the maximum number of concurrent tasks |
-| __concurrent_host_file_transfer_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the maximum number of concurrent file transfers |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Policy name. Max: 100 characters |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Policy description. Max: 500 characters |
+| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Execution host platform. Allowed values: Windows, Linux, Mac |
+| __enable_script_execution__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable or disable script execution |
+| __enable_python_execution__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable or disable Python execution |
+| __enable_os_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable or disable OS Query |
+| __execution_timeout__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the timeout value for executions |
+| __execution_timeout_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Execution timeout unit. Allowed values: Hours, Minutes |
+| __cpu_throttle__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the CPU throttle value |
+| __cpu_scheduling__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Sets priority to determine the order in which a query process will run on a host's CPU |
+| __memory_pressure_level__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Sets memory pressure level to control system resource allocation during task execution |
+| __memory_allocation__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the memory allocation value |
+| __memory_allocation_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Memory allocation unit. Allowed values: MB, GB |
+| __concurrent_host_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the maximum number of concurrent hosts |
+| __concurrent_task_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the maximum number of concurrent tasks |
+| __concurrent_host_file_transfer_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the maximum number of concurrent file transfers |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
 
 
 #### Usage
@@ -791,63 +722,23 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "config": {
-        "concurrency": {
-            "concurrent_host_file_transfer_limit": integer,
-            "concurrent_host_limit": integer,
-            "concurrent_task_limit": integer
-        },
-        "execution": {
-            "enable_os_query": boolean,
-            "enable_python_execution": boolean,
-            "enable_script_execution": boolean,
-            "execution_timeout": integer,
-            "execution_timeout_unit": "string"
-        },
-        "resources": {
-            "cpu_scheduling": "string",
-            "cpu_throttle": integer,
-            "memory_allocation": integer,
-            "memory_allocation_unit": "string",
-            "memory_pressure_level": "string"
-        }
-    },
-    "description": "Production policy for Windows automation tasks",
-    "name": "Windows Automation Policy",
-    "platform": "Windows"
-}
-
-response = falcon.create_policy(body=body)
-print(response)
-```
-
-##### Service class example (PEP8 syntax - Using individual keywords)
-
-```python
-from falconpy import ITAutomation
-
-falcon = ITAutomation(client_id=CLIENT_ID,
-                      client_secret=CLIENT_SECRET
-                      )
-
-response = falcon.create_policy(name="Linux Automation Policy",
-                               description="Development policy for Linux automation tasks",
-                               platform="Linux",
-                               enable_script_execution=True,
-                               enable_python_execution=True,
-                               enable_os_query=True,
-                               execution_timeout=45,
-                               execution_timeout_unit="Minutes",
-                               cpu_throttle=75,
-                               cpu_scheduling="High",
-                               memory_pressure_level="Low",
-                               memory_allocation=1024,
-                               memory_allocation_unit="MB",
-                               concurrent_host_limit=5,
-                               concurrent_task_limit=2,
-                               concurrent_host_file_transfer_limit=3
-                               )
+response = falcon.create_policy(name="string",
+                                description="string",
+                                platform="string",
+                                enable_script_execution=boolean,
+                                enable_python_execution=boolean,
+                                enable_os_query=boolean,
+                                execution_timeout=integer,
+                                execution_timeout_unit="string",
+                                cpu_throttle=integer,
+                                cpu_scheduling="string",
+                                memory_pressure_level="string",
+                                memory_allocation=integer,
+                                memory_allocation_unit="string",
+                                concurrent_host_limit=integer,
+                                concurrent_task_limit=integer,
+                                concurrent_host_file_transfer_limit=integer
+                                )
 print(response)
 ```
 
@@ -860,36 +751,26 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "config": {
-        "concurrency": {
-            "concurrent_host_file_transfer_limit": 5,
-            "concurrent_host_limit": 10,
-            "concurrent_task_limit": 3
-        },
-        "execution": {
-            "enable_os_query": True,
-            "enable_python_execution": False,
-            "enable_script_execution": True,
-            "execution_timeout": 30,
-            "execution_timeout_unit": "Minutes"
-        },
-        "resources": {
-            "cpu_scheduling": "Normal",
-            "cpu_throttle": 50,
-            "memory_allocation": 512,
-            "memory_allocation_unit": "MB",
-            "memory_pressure_level": "Medium"
-        }
-    },
-    "description": "Production policy for Mac automation tasks",
-    "name": "Mac Automation Policy",
-    "platform": "Mac"
-}
-
-response = falcon.ITAutomationCreatePolicy(body=body)
+response = falcon.ITAutomationCreatePolicy(name="string",
+                                          description="string",
+                                          platform="string",
+                                          enable_script_execution=boolean,
+                                          enable_python_execution=boolean,
+                                          enable_os_query=boolean,
+                                          execution_timeout=integer,
+                                          execution_timeout_unit="string",
+                                          cpu_throttle=integer,
+                                          cpu_scheduling="string",
+                                          memory_pressure_level="string",
+                                          memory_allocation=integer,
+                                          memory_allocation_unit="string",
+                                          concurrent_host_limit=integer,
+                                          concurrent_task_limit=integer,
+                                          concurrent_host_file_transfer_limit=integer
+                                          )
 print(response)
 ```
+
 
 ##### Uber class example
 
@@ -952,25 +833,25 @@ Update a new policy of the specified type
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | A valid policy ID representing the policy to be updated. Required |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Policy name. Max: 100 characters |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Policy description. Max: 500 characters |
-| __is_enabled__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Flag controlling whether the policy is active |
-| __enable_script_execution__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Enable or disable script execution |
-| __enable_python_execution__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Enable or disable Python execution |
-| __enable_os_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Enable or disable OS Query |
-| __execution_timeout__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the timeout value for executions |
-| __execution_timeout_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Execution timeout unit. Allowed values: Hours, Minutes |
-| __cpu_throttle__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the CPU throttle value |
-| __cpu_scheduling__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Sets priority to determine the order in which a query process will run on a host's CPU |
-| __memory_pressure_level__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Sets memory pressure level to control system resource allocation during task execution |
-| __memory_allocation__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the memory allocation value |
-| __memory_allocation_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Memory allocation unit. Allowed values: MB, GB |
-| __concurrent_host_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the maximum number of concurrent hosts |
-| __concurrent_task_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the maximum number of concurrent tasks |
-| __concurrent_host_file_transfer_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | Specifies the maximum number of concurrent file transfers |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | A valid policy ID representing the policy to be updated. Required |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Policy name. Max: 100 characters |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Policy description. Max: 500 characters |
+| __is_enabled__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag controlling whether the policy is active |
+| __enable_script_execution__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable or disable script execution |
+| __enable_python_execution__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable or disable Python execution |
+| __enable_os_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable or disable OS Query |
+| __execution_timeout__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the timeout value for executions |
+| __execution_timeout_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Execution timeout unit. Allowed values: Hours, Minutes |
+| __cpu_throttle__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the CPU throttle value |
+| __cpu_scheduling__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Sets priority to determine the order in which a query process will run on a host's CPU |
+| __memory_pressure_level__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Sets memory pressure level to control system resource allocation during task execution |
+| __memory_allocation__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the memory allocation value |
+| __memory_allocation_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Memory allocation unit. Allowed values: MB, GB |
+| __concurrent_host_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the maximum number of concurrent hosts |
+| __concurrent_task_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the maximum number of concurrent tasks |
+| __concurrent_host_file_transfer_limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Specifies the maximum number of concurrent file transfers |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
 
 #### Usage
 
@@ -983,65 +864,24 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "config": {
-        "concurrency": {
-            "concurrent_host_file_transfer_limit": integer,
-            "concurrent_host_limit": integer,
-            "concurrent_task_limit": integer
-        },
-        "execution": {
-            "enable_os_query": boolean,
-            "enable_python_execution": boolean,
-            "enable_script_execution": boolean,
-            "execution_timeout": integer,
-            "execution_timeout_unit": "string"
-        },
-        "resources": {
-            "cpu_scheduling": "string",
-            "cpu_throttle": integer,
-            "memory_allocation": integer,
-            "memory_allocation_unit": "string",
-            "memory_pressure_level": "string"
-        }
-    },
-    "id": "string",
-    "is_enabled": boolean,
-    "name": "string",
-    "description": "string"
-}
-
-response = falcon.update_policies(body=body)
-print(response)
-```
-
-##### Service class example (PEP8 syntax - Using individual keywords)
-
-```python
-from falconpy import ITAutomation
-
-falcon = ITAutomation(client_id=CLIENT_ID,
-                      client_secret=CLIENT_SECRET
-                      )
-
 response = falcon.update_policies(id="string",
-                                 name="string",
-                                 description="string",
-                                 is_enabled=boolean,
-                                 enable_script_execution=boolean,
-                                 enable_python_execution=boolean,
-                                 enable_os_query=boolean,
-                                 execution_timeout=integer,
-                                 execution_timeout_unit="string",
-                                 cpu_throttle=integer,
-                                 cpu_scheduling="string",
-                                 memory_pressure_level="string",
-                                 memory_allocation=integer,
-                                 memory_allocation_unit="string",
-                                 concurrent_host_limit=integer,
-                                 concurrent_task_limit=integer,
-                                 concurrent_host_file_transfer_limit=integer
-                                 )
+                                  name="string",
+                                  description="string",
+                                  is_enabled=boolean,
+                                  enable_script_execution=boolean,
+                                  enable_python_execution=boolean,
+                                  enable_os_query=boolean,
+                                  execution_timeout=integer,
+                                  execution_timeout_unit="string",
+                                  cpu_throttle=integer,
+                                  cpu_scheduling="string",
+                                  memory_pressure_level="string",
+                                  memory_allocation=integer,
+                                  memory_allocation_unit="string",
+                                  concurrent_host_limit=integer,
+                                  concurrent_task_limit=integer,
+                                  concurrent_host_file_transfer_limit=integer
+                                  )
 print(response)
 ```
 
@@ -1054,35 +894,24 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "config": {
-        "concurrency": {
-            "concurrent_host_file_transfer_limit": integer,
-            "concurrent_host_limit": integer,
-            "concurrent_task_limit": integer
-        },
-        "execution": {
-            "enable_os_query": boolean,
-            "enable_python_execution": boolean,
-            "enable_script_execution": boolean,
-            "execution_timeout": integer,
-            "execution_timeout_unit": "string"
-        },
-        "resources": {
-            "cpu_scheduling": "string",
-            "cpu_throttle": integer,
-            "memory_allocation": integer,
-            "memory_allocation_unit": "string",
-            "memory_pressure_level": "string"
-        }
-    },
-    "id": "string",
-    "is_enabled": boolean,
-    "name": "string",
-    "description": "string"
-}
-
-response = falcon.ITAutomationUpdatePolicies(body=body)
+response = falcon.ITAutomationUpdatePolicies(id="string",
+                                             name="string",
+                                             description="string",
+                                             is_enabled=boolean,
+                                             enable_script_execution=boolean,
+                                             enable_python_execution=boolean,
+                                             enable_os_query=boolean,
+                                             execution_timeout=integer,
+                                             execution_timeout_unit="string",
+                                             cpu_throttle=integer,
+                                             cpu_scheduling="string",
+                                             memory_pressure_level="string",
+                                             memory_allocation=integer,
+                                             memory_allocation_unit="string",
+                                             concurrent_host_limit=integer,
+                                             concurrent_task_limit=integer,
+                                             concurrent_host_file_transfer_limit=integer
+                                             )
 print(response)
 ```
 
@@ -1213,11 +1042,11 @@ Update policy host groups
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
-| __policy_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Policy ID |
-| __host_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _array_ | List of host group IDs |
-| __action__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Action to perform |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __policy_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Policy ID |
+| __host_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _array_ | List of host group IDs |
+| __action__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Action to perform |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
 
 #### Usage
 
@@ -1230,15 +1059,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body =  {
-            "action": "string",
-            "host_group_ids": [
-                "string"
-            ],
-            "policy_id": "string"
-        }
-
-response = falcon.update_policy_host_groups(body=body)
+response = falcon.update_policy_host_groups(policy_id="string",
+                                            host_group_ids=["string"],
+                                            action="string"
+                                            )
 print(response)
 ```
 
@@ -1251,15 +1075,11 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body =  {
-            "action": "string",
-            "host_group_ids": [
-                "string"
-            ],
-            "policy_id": "string"
-        }
+response = falcon.ITAutomationUpdatePolicyHostGroups(policy_id="string",
+                                                     host_group_ids=["string"],
+                                                     action="string"
+                                                     )
 
-response = falcon.ITAutomationUpdatePolicyHostGroups(body=body)
 print(response)
 ```
 
@@ -1305,10 +1125,10 @@ Update policies precedence
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _array_ | List of policy IDs in precedence order |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
-| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The policy platform for which to set the precedence order |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _array_ | List of policy IDs in precedence order |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
+| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The policy platform for which to set the precedence order |
 
 #### Usage
 
@@ -1321,12 +1141,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "ids": ["string"],
-    "platform": "string
-}
+response = falcon.update_policies_precedence(ids=["string"],
+                                             platform="string"
+                                             )
 
-response = falcon.update_policies_precedence(body=body)
 print(response)
 ```
 
@@ -1339,12 +1157,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "ids": ["string"],
-    "platform": "string
-}
+response = falcon.ITAutomationUpdatePoliciesPrecedence(ids=["string"],
+                                                       platform="string"
+                                                       )
 
-response = falcon.ITAutomationUpdatePoliciesPrecedence(body=body)
 print(response)
 ```
 
@@ -1452,20 +1268,20 @@ Create a scheduled task from the given request
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary |
-| __arguments__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Arguments to provide to the task when executed |
-| __discover_new_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Allow the task to discover new hosts |
-| __discover_offline_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Allow the task to discover offline hosts |
-| __distribute__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Distribute the task |
-| __expiration_interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task expiration interval |
-| __guardrails__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Task execution guardrails (limiters) |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The id of the scheduled task to update |
-| __is_active__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Flag indicating if the task is active |
-| __schedule__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Task schedule |
-| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task target |
-| __task_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task ID |
-| __trigger_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Task trigger conditions |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full parameters payload dictionary. Not required if using other keywords |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary |
+| __arguments__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Arguments to provide to the task when executed |
+| __discover_new_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Allow the task to discover new hosts |
+| __discover_offline_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Allow the task to discover offline hosts |
+| __distribute__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Distribute the task |
+| __expiration_interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task expiration interval |
+| __guardrails__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Task execution guardrails (limiters) |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The id of the scheduled task to update |
+| __is_active__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if the task is active |
+| __schedule__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Task schedule |
+| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task target |
+| __task_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task ID |
+| __trigger_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Task trigger conditions |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full parameters payload dictionary. Not required if using other keywords |
 
 #### Usage
 
@@ -1478,50 +1294,18 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "arguments": {
-        "additionalProp1": "string",
-        "additionalProp2": "string",
-        "additionalProp3": "string"
-    },
-    "discover_new_hosts": boolean,
-    "discover_offline_hosts": boolean,
-    "distribute": boolean,
-    "expiration_interval": "string",
-    "guardrails": {
-        "run_time_limit_millis": integer
-    },
-    "is_active": boolean,
-    "schedule": {
-        "day_of_month": integer,
-        "days_of_week": ["string"],
-        "end_time": "string",
-        "frequency": "string",
-        "interval": integer,
-        "start_time": "string",
-        "time": "string",
-        "timezone": "string"
-    },
-    "target": "string",
-    "task_id": "string",
-    "trigger_condition": [
-        {
-            "groups": [null],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ]
-}
-
-response = falcon.create_scheduled_task(body=body)
+response = falcon.create_scheduled_task(arguments=dict,
+                                        discover_new_hosts=boolean,
+                                        discover_offline_hosts=boolean,
+                                        distribute=boolean,
+                                        expiration_interval="string",
+                                        guardrails=dict,
+                                        is_active=boolean,
+                                        schedule=dict,
+                                        target="string",
+                                        task_id="string",
+                                        trigger_conditions=list
+                                        )
 print(response)
 ```
 
@@ -1534,50 +1318,19 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "arguments": {
-        "additionalProp1": "string",
-        "additionalProp2": "string",
-        "additionalProp3": "string"
-    },
-    "discover_new_hosts": boolean,
-    "discover_offline_hosts": boolean,
-    "distribute": boolean,
-    "expiration_interval": "string",
-    "guardrails": {
-        "run_time_limit_millis": integer
-    },
-    "is_active": boolean,
-    "schedule": {
-        "day_of_month": integer,
-        "days_of_week": ["string"],
-        "end_time": "string",
-        "frequency": "string",
-        "interval": integer,
-        "start_time": "string",
-        "time": "string",
-        "timezone": "string"
-    },
-    "target": "string",
-    "task_id": "string",
-    "trigger_condition": [
-        {
-            "groups": [null],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ]
-}
+response = falcon.ITAutomationCreateScheduledTask(arguments=dict,
+                                                  discover_new_hosts=boolean,
+                                                  discover_offline_hosts=boolean,
+                                                  distribute=boolean,
+                                                  expiration_interval="string",
+                                                  guardrails=dict,
+                                                  is_active=boolean,
+                                                  schedule=dict,
+                                                  target="string",
+                                                  task_id="string",
+                                                  trigger_conditions=list
+                                                  )
 
-response = falcon.ITAutomationCreateScheduledTask(body=body)
 print(response)
 ```
 
@@ -1658,20 +1411,20 @@ Update an existing scheduled task with the supplied info
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
-| __discover_new_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Allow the task to discover new hosts |
-| __discover_offline_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Allow the task to discover offline hosts |
-| __distribute__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Distribute the task |
-| __execution_args__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Arguments to provide to the task when executed |
-| __expiration_interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task expiration interval |
-| __guardrails__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Task execution guardrails (limiters) |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The id of the scheduled task to update |
-| __is_active__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Flag indicating if the task is active |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full parameters payload dictionary. Not required if using other keywords |
-| __schedule__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Task schedule |
-| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task target |
-| __task_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task ID |
-| __trigger_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Task trigger conditions |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
+| __discover_new_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Allow the task to discover new hosts |
+| __discover_offline_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Allow the task to discover offline hosts |
+| __distribute__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Distribute the task |
+| __execution_args__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Arguments to provide to the task when executed |
+| __expiration_interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task expiration interval |
+| __guardrails__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Task execution guardrails (limiters) |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The id of the scheduled task to update |
+| __is_active__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if the task is active |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full parameters payload dictionary. Not required if using other keywords |
+| __schedule__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Task schedule |
+| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task target |
+| __task_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task ID |
+| __trigger_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Task trigger conditions |
 
 #### Usage
 
@@ -1684,51 +1437,20 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "id": "string",
-    "discover_new_hosts": boolean,
-    "discover_offline_hosts": boolean,
-    "distribute": boolean,
-    "execution_args": {
-        "additionalProp1": "string",
-        "additionalProp2": "string",
-        "additionalProp3": "string"
-    },
-    "expiration_interval": "string",
-    "guardrails": {
-        "run_time_limit_millis": integer
-    },
-    "is_active": boolean,
-    "schedule": {
-        "day_of_month": integer,
-        "days_of_week": ["string"],
-        "end_time": "string",
-        "frequency": "string",
-        "interval": integer,
-        "start_time": "string",
-        "time": "string",
-        "timezone": "string"
-    },
-    "target": "string",
-    "task_id": "string",
-    "trigger_condition": [
-        {
-            "groups": [null],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ]
-}
+response = falcon.update_scheduled_task(id="string",
+                                        execution_args=dict,
+                                        discover_new_hosts=boolean,
+                                        discover_offline_hosts=boolean,
+                                        distribute=boolean,
+                                        expiration_interval="string",
+                                        guardrails=dict,
+                                        is_active=boolean,
+                                        schedule=dict,
+                                        target="string",
+                                        task_id="string",
+                                        trigger_conditions=list
+                                        )
 
-response = falcon.update_scheduled_task(body=body)
 print(response)
 ```
 
@@ -1741,51 +1463,20 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "id": "string",
-    "discover_new_hosts": boolean,
-    "discover_offline_hosts": boolean,
-    "distribute": boolean,
-    "execution_args": {
-        "additionalProp1": "string",
-        "additionalProp2": "string",
-        "additionalProp3": "string"
-    },
-    "expiration_interval": "string",
-    "guardrails": {
-        "run_time_limit_millis": integer
-    },
-    "is_active": boolean,
-    "schedule": {
-        "day_of_month": integer,
-        "days_of_week": ["string"],
-        "end_time": "string",
-        "frequency": "string",
-        "interval": integer,
-        "start_time": "string",
-        "time": "string",
-        "timezone": "string"
-    },
-    "target": "string",
-    "task_id": "string",
-    "trigger_condition": [
-        {
-            "groups": [null],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ]
-}
+response = falcon.ITAutomationUpdateScheduledTask(id="string",
+                                                  execution_args=dict,
+                                                  discover_new_hosts=boolean,
+                                                  discover_offline_hosts=boolean,
+                                                  distribute=boolean,
+                                                  expiration_interval="string",
+                                                  guardrails=dict,
+                                                  is_active=boolean,
+                                                  schedule=dict,
+                                                  target="string",
+                                                  task_id="string",
+                                                  trigger_conditions=list
+                                                  )
 
-response = falcon.ITAutomationUpdateScheduledTask(body=body)
 print(response)
 ```
 
@@ -1932,8 +1623,8 @@ Cancel a task execution
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
-| __task_execution_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Task execution ID |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __task_execution_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | path | _string_ | Task execution ID |
 
 #### Usage
 
@@ -1972,7 +1663,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("ITAutomationCancelTaskExecution", id="string")
+body = {
+        "id"="string"
+       }
+
+response = falcon.command("ITAutomationCancelTaskExecution", body=body)
 print(response)
 ```
 
@@ -2016,11 +1711,11 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.get_task_execution_host_status(id="string",
-                                                filter="string",
-                                                sort="string",
-                                                offset=integer,
-                                                limit=integer
-                                                )
+                                                 filter="string",
+                                                 sort="string",
+                                                 offset=integer,
+                                                 limit=integer
+                                                 )
 print(response)
 ```
 
@@ -2034,11 +1729,11 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationGetTaskExecutionHostStatus(id="string",
-                                                        filter="string",
-                                                        sort="string",
-                                                        offset=integer,
-                                                        limit=integer
-                                                        )
+                                                         filter="string",
+                                                         sort="string",
+                                                         offset=integer,
+                                                         limit=integer
+                                                         )
 print(response)
 ```
 
@@ -2052,12 +1747,12 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationGetTaskExecutionHostStatus",
-                          id="string",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           id="string",
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -2082,10 +1777,10 @@ Rerun the task execution specified in the request
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
-| __run_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task run type |
-| __task_execution_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task execution ID |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
+| __run_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task run type |
+| __task_execution_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task execution ID |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
 
 #### Usage
 
@@ -2098,12 +1793,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "run_type": "string",
-    "task_execution_id": "string"
-}
+response = falcon.rerun_task_execution(run_type="string",
+                                       task_execution_id="string"
+                                       )
 
-response = falcon.rerun_task_execution(body=body)
 print(response)
 ```
 
@@ -2116,12 +1809,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "run_type": "string",
-    "task_execution_id": "string"
-}
+response = falcon.ITAutomationRerunTaskExecution(run_type="string",
+                                                 task_execution_id="string"
+                                                 )
 
-response = falcon.ITAutomationRerunTaskExecution(body=body)
 print(response)
 ```
 
@@ -2231,13 +1922,13 @@ Poll `ITAutomationGetExecutionResultsSearchStatus` to determine when the search 
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
-| __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task end |
-| __filter_expressions__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | Filter expressions to apply |
-| __group_by_fields__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | Fields to use to group results |
-| __start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task start |
-| __task_execution_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task execution ID |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
+| __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task end |
+| __filter_expressions__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Filter expressions to apply |
+| __group_by_fields__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Fields to use to group results |
+| __start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task start |
+| __task_execution_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task execution ID |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
 
 #### Usage
 
@@ -2250,37 +1941,13 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "end": "string",
-    "filter_expressions": [
-        "string"
-    ],
-    "group_by_fields": [
-        "string"
-    ],
-    "start": "string",
-    "task_execution_id": "string"
-}
-
-response = falcon.execution_results_search(body=body)
-print(response)
-```
-
-##### Service class example (PEP8 syntax - Using individual keywords)
-
-```python
-from falconpy import ITAutomation
-
-falcon = ITAutomation(client_id=CLIENT_ID,
-                      client_secret=CLIENT_SECRET
-                      )
-
 response = falcon.execution_results_search(end="string",
-                                          filter_expressions=["string"],
-                                          group_by_fields=["string"],
-                                          start="string",
-                                          task_execution_id="string"
-                                          )
+                                           filter_expressions=list,
+                                           group_by_fields=list,
+                                           start="string",
+                                           task_execution_id="string"
+                                           )
+
 print(response)
 ```
 
@@ -2293,19 +1960,12 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "end": "string",
-    "filter_expressions": [
-        "string"
-    ],
-    "group_by_fields": [
-        "string"
-    ],
-    "start": "string",
-    "task_execution_id": "string"
-}
-
-response = falcon.ITAutomationStartExecutionResultsSearch(body=body)
+response = falcon.ITAutomationStartExecutionResultsSearch(end="string",
+                                                          filter_expressions=list,
+                                                          group_by_fields=list,
+                                                          start="string",
+                                                          task_execution_id="string"
+                                                          )
 print(response)
 ```
 
@@ -2373,10 +2033,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.get_execution_results(id="string",
-                                       offset=integer,
-                                       limit=integer,
-                                       sort="string"
-                                       )
+                                        offset=integer,
+                                        limit=integer,
+                                        sort="string"
+                                        )
 print(response)
 ```
 
@@ -2390,10 +2050,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationGetExecutionResults(id="string",
-                                                 offset=integer,
-                                                 limit=integer,
-                                                 sort="string"
-                                                 )
+                                                  offset=integer,
+                                                  limit=integer,
+                                                  sort="string"
+                                                  )
 print(response)
 ```
 
@@ -2407,11 +2067,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationGetExecutionResults",
-                          id="string",
-                          offset=integer,
-                          limit=integer,
-                          sort="string"
-                          )
+                           id="string",
+                           offset=integer,
+                           limit=integer,
+                           sort="string"
+                           )
 print(response)
 ```
 
@@ -2501,17 +2161,17 @@ Start a new task execution from an existing task provided in the request and ret
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __arguments__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Arguments to pass to the execution |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
-| __discover_new_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Allow the task execution to discover new hosts |
-| __discover_offline_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Allow the task execution to discover offline hosts |
-| __distribute__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Distribute this task |
-| __expiration_interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task expiration interval |
-| __guardrails__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Task execution guardrails (limiters) |
-| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task target |
-| __task_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task ID |
-| __trigger_conditions__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | List of task triggers |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
+| __arguments__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Arguments to pass to the execution |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
+| __discover_new_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Allow the task execution to discover new hosts |
+| __discover_offline_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Allow the task execution to discover offline hosts |
+| __distribute__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Distribute this task |
+| __expiration_interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task expiration interval |
+| __guardrails__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Task execution guardrails (limiters) |
+| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task target |
+| __task_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task ID |
+| __trigger_conditions__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | List of task triggers |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
 
 #### Usage
 
@@ -2524,41 +2184,18 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "arguments": {
-        "additionalProp1": "string",
-        "additionalProp2": "string",
-        "additionalProp3": "string"
-    },
-    "discover_new_hosts": boolean,
-    "discover_offline_hosts": boolean,
-    "distribute": boolean,
-    "expiration_interval": "string",
-    "guardrails": {
-        "run_time_limit_millis": integer
-    },
-    "target": "string",
-    "task_id": "string",
-    "trigger_condition": [
-        {
-            "groups": [
-                null
-            ],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ]
-}
-
-response = falcon.start_task_execution(body=body)
+response = falcon.start_task_execution(arguments=dict,
+                                       discover_new_hosts=boolean,
+                                       discover_offline_hosts=boolean,
+                                       distribute=boolean,
+                                       expiration_interval="string",
+                                       guardrails=dict,
+                                       is_active=boolean,
+                                       schedule=dict,
+                                       target="string",
+                                       task_id="string",
+                                       trigger_conditions=list
+                                       )
 print(response)
 ```
 
@@ -2571,41 +2208,18 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "arguments": {
-        "additionalProp1": "string",
-        "additionalProp2": "string",
-        "additionalProp3": "string"
-    },
-    "discover_new_hosts": boolean,
-    "discover_offline_hosts": boolean,
-    "distribute": boolean,
-    "expiration_interval": "string",
-    "guardrails": {
-        "run_time_limit_millis": integer
-    },
-    "target": "string",
-    "task_id": "string",
-    "trigger_condition": [
-        {
-            "groups": [
-                null
-            ],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ]
-}
-
-response = falcon.ITAutomationStartTaskExecution(body=body)
+response = falcon.ITAutomationStartTaskExecution(arguments=dict,
+                                                 discover_new_hosts=boolean,
+                                                 discover_offline_hosts=boolean,
+                                                 distribute=boolean,
+                                                 expiration_interval="string",
+                                                 guardrails=dict,
+                                                 is_active=boolean,
+                                                 schedule=dict,
+                                                 target="string",
+                                                 task_id="string",
+                                                 trigger_conditions=list
+                                                 )
 print(response)
 ```
 
@@ -2742,10 +2356,10 @@ Create a task group
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task group name |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task group description |
-| __task_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task IDs to add to the group. String or list of strings. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group name |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group description |
+| __task_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task IDs to add to the group. String or list of strings. |
 
 #### Usage
 
@@ -2764,7 +2378,10 @@ body = {
     "task_ids":"string
 }
 
-response = falcon.create_task_group(body=body)
+response = falcon.create_task_group(name="string",
+                                    description="string",
+                                    task_ids="string"
+                                    )
 print(response)
 ```
 
@@ -2777,22 +2394,12 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-            "access_type": "Public",
-            "assigned_user_group_ids": [
-                "string"
-            ],
-            "assigned_user_ids": [
-                "string"
-            ],
-            "description": "string",
-            "name": "string",
-            "task_ids": [
-                "string"
-            ]
-        }
 
-response = falcon.ITAutomationCreateTaskGroup(body=body)
+response = falcon.ITAutomationCreateTaskGroup(name="string",
+                                              description="string",
+                                              task_ids="string"
+                                              )
+
 print(response)
 ```
 
@@ -2845,18 +2452,18 @@ Update a task group for a given ID
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __access_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task group access type |
-| __add_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User group IDs to add |
-| __add_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User IDs to add |
-| __add_task_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | Task IDs to add to the group |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task group description |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The ID of the task group to update |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task group name |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full parameters payload dictionary. Not required if using other keywords |
-| __remove_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User group IDs to be removed |
-| __remove_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User IDs to be removed |
-| __remove_task_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | Task IDs to be removed |
+| __access_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group access type |
+| __add_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User group IDs to add |
+| __add_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User IDs to add |
+| __add_task_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Task IDs to add to the group |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group description |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The ID of the task group to update |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group name |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full parameters payload dictionary. Not required if using other keywords |
+| __remove_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User group IDs to be removed |
+| __remove_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User IDs to be removed |
+| __remove_task_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Task IDs to be removed |
 
 #### Usage
 
@@ -2869,32 +2476,17 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "access_type": "string",
-    "add_assigned_user_group_ids": [
-        "string"
-    ],
-    "add_assigned_user_ids": [
-        "string"
-    ],
-    "add_task_ids": [
-        "string"
-    ],
-    "description": "string",
-    "id": "string",
-    "name": "string",
-    "remove_assigned_user_group_ids": [
-        "string"
-    ],
-    "remove_assigned_user_ids": [
-        "string"
-    ],
-    "remove_task_ids": [
-        "string"
-    ]
-}
-
-response = falcon.update_task_group(body=body)
+response = falcon.update_task_group(id="string",
+                                    name="string,
+                                    description="string",
+                                    access_type="string",
+                                    add_assigned_user_ids=list,
+                                    add_assigned_user_group_ids=list,
+                                    add_task_ids=list,
+                                    remove_assigned_user_ids=list,
+                                    remove_assigned_user_group_ids=list,
+                                    remove_task_ids=list
+                                    )
 print(response)
 ```
 
@@ -2907,32 +2499,18 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "access_type": "string",
-    "add_assigned_user_group_ids": [
-        "string"
-    ],
-    "add_assigned_user_ids": [
-        "string"
-    ],
-    "add_task_ids": [
-        "string"
-    ],
-    "description": "string",
-    "id": "string",
-    "name": "string",
-    "remove_assigned_user_group_ids": [
-        "string"
-    ],
-    "remove_assigned_user_ids": [
-        "string"
-    ],
-    "remove_task_ids": [
-        "string"
-    ]
-}
 
-response = falcon.ITAutomationUpdateTaskGroup(body=body)
+response = falcon.ITAutomationUpdateTaskGroup(id="string",
+                                              name="string,
+                                              description="string",
+                                              access_type="string",
+                                              add_assigned_user_ids=list,
+                                              add_assigned_user_group_ids=list,
+                                              add_task_ids=list,
+                                              remove_assigned_user_ids=list,
+                                              remove_assigned_user_group_ids=list,
+                                              remove_task_ids=list
+                                              )
 print(response)
 ```
 
@@ -3125,25 +2703,25 @@ Create a task with details from the given request
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __access_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task access type |
-| __add_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User group IDs to add |
-| __add_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User IDs to add |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task description |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task name |
-| __os_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | OS query detail |
-| __output_parser_config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Parser output configuration |
-| __queries__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Queries to perform (by OS) |
-| __remediations__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Remediations to perform (by OS) |
-| __remove_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User group IDs to be removed |
-| __remove_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User IDs to be removed |
-| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task target |
-| __task_group_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task group ID |
-| __task_parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Task parameters |
-| __task_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task type |
-| __trigger_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Trigger conditions |
-| __verification_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Verification conditions |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
+| __access_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task access type |
+| __add_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User group IDs to add |
+| __add_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User IDs to add |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task description |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task name |
+| __os_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | OS query detail |
+| __output_parser_config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Parser output configuration |
+| __queries__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Queries to perform (by OS) |
+| __remediations__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Remediations to perform (by OS) |
+| __remove_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User group IDs to be removed |
+| __remove_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User IDs to be removed |
+| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task target |
+| __task_group_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group ID |
+| __task_parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Task parameters |
+| __task_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task type |
+| __trigger_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Trigger conditions |
+| __verification_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Verification conditions |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
 
 #### Usage
 
@@ -3156,124 +2734,24 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "access_type": "string",
-    "add_assigned_user_group_ids": ["string"],
-    "add_assigned_user_ids": ["string"],
-    "description": "string",
-    "name": "string",
-    "os_query": "string",
-    "output_parser_config": {
-        "columns": [{"name": "string"}],
-        "default_group_by": boolean,
-        "delimiter": "string"
-    },
-    "queries": {
-        "linux": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "mac": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "windows": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        }
-    },
-    "remediations": {
-        "linux": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "mac": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "windows": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        }
-    },
-    "remove_assigned_user_group_ids": ["string"],
-    "remove_assigned_user_ids": ["string"],
-    "target": "string",
-    "task_group_id": "string",
-    "task_parameters": [
-        {
-            "custom_validation_message": "string",
-            "custom_validation_regex": "string",
-            "default_value": "string",
-            "input_type": "string",
-            "key": "string",
-            "label": "string",
-            "options": [{"key": "string", "value": "string"}],
-            "validation_type": "string"
-        }
-    ],
-    "task_type": "string",
-    "trigger_condition": [
-        {
-            "groups": [null],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ],
-    "verification_condition": [
-        {
-            "groups": [null],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ]
-}
-
-response = falcon.create_task(body=body)
+response = falcon.create_task(name="string",
+                              description="string",
+                              access_type="string",
+                              task_type="string",
+                              target="string",
+                              os_query="string",
+                              add_assigned_user_ids=list,
+                              add_assigned_user_group_ids=list,
+                              task_group_id="string",
+                              output_parser_config=dict,
+                              queries=dict
+                              task_parameters=dict
+                              trigger_condition=list
+                              )
 print(response)
 ```
 
-##### Service class example (Operation ID syntax)
+##### Service class example (Operation ID Syntax)
 
 ```python
 from falconpy import ITAutomation
@@ -3282,120 +2760,20 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "access_type": "string",
-    "add_assigned_user_group_ids": ["string"],
-    "add_assigned_user_ids": ["string"],
-    "description": "string",
-    "name": "string",
-    "os_query": "string",
-    "output_parser_config": {
-        "columns": [{"name": "string"}],
-        "default_group_by": boolean,
-        "delimiter": "string"
-    },
-    "queries": {
-        "linux": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "mac": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "windows": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        }
-    },
-    "remediations": {
-        "linux": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "mac": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        },
-        "windows": {
-            "action_type": "string",
-            "args": "string",
-            "content": "string",
-            "file_ids": ["string"],
-            "language": "string",
-            "script_file_id": "string"
-        }
-    },
-    "remove_assigned_user_group_ids": ["string"],
-    "remove_assigned_user_ids": ["string"],
-    "target": "string",
-    "task_group_id": "string",
-    "task_parameters": [
-        {
-            "custom_validation_message": "string",
-            "custom_validation_regex": "string",
-            "default_value": "string",
-            "input_type": "string",
-            "key": "string",
-            "label": "string",
-            "options": [{"key": "string", "value": "string"}],
-            "validation_type": "string"
-        }
-    ],
-    "task_type": "string",
-    "trigger_condition": [
-        {
-            "groups": [null],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ],
-    "verification_condition": [
-        {
-            "groups": [null],
-            "operator": "string",
-            "statements": [
-                {
-                    "data_comparator": "string",
-                    "data_type": "string",
-                    "key": "string",
-                    "task_id": "string",
-                    "value": "string"
-                }
-            ]
-        }
-    ]
-}
-
-response = falcon.ITAutomationCreateTask(body=body)
+response = falcon.ITAutomationCreateTask(name="string",
+                                         description="string",
+                                         access_type="string",
+                                         task_type="string",
+                                         target="string",
+                                         os_query="string",
+                                         add_assigned_user_ids=list,
+                                         add_assigned_user_group_ids=list,
+                                         task_group_id="string",
+                                         output_parser_config=dict,
+                                         queries=dict
+                                         task_parameters=dict
+                                         trigger_condition=list
+                                         )
 print(response)
 ```
 
@@ -3546,26 +2924,26 @@ Update a task with details from the given request
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __access_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task access type |
-| __add_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User group IDs to add |
-| __add_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User IDs to add |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task description |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | ID of the task to update. Use ITAutomationSearchTasks to fetch IDs |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task name |
-| __os_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | OS query detail |
-| __output_parser_config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Parser output configuration |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full parameters payload dictionary. Not required if ID keyword is used |
-| __queries__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Queries to perform (by OS) |
-| __remediations__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Remediations to perform (by OS) |
-| __remove_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User group IDs to be removed |
-| __remove_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | User IDs to be removed |
-| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task target |
-| __task_group_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task group ID |
-| __task_parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Task parameters |
-| __task_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Task type |
-| __trigger_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Trigger conditions |
-| __verification_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Verification conditions |
+| __access_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task access type |
+| __add_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User group IDs to add |
+| __add_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User IDs to add |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task description |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | ID of the task to update. Use ITAutomationSearchTasks to fetch IDs |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task name |
+| __os_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | OS query detail |
+| __output_parser_config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Parser output configuration |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full parameters payload dictionary. Not required if ID keyword is used |
+| __queries__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Queries to perform (by OS) |
+| __remediations__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Remediations to perform (by OS) |
+| __remove_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User group IDs to be removed |
+| __remove_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User IDs to be removed |
+| __target__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task target |
+| __task_group_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group ID |
+| __task_parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Task parameters |
+| __task_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task type |
+| __trigger_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Trigger conditions |
+| __verification_condition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Verification conditions |
 
 #### Usage
 
@@ -3578,153 +2956,24 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-            "access_type": "Public",
-            "add_assigned_user_group_ids": [
-                "string"
-            ],
-            "add_assigned_user_ids": [
-                "string"
-            ],
-            "description": "string",
-            "name": "string",
-            "os_query": "string",
-            "output_parser_config": {
-                "columns": [
-                    {
-                        "name": "string"
-                    }
-                ],
-                "default_group_by": boolean,
-                "delimiter": "string"
-            },
-            "queries": {
-                "linux": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                },
-                "mac": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                },
-                "windows": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                }
-            },
-            "remediations": {
-                "linux": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                },
-                "mac": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                },
-                "windows": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                }
-            },
-            "remove_assigned_user_group_ids": [
-                "string"
-            ],
-            "remove_assigned_user_ids": [
-                "string"
-            ],
-            "target": "string",
-            "task_group_id": "string",
-            "task_parameters": [
-                {
-                    "custom_validation_message": "string",
-                    "custom_validation_regex": "string",
-                    "default_value": "string",
-                    "input_type": "text",
-                    "key": "string",
-                    "label": "string",
-                    "options": [
-                        {
-                            "key": "string",
-                            "value": "string"
-                        }
-                    ],
-                    "validation_type": "text"
-                }
-            ],
-            "task_type": "query",
-            "trigger_condition": [
-                {
-                    "groups": [
-                        null
-                    ],
-                    "operator": "AND",
-                    "statements": [
-                        {
-                            "data_comparator": "LessThan",
-                            "data_type": "StringType",
-                            "key": "string",
-                            "task_id": "string",
-                            "value": "string"
-                        }
-                    ]
-                }
-            ],
-            "verification_condition": [
-                {
-                    "groups": [
-                        null
-                    ],
-                    "operator": "AND",
-                    "statements": [
-                        {
-                            "data_comparator": "LessThan",
-                            "data_type": "StringType",
-                            "key": "string",
-                            "task_id": "string",
-                            "value": "string"
-                        }
-                    ]
-                }
-            ]
-        }
-
-response = falcon.update_task(body=body)
+response = falcon.update_task(access_type="string",
+                              add_assigned_user_group_ids=list,
+                              add_assigned_user_ids=list,
+                              description="string",
+                              name="string",
+                              os_query="string",
+                              output_parser_config=dict,
+                              queries=dict,
+                              remediations=dict,
+                              remove_assigned_user_group_ids=list,
+                              remove_assigned_user_ids=list,
+                              target="string",
+                              task_group_id="string",
+                              task_parameters=list,
+                              task_type="string",
+                              trigger_condition=list,
+                              verification_condition=list
+                              )
 print(response)
 ```
 
@@ -3737,153 +2986,24 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-            "access_type": "Public",
-            "add_assigned_user_group_ids": [
-                "string"
-            ],
-            "add_assigned_user_ids": [
-                "string"
-            ],
-            "description": "string",
-            "name": "string",
-            "os_query": "string",
-            "output_parser_config": {
-                "columns": [
-                    {
-                        "name": "string"
-                    }
-                ],
-                "default_group_by": boolean,
-                "delimiter": "string"
-            },
-            "queries": {
-                "linux": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                },
-                "mac": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                },
-                "windows": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                }
-            },
-            "remediations": {
-                "linux": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                },
-                "mac": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                },
-                "windows": {
-                    "action_type": "script",
-                    "args": "string",
-                    "content": "string",
-                    "file_ids": [
-                        "string"
-                    ],
-                    "language": "bash",
-                    "script_file_id": "string"
-                }
-            },
-            "remove_assigned_user_group_ids": [
-                "string"
-            ],
-            "remove_assigned_user_ids": [
-                "string"
-            ],
-            "target": "string",
-            "task_group_id": "string",
-            "task_parameters": [
-                {
-                    "custom_validation_message": "string",
-                    "custom_validation_regex": "string",
-                    "default_value": "string",
-                    "input_type": "text",
-                    "key": "string",
-                    "label": "string",
-                    "options": [
-                        {
-                            "key": "string",
-                            "value": "string"
-                        }
-                    ],
-                    "validation_type": "text"
-                }
-            ],
-            "task_type": "query",
-            "trigger_condition": [
-                {
-                    "groups": [
-                        null
-                    ],
-                    "operator": "AND",
-                    "statements": [
-                        {
-                            "data_comparator": "LessThan",
-                            "data_type": "StringType",
-                            "key": "string",
-                            "task_id": "string",
-                            "value": "string"
-                        }
-                    ]
-                }
-            ],
-            "verification_condition": [
-                {
-                    "groups": [
-                        null
-                    ],
-                    "operator": "AND",
-                    "statements": [
-                        {
-                            "data_comparator": "LessThan",
-                            "data_type": "StringType",
-                            "key": "string",
-                            "task_id": "string",
-                            "value": "string"
-                        }
-                    ]
-                }
-            ]
-        }
-
-response = falcon.ITAutomationUpdateTask(body=body)
+response = falcon.ITAutomationUpdateTask(access_type="string",
+                                         add_assigned_user_group_ids=list,
+                                         add_assigned_user_ids=list,
+                                         description="string",
+                                         name="string",
+                                         os_query="string",
+                                         output_parser_config=dict,
+                                         queries=dict,
+                                         remediations=dict,
+                                         remove_assigned_user_group_ids=list,
+                                         remove_assigned_user_ids=list,
+                                         target="string",
+                                         task_group_id="string",
+                                         task_parameters=list,
+                                         task_type="string",
+                                         trigger_condition=list,
+                                         verification_condition=list
+                                         )
 print(response)
 ```
 
@@ -4149,9 +3269,9 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.query_policies(sort="string",
-                                offset=integer,
-                                limit=integer
-                                )
+                                 offset=integer,
+                                 limit=integer
+                                 )
 print(response)
 ```
 
@@ -4165,9 +3285,9 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationQueryPolicies(sort="string",
-                                           offset=integer,
-                                           limit=integer
-                                           )
+                                            offset=integer,
+                                            limit=integer
+                                            )
 print(response)
 ```
 
@@ -4181,10 +3301,10 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationQueryPolicies",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -4227,10 +3347,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.search_scheduled_tasks(filter="string",
-                                        sort="string",
-                                        offset=integer,
-                                        limit=integer
-                                        )
+                                         sort="string",
+                                         offset=integer,
+                                         limit=integer
+                                         )
 print(response)
 ```
 
@@ -4244,10 +3364,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationSearchScheduledTasks(filter="string",
-                                                  sort="string",
-                                                  offset=integer,
-                                                  limit=integer
-                                                  )
+                                                   sort="string",
+                                                   offset=integer,
+                                                   limit=integer
+                                                   )
 print(response)
 ```
 
@@ -4261,11 +3381,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationSearchScheduledTasks",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -4308,10 +3428,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.search_task_executions(filter="string",
-                                        sort="string",
-                                        offset=integer,
-                                        limit=integer
-                                        )
+                                         sort="string",
+                                         offset=integer,
+                                         limit=integer
+                                         )
 print(response)
 ```
 
@@ -4325,10 +3445,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationSearchTaskExecutions(filter="string",
-                                                  sort="string",
-                                                  offset=integer,
-                                                  limit=integer
-                                                  )
+                                                   sort="string",
+                                                   offset=integer,
+                                                   limit=integer
+                                                   )
 print(response)
 ```
 
@@ -4342,11 +3462,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationSearchTaskExecutions",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -4389,10 +3509,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.search_task_groups(filter="string",
-                                    sort="string",
-                                    offset=integer,
-                                    limit=integer
-                                    )
+                                     sort="string",
+                                     offset=integer,
+                                     limit=integer
+                                     )
 print(response)
 ```
 
@@ -4406,10 +3526,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationSearchTaskGroups(filter="string",
-                                              sort="string",
-                                              offset=integer,
-                                              limit=integer
-                                              )
+                                               sort="string",
+                                               offset=integer,
+                                               limit=integer
+                                               )
 print(response)
 ```
 
@@ -4423,11 +3543,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationSearchTaskGroups",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```
 
@@ -4470,10 +3590,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.search_tasks(filter="string",
-                              sort="string",
-                              offset=integer,
-                              limit=integer
-                              )
+                               sort="string",
+                               offset=integer,
+                               limit=integer
+                               )
 print(response)
 ```
 
@@ -4487,10 +3607,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationSearchTasks(filter="string",
-                                         sort="string",
-                                         offset=integer,
-                                         limit=integer
-                                         )
+                                          sort="string",
+                                          offset=integer,
+                                          limit=integer
+                                          )
 print(response)
 ```
 
@@ -4504,10 +3624,10 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ITAutomationSearchTasks",
-                          filter="string",
-                          sort="string",
-                          offset=integer,
-                          limit=integer
-                          )
+                           filter="string",
+                           sort="string",
+                           offset=integer,
+                           limit=integer
+                           )
 print(response)
 ```

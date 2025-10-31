@@ -16,6 +16,13 @@
 | <table><tr><td colspan='2'>__[cloud_registration_aws_update_account](#cloud_registration_aws_update_account)__</td></tr><tr><td>PEP8</td><td>[update_account](#cloud_registration_aws_update_account)</td></tr></table> | Patches a existing account in our system for a customer. |
 | <table><tr><td colspan='2'>__[cloud_registration_aws_query_accounts](#cloud_registration_aws_query_accounts)__</td></tr><tr><td>PEP8</td><td>[query_accounts](#cloud_registration_aws_query_accounts)</td></tr></table> | Retrieve existing AWS accounts by account IDs. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### cloud_registration_aws_get_accounts
 Retrieve existing AWS accounts by account IDs.

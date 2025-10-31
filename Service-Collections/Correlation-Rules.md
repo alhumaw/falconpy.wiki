@@ -26,6 +26,13 @@
 | <table><tr><td colspan='2'>__[queries_rules_get_v1](#queries_rules_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_rules](#queries_rules_get_v1)</td></tr></table> | Find all rule IDs matching the query and filter. |
 | <table><tr><td colspan='2'>__[queries_rules_get_v2](#queries_rules_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_rules_v2](#queries_rules_get_v2)</td></tr></table> | Find all rule version IDs matching the query and filter. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### aggregates_rule_versions_post_v1
 Get rules aggregates as specified via json in the request body.

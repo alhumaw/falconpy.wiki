@@ -18,6 +18,13 @@
 | <table><tr><td colspan='2'>__[cloud_registration_azure_download_script](#cloud_registration_azure_download_script)__</td></tr><tr><td>PEP8</td><td>[download_script](#cloud_registration_azure_download_script)</td></tr></table> | Retrieve script to create resources |
 | <table><tr><td colspan='2'>__[GetAzureInstallationToken](#getazureinstallationtoken)__</td></tr><tr><td>PEP8</td><td>[get_azure_installation_token](#getazureinstallationtoken)</td></tr></table> | Gets Azure installation token |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### cloud_registration_azure_get_registration
 Retrieve existing Azure registration for a tenant.

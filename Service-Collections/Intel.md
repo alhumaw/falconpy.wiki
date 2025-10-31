@@ -182,12 +182,12 @@ falcon = Intel(client_id=CLIENT_ID,
                )
 
 response = falcon.query_malware_entities(offset=integer,
-                                        limit=integer,
-                                        sort="string",
-                                        filter="string",
-                                        q="string",
-                                        fields=["string", "string"]
-                                        )
+                                         limit=integer,
+                                         sort="string",
+                                         filter="string",
+                                         q="string",
+                                         fields=["string", "string"]
+                                         )
 print(response)
 ```
 
@@ -201,12 +201,12 @@ falcon = Intel(client_id=CLIENT_ID,
                )
 
 response = falcon.QueryMalwareEntities(offset=integer,
-                                      limit=integer,
-                                      sort="string",
-                                      filter="string",
-                                      q="string",
-                                      fields=["string", "string"]
-                                      )
+                                       limit=integer,
+                                       sort="string",
+                                       filter="string",
+                                       q="string",
+                                       fields=["string", "string"]
+                                       )
 print(response)
 ```
 
@@ -220,13 +220,13 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("QueryMalwareEntities",
-                          offset=integer,
-                          limit=integer,
-                          sort="string",
-                          filter="string",
-                          q="string",
-                          fields=["string", "string"]
-                          )
+                           offset=integer,
+                           limit=integer,
+                           sort="string",
+                           filter="string",
+                           q="string",
+                           fields=["string", "string"]
+                           )
 print(response)
 ```
 

@@ -14,6 +14,13 @@
 | <table><tr><td colspan='2'>__[cloud_security_assets_entities_get](#cloud_security_assets_entities_get)__</td></tr><tr><td>PEP8</td><td>[get_assets](#cloud_security_assets_entities_get)</td></tr></table> | Gets raw resources based on the provided IDs param.  Maximum of 100 resources can be requested with this method.  Use POST method with same path if more are required. |
 | <table><tr><td colspan='2'>__[cloud_security_assets_queries](#cloud_security_assets_queries)__</td></tr><tr><td>PEP8</td><td>[queries](#cloud_security_assets_queries)</td></tr></table> | Query cloud security assets. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### cloud_security_assets_combined_compliance_by_account
 Get combined compliance by account.

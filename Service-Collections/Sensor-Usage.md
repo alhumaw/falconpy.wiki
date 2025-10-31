@@ -12,6 +12,14 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[GetSensorUsageWeekly](#getsensorusageweekly)__</td></tr><tr><td>PEP8</td><td>[get_weekly_usage](#getsensorusageweekly)</td></tr></table> | Fetches weekly average. Each data point represents the average of how many unique AIDs were seen per week for the previous 28 days. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+
 ### GetSensorUsageWeekly
 Fetches weekly average. Each data point represents the average of how many unique AIDs were seen per week for the previous 28 days.
 

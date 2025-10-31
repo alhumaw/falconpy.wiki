@@ -718,26 +718,26 @@ Post image scan inventory
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format |
-| __agent_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Agent UUID |
-| __agent_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Agent version |
-| __agent_version_hash__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Agent version hash |
-| __cluster_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Cluster ID |
-| __cluster_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Cluster Name |
-| __container_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Container ID |
-| __ephemeral_scan__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this is an ephemeral scan |
-| __helm_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Helm version used |
-| __high_entropy_strings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _array_ | List of high entropy string dictionaries |
-| __host_ip__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Host IP address |
-| __host_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Host name |
-| __inventory__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Complete inventory detail as a dictionary |
-| __original_image_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Name of the original image |
-| __pod_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Pod ID |
-| __pod_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Pod name |
-| __pod_namespace__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Pod namespace |
-| __runmode__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Run mode |
-| __runtime_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Type of runtime used |
-| __scan_request__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Requested scan in dictionary format |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format |
+| __agent_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Agent UUID |
+| __agent_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Agent version |
+| __agent_version_hash__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Agent version hash |
+| __cluster_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Cluster ID |
+| __cluster_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Cluster Name |
+| __container_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Container ID |
+| __ephemeral_scan__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this is an ephemeral scan |
+| __helm_version__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Helm version used |
+| __high_entropy_strings__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _array_ | List of high entropy string dictionaries |
+| __host_ip__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Host IP address |
+| __host_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Host name |
+| __inventory__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Complete inventory detail as a dictionary |
+| __original_image_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Name of the original image |
+| __pod_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Pod ID |
+| __pod_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Pod name |
+| __pod_namespace__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Pod namespace |
+| __runmode__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Run mode |
+| __runtime_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Type of runtime used |
+| __scan_request__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _dictionary_ | Requested scan in dictionary format |
 
 #### Usage
 
@@ -750,37 +750,40 @@ falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-body = {
-    "agent_uuid": "string",
-    "agent_version": "string",
-    "agent_version_hash": "string",
-    "cluster_id": "string",
-    "cluster_name": "string",
-    "container_id": "string",
-    "ephemeral_scan": True,
-    "helm_version": "string",
-    "high_entropy_strings": [
-        {
-            "key": "value"
-        }
-    ],
-    "host_ip": "string",
-    "host_name": "string",
-    "inventory": {
-        "key": "value"
-    },
-    "original_image_name": "string",
-    "pod_id": "string",
-    "pod_name": "string",
-    "pod_namespace": "string",
-    "runmode": "string",
-    "runtime_type": "string",
-    "scan_request": {
+high_entropy_strings = [
+    {
         "key": "value"
     }
+]
+
+inventory = {
+    "key": "value"
 }
 
-response = falcon.scan_inventory(body=body)
+scan_request = {
+    "key": "value"
+}
+
+response = falcon.scan_inventory(agent_uuid="string",
+                                 agent_version="string",
+                                 agent_version_hash="string",
+                                 cluster_id="string",
+                                 cluster_name="string",
+                                 container_id="string",
+                                 ephemeral_scan=True,
+                                 helm_version="string",
+                                 high_entropy_strings=high_entropy_strings,
+                                 host_ip="string",
+                                 host_name="string",
+                                 inventory=inventory,
+                                 original_image_name="string",
+                                 pod_id="string",
+                                 pod_name="string",
+                                 pod_namespace="string",
+                                 runmode="string",
+                                 runtime_type="string",
+                                 scan_request=scan_request
+                                 )
 print(response)
 ```
 
@@ -793,37 +796,40 @@ falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-body = {
-    "agent_uuid": "string",
-    "agent_version": "string",
-    "agent_version_hash": "string",
-    "cluster_id": "string",
-    "cluster_name": "string",
-    "container_id": "string",
-    "ephemeral_scan": True,
-    "helm_version": "string",
-    "high_entropy_strings": [
-        {
-            "key": "value"
-        }
-    ],
-    "host_ip": "string",
-    "host_name": "string",
-    "inventory": {
-        "key": "value"
-    },
-    "original_image_name": "string",
-    "pod_id": "string",
-    "pod_name": "string",
-    "pod_namespace": "string",
-    "runmode": "string",
-    "runtime_type": "string",
-    "scan_request": {
+high_entropy_strings = [
+    {
         "key": "value"
     }
+]
+
+inventory = {
+    "key": "value"
 }
 
-response = falcon.PostImageScanInventory(body=body)
+scan_request = {
+    "key": "value"
+}
+
+response = falcon.PostImageScanInventory(agent_uuid="string",
+                                         agent_version="string",
+                                         agent_version_hash="string",
+                                         cluster_id="string",
+                                         cluster_name="string",
+                                         container_id="string",
+                                         ephemeral_scan=True,
+                                         helm_version="string",
+                                         high_entropy_strings=high_entropy_strings,
+                                         host_ip="string",
+                                         host_name="string",
+                                         inventory=inventory,
+                                         original_image_name="string",
+                                         pod_id="string",
+                                         pod_name="string",
+                                         pod_namespace="string",
+                                         runmode="string",
+                                         runtime_type="string",
+                                         scan_request=scan_request
+                                         )
 print(response)
 ```
 

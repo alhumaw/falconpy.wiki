@@ -19,6 +19,14 @@
 | <table><tr><td colspan='2'>__[cloud_security_registration_oci_download_script](#cloud_security_registration_oci_download_script)__</td></tr><tr><td>PEP8</td><td>[download_script](#cloud_security_registration_oci_download_script)</td></tr></table> | Retrieve script to create resources in tenancy OCID |
 
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+
 ### cloud_security_registration_oci_get_account
 Retrieve a list of OCI tenancies with support for FQL filtering, sorting, and pagination.
 

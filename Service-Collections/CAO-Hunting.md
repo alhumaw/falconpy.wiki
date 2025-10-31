@@ -15,6 +15,13 @@
 | <table><tr><td colspan='2'>__[GetIntelligenceQueries](#getintelligencequeries)__</td></tr><tr><td>PEP8</td><td>[get_queries](#getintelligencequeries)</td></tr></table> | Retrieves a list of Intelligence queries. |
 | <table><tr><td colspan='2'>__[SearchIntelligenceQueries](#searchintelligencequeries)__</td></tr><tr><td>PEP8</td><td>[search_queries](#searchintelligencequeries)</td></tr></table> | Search intelligence queries that match the provided conditions. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### AggregateIntelligenceQueries
 Aggregate intelligence queries.

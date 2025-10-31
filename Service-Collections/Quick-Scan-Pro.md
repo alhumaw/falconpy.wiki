@@ -17,6 +17,13 @@
 | <table><tr><td colspan='2'>__[DeleteScanResult](#deletescanresult)__</td></tr><tr><td>PEP8</td><td>[delete_scan_result](#deletescanresult)</td></tr></table> | Deletes the result of an QuickScan Pro scan. |
 | <table><tr><td colspan='2'>__[QueryScanResults](#queryscanresults)__</td></tr><tr><td>PEP8</td><td>[query_scan_results](#queryscanresults)</td></tr></table> | Gets QuickScan Pro scan jobs for a given FQL filter. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### UploadFileQuickScanPro
 Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days.

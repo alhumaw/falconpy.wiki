@@ -22,6 +22,13 @@
 | <table><tr><td colspan='2'>__[queryPinnableContentVersions](#querypinnablecontentversions)__</td></tr><tr><td>PEP8</td><td>[query_pinnable_content_versions](#querypinnablecontentversions)</td></tr></table> | Search for content versions available for pinning given the category. |
 | <table><tr><td colspan='2'>__[queryContentUpdatePolicies](#querycontentupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[query_policies](#querycontentupdatepolicies)</td></tr></table> | Search for Content Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Content Update Policy IDs which match the filter criteria. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### queryCombinedContentUpdatePolicyMembers
 Search for members of a Content Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria.

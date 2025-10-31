@@ -13,6 +13,13 @@
 | <table><tr><td colspan='2'>__[DownloadFile](#downloadfile)__</td></tr><tr><td>PEP8</td><td>[download](#downloadfile)</td></tr></table> | Gets pre-signed URL for the file. |
 | <table><tr><td colspan='2'>__[EnumerateFile](#enumeratefile)__</td></tr><tr><td>PEP8</td><td>[enumerate](#enumeratefile)</td></tr></table> | Enumerates a list of files available for CID. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### DownloadFile
 Gets pre-signed URL for the file.

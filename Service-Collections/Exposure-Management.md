@@ -1196,14 +1196,14 @@ Get a list of external asset IDs that match the provided filter conditions.
 from falconpy import ExposureManagement
 
 falcon = ExposureManagement(client_id=CLIENT_ID,
-                           client_secret=CLIENT_SECRET
+                            client_secret=CLIENT_SECRET
                            )
 
 response = falcon.query_assets(offset=integer,
-                              limit=integer,
-                              sort="string",
-                              filter="string"
-                              )
+                               limit=integer,
+                               sort="string",
+                               filter="string"
+                               )
 print(response)
 ```
 
@@ -1213,14 +1213,14 @@ print(response)
 from falconpy import ExposureManagement
 
 falcon = ExposureManagement(client_id=CLIENT_ID,
-                           client_secret=CLIENT_SECRET
+                            client_secret=CLIENT_SECRET
                            )
 
 response = falcon.query_external_assets_v2(offset=integer,
-                                          limit=integer,
-                                          sort="string",
-                                          filter="string"
-                                          )
+                                           limit=integer,
+                                           sort="string",
+                                           filter="string"
+                                           )
 print(response)
 ```
 
@@ -1234,11 +1234,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("query_external_assets_v2",
-                          offset=integer,
-                          limit=integer,
-                          sort="string",
-                          filter="string"
-                          )
+                           offset=integer,
+                           limit=integer,
+                           sort="string",
+                           filter="string"
+                           )
 print(response)
 ```
 

@@ -13,6 +13,13 @@
 | <table><tr><td colspan='2'>__[GetDeliverySettings](#getdeliverysettings)__</td></tr><tr><td>PEP8</td><td>[get_delivery_settings](#getdeliverysettings)</td></tr></table> | Get Delivery Settings. |
 | <table><tr><td colspan='2'>__[PostDeliverySettings](#postdeliverysettings)__</td></tr><tr><td>PEP8</td><td>[create_delivery_settings](#postdeliverysettings)</td></tr></table> | Create Delivery Settings. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetDeliverySettings
 Get Delivery Settings

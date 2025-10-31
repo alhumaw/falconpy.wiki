@@ -2442,11 +2442,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("QueryAlertIdsByFilterV2",
-                          limit=integer,
-                          sort="string",
-                          filter="string",
-                          offset="string"
-                          )
+                           limit=integer,
+                           sort="string",
+                           filter="string",
+                           offset="string"
+                           )
 print(response)
 
 ```

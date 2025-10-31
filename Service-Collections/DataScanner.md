@@ -17,6 +17,13 @@
 | <table><tr><td colspan='2'>__[update_data_scanner_tasks](#update_data_scanner_tasks)__</td></tr><tr><td>PEP8</td><td>[update_data_scanner_tasks](#update_data_scanner_tasks)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Reports back on task status. |
 | <table><tr><td colspan='2'>__[handle](#handle)__</td></tr><tr><td>PEP8</td><td>[handle](#handle)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Produces the input message into the corresponding Kafka topic. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### get_image_registry_credentials
 Retrieves image registry credentials.

@@ -13,6 +13,13 @@
 | <table><tr><td colspan='2'>__[entities_states_v1](#entities_states_v1)__</td></tr><tr><td>PEP8</td><td>[get_states](#entities_states_v1)</td></tr></table> | Retrieve the host content state for a number of ids between 1 and 100. |
 | <table><tr><td colspan='2'>__[queries_states_v1](#queries_states_v1)__</td></tr><tr><td>PEP8</td><td>[query_states](#queries_states_v1)</td></tr></table> | Query for the content state of the host. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### entities_states_v1
 Retrieve the host content state for a number of IDs between 1 and 100.

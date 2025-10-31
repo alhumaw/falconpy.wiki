@@ -53,6 +53,14 @@
 | <table><tr><td colspan='2'>__[GetCSPMGCPValidateAccountsExt](#getcspmgcpvalidateaccountsext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_account](#getcspmgcpvalidateaccountsext)</td></tr></table> | Run a synchronous health check. |
 | <table><tr><td colspan='2'>__[ValidateCSPMGCPServiceAccountExt](#validatecspmgcpserviceaccountext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_service_account](#validatecspmgcpserviceaccountext)</td></tr></table> | Validates credentials for a service account |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+
 ### GetCloudEventIDs
 Get list of related cloud event LogScale IDs for a given IOA.
 
@@ -84,7 +92,7 @@ Get list of related cloud event LogScale IDs for a given IOA.
 from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id=CLIENT_ID,
-                         client_secret=CLIENT_SECRET
+                          client_secret=CLIENT_SECRET
                          )
 
 response = falcon.get_cloud_event_ids(id="string")
@@ -97,7 +105,7 @@ print(response)
 from falconpy import CSPMRegistration
 
 falcon = CSPMRegistration(client_id=CLIENT_ID,
-                         client_secret=CLIENT_SECRET
+                          client_secret=CLIENT_SECRET
                          )
 
 response = falcon.GetCloudEventIDs(id="string")

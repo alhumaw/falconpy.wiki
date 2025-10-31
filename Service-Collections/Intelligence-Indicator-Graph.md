@@ -14,6 +14,13 @@
 | <table><tr><td colspan='2'>__[LookupIndicators](#lookupindicators)__</td></tr><tr><td>PEP8</td><td>[lookup_indicators](#lookupindicators)</td></tr></table> | Get indicators based on their value. |
 | <table><tr><td colspan='2'>__[SearchIndicators](#searchindicators)__</td></tr><tr><td>PEP8</td><td>[search](#searchindicators)</td></tr></table> | Search indicators based on FQL filter. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetIndicatorAggregates
 Get indicator aggregates as specified via json in request body.
@@ -221,8 +228,8 @@ Get indicators based on their value.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload as a dictionary. Not required when using other keywords. |
-| __values__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of strings_ | List of indicator values to look up. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload as a dictionary. Not required when using other keywords. |
+| __values__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of strings_ | List of indicator values to look up. |
 
 #### Usage
 
@@ -231,7 +238,7 @@ Get indicators based on their value.
 from falconpy import IntelligenceIndicatorGraph
 
 falcon = IntelligenceIndicatorGraph(client_id=CLIENT_ID,
-                                   client_secret=CLIENT_SECRET
+                                    client_secret=CLIENT_SECRET
                                    )
 
 response = falcon.lookup_indicators(values=["string"])
@@ -243,7 +250,7 @@ print(response)
 from falconpy import IntelligenceIndicatorGraph
 
 falcon = IntelligenceIndicatorGraph(client_id=CLIENT_ID,
-                                   client_secret=CLIENT_SECRET
+                                    client_secret=CLIENT_SECRET
                                    )
 
 response = falcon.LookupIndicators(values=["string"])

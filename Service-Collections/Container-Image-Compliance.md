@@ -24,6 +24,13 @@
 | <table><tr><td colspan='2'>__[extAggregateFailedRulesCountBySeverity](#extaggregatefailedrulescountbyseverity)__</td></tr><tr><td>PEP8</td><td>[aggregate_failed_rules_count_by_severity](#extaggregatefailedrulescountbyseverity)</td></tr></table> | Get the failed rules count grouped into severity levels. |
 | <table><tr><td colspan='2'>__[extAggregateRulesByStatus](#extaggregaterulesbystatus)__</td></tr><tr><td>PEP8</td><td>[aggregate_rules_by_status](#extaggregaterulesbystatus)</td></tr></table> | Get the rules grouped by their statuses. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### extAggregateClusterAssessments
 Get the assessments for each cluster.

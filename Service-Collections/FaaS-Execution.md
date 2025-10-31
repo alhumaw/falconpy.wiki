@@ -12,6 +12,14 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[ReadRequestBody](#readrequestbody)__</td></tr><tr><td>PEP8</td><td>[read_request_body](#readrequestbody)</td></tr></table> | Retrieve a large request body, such as a file, that has spilled into object storage. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+
 ### ReadRequestBody
 Retrieve a large request body, such as a file, that has spilled into object storage.
 

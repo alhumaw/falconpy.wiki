@@ -12,6 +12,13 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[GetCombinedVulnerabilitiesSARIF](#getcombinedvulnerabilitiessarif)__</td></tr><tr><td>PEP8</td><td>[get_vulnerabilities](#getcombinedvulnerabilitiessarif)</td></tr></table> | Retrieve all lambda vulnerabilities that match the given query and return in the SARIF format. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### GetCombinedVulnerabilitiesSARIF
 Retrieve all lambda vulnerabilities that match the given query and return in the SARIF format.

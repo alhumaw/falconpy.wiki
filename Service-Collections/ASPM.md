@@ -54,6 +54,13 @@
 | <table><tr><td colspan='2'>__[UpsertTags](#upserttags)__</td></tr><tr><td>PEP8</td><td>[update_tags](#upserttags)</td></tr></table> | Create new or update existing tag. You can update unique tags table or regular tags table. |
 | <table><tr><td colspan='2'>__[DeleteTags](#deletetags)__</td></tr><tr><td>PEP8</td><td>[delete_tags](#deletetags)</td></tr></table> | Remove existing tags. |
 
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
 
 ### ExecuteFunctionDataCount
 A selected list of queryLanguage count queries.
