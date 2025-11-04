@@ -84,7 +84,12 @@
 | <a href='Cloud-AWS-Registration#cloud_registration_aws_get_accounts' title='cloud_registration_aws_get_accounts'>cloud_registration_aws_get_accounts</a> | [Cloud AWS Registration](Cloud-AWS-Registration) | Retrieve existing AWS accounts by account IDs. |
 | <a href='Cloud-AWS-Registration#cloud_registration_aws_query_accounts' title='cloud_registration_aws_query_accounts'>cloud_registration_aws_query_accounts</a> | [Cloud AWS Registration](Cloud-AWS-Registration) | Retrieve existing AWS accounts by account IDs. |
 | <a href='Cloud-AWS-Registration#cloud_registration_aws_update_account' title='cloud_registration_aws_update_account'>cloud_registration_aws_update_account</a> | [Cloud AWS Registration](Cloud-AWS-Registration) | Patches a existing account in our system for a customer. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_create_registration' title='cloud_registration_azure_create_registration'>cloud_registration_azure_create_registration</a> | [Cloud Azure Registration](Cloud-Azure-Registration) | Creates a new Azure registration. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_delete_registration' title='cloud_registration_azure_delete_registration'>cloud_registration_azure_delete_registration</a> | [Cloud Azure Registration](Cloud-Azure-Registration) | Deletes an existing Azure registration. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_download_azure_script' title='cloud_registration_azure_download_azure_script'>cloud_registration_azure_download_azure_script</a> | Download Azure deployment script. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_download_script' title='cloud_registration_azure_download_script'>cloud_registration_azure_download_script</a> | [Cloud Azure Registration](Cloud-Azure-Registration) | Retrieve script to create resources |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_get_registration' title='cloud_registration_azure_get_registration'>cloud_registration_azure_get_registration</a> | [Cloud Azure Registration](Cloud-Azure-Registration) | Retrieves Azure registration details. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_update_registration' title='cloud_registration_azure_update_registration'>cloud_registration_azure_update_registration</a> | [Cloud Azure Registration](Cloud-Azure-Registration) | Updates an existing Azure registration. |
 | <a href='Cloud-Security-Assets#cloud_security_assets_combined_compliance_by_account' title='cloud_security_assets_combined_compliance_by_account'>cloud_security_assets_combined_compliance_by_account</a> | [Cloud Security Assets](Cloud-Security-Assets) | Gets combined compliance data aggregated by account and region. Results can be filtered and sorted. |
 | <a href='#cloud_security_assets_entities_get' title='cloud_security_assets_entities_get'>cloud_security_assets_entities_get</a> | [Cloud Security Assets](Cloud-Security-Assets) | Gets raw resources based on the provided IDs param.  Maximum of 100 resources can be requested with this method.  Use POST method with same path if more are required. |
 | <a href='#cloud_security_assets_queries' title='cloud_security_assets_queries'>cloud_security_assets_queries</a> | [Cloud Security Assets](Cloud-Security-Assets) | Gets a list of resource IDs for the given parameters, filters and sort criteria. |
@@ -359,6 +364,7 @@
 | <a href='Sensor-Download#getcombinedsensorinstallersbyquery' title='GetCombinedSensorInstallersByQuery'>GetCombinedSensorInstallersByQuery</a> | [Sensor Download](Sensor-Download) | Get sensor installer details by provided query |
 | <a href='Sensor-Download#getcombinedsensorinstallersbyqueryv2' title='GetCombinedSensorInstallersByQueryV2'>GetCombinedSensorInstallersByQueryV2</a> | [Sensor Download](Sensor-Download) | Get sensor installer details by provided query |
 | <a href='Serverless-Vulnerabilities#getcombinedvulnerabilitiessarif' title='GetCombinedVulnerabilitiesSARIF'>GetCombinedVulnerabilitiesSARIF</a> | [Serverless Vulnerabilities](Serverless-Vulnerabilities) | Retrieve all lambda vulnerabilities that match the given query and return in the SARIF format. |
+| <a href='CSPM-Registration#getcloudeventids' title='GetCloudEventIds'>GetCloudEventIds</a>| [CSPM Registration](CSPM-Registration) | Get cloud event IDs. |
 | <a href='CSPM-Registration#getconfigurationdetectionentities' title='GetConfigurationDetectionEntities'>GetConfigurationDetectionEntities</a> | [CSPM Registration](CSPM-Registration) | Get misconfigurations based on the ID - including custom policy detections in addition to default policy detections. |
 | <a href='CSPM-Registration#getconfigurationdetectionidsv2' title='GetConfigurationDetectionIDsV2'>GetConfigurationDetectionIDsV2</a> | [CSPM Registration](CSPM-Registration) | Get list of active misconfiguration ids - including custom policy detections in addition to default policy detections. |
 | <a href='CSPM-Registration#getconfigurationdetections' title='GetConfigurationDetections'>GetConfigurationDetections</a> | [CSPM Registration](CSPM-Registration) | Get list of active misconfigurations |
@@ -404,6 +410,7 @@
 | <a href='D4C-Registration#getdiscovercloudazureuserscriptsattachment' title='GetDiscoverCloudAzureUserScriptsAttachment'>GetDiscoverCloudAzureUserScriptsAttachment</a> | [D4C Registration](D4C-Registration) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
 | <a href='Drift-Indicators#getdriftindicatorsvaluesbydate' title='GetDriftIndicatorsValuesByDate'>GetDriftIndicatorsValuesByDate</a> | [Drift Indicators](Drift-Indicators) | Returns the count of Drift Indicators by the date. by default it's for 7 days. |
 | <a href='Deployments#getentityidsbyquerypost' title='GetEntityIDsByQueryPOST'>GetEntityIDsByQueryPOST</a> | [Deployments](Deployments) | returns the release notes for the IDs in the request. |
+<a href='Deployments#getentityidsbyquerypostv2' title='GetEntityIDsByQueryPOSTV2'>GetEntityIDsByQueryPOSTV2</a> |[Deployments](Deployments)| Get entity IDs by query (v2). |
 | <a href='ASPM#getexecutornodes' title='GetExecutorNodes'>GetExecutorNodes</a> | [ASPM](ASPM) | Get all the relay nodes |
 | <a href='Spotlight-Evaluation-Logic#getevaluationlogic' title='getEvaluationLogic'>getEvaluationLogic</a> | [Spotlight Evaluation Logic](Spotlight-Evaluation-Logic) | Get details on evaluation logic items by providing one or more IDs. |
 | <a href='Configuration-Assessment-Evaluation-Logic#getevaluationlogicmixin0' title='getEvaluationLogicMixin0'>getEvaluationLogicMixin0</a> | [Configuration Assessment Evaluation Logic](Configuration-Assessment-Evaluation-Logic) | Get details on evaluation logic items by providing one or more finding IDs. |
@@ -524,6 +531,7 @@
 | <a href='User-Management#grantuserroleids' title='GrantUserRoleIds'>GrantUserRoleIds</a> | [User Management](User-Management) | Deprecated : Please use POST /user-management/entities/user-role-actions/v1. Assign one or more roles to a user |
 | <a href='Kubernetes-Protection#groupcontainersbymanaged' title='GroupContainersByManaged'>GroupContainersByManaged</a> | [Kubernetes Protection](Kubernetes-Protection) | Group the containers by Managed |
 | <a href='DataScanner#handle' title='handle'>handle</a> | [DataScanner](DataScanner) | Produces the input message into the corresponding Kafka topic. |
+| <a href='Falcon-Container#headimagescaninventory' title='HeadImageScanInventory'>HeadImageScanInventory</a> | [Falcon Container](Falcon-Container)  | Get headers for POST request for image scan inventory |
 | <a href='Filevantage#highvolumequerychanges' title='highVolumeQueryChanges'>highVolumeQueryChanges</a> | [Filevantage](Filevantage) | Returns 1 or more change ids |
 | <a href='Host-Migration#hostmigrationsactionsv1' title='HostMigrationsActionsV1'>HostMigrationsActionsV1</a> | [Host Migration](Host-Migration) | Perform an action on host migrations. |
 | <a href='Host-Migration#hostmigrationaggregatesv1' title='HostMigrationAggregatesV1'>HostMigrationAggregatesV1</a> | [Host Migration](Host-Migration) | Get host migration aggregates as specified via json in request body. |
@@ -540,6 +548,43 @@
 | <a href='Foundry-Logscale#ingestdatav1' title='IngestDataV1'>IngestDataV1</a> | [Foundry LogScale](Foundry-LogScale) | Ingest data into the application repository |
 | <a href='Foundry-Logscale#ingestdataasyncv1' title='IngestDataAsyncV1'>IngestDataAsyncV1</a> | [Foundry LogScale](Foundry-LogScale) | Ingest data into the application repository asynchronously |
 | <a href='Ioc#ioc_type_query_v1' title='ioc_type_query_v1'>ioc_type_query_v1</a> | [IOC](IOC) | Query IOC Types. |
+| <a href='IT-Automation#itautomationcanceltaskexecution' title='ITAutomationCancelTaskExecution'>ITAutomationCancelTaskExecution</a> | Cancel a task execution |
+| <a href='IT-Automation#itautomationcombinedscheduledtasks' title='ITAutomationCombinedScheduledTasks'>ITAutomationCombinedScheduledTasks</a> | Returns full details of scheduled tasks matching the filter query parameter |
+| <a href='IT-Automation#itautomationcreatepolicy' title='ITAutomationCreatePolicy'>ITAutomationCreatePolicy</a> | Create a policy |
+| <a href='IT-Automation#itautomationcreatescheduledtask' title='ITAutomationCreateScheduledTask'>ITAutomationCreateScheduledTask</a> | Create a scheduled task |
+| <a href='IT-Automation#itautomationcreatetask' title='ITAutomationCreateTask'>ITAutomationCreateTask</a> | Create a task |
+| <a href='IT-Automation#itautomationcreatetaskgroup' title='ITAutomationCreateTaskGroup'>ITAutomationCreateTaskGroup</a> | Create a task group |
+| <a href='IT-Automation#itautomationdeletepolicy' title='ITAutomationDeletePolicy'>ITAutomationDeletePolicy</a> | Delete a policy |
+| <a href='IT-Automation#itautomationdeletescheduledtasks' title='ITAutomationDeleteScheduledTasks'>ITAutomationDeleteScheduledTasks</a> | Delete scheduled tasks |
+| <a href='IT-Automation#itautomationdeletetask' title='ITAutomationDeleteTask'>ITAutomationDeleteTask</a> | Delete a task |
+| <a href='IT-Automation#itautomationdeletetaskgroups' title='ITAutomationDeleteTaskGroups'>ITAutomationDeleteTaskGroups</a> | Delete task groups |
+| <a href='IT-Automation#itautomationgetassociatedtasks' title='ITAutomationGetAssociatedTasks'>ITAutomationGetAssociatedTasks</a> | Retrieve tasks associated with the provided file ID |
+| <a href='IT-Automation#itautomationgetexecutionresults' title='ITAutomationGetExecutionResults'>ITAutomationGetExecutionResults</a> | Retrieve execution results |
+| <a href='IT-Automation#itautomationgetexecutionresultssearchstatus' title='ITAutomationGetExecutionResultsSearchStatus'>ITAutomationGetExecutionResultsSearchStatus</a> | Retrieve execution results search status |
+| <a href='IT-Automation#itautomationgetpolicies' title='ITAutomationGetPolicies'>ITAutomationGetPolicies</a> | Retrieve policies |
+| <a href='IT-Automation#itautomationgetscheduledtasks' title='ITAutomationGetScheduledTasks'>ITAutomationGetScheduledTasks</a> | Retrieve scheduled tasks |
+| <a href='IT-Automation#itautomationgettaskexecution' title='ITAutomationGetTaskExecution'>ITAutomationGetTaskExecution</a> | Retrieve a task execution |
+| <a href='IT-Automation#itautomationgettaskexecutionhoststatus' title='ITAutomationGetTaskExecutionHostStatus'>ITAutomationGetTaskExecutionHostStatus</a> | Retrieve task execution host status |
+| <a href='IT-Automation#itautomationgettaskexecutionsbyquery' title='ITAutomationGetTaskExecutionsByQuery'>ITAutomationGetTaskExecutionsByQuery</a> | Retrieve task executions by query |
+| <a href='IT-Automation#itautomationgettaskgroups' title='ITAutomationGetTaskGroups'>ITAutomationGetTaskGroups</a> | Retrieve task groups |
+| <a href='IT-Automation#itautomationgettaskgroupsbyquery' title='ITAutomationGetTaskGroupsByQuery'>ITAutomationGetTaskGroupsByQuery</a> | Retrieve task groups by query |
+| <a href='IT-Automation#itautomationgettasks' title='ITAutomationGetTasks'>ITAutomationGetTasks</a> | Retrieve tasks |
+| <a href='IT-Automation#itautomationgettasksbyquery' title='ITAutomationGetTasksByQuery'>ITAutomationGetTasksByQuery</a> | Retrieve tasks by query |
+| <a href='IT-Automation#itautomationquerypolicies' title='ITAutomationQueryPolicies'>ITAutomationQueryPolicies</a> | Query policies |
+| <a href='IT-Automation#itautomationreruntaskexecution' title='ITAutomationRerunTaskExecution'>ITAutomationRerunTaskExecution</a> | Rerun a task execution |
+| <a href='IT-Automation#itautomationrunlivequery' title='ITAutomationRunLiveQuery'>ITAutomationRunLiveQuery</a> | Run a live query |
+| <a href='IT-Automation#itautomationsearchscheduledtasks' title='ITAutomationSearchScheduledTasks'>ITAutomationSearchScheduledTasks</a> | Search scheduled tasks |
+| <a href='IT-Automation#itautomationsearchtaskexecutions' title='ITAutomationSearchTaskExecutions'>ITAutomationSearchTaskExecutions</a> | Search task executions |
+| <a href='IT-Automation#itautomationsearchtaskgroups' title='ITAutomationSearchTaskGroups'>ITAutomationSearchTaskGroups</a> | Search task groups |
+| <a href='IT-Automation#itautomationsearchtasks' title='ITAutomationSearchTasks'>ITAutomationSearchTasks</a> | Search tasks |
+| <a href='IT-Automation#itautomationstartexecutionresultssearch' title='ITAutomationStartExecutionResultsSearch'>ITAutomationStartExecutionResultsSearch</a> | Start an execution results search |
+| <a href='IT-Automation#itautomationstarttaskexecution' title='ITAutomationStartTaskExecution'>ITAutomationStartTaskExecution</a> | Start a task execution |
+| <a href='IT-Automation#itautomationupdatepolicies' title='ITAutomationUpdatePolicies'>ITAutomationUpdatePolicies</a> | Update policies |
+| <a href='IT-Automation#itautomationupdatepoliciesprecedence' title='ITAutomationUpdatePoliciesPrecedence'>ITAutomationUpdatePoliciesPrecedence</a> | Update policies precedence |
+| <a href='IT-Automation#itautomationupdatepolicyhostgroups' title='ITAutomationUpdatePolicyHostGroups'>ITAutomationUpdatePolicyHostGroups</a> | Update policy host groups |
+| <a href='IT-Automation#itautomationupdatescheduledtask' title='ITAutomationUpdateScheduledTask'>ITAutomationUpdateScheduledTask</a> | Update a scheduled task |
+| <a href='IT-Automation#itautomationupdatetask' title='ITAutomationUpdateTask'>ITAutomationUpdateTask</a> | Update a task |
+| <a href='IT-Automation#itautomationupdatetaskgroup' title='ITAutomationUpdateTaskGroup'>ITAutomationUpdateTaskGroup</a> | Update a task group |
 | <a href='Falcon-Container#launchexportjob' title='LaunchExportJob'>LaunchExportJob</a> | [Falcon Container](Falcon-Container) | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource. |
 | <a href='Quick-Scan-Pro#launchscan' title='LaunchScan'>LaunchScan</a> | [Quick Scan Pro](Quick-Scan-Pro) | Starts scanning a file uploaded through [UploadFileQuickScanPro](Quick-Scan-Pro#uploadfilequickscanpro). |
 | <a href='Event-Streams#listavailablestreamsoauth2' title='listAvailableStreamsOAuth2'>listAvailableStreamsOAuth2</a> | [Event Streams](Event-Streams) | Discover all event streams in your environment |
@@ -551,6 +596,7 @@
 | <a href='Foundry-Logscale#listreposv1' title='ListReposV1'>ListReposV1</a> | [Foundry LogScale](Foundry-LogScale) | Lists available repositories and views |
 | <a href="Custom-Storage#listschemas" title="ListSchemas">ListSchemas</a> | [Custom Storage](Custom-Storage) | Get the list of schemas for the requested collection in reverse version order (latest first). |
 | <a href='Foundry-Logscale#listviewv1' title='ListViewV1'>ListViewV1</a> | [Foundry LogScale](Foundry-LogScale) | List views |
+| <a href='Intelligence-Indicator-Graph#lookupindicators' title='LookupIndicators'>LookupIndicators</a> | Get indicators based on their value. |
 | <a href='Host-Migration#migrationsactionsv1' title='MigrationsActionsV1'>MigrationsActionsV1</a> | [Host Migration](Host-Migration) | Perform an action on a migration job. |
 | <a href='Host-Migration#migrationaggregatesv1' title='MigrationAggregatesV1'>MigrationAggregatesV1</a> | [Host Migration](Host-Migration) | Get migration aggregates as specified via json in request body. |
 | <a href='OAuth2#oauth2accesstoken' title='oauth2AccessToken'>oauth2AccessToken</a> | [OAuth2](OAuth2) | Generate an OAuth2 access token |
@@ -582,6 +628,7 @@
 | <a href='Hosts#postdevicedetailsv2' title='PostDeviceDetailsV2'>PostDeviceDetailsV2</a> | [Hosts](Hosts) | Get details on one or more hosts by providing host IDs in a POST body.  Supports up to a maximum 5000 IDs. |
 | <a href='Alerts#postentitiesalertsv1' title='PostEntitiesAlertsV1'>PostEntitiesAlertsV1</a> | [Alerts](Alerts) | retrieves all Alerts given their ids |
 | <a href='Alerts#postentitiesalertsv2' title='PostEntitiesAlertsV2'>PostEntitiesAlertsV2</a> | [Alerts](Alerts) | retrieves all Alerts given their composite ids |
+| <a href='Falcon-Container#postimagescaninventory' title='PostImageScanInventory'>PostImageScanInventory</a> | [Falcon Container](Falcon-Container) | Post image scan inventory |
 | <a href='Malquery#postmalqueryentitiessamplesmultidownloadv1' title='PostMalQueryEntitiesSamplesMultidownloadV1'>PostMalQueryEntitiesSamplesMultidownloadV1</a> | [MalQuery](MalQuery) | Schedule samples for download. Use the result id with the /request endpoint to check if the download is ready after which you can call the /entities/samples-fetch to get the zip |
 | <a href='Malquery#postmalqueryexactsearchv1' title='PostMalQueryExactSearchV1'>PostMalQueryExactSearchV1</a> | [MalQuery](MalQuery) | Search Falcon MalQuery for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. You can filter results on criteria such as file type, file size and first seen date. Returns a request id which can be used with the /request endpoint |
 | <a href='Malquery#postmalqueryfuzzysearchv1' title='PostMalQueryFuzzySearchV1'>PostMalQueryFuzzySearchV1</a> | [MalQuery](MalQuery) | Search Falcon MalQuery quickly, but with more potential for false positives. Search for a combination of hex patterns and strings in order to identify samples based upon file content at byte level granularity. |
@@ -625,6 +672,7 @@
 | <a href='FileVantage#queryactionsmixin0' title='queryActionsMixin0'>queryActionsMixin0</a> | [FileVantage](FileVantage) | Returns one or more action IDs. |
 | <a href='Message-Center#queryactivitybycaseid' title='QueryActivityByCaseID'>QueryActivityByCaseID</a> | [Message Center](Message-Center) | Retrieve activities id's for a case |
 | <a href='Falcon-Complete-Dashboard#queryalertidsbyfilter' title='QueryAlertIdsByFilter'>QueryAlertIdsByFilter</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve Alerts Ids that match the provided FQL filter criteria with scrolling enabled |
+| <a href='Falcon-Complete-Dashboard#queryalertidsbyfilterv2' title='QueryAlertIdsByFilterV2'>QueryAlertIdsByFilterV2</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve Alert IDs that match the provided FQL filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryallowlistfilter' title='QueryAllowListFilter'>QueryAllowListFilter</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
 | <a href='Cloud-Connect-AWS#queryawsaccounts' title='QueryAWSAccounts'>QueryAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS accounts which match the filter criteria |
 | <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
@@ -667,6 +715,8 @@
 | <a href='Tailored-Intelligence#queryevents' title='QueryEvents'>QueryEvents</a> | [Tailored Intelligence](Tailored-Intelligence) | Get events ids that match the provided filter criteria. |
 | <a href='Falcon-Container#queryexportjobs' title='QueryExportJobs'>QueryExportJobs</a> | [Falcon Container](Falcon-Container) | Query export jobs entities. |
 | <a href='Exposure-Management#query_external_assets' title='query_external_assets'>query_external_assets</a> | [Exposure Management](Exposure-Management) | Get a list of external asset IDs that match the provided filter conditions. Use these IDs with the <a href='Exposure-Management#blob_download_external_assets' title='blob_download_external_assets'>blob_download_external_assets</a>, <a href='Exposure-Management#blob_preview_external_assets' title='blob_preview_external_assets'>blob_preview_external_assets</a> and <a href='Exposure-Management#get_external_assets' title='get_external_assets'>get_external_assets</a> endpoints |
+| <a href='Exposure-Management#query_external_assets_v2' title='query_external_assets_v2'>query_external_assets_V2</a> | Query external assets (v2). |
+
 | <a href='Intelligence-Feeds#queryfeedarchives' title='QueryFeedArchives'>QueryFeedArchives</a> | [Intelligence Feeds](Intelligence-Feeds) | Queries the accessible feeds for a customer. Returns a list of feed IDs which can be later downloaded. |
 | <a href='Firewall-Policies#queryfirewallpolicies' title='queryFirewallPolicies'>queryFirewallPolicies</a> | [Firewall Policies](Firewall-Policies) | Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria |
 | <a href='Firewall-Policies#queryfirewallpolicymembers' title='queryFirewallPolicyMembers'>queryFirewallPolicyMembers</a> | [Firewall Policies](Firewall-Policies) | Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
@@ -685,6 +735,8 @@
 | <a href='Intel#queryintelruleids' title='QueryIntelRuleIds'>QueryIntelRuleIds</a> | [Intel](Intel) | Search for rule IDs that match provided filter criteria. |
 | <a href='IOA-Exclusions#queryioaexclusionsv1' title='queryIOAExclusionsV1'>queryIOAExclusionsV1</a> | [IOA Exclusions](IOA-Exclusions) | Search for IOA exclusions. |
 | <a href='Intel#querymalware' title='QueryMalware'>QueryMalware</a> | [Intel](Intel) | Get malware family names that match provided FQL filters. |
+| <a href='Intel#querymalwareentities' title='QueryMalwareEntities'>QueryMalwareEntities</a> | [Intel](Intel) | Get malware entities that match provided FQL filters. |
+
 | <a href='Intel#querymitreattacksformalware' title='QueryMitreAttacksForMalware'>QueryMitreAttacksForMalware</a> | [Intel](Intel) | Gets MITRE tactics and techniques for the given malware. |
 | <a href='Intel#querymitreattacks' title='QueryMitreAttacks'>QueryMitreAttacks</a> | [Intel](Intel) | Gets MITRE tactics and techniques for the given actor, returning concatenation of id and tactic and technique ids, example: fancy-bear_TA0011_T1071 |
 | <a href='ML-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | [ML Exclusions](ML-Exclusions) | Search for ML exclusions. |
@@ -831,6 +883,7 @@
 | <a href='Real-Time-Response#rtr_executecommand' title='RTR_ExecuteCommand'>RTR_ExecuteCommand</a> | [Real Time Response](Real-Time-Response) | Execute a command on a single host. |
 | <a href='Real-Time-Response#rtr_getextractedfilecontents' title='RTR_GetExtractedFileContents'>RTR_GetExtractedFileContents</a> | [Real Time Response](Real-Time-Response) | Get RTR extracted file contents for specified session and sha256. |
 | <a href='Real-Time-Response-Admin#rtr_getfalconscripts' title='RTR_GetFalconScripts'>RTR_GetFalconScripts</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Get Falcon scripts with metadata and content of script |
+| <a href='Real-Time-Response-Admin#rtr_getputfilecontents' title='RTR_GetPutFileContents'>RTR_GetPutFileContents</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Get the contents of a put-file based on the ID given. |
 | <a href='Real-Time-Response-Admin#rtr_getput_files' title='RTR_GetPut_Files'>RTR_GetPut_Files</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_getput_filesv2' title='RTR_GetPut_FilesV2'>RTR_GetPut_FilesV2</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_getscripts' title='RTR_GetScripts'>RTR_GetScripts</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
