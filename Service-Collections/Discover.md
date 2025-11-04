@@ -196,7 +196,35 @@ Search for assets in your environment by providing an FQL (Falcon Query Language
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Sort assets by their properties. A single sort field is allowed. Common sort options include:  <ul><li>hostname\|asc</li><li>product_type_desc\|desc</li></ul> |
 
 ##### Available FQL Filters
-Available filter fields that support exact match: id, aid, entity_type, country, city, platform_name, os_version, kernel_version, product_type_desc, tags, groups, agent_version, system_product_name, system_manufacturer, system_serial_number, bios_manufacturer, bios_version, ou, machine_domain, site_name, external_ip, hostname, local_ips_count, network_interfaces.local_ip, network_interfaces.mac_address, network_interfaces.interface_alias, network_interfaces.interface_description, network_interfaces.network_prefix, last_discoverer_aid, discoverer_count, discoverer_aids, discoverer_tags, discoverer_platform_names, discoverer_product_type_descs, confidence, internet_exposure, os_is_eol, data_providers, data_providers_count, mac_addresses, local_ip_addresses, reduced_functionality_mode, number_of_disk_drives, processor_package_count, physical_core_count, logical_core_count, total_disk_space, disk_sizes.disk_name, disk_sizes.disk_space, cpu_processor_name, total_memory, encryption_status, encrypted_drives, encrypted_drives_count, unencrypted_drives, unencrypted_drives_count, os_security.secure_boot_requested_status, os_security.device_guard_status, os_security.device_guard_status, os_security.device_guard_status, os_security.system_guard_status, os_security.credential_guard_status, os_security.iommu_protection_status, os_security.secure_boot_enabled_status, os_security.uefi_memory_protection_status, os_security.virtualization_based_security_status, os_security.kernel_dma_protection_status, total_bios_files, bios_hashes_data.sha256_hash, bios_hashes_data.measurement_type, bios_id, average_processor_usage, average_memory_usage, average_memory_usage_pct, max_processor_usage, max_memory_usage, max_memory_usage_pct, used_disk_space, used_disk_space_pct, available_disk_space, available_disk_space_pct, mount_storage_info.mount_path, mount_storage_info.used_space, mount_storage_info.available_space, form_factor, servicenow_id, owned_by, managed_by, assigned_to, department, fqdn, used_for, object_guid, object_sid, ad_user_account_control, account_enabled, creation_timestamp, email, os_service_pack, location, state, cpu_manufacturer, discovering_by
+Available filter fields that support exact match:
+| | | | |
+| :-- | :-- | :-- | :-- |
+| id | aid | entity_type | country | 
+| city | platform_name | os_version | kernel_version | 
+| product_type_desc | tags | groups | agent_version | 
+| system_product_name | system_manufacturer | system_serial_number | bios_manufacturer |
+| bios_version | ou | machine_domain | site_name |
+| external_ip | hostname | local_ips_count | network_interfaces.local_ip |
+| network_interfaces.mac_address | network_interfaces.interface_alias | network_interfaces.interface_description | network_interfaces.network_prefix |
+| last_discoverer_aid | discoverer_count | discoverer_aids | discoverer_tags |
+| discoverer_platform_names | discoverer_product_type_descs | confidence | internet_exposure |
+| os_is_eol | data_providers | data_providers_count | mac_addresses |
+| local_ip_addresses | reduced_functionality_mode | number_of_disk_drives | processor_package_count |
+| physical_core_count | logical_core_count | total_disk_space | disk_sizes.disk_name |
+| disk_sizes.disk_space | cpu_processor_name | total_memory | encryption_status |
+| encrypted_drives | encrypted_drives_count | unencrypted_drives | unencrypted_drives_count |
+| os_security.secure_boot_requested_status | os_security.device_guard_status | os_security.device_guard_status | os_security.device_guard_status |
+| os_security.system_guard_status | os_security.credential_guard_status | os_security.iommu_protection_status | os_security.secure_boot_enabled_status |
+| os_security.uefi_memory_protection_status | os_security.virtualization_based_security_status | os_security.kernel_dma_protection_status | total_bios_files |
+| bios_hashes_data.sha256_hash | bios_hashes_data.measurement_type | bios_id | average_processor_usage |
+| average_memory_usage | average_memory_usage_pct | max_processor_usage | max_memory_usage |
+| max_memory_usage_pct | used_disk_space | used_disk_space_pct | available_disk_space |
+| available_disk_space_pct | mount_storage_info.mount_path | mount_storage_info.used_space | mount_storage_info.available_space |
+| form_factor | servicenow_id | owned_by | managed_by |
+| assigned_to | department | fqdn | used_for |
+| object_guid | object_sid | ad_user_account_control | account_enabled |
+| creation_timestamp | email | os_service_pack | location |
+| state | cpu_manufacturer | discovering_by | &nbsp; |
 
 Available filter fields that supports wildcard (*): id, aid, entity_type, country, city, platform_name, os_version, kernel_version, product_type_desc, tags, groups, agent_version, system_product_name, system_manufacturer, system_serial_number, bios_manufacturer, bios_version, ou, machine_domain, site_name, external_ip, hostname, network_interfaces.local_ip, network_interfaces.mac_address, network_interfaces.interface_alias, network_interfaces.interface_description, network_interfaces.network_prefix, last_discoverer_aid, discoverer_aids, discoverer_tags, discoverer_platform_names, discoverer_product_type_descs, confidence, internet_exposure, os_is_eol, data_providers, mac_addresses, local_ip_addresses, reduced_functionality_mode, disk_sizes.disk_name, cpu_processor_name, encryption_status, encrypted_drives, unencrypted_drives, os_security.secure_boot_requested_status, os_security.device_guard_status, os_security.device_guard_status, os_security.device_guard_status, os_security.system_guard_status, os_security.credential_guard_status, os_security.iommu_protection_status, os_security.secure_boot_enabled_status, os_security.uefi_memory_protection_status, os_security.virtualization_based_security_status, os_security.kernel_dma_protection_status, bios_hashes_data.sha256_hash, bios_hashes_data.measurement_type, bios_id, mount_storage_info.mount_path, form_factor, servicenow_id, owned_by, managed_by, assigned_to, department, fqdn, used_for, object_guid, object_sid, account_enabled, email, os_service_pack, location, state, cpu_manufacturer, discovering_by
 

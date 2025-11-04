@@ -10,23 +10,25 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[CreateRegistryEntities](#createregistryentities)__</td></tr><tr><td>PEP8</td><td>[create_registry_entities](#createregistryentities)</td></tr></table> | Create registry entities using the provided detail. |
-| <table><tr><td colspan='2'>__[DeleteImageDetails](#deleteimagedetails)__</td></tr><tr><td>PEP8</td><td>[delete_image_details](#deleteimagedetails)</td></tr></table> | Delete image details from the CrowdStrike registry. |
-| <table><tr><td colspan='2'>__[DeleteRegistryEntities](#deleteregistryentities)__</td></tr><tr><td>PEP8</td><td>[delete_registry_entities](#deleteregistryentities)</td></tr></table> | Delete registry entities by UUID. |
 | <table><tr><td colspan='2'>__[DownloadExportFile](#downloadexportfile)__</td></tr><tr><td>PEP8</td><td>[download_export_file](#downloadexportfile)</td></tr></table> | Download an export file |
-| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Get image assessment results by providing an FQL filter and paging details. |
-| <table><tr><td colspan='2'>__[GetCredentials](#getcredentials)__</td></tr><tr><td>PEP8</td><td>[get_credentials](#getcredentials)</td></tr></table> | Gets the registry credentials. |
-| <table><tr><td colspan='2'>__[GetImageAssessmentReport](#getimageassessmentreport)__</td></tr><tr><td>PEP8</td><td>[get_assessment](#getimageassessmentreport)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
-| <table><tr><td colspan='2'>__[HeadImageScanInventory](#headimagescaninventory)__</td></tr><tr><td>PEP8</td><td>[get_scan_headers](#headimagescaninventory)</td></tr></table> | Get headers for POST request for image scan inventory |
-| <table><tr><td colspan='2'>__[ImageMatchesPolicy](#imagematchespolicy)__</td></tr><tr><td>PEP8</td><td>[image_matches_policy](#imagematchespolicy)</td></tr></table> | Check if an image matches a policy by specifying repository and tag. |
-| <table><tr><td colspan='2'>__[LaunchExportJob](#launchexportjob)__</td></tr><tr><td>PEP8</td><td>[launch_export_job](#launchexportjob)</td></tr></table> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource |
-| <table><tr><td colspan='2'>__[PostImageScanInventory](#postimagescaninventory)__</td></tr><tr><td>PEP8</td><td>[scan_inventory](#postimagescaninventory)</td></tr></table> | Post image scan inventory |
-| <table><tr><td colspan='2'>__[QueryExportJobs](#queryexportjobs)__</td></tr><tr><td>PEP8</td><td>[query_export_jobs](#queryexportjobs)</td></tr></table> | Query export jobs entities |
 | <table><tr><td colspan='2'>__[ReadExportJobs](#readexportjobs)__</td></tr><tr><td>PEP8</td><td>[read_export_jobs](#readexportjobs)</td></tr></table> | Read export jobs entities |
-| <table><tr><td colspan='2'>__[ReadImageVulnerabilities](#readimagevulnerabilities)__</td></tr><tr><td>PEP8</td><td>[read_image_vulnerabilities](#readimagevulnerabilities)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
-| <table><tr><td colspan='2'>__[ReadRegistryEntities](#readregistryentities)__</td></tr><tr><td>PEP8</td><td>[read_registry_entities](#readregistryentities)</td></tr></table> | Retrieve registry entities associated with the client ID. |
-| <table><tr><td colspan='2'>__[ReadRegistryEntitiesByUUID](#readregistryentitiesbyuuid)__</td></tr><tr><td>PEP8</td><td>[read_registry_entities_by_uuid](#readregistryentitiesbyuuid)</td></tr></table> | Retrieve registry entities associated with a specific UUID. |
-| <table><tr><td colspan='2'>__[UpdateRegistryEntities](#updateregistryentities)__</td></tr><tr><td>PEP8</td><td>[update_registry_entities](#updateregistryentities)</td></tr></table> | Update the registry entity, as identified by the entity UUID, using the provided details. |
+| <table><tr><td colspan='2'>__[LaunchExportJob](#launchexportjob)__</td></tr><tr><td>PEP8</td><td>[FalconQueryLanguagesortstringdefiningtheexportsort.](#launchexportjob)</td></tr></table> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource |
+| <table><tr><td colspan='2'>__[QueryExportJobs](#queryexportjobs)__</td></tr><tr><td>PEP8</td><td>[query_export_jobs](#queryexportjobs)</td></tr></table> | Query export jobs entities |
+| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Gets the registry credentials. |
+| <table><tr><td colspan='2'>__[GetCredentials](#getcredentials)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentials)</td></tr></table> | Gets the registry credentials. |
+| <table><tr><td colspan='2'>__[GetImageAssessmentReport](#getimageassessmentreport)__</td></tr><tr><td>PEP 8</td><td>[get_assessment](#getimageassessmentreport)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
+| <table><tr><td colspan='2'>__[HeadImageScanInventory](#headimagescaninventory)__</td></tr><tr><td>PEP8</td><td>[get_scan_headers](#headimagescaninventory)</td></tr></table> | Get headers for POST request for image scan inventory |
+| <table><tr><td colspan='2'>__[DeleteImageDetails](#deleteimagedetails)__</td></tr><tr><td>PEP 8</td><td>[delete_image_details](#deleteimagedetails)</td></tr></table> | Delete image details from the CrowdStrike registry. |
+| <table><tr><td colspan='2'>__[ImageMatchesPolicy](#imagematchespolicy)__</td></tr><tr><td>PEP 8</td><td>[image_matches_policy](#imagematchespolicy)</td></tr></table> | Check if an image matches a policy by specifying repository and tag. |
+| <table><tr><td colspan='2'>__[PostImageScanInventory](#postimagescaninventory)__</td></tr><tr><td>PEP8</td><td>[scan_inventory](#postimagescaninventory)</td></tr></table> | Post image scan inventory |
+
+
+| <table><tr><td colspan='2'>__[ReadImageVulnerabilities](#readimagevulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[read_image_vulnerabilities](#readimagevulnerabilities)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
+| <table><tr><td colspan='2'>__[ReadRegistryEntities](#readregistryentities)__</td></tr><tr><td>PEP 8</td><td>[read_registry_entities](#readregistryentities)</td></tr></table> | Retrieve registry entities associated with the client ID. |
+| <table><tr><td colspan='2'>__[ReadRegistryEntitiesByUUID](#readregistryentitiesbyuuid)__</td></tr><tr><td>PEP 8</td><td>[read_registry_entities_by_uuid](#readregistryentitiesbyuuid)</td></tr></table> | Retrieve registry entities associated with a specific UUID. |
+| <table><tr><td colspan='2'>__[DeleteRegistryEntities](#deleteregistryentities)__</td></tr><tr><td>PEP 8</td><td>[delete_registry_entities](#deleteregistryentities)</td></tr></table> | Delete registry entities by UUID. |
+| <table><tr><td colspan='2'>__[CreateRegistryEntities](#createregistryentities)__</td></tr><tr><td>PEP 8</td><td>[create_registry_entities](#createregistryentities)</td></tr></table> | Create registry entities using the provided detail. |
+| <table><tr><td colspan='2'>__[UpdateRegistryEntities](#updateregistryentities)__</td></tr><tr><td>PEP 8</td><td>[update_registry_entities](#updateregistryentities)</td></tr></table> | Update the registry entity, as identified by the entity UUID, using the provided details. |
 
 #### Passing credentials
 > **WARNING**

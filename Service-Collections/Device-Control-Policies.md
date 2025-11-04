@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.3-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -23,7 +23,7 @@
 | <table><tr><td colspan='2'>__[createDeviceControlPolicies](#createdevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[create_policies](#createdevicecontrolpolicies)</td></tr></table> | Create Device Control Policies by specifying details about the policy to create. |
 | <table><tr><td colspan='2'>__[postDeviceControlPoliciesV2](#postdevicecontrolpoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[create_policies_v2](#postdevicecontrolpoliciesv2)</td></tr></table> | Create Device Control Policies by specifying details about the policy to create. |
 | <table><tr><td colspan='2'>__[deleteDeviceControlPolicies](#deletedevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[delete_policies](#deletedevicecontrolpolicies)</td></tr></table> | Delete a set of Device Control Policies by specifying their IDs. |
-| <table><tr><td colspan='2'>__[patchDeviceControlPoliciesClassesV1](#patchdevicecontrolpoliciesclassesv1)__</td></tr><tr><td>PEP 8</td><td>[update_policies_v2](#patchdevicecontrolpoliciesclassesv1)</td></tr></table> | Update device control policy's classes (USB and Bluetooth). |
+| <table><tr><td colspan='2'>__[patchDeviceControlPoliciesClassesV1](#patchdevicecontrolpoliciesclassesv1)__</td></tr><tr><td>PEP 8</td><td>[update_policy_classes](#patchdevicecontrolpoliciesclassesv1)</td></tr></table> | Update device control policy's classes (USB and Bluetooth). |
 | <table><tr><td colspan='2'>__[updateDeviceControlPolicies](#updatedevicecontrolpolicies)__</td></tr><tr><td>PEP 8</td><td>[update_policies](#updatedevicecontrolpolicies)</td></tr></table> | Update Device Control Policies by specifying the ID of the policy and details to update |
 | <table><tr><td colspan='2'>__[patchDeviceControlPoliciesV2](#patchdevicecontrolpoliciesv2)__</td></tr><tr><td>PEP 8</td><td>[update_policies_v2](#patchdevicecontrolpoliciesv2)</td></tr></table> | Update Device Control Policies by specifying the ID of the policy and details to update |
 | <table><tr><td colspan='2'>__[queryDeviceControlPolicyMembers](#querydevicecontrolpolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#querydevicecontrolpolicymembers)</td></tr></table> | Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria. |
@@ -1348,7 +1348,7 @@ print(response)
 Update device control policy's classes (USB and Bluetooth).
 
 #### PEP8 method name
-*update_policies_v2*
+*update_policy_classes*
 
 #### Endpoint
 | Method | Route |
@@ -1411,13 +1411,13 @@ usb_settings = {
     "whitelist_mode": "string"
 }
 
-response = falcon.patchDeviceControlPoliciesClassesV1(bluetooth_settings=bluetooth_settings,
-                                                      description="string",
-                                                      id="string",
-                                                      name="string",
-                                                      platform_name="string",
-                                                      usb_settings=usb_settings
-                                                      )
+response = falcon.update_policy_classes(bluetooth_settings=bluetooth_settings,
+                                        description="string",
+                                        id="string",
+                                        name="string",
+                                        platform_name="string",
+                                        usb_settings=usb_settings
+                                        )
 print(response)
 ```
 

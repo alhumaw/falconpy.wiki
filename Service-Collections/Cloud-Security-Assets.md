@@ -23,10 +23,10 @@
 
 
 ### cloud_security_assets_combined_compliance_by_account
-Get combined compliance by account.
+Gets combined compliance data aggregated by account and region. Results can be filtered and sorted.
 
 #### PEP8 method name
-*combined_compliance_by_account*
+*get_combined_compliance_by_account*
 
 #### Endpoint
 | Method | Route |
@@ -62,7 +62,7 @@ falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
-response = falcon.combined_compliance_by_account(filter="string",
+response = falcon.get_combined_compliance_by_account(filter="string",
                                                      sort="string",
                                                      limit=integer,
                                                      offset=integer,
@@ -146,7 +146,7 @@ falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
-id_list = "string"  # Can also pass a list here: ["string"]
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.get_assets(ids=id_list)
 
@@ -162,7 +162,7 @@ falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
-id_list = "string"  # Can also pass a list here: ["string"]
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.cloud_security_assets_entities_get(ids=id_list)
 
@@ -178,7 +178,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-id_list = "string"  # Can also pass a list here: ["string"]
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("cloud_security_assets_entities_get", ids=id_list)
 
@@ -186,10 +186,10 @@ print(response)
 ```
 
 ### cloud_security_assets_queries
-Query cloud security assets.
+Gets a list of resource IDs for the given parameters, filters and sort criteria.
 
 #### PEP8 method name
-*queries*
+*query_assets*
 
 #### Endpoint
 | Method | Route |
@@ -224,7 +224,7 @@ falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
-response = falcon.queries(after="string",
+response = falcon.query_assets(after="string",
                                filter="string",
                                sort="string",
                                limit=integer,
