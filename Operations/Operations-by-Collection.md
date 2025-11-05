@@ -25,18 +25,16 @@
 | [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) | [Host Migration](#host-migration) | [Hosts](#hosts) |
 | [Identity Protection](#identity-protection) | [Image Assessment Policies](#image-assessment-policies) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) |
 | [Intel](#intel) | [Intelligence Feeds](#intelligence-feeds) | [Intelligence Indicator Graph](#intelligence-indicator-graph) | [IOA Exclusions](#ioa-exclusions) |
-| [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) |
-| [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) |
-| [NGSIEM](#ngsiem) | [OAuth2](#oauth2) | [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) |
-| [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) |
-| [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) |
-| [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) |
-| [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) |
-| [Serverless Vulnerabilities](#serverless-vulnerabilities) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) |
-| [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) | [Workflows](#workflows) |
-| [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; | &nbsp; |
-
-<!-- Kubernetes Container Compliance, IT Automation -->
+| [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IT Automation](#it-automation) | [Kubernetes Protection](#kubernetes-protection) | 
+| [Kubernetes Container Compliance](#kubernetes-container-compliance) | [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) |
+| [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [NGSIEM](#ngsiem) | [OAuth2](#oauth2) |
+| [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) |
+| [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) |
+| [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) | [Response Policies](#response-policies) |
+| [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) |
+| [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Serverless Vulnerabilities](#serverless-vulnerabilities) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) |
+| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) |
+| [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; |
 
 
 ## Alerts
