@@ -3,10 +3,10 @@
 
 # All Operations by Service Collection
 
-![Total Service Collections](https://img.shields.io/badge/collections-94-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-995-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Service Collections](https://img.shields.io/badge/collections-100-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-1045-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.2-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
 
 # Table of Contents
 | | | | |
@@ -25,16 +25,16 @@
 | [Foundry LogScale](#foundry-logscale) | [Host Group](#host-group) | [Host Migration](#host-migration) | [Hosts](#hosts) |
 | [Identity Protection](#identity-protection) | [Image Assessment Policies](#image-assessment-policies) | [Incidents](#incidents) | [Installation Tokens](#installation-tokens) |
 | [Intel](#intel) | [Intelligence Feeds](#intelligence-feeds) | [Intelligence Indicator Graph](#intelligence-indicator-graph) | [IOA Exclusions](#ioa-exclusions) |
-| [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Kubernetes Protection](#kubernetes-protection) | [Malquery](#malquery) |
-| [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) |
-| [NGSIEM](#ngsiem) | [OAuth2](#oauth2) | [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) |
-| [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) |
-| [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) |
-| [Report Executions](#report-executions) | [Response Policies](#response-policies) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) |
-| [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) | [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) |
-| [Serverless Vulnerabilities](#serverless-vulnerabilities) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) |
-| [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) | [Workflows](#workflows) |
-| [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; | &nbsp; |
+| [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IT Automation](#it-automation) | [Kubernetes Protection](#kubernetes-protection) | 
+| [Kubernetes Container Compliance](#kubernetes-container-compliance) | [Malquery](#malquery) | [Message Center](#message-center) | [ML Exclusions](#ml-exclusions) |
+| [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [NGSIEM](#ngsiem) | [OAuth2](#oauth2) |
+| [ODS](#ods) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) | [Quarantine](#quarantine) |
+| [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) | [Real Time Response](#real-time-response) | [Real Time Response Admin](#real-time-response-admin) |
+| [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) | [Response Policies](#response-policies) |
+| [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) | [Sensor Update Policies](#sensor-update-policies) |
+| [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Serverless Vulnerabilities](#serverless-vulnerabilities) | [Spotlight Evaluation Logic](#spotlight-evaluation-logic) |
+| [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) |
+| [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; |
 
 
 ## Alerts
@@ -501,7 +501,7 @@
 ## Deployments
 | Operation ID | Description |
 | :--- | :--- |
-<a href='Deployments#getentityidsbyquerypostv2' title='GetEntityIDsByQueryPOSTV2'>GetEntityIDsByQueryPOSTV2</a> | Get entity IDs by query (v2). |
+| <a href='Deployments#getentityidsbyquerypostv2' title='GetEntityIDsByQueryPOSTV2'>GetEntityIDsByQueryPOSTV2</a> | Get entity IDs by query (v2). |
 | <a href='Deployments#combinedreleasenotesv1' title='CombinedReleaseNotesV1'>CombinedReleaseNotesV1</a> | Queries for releases resources and returns details. |
 | <a href='Deployments#combinedreleasesv1mixin0' title='CombinedReleasesV1Mixin0'>CombinedReleasesV1Mixin0</a> | Queries for releases resources and returns details. |
 | <a href='Deployments#getdeploymentsexternalv1' title='GetDeploymentsExternalV1'>GetDeploymentsExternalV1</a> | Get deployment resources by IDs. |
@@ -1141,6 +1141,22 @@
 | <a href='Kubernetes-Protection#getclusters' title='GetClusters'>GetClusters</a> | Provides the clusters acknowledged by the Kubernetes Protection service |
 | <a href='Kubernetes-Protection#triggerscan' title='TriggerScan'>TriggerScan</a> | Triggers a dry run or a full scan of a customer's kubernetes footprint |
 | <a href='Kubernetes-Protection#patchazureserviceprincipal' title='PatchAzureServicePrincipal'>PatchAzureServicePrincipal</a> | Adds the client ID for the given tenant ID to our system |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Kubernetes Container Compliance
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Kubernetes-Container-Compliance#aggregateassessmentsgroupedbyclustersv2' title='AggregateAssessmentsGroupedByClustersV2'>AggregateAssessmentsGroupedByClustersV2</a> | Returns cluster details along with aggregated assessment results organized by cluster, including pass/fail assessment counts for various asset types. |
+| <a href='Kubernetes-Container-Compliance#aggregatecompliancebyassettype' title='AggregateComplianceByAssetType'>AggregateComplianceByAssetType</a> | Provides aggregated compliance assessment metrics and rule status information, organized by asset type. |
+| <a href='Kubernetes-Container-Compliance#aggregatecompliancebyclustertype' title='AggregateComplianceByClusterType'>AggregateComplianceByClusterType</a> | Provides aggregated compliance assessment metrics and rule status information, organized by Kubernetes cluster type. |
+| <a href='Kubernetes-Container-Compliance#aggregatecompliancebyframework' title='AggregateComplianceByFramework'>AggregateComplianceByFramework</a> | Provides aggregated compliance assessment metrics and rule status information, organized by compliance framework. |
+| <a href='Kubernetes-Container-Compliance#aggregatefailedrulesbyclustersv3' title='AggregateFailedRulesByClustersV3'>AggregateFailedRulesByClustersV3</a> | Retrieves the most non-compliant clusters, ranked in descending order based on the number of failed compliance rules across severity levels (critical, high, medium, and low). |
+| <a href='Kubernetes-Container-Compliance#aggregateassessmentsgroupedbyrulesv2' title='AggregateAssessmentsGroupedByRulesV2'>AggregateAssessmentsGroupedByRulesV2</a> | Returns rule details along with aggregated assessment results organized by compliance rule, including pass/fail assessment counts. |
+| <a href='Kubernetes-Container-Compliance#aggregatetopfailedimages' title='AggregateTopFailedImages'>AggregateTopFailedImages</a> | Retrieves the most non-compliant container images, ranked in descending order based on the number of failed assessments across severity levels (critical, high, medium, and low). |
+| <a href='Kubernetes-Container-Compliance#combinedimagesfindings' title='CombinedImagesFindings'>CombinedImagesFindings</a> | Returns detailed compliance assessment results for container images, providing the information needed to identify compliance violations. |
+| <a href='Kubernetes-Container-Compliance#combinednodesfindings' title='CombinedNodesFindings'>CombinedNodesFindings</a> | Returns detailed compliance assessment results for kubernetes nodes, providing the information needed to identify compliance violations. |
+| <a href='Kubernetes-Container-Compliance#getrulesmetadatabyid' title='getRulesMetadataByID'>getRulesMetadataByID</a> | Retrieve detailed compliance rule information by ID. Includes descriptions, remediation steps, and audit procedures by specifying rule identifiers. |
 
 > Back to [Table of Contents](#table-of-contents)
 
