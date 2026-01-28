@@ -278,6 +278,8 @@
 | <a href="Custom-Storage#describecollections" title="DescribeCollections">DescribeCollections</a> | [Custom Storage](Custom-Storage) | Fetch metadata about one or more existing collections. |
 | <a href='Iocs#devicescount' title='DevicesCount'>DevicesCount</a> | [IOCs](IOCs) | Number of hosts in your customer account that have observed a given custom IOC |
 | <a href='Iocs#devicesranon' title='DevicesRanOn'>DevicesRanOn</a> | [IOCs](IOCs) | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
+| <a href='SaaS-Security#dismissaffectedentityv3' title='DismissAffectedEntityV3'>DismissAffectedEntityV3</a> | [SaaS Security](SaaS-Security) | Dismiss affected entity. |
+| <a href='SaaS-Security#dismisssecuritycheckv3' title='DismissSecurityCheckV3'>DismissSecurityCheckV3</a> | [SaaS Security](SaaS-Security) | Dismiss security check. |
 | <a href='D4C-Registration#discovercloudazuredownloadcertificate' title='DiscoverCloudAzureDownloadCertificate'>DiscoverCloudAzureDownloadCertificate</a> | [D4C Registration](D4C-Registration) | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
 | <a href='Falcon-Container#downloadexportfile' title='DownloadExportFile'>DownloadExportFile</a> | [Falcon Container](Falcon-Container) | Download an export file. |
 | <a href='Intelligence-Feeds#downloadfeedarchive' title='DownloadFeedArchive'>DownloadFeedArchive</a> | [Intelligence Feeds](Intelligence-Feeds) | Downloads feed file contents as a zip archive. |
@@ -374,11 +376,16 @@
 | <a href='ODS#get_scans_by_scan_ids_v2' title='get_scans_by_scan_ids_v2'>get_scans_by_scan_ids_v2</a> | [ODS](Ods) | Get Scans by IDs. |
 | <a href='ODS#get_scheduled_scans_by_scan_ids' title='get_scheduled_scans_by_scan_ids'>get_scheduled_scans_by_scan_ids</a> | [ODS](Ods) | Get ScheduledScans by IDs. |
 | <a href='Recon#getactionsv1' title='GetActionsV1'>GetActionsV1</a> | [Recon](Recon) | Get actions based on their IDs. IDs can be retrieved using the GET /queries/actions/v1 endpoint. |
+| <a href='SaaS-Security#getactivitymonitorv3' title='GetActivityMonitorV3'>GetActivityMonitorV3</a> | [SaaS Security](SaaS-Security) | Get activity monitor. |
 | <a href='FileVantage#getactionsmixin0' title='getActionsMixin0'>getActionsMixin0</a> | [FileVantage](FileVantage) | Retrieve the processing results for one or more actions. |
 | <a href='Detects#getaggregatedetects' title='GetAggregateDetects'>GetAggregateDetects</a> | [Detects](Detects) | Get detect aggregates as specified via json in request body. |
 | <a href='Quarantine#getaggregatefiles' title='GetAggregateFiles'>GetAggregateFiles</a> | [Quarantine](Quarantine) | Get quarantine file aggregates as specified via json in request body. |
+| <a href='SaaS-Security#getalertsv3' title='GetAlertsV3'>GetAlertsV3</a> | [SaaS Security](SaaS-Security) | Get alerts. |
 | <a href='CAO-Hunting#getarchiveexport' title='GetArchiveExport'>GetArchiveExport</a> | [CAO Hunting](CAO-Hunting) | Creates an Archive Export. |
 | <a href='Falconx-Sandbox#getartifacts' title='GetArtifacts'>GetArtifacts</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Download IOC packs, PCAP files, memory dumps, and other analysis artifacts. |
+| <a href='SaaS-Security#getappinventory' title='GetAppInventory'>GetAppInventory</a> | [SaaS Security](SaaS-Security) | Get application inventory. |
+| <a href='SaaS-Security#getappinventoryusers' title='GetAppInventoryUsers'>GetAppInventoryUsers</a> | [SaaS Security](SaaS-Security) | Get application inventory users. |
+| <a href='SaaS-Security#getassetinventoryv3' title='GetAssetInventoryV3'>GetAssetInventoryV3</a> | [SaaS Security](SaaS-Security) | Get asset inventory. |
 | <a href='Zero-Trust-Assessment#getassessmentsbyscorev1' title='getAssessmentsByScoreV1'>getAssessmentsByScoreV1</a> | [Zero Trust Assessment](Zero-Trust-Assessment) | Get Zero Trust Assessment data for one or more hosts by providing a customer ID (CID) and a range of scores. |
 | <a href='Zero-Trust-Assessment#getassessmentv1' title='getAssessmentV1'>getAssessmentV1</a> | [Zero Trust Assessment](Zero-Trust-Assessment) | Get Zero Trust Assessment data for one or more hosts by providing agent IDs (AID) and a customer ID (CID). |
 | <a href='Zero-Trust-Assessment#getauditv1' title='getAuditV1'>getAuditV1</a> | [Zero Trust Assessment](Zero-Trust-Assessment) | Get the Zero Trust Assessment audit report for one customer ID (CID). |
@@ -458,6 +465,7 @@
 | <a href='Device-Control-Policies#getdevicecontrolpoliciesv2' title='getDeviceControlPoliciesV2'>getDeviceControlPoliciesV2</a> | [Device Control Policies](Device-Control-Policies) | Get device control policies for the given filter criteria. Supports USB and Bluetooth. |
 | <a href='Falcon-Complete-Dashboard#getdevicecountcollectionqueriesbyfilter' title='GetDeviceCountCollectionQueriesByFilter'>GetDeviceCountCollectionQueriesByFilter</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled |
 | <a href='Hosts#getdevicedetailsv2' title='GetDeviceDetailsV2'>GetDeviceDetailsV2</a> | [Hosts](Hosts) | Get details on one or more hosts by providing host IDs as a query parameter.  Supports up to a maximum 100 IDs. |
+| <a href='SaaS-Security#getdeviceinventoryv3' title='GetDeviceInventoryV3'>GetDeviceInventoryV3</a> | [SaaS Security](SaaS-Security) | Get device inventory. |
 | <a href='D4C-Registration#getdiscovercloudazureaccount' title='GetDiscoverCloudAzureAccount'>GetDiscoverCloudAzureAccount</a> | [D4C Registration](D4C-Registration) | Return information about Azure account registration |
 | <a href='D4C-Registration#getdiscovercloudazuretenantids' title='GetDiscoverCloudAzureTenantIDs'>GetDiscoverCloudAzureTenantIDs</a> | [D4C Registration](D4C-Registration) | Return available tenant ids for discover for cloud |
 | <a href='D4C-Registration#getdiscovercloudazureuserscripts' title='GetDiscoverCloudAzureUserScripts'>GetDiscoverCloudAzureUserScripts</a> | [D4C Registration](D4C-Registration) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
@@ -492,6 +500,7 @@
 | <a href='ASPM#getintegrationtasksv2' title='GetIntegrationTasksV2'>GetIntegrationTasksV2</a> | [ASPM](ASPM) | Get all the integration tasks. |
 | <a href='ASPM#getintegrationtasksmetadata' title='GetIntegrationTasksMetadata'>GetIntegrationTasksMetadata</a> | [ASPM](ASPM) | Get metadata about all integration tasks. |
 | <a href='ASPM#getintegrationtypes' title='GetIntegrationTypes'>GetIntegrationTypes</a> | [ASPM](ASPM) | Get all the integration types |
+| <a href='SaaS-Security#getintegrationsv3' title='GetIntegrationsV3'>GetIntegrationsV3</a> | [SaaS Security](SaaS-Security) | Get integrations. |
 | <a href='Intel#getintelactorentities' title='GetIntelActorEntities'>GetIntelActorEntities</a> | [Intel](Intel) | Retrieve specific actors using their actor IDs. |
 | <a href='Intel#getintelindicatorentities' title='GetIntelIndicatorEntities'>GetIntelIndicatorEntities</a> | [Intel](Intel) | Retrieve specific indicators using their indicator IDs. |
 | <a href='CAO-Hunting#getintelligencequeries' title='GetIntelligenceQueries'>GetIntelligenceQueries</a> | [CAO Hunting](CAO-Hunting) | Retrieves a list of Intelligence queries. |
@@ -515,6 +524,7 @@
 | <a href='Falconx-Sandbox#getmemorydump' title='GetMemoryDump'>GetMemoryDump</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Get memory dump content, as binary |
 | <a href='Falconx-Sandbox#getmemorydumpextractedstrings' title='GetMemoryDumpExtractedStrings'>GetMemoryDumpExtractedStrings</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Get extracted strings from a memory dump |
 | <a href='Falconx-Sandbox#getmemorydumphexdump' title='GetMemoryDumpHexDump'>GetMemoryDumpHexDump</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Get hex view of a memory dump |
+| <a href='SaaS-Security#getmetricsv3' title='GetMetricsV3'>GetMetricsV3</a> | [SaaS Security](SaaS-Security) | Get metrics. |
 | <a href='Host-Migration#getmigrationdestinationsv1' title='GetMigrationDestinationsV1'>GetMigrationDestinationsV1</a> | [Host Migration](Host-Migration) | Get destinations for a migration. |
 | <a href='Host-Migration#getmigrationidsv1' title='GetMigrationIDsV1'>GetMigrationIDsV1</a> | [Host Migration](Host-Migration) | Query migration jobs. |
 | <a href='Host-Migration#getmigrationsv1' title='GetMigrationsV1'>GetMigrationsV1</a> | [Host Migration](Host-Migration) | Get migration job details. |
@@ -563,6 +573,9 @@
 | <a href='Quick-Scan#getscansaggregates' title='GetScansAggregates'>GetScansAggregates</a> | [Quick Scan](Quick-Scan) | Get scans aggregations as specified via json in request body. |
 | <a href='Cloud-Snapshots#getscanreport' title='GetScanReport'>GetScanReport</a> | [Cloud Snapshots](Cloud-Snapshots) | Retrieve the scan report for an instance. |
 | <a href='NGSIEM#getsearchstatusv1' title='GetSearchStatusV1'>GetSearchStatusV1</a> | [NGSIEM](NGSIEM) | Get status of a NGSIEM search. |
+| <a href='SaaS-Security#getsecuritycheckaffectedv3' title='GetSecurityCheckAffectedV3'>GetSecurityCheckAffectedV3</a> | [SaaS Security](SaaS-Security) | Get affected resources for security checks. |
+| <a href='SaaS-Security#getsecuritycheckcomplianceV3' title='GetSecurityCheckComplianceV3'>GetSecurityCheckComplianceV3</a> | [SaaS Security](SaaS-Security) | Get security check compliance. |
+| <a href='SaaS-Security#getsecuritychecksv3' title='GetSecurityChecksV3'>GetSecurityChecksV3</a> | [SaaS Security](SaaS-Security) | Get security checks. |
 | <a href='Filevantage#getscheduledexclusions' title='getScheduledExclusions'>getScheduledExclusions</a> | [Filevantage](Filevantage) | Retrieves the configuration of 1 or more scheduled exclusions from the provided policy id. |
 | <a href='Identity-Entities#getsensoraggregates' title='GetSensorAggregates'>GetSensorAggregates</a> | [Identity Entities](Identity-Entities) | Get sensor aggregates as specified via json in request body. |
 | <a href='Identity-Entities#getsensordetails' title='GetSensorDetails'>GetSensorDetails</a> | [Identity Entities](Identity-Entities) | Get details on one or more sensors by providing device IDs in a POST body. Supports up to a maximum of 5000 IDs. |
@@ -581,11 +594,15 @@
 | <a href='Kubernetes-Protection#getstaticscripts' title='GetStaticScripts'>GetStaticScripts</a> | [Kubernetes Protection](Kubernetes-Protection) | Gets static bash scripts that are used during registration |
 | <a href='Falconx-Sandbox#getsubmissions' title='GetSubmissions'>GetSubmissions</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes. |
 | <a href='Falconx-Sandbox#getsummaryreports' title='GetSummaryReports'>GetSummaryReports</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Get a short summary version of a sandbox report. |
+| <a href='SaaS-Security#getsupportedsaasv3' title='GetSupportedSaasV3'>GetSupportedSaasV3</a> | [SaaS Security](SaaS-Security) | Get supported SaaS applications. |
+| <a href='SaaS-Security#getsystemlogsv3' title='GetSystemLogsV3'>GetSystemLogsV3</a> | [SaaS Security](SaaS-Security) | Get system logs. |
+| <a href='SaaS-Security#getsystemusersv3' title='GetSystemUsersV3'>GetSystemUsersV3</a> | [SaaS Security](SaaS-Security) | Get system users. |
 | <a href='ASPM#gettags' title='GetTags'>GetTags</a> | [ASPM](ASPM) | Get all tags |
 | <a href='MSSP#getusergroupmembersbyid' title='getUserGroupMembersByID'>getUserGroupMembersByID</a> | [MSSP (Flight Control)](MSSP) | Deprecated : Please use GET /mssp/entities/user-group-members/v2. Get user group members by user group ID. |
 | <a href='MSSP#getusergroupmembersbyidv2' title='getUserGroupMembersByIDV2'>getUserGroupMembersByIDV2</a> | [MSSP (Flight Control)](MSSP) | Get user group members by user group ID. |
 | <a href='MSSP#getusergroupsbyid' title='getUserGroupsByID'>getUserGroupsByID</a> | [MSSP (Flight Control)](MSSP) | Deprecated : Please use GET /entities/user-groups/v2. Get user groups by ID. |
 | <a href='MSSP#getusergroupsbyidv2' title='getUserGroupsByIDV2'>getUserGroupsByIDV2</a> | [MSSP (Flight Control)](MSSP) | Get user groups by ID. |
+| <a href='SaaS-Security#getuserinventoryv3' title='GetUserInventoryV3'>GetUserInventoryV3</a> | [SaaS Security](SaaS-Security) | Get user inventory. |
 | <a href='User-Management#getuserroleids' title='GetUserRoleIds'>GetUserRoleIds</a> | [User Management](User-Management) | Deprecated : Please use GET /user-management/combined/user-roles/v1. Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to `/customer/entities/roles/v1`. |
 | <a href='Intel#getvulnerabilities' title='GetVulnerabilities'>GetVulnerabilities</a> | [Intel](Intel) | Get vulnerabilities |
 | <a href='Spotlight-Vulnerabilities#getvulnerabilities' title='getVulnerabilities'>getVulnerabilities</a> | [Spotlight Vulnerabilities](Spotlight-Vulnerabilities) | Get details on vulnerabilities by providing one or more IDs |
@@ -661,6 +678,10 @@
 | <a href='Ioc#indicator_update_v1' title='indicator_update_v1'>indicator_update_v1</a> | [IOC](IOC) | Update Indicators. |
 | <a href='Foundry-Logscale#ingestdatav1' title='IngestDataV1'>IngestDataV1</a> | [Foundry LogScale](Foundry-LogScale) | Ingest data into the application repository |
 | <a href='Foundry-Logscale#ingestdataasyncv1' title='IngestDataAsyncV1'>IngestDataAsyncV1</a> | [Foundry LogScale](Foundry-LogScale) | Ingest data into the application repository asynchronously |
+| <a href='SaaS-Security#integrationbuilderendtransactionv3' title='IntegrationBuilderEndTransactionV3'>IntegrationBuilderEndTransactionV3</a> | [SaaS Security](SaaS-Security) | End integration builder transaction. |
+| <a href='SaaS-Security#integrationbuildergetstatusv3' title='IntegrationBuilderGetStatusV3'>IntegrationBuilderGetStatusV3</a> | [SaaS Security](SaaS-Security) | Get integration builder status. |
+| <a href='SaaS-Security#integrationbuilderresetv3' title='IntegrationBuilderResetV3'>IntegrationBuilderResetV3</a> | [SaaS Security](SaaS-Security) | Reset integration builder. |
+| <a href='SaaS-Security#integrationbuilderuploadv3' title='IntegrationBuilderUploadV3'>IntegrationBuilderUploadV3</a> | [SaaS Security](SaaS-Security) | Upload integration builder. |
 | <a href='Ioc#ioc_type_query_v1' title='ioc_type_query_v1'>ioc_type_query_v1</a> | [IOC](IOC) | Query IOC Types. |
 | <a href='IT-Automation#itautomationcanceltaskexecution' title='ITAutomationCancelTaskExecution'>ITAutomationCancelTaskExecution</a> | [IT Automation](IT-Automation) | Cancel a task execution |
 | <a href='IT-Automation#itautomationcombinedscheduledtasks' title='ITAutomationCombinedScheduledTasks'>ITAutomationCombinedScheduledTasks</a> | [IT Automation](IT-Automation) | Returns full details of scheduled tasks matching the filter query parameter |
