@@ -1199,6 +1199,7 @@
 | <a href='Workflows#workflowdefinitionsexport' title='WorkflowDefinitionsExport'>WorkflowDefinitionsExport</a> | [Workflows](Workflows) | Exports a workflow definition for the given definition ID |
 | <a href='Workflows#workflowdefinitionsimport' title='WorkflowDefinitionsImport'>WorkflowDefinitionsImport</a> | [Workflows](Workflows) | Imports a workflow definition based on the provided model |
 | <a href='Workflows#workflowdefinitionsupdate' title='WorkflowDefinitionsUpdate'>WorkflowDefinitionsUpdate</a> | [Workflows](Workflows) | Updates a workflow definition based on the provided model. |
+| <a href='Workflows#workflowdefinitionsstatus' title='WorkflowDefinitionsStatus'>WorkflowDefinitionsStatus</a> | [Workflows](Workflows) | Get the status of a workflow definition. |
 | <a href='Workflows#workflowexecute' title='WorkflowExecute'>WorkflowExecute</a> | [Workflows](Workflows) | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
 | <a href="Workflows#workflowexecuteinternal" title="WorkflowExecuteInternal">WorkflowExecuteInternal</a> | [Workflows](Workflows) | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s). |
 | <a href="Workflows#workflowmockexecute" title="WorkflowMockExecute">WorkflowMockExecute</a> | [Workflows](Workflows) | Executes an on-demand Workflow with mocks. |
