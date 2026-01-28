@@ -11,7 +11,7 @@
 # Table of Contents
 | | | | |
 | :--- | :--- | :--- | :--- |
-| [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [CAO Hunting](#cao-hunting) |
+| [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [CAO Hunting](#cao-hunting) | [Case Management](#case-management) |
 | [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) | [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
 | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Snapshots](#cloud-snapshots) | [Compliance Assessments](#compliance-assessments) |
 | [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
@@ -117,6 +117,59 @@
 | <a href='CAO-Hunting#getarchiveexport' title='GetArchiveExport'>GetArchiveExport</a> | Creates an Archive Export. |
 | <a href='CAO-Hunting#getintelligencequeries' title='GetIntelligenceQueries'>GetIntelligenceQueries</a> | Retrieves a list of Intelligence queries. |
 | <a href='CAO-Hunting#searchintelligencequeries' title='SearchIntelligenceQueries'>SearchIntelligenceQueries</a> | Search intelligence queries that match the provided conditions. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Case Management
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Case-Management#aggregates_file_details_post_v1' title='aggregates_file_details_post_v1'>aggregates_file_details_post_v1</a> | Get file details aggregates as specified via json in the request body. |
+| <a href='Case-Management#combined_file_details_get_v1' title='combined_file_details_get_v1'>combined_file_details_get_v1</a> | Query file details. |
+| <a href='Case-Management#entities_file_details_get_v1' title='entities_file_details_get_v1'>entities_file_details_get_v1</a> | Get file details by id. |
+| <a href='Case-Management#entities_file_details_patch_v1' title='entities_file_details_patch_v1'>entities_file_details_patch_v1</a> | Update file details. |
+| <a href='Case-Management#entities_files_bulk_download_post_v1' title='entities_files_bulk_download_post_v1'>entities_files_bulk_download_post_v1</a> | Download multiple existing file from case as a ZIP. |
+| <a href='Case-Management#entities_files_download_get_v1' title='entities_files_download_get_v1'>entities_files_download_get_v1</a> | Download existing file from case. |
+| <a href='Case-Management#entities_files_upload_post_v1' title='entities_files_upload_post_v1'>entities_files_upload_post_v1</a> | Upload file for case. |
+| <a href='Case-Management#entities_files_delete_v1' title='entities_files_delete_v1'>entities_files_delete_v1</a> | Delete file details by id. |
+| <a href='Case-Management#queries_file_details_get_v1' title='queries_file_details_get_v1'>queries_file_details_get_v1</a> | Query for ids of file details. |
+| <a href='Case-Management#aggregates_notification_groups_post_v1' title='aggregates_notification_groups_post_v1'>aggregates_notification_groups_post_v1</a> | Get notification groups aggregations. |
+| <a href='Case-Management#aggregates_notification_groups_post_v2' title='aggregates_notification_groups_post_v2'>aggregates_notification_groups_post_v2</a> | Get notification groups aggregations. |
+| <a href='Case-Management#aggregates_slas_post_v1' title='aggregates_slas_post_v1'>aggregates_slas_post_v1</a> | Get SLA aggregations. |
+| <a href='Case-Management#aggregates_templates_post_v1' title='aggregates_templates_post_v1'>aggregates_templates_post_v1</a> | Get templates aggregations. |
+| <a href='Case-Management#entities_fields_get_v1' title='entities_fields_get_v1'>entities_fields_get_v1</a> | Get fields by ID. |
+| <a href='Case-Management#entities_notification_groups_get_v1' title='entities_notification_groups_get_v1'>entities_notification_groups_get_v1</a> | Get notification groups by ID. |
+| <a href='Case-Management#entities_notification_groups_post_v1' title='entities_notification_groups_post_v1'>entities_notification_groups_post_v1</a> | Create notification group. |
+| <a href='Case-Management#entities_notification_groups_patch_v1' title='entities_notification_groups_patch_v1'>entities_notification_groups_patch_v1</a> | Update notification group. |
+| <a href='Case-Management#entities_notification_groups_delete_v1' title='entities_notification_groups_delete_v1'>entities_notification_groups_delete_v1</a> | Delete notification groups by ID. |
+| <a href='Case-Management#entities_notification_groups_get_v2' title='entities_notification_groups_get_v2'>entities_notification_groups_get_v2</a> | Get notification groups by ID. |
+| <a href='Case-Management#entities_notification_groups_post_v2' title='entities_notification_groups_post_v2'>entities_notification_groups_post_v2</a> | Create notification group. |
+| <a href='Case-Management#entities_notification_groups_patch_v2' title='entities_notification_groups_patch_v2'>entities_notification_groups_patch_v2</a> | Update notification group. |
+| <a href='Case-Management#entities_notification_groups_delete_v2' title='entities_notification_groups_delete_v2'>entities_notification_groups_delete_v2</a> | Delete notification groups by ID. |
+| <a href='Case-Management#entities_slas_get_v1' title='entities_slas_get_v1'>entities_slas_get_v1</a> | Get SLAs by ID. |
+| <a href='Case-Management#entities_slas_post_v1' title='entities_slas_post_v1'>entities_slas_post_v1</a> | Create SLA. |
+| <a href='Case-Management#entities_slas_patch_v1' title='entities_slas_patch_v1'>entities_slas_patch_v1</a> | Update SLA. |
+| <a href='Case-Management#entities_slas_delete_v1' title='entities_slas_delete_v1'>entities_slas_delete_v1</a> | Delete SLAs. |
+| <a href='Case-Management#entities_template_snapshots_get_v1' title='entities_template_snapshots_get_v1'>entities_template_snapshots_get_v1</a> | Get template snapshots. |
+| <a href='Case-Management#entities_templates_export_get_v1' title='entities_templates_export_get_v1'>entities_templates_export_get_v1</a> | Export templates to files in a zip archive. |
+| <a href='Case-Management#entities_templates_import_post_v1' title='entities_templates_import_post_v1'>entities_templates_import_post_v1</a> | Import a template from a file. |
+| <a href='Case-Management#entities_templates_get_v1' title='entities_templates_get_v1'>entities_templates_get_v1</a> | Get templates by ID. |
+| <a href='Case-Management#entities_templates_post_v1' title='entities_templates_post_v1'>entities_templates_post_v1</a> | Create template. |
+| <a href='Case-Management#entities_templates_patch_v1' title='entities_templates_patch_v1'>entities_templates_patch_v1</a> | Update template. |
+| <a href='Case-Management#entities_templates_delete_v1' title='entities_templates_delete_v1'>entities_templates_delete_v1</a> | Delete templates. |
+| <a href='Case-Management#queries_fields_get_v1' title='queries_fields_get_v1'>queries_fields_get_v1</a> | Query fields. |
+| <a href='Case-Management#queries_notification_groups_get_v1' title='queries_notification_groups_get_v1'>queries_notification_groups_get_v1</a> | Query notification groups. |
+| <a href='Case-Management#queries_notification_groups_get_v2' title='queries_notification_groups_get_v2'>queries_notification_groups_get_v2</a> | Query notification groups. |
+| <a href='Case-Management#queries_slas_get_v1' title='queries_slas_get_v1'>queries_slas_get_v1</a> | Query SLAs. |
+| <a href='Case-Management#queries_template_snapshots_get_v1' title='queries_template_snapshots_get_v1'>queries_template_snapshots_get_v1</a> | Query template snapshots. |
+| <a href='Case-Management#queries_templates_get_v1' title='queries_templates_get_v1'>queries_templates_get_v1</a> | Query templates. |
+| <a href='Case-Management#entities_alert_evidence_post_v1' title='entities_alert_evidence_post_v1'>entities_alert_evidence_post_v1</a> | Adds the given list of alert evidence to the specified case. |
+| <a href='Case-Management#entities_case_tags_post_v1' title='entities_case_tags_post_v1'>entities_case_tags_post_v1</a> | Adds the given list of tags to the specified case. |
+| <a href='Case-Management#entities_case_tags_delete_v1' title='entities_case_tags_delete_v1'>entities_case_tags_delete_v1</a> | Removes the specified tags from the specified case. |
+| <a href='Case-Management#entities_cases_put_v2' title='entities_cases_put_v2'>entities_cases_put_v2</a> | Creates the given Case. |
+| <a href='Case-Management#entities_cases_post_v2' title='entities_cases_post_v2'>entities_cases_post_v2</a> | Retrieves all Cases given their IDs. |
+| <a href='Case-Management#entities_cases_patch_v2' title='entities_cases_patch_v2'>entities_cases_patch_v2</a> | Updates given fields on the specified case. |
+| <a href='Case-Management#entities_event_evidence_post_v1' title='entities_event_evidence_post_v1'>entities_event_evidence_post_v1</a> | Adds the given list of event evidence to the specified case. |
+| <a href='Case-Management#queries_cases_get_v1' title='queries_cases_get_v1'>queries_cases_get_v1</a> | Retrieves all Cases IDs that match a given query. |
 
 > Back to [Table of Contents](#table-of-contents)
 
