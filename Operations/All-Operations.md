@@ -170,6 +170,7 @@
 | <a href='CSPM-Registration#createcspmgcpaccount' title='CreateCSPMGCPAccount'>CreateCSPMGCPAccount</a> | [CSPM Registration](CSPM-Registration) | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
 | <a href='D4C-Registration#created4cawsaccount' title='CreateD4CAwsAccount'>CreateD4CAwsAccount</a> | [D4C Registration](D4C-Registration) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
 | <a href='D4C-Registration#created4cgcpaccount' title='CreateD4CGCPAccount'>CreateD4CGCPAccount</a> | [D4C Registration](D4C-Registration) | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <a href='D4C-Registration#creatediscovercloudgcpaccount' title='CreateDiscoverCloudGCPAccount'>CreateDiscoverCloudGCPAccount</a> | [D4C Registration](D4C-Registration) | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
 | <a href='Cloud-Snapshots#createdeploymententity' title='CreateDeploymentEntity'>CreateDeploymentEntity</a> | [Cloud Snapshots](Cloud-Snapshots) | Launch a snapshot scan for a given cloud asset. |
 | <a href='NGSIEM#createdashboardfromtemplate' title='CreateDashboardFromTemplate'>CreateDashboardFromTemplate</a> | [NGSIEM](NGSIEM) | Create a dashboard from a template. |
 | <a href='NGSIEM#createlookupfile' title='CreateLookupFile'>CreateLookupFile</a> | [NGSIEM](NGSIEM) | Create a new lookup file. |
@@ -187,6 +188,7 @@
 | <a href='ASPM#createintegrationtask' title='CreateIntegrationTask'>CreateIntegrationTask</a> | [ASPM](ASPM) | Create new integration task. |
 | <a href='IOA-Exclusions#createioaexclusionsv1' title='createIOAExclusionsV1'>createIOAExclusionsV1</a> | [IOA Exclusions](IOA-Exclusions) | Create the IOA exclusions |
 | <a href='Host-Migration#createmigrationv1' title='CreateMigrationV1'>CreateMigrationV1</a> | [Host Migration](Host-Migration) | Create a device migration job. |
+| <a href='IOCs#createioc' title='CreateIOC'>CreateIOC</a> | [IOCs](IOCs) | This operation has been superseded by the [IOC.indicator_create_v1](IOC#indicator_create_v1) operation and is no longer used. |
 | <a href='ML-Exclusions#createmlexclusionsv1' title='createMLExclusionsV1'>createMLExclusionsV1</a> | [ML Exclusions](ML-Exclusions) | Create the ML exclusions |
 | <a href='Cloud-Security#combined_cloud_risks' title='combined_cloud_risks'>combined_cloud_risks</a> | [Cloud Security](Cloud-Security) | Get cloud risks with full details based on filters and sort criteria. |
 | <a href='Cloud-Connect-AWS#createorupdateawssettings' title='CreateOrUpdateAWSSettings'>CreateOrUpdateAWSSettings</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Create or update Global Settings which are applicable to all provisioned AWS accounts |
@@ -255,9 +257,11 @@
 | <a href='Quick-Scan-Pro#deletefile' title='DeleteFile'>DeleteFile</a> | [Quick Scan Pro](Quick-Scan-Pro) | Deletes file by its sha256 identifier. |
 | <a href='Firewall-Policies#deletefirewallpolicies' title='deleteFirewallPolicies'>deleteFirewallPolicies</a> | [Firewall Policies](Firewall-Policies) | Delete a set of Firewall Policies by specifying their IDs |
 | <a href='Host-Group#deletehostgroups' title='deleteHostGroups'>deleteHostGroups</a> | [Host Group](Host-Group) | Delete a set of Host Groups by specifying their IDs |
+| <a href='Falcon-Container#deleteimagedetails' title='DeleteImageDetails'>DeleteImageDetails</a> | [Falcon Container](Falcon-Container) | Delete image details from the CrowdStrike registry. |
 | <a href='ASPM#deleteintegration' title='DeleteIntegration'>DeleteIntegration</a> | [ASPM](ASPM) | Delete an existing integration by its ID |
 | <a href='ASPM#deleteintegrationtask' title='DeleteIntegrationTask'>DeleteIntegrationTask</a> | [ASPM](ASPM) | Delete an existing integration task by its ID |
 | <a href='IOA-Exclusions#deleteioaexclusionsv1' title='deleteIOAExclusionsV1'>deleteIOAExclusionsV1</a> | [IOA Exclusions](IOA-Exclusions) | Delete the IOA exclusions by id |
+| <a href='IOCs#deleteioc' title='DeleteIOC'>DeleteIOC</a> | [IOCs](IOCs) | This operation has been superseded by the [IOC.indicator_delete_v1](IOC#indicator_delete_v1) operation and is no longer used. |
 | <a href='ML-Exclusions#deletemlexclusionsv1' title='deleteMLExclusionsV1'>deleteMLExclusionsV1</a> | [ML Exclusions](ML-Exclusions) | Delete the ML exclusions by id |
 | <a href='Recon#deletenotificationsv1' title='DeleteNotificationsV1'>DeleteNotificationsV1</a> | [Recon](Recon) | Delete notifications based on IDs. Notifications cannot be recovered after they are deleted. |
 | <a href='Custom-Storage#deleteobject' title='DeleteObject'>DeleteObject</a> | [Custom Storage](Custom-Storage) | Delete the specified object |
@@ -434,6 +438,7 @@
 | <a href='Configuration-Assessment#getcombinedassessmentsquery' title='getCombinedAssessmentsQuery'>getCombinedAssessmentsQuery</a> | [Configuration Assessment](Configuration-Assessment) | Search for assessments in your environment by providing a FQL filter and paging details. Returns a set of HostFinding entities which match the filter criteria |
 | <a href='Kubernetes-Protection#getcombinedcloudclusters' title='GetCombinedCloudClusters'>GetCombinedCloudClusters</a> | [Kubernetes Protection](Kubernetes-Protection) | Returns a combined list of provisioned cloud accounts and known kubernetes clusters |
 | <a href='Container-Images#getcombinedimages' title='GetCombinedImages'>GetCombinedImages</a> | [Container Images](Container-Images) | Get image assessment results by providing a FQL filter and paging details |
+| <a href='Falcon-Container#getcombinedimages' title='GetCombinedImages'>GetCombinedImages</a> | [Falcon Container](Falcon-Container) | Gets image assessment results by providing a FQL filter and paging details. |
 | <a href='API-Integrations#getcombinedpluginconfigs' title='GetCombinedPluginConfigs'>GetCombinedPluginConfigs</a> | [API Integrations](API-Integrations) | Queries for config resources and returns details |
 | <a href='Sensor-Download#getcombinedsensorinstallersbyquery' title='GetCombinedSensorInstallersByQuery'>GetCombinedSensorInstallersByQuery</a> | [Sensor Download](Sensor-Download) | Get sensor installer details by provided query |
 | <a href='Sensor-Download#getcombinedsensorinstallersbyqueryv2' title='GetCombinedSensorInstallersByQueryV2'>GetCombinedSensorInstallersByQueryV2</a> | [Sensor Download](Sensor-Download) | Get sensor installer details by provided query |
@@ -441,6 +446,8 @@
 | <a href='CSPM-Registration#getcloudeventids' title='GetCloudEventIds'>GetCloudEventIds</a> | [CSPM Registration](CSPM-Registration) | Get cloud event IDs. |
 | <a href='CSPM-Registration#getconfigurationdetectionentities' title='GetConfigurationDetectionEntities'>GetConfigurationDetectionEntities</a> | [CSPM Registration](CSPM-Registration) | Get misconfigurations based on the ID - including custom policy detections in addition to default policy detections. |
 | <a href='CSPM-Registration#getconfigurationdetectionidsv2' title='GetConfigurationDetectionIDsV2'>GetConfigurationDetectionIDsV2</a> | [CSPM Registration](CSPM-Registration) | Get list of active misconfiguration ids - including custom policy detections in addition to default policy detections. |
+| <a href='CSPM-Registration#getioaevents' title='GetIOAEvents'>GetIOAEvents</a> | [CSPM Registration](CSPM-Registration) | For CSPM IOA events, gets list of IOA events. |
+| <a href='CSPM-Registration#getioausers' title='GetIOAUsers'>GetIOAUsers</a> | [CSPM Registration](CSPM-Registration) | For CSPM IOA users, gets list of IOA users. |
 | <a href='CSPM-Registration#getconfigurationdetections' title='GetConfigurationDetections'>GetConfigurationDetections</a> | [CSPM Registration](CSPM-Registration) | Get list of active misconfigurations |
 | <a href='FileVantage#getcontents' title='getContents'>getContents</a> | [FileVantage](FileVantage) | Retrieves the content captured for the provided change ID. |
 | <a href='Content-Update-Policies#getcontentupdatepolicies' title='getContentUpdatePolicies'>getContentUpdatePolicies</a> | [Content Update Policies](Content-Update-Policies) | Retrieve a set of Content Update Policies by specifying their IDs. |
@@ -479,15 +486,20 @@
 | <a href='Device-Control-Policies#getdevicecontrolpolicies' title='getDeviceControlPolicies'>getDeviceControlPolicies</a> | [Device Control Policies](Device-Control-Policies) | Retrieve a set of Device Control Policies by specifying their IDs |
 | <a href='Device-Control-Policies#getdevicecontrolpoliciesv2' title='getDeviceControlPoliciesV2'>getDeviceControlPoliciesV2</a> | [Device Control Policies](Device-Control-Policies) | Get device control policies for the given filter criteria. Supports USB and Bluetooth. |
 | <a href='Falcon-Complete-Dashboard#getdevicecountcollectionqueriesbyfilter' title='GetDeviceCountCollectionQueriesByFilter'>GetDeviceCountCollectionQueriesByFilter</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled |
+| <a href='Hosts#getdevicedetails' title='GetDeviceDetails'>GetDeviceDetails</a> | [Hosts](Hosts) | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API |
+| <a href='Hosts#getdevicedetailsv1' title='GetDeviceDetailsV1'>GetDeviceDetailsV1</a> | [Hosts](Hosts) | Get details on one or more hosts by providing agent IDs (AID). You can get a host's agent IDs (AIDs) from the /devices/queries/devices/v1 endpoint, the Falcon console or the Streaming API. (Max: __500__) |
 | <a href='Hosts#getdevicedetailsv2' title='GetDeviceDetailsV2'>GetDeviceDetailsV2</a> | [Hosts](Hosts) | Get details on one or more hosts by providing host IDs as a query parameter.  Supports up to a maximum 100 IDs. |
 | <a href='SaaS-Security#getdeviceinventoryv3' title='GetDeviceInventoryV3'>GetDeviceInventoryV3</a> | [SaaS Security](SaaS-Security) | Get device inventory. |
 | <a href='D4C-Registration#getdiscovercloudazureaccount' title='GetDiscoverCloudAzureAccount'>GetDiscoverCloudAzureAccount</a> | [D4C Registration](D4C-Registration) | Return information about Azure account registration |
 | <a href='D4C-Registration#getdiscovercloudazuretenantids' title='GetDiscoverCloudAzureTenantIDs'>GetDiscoverCloudAzureTenantIDs</a> | [D4C Registration](D4C-Registration) | Return available tenant ids for discover for cloud |
 | <a href='D4C-Registration#getdiscovercloudazureuserscripts' title='GetDiscoverCloudAzureUserScripts'>GetDiscoverCloudAzureUserScripts</a> | [D4C Registration](D4C-Registration) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment |
 | <a href='D4C-Registration#getdiscovercloudazureuserscriptsattachment' title='GetDiscoverCloudAzureUserScriptsAttachment'>GetDiscoverCloudAzureUserScriptsAttachment</a> | [D4C Registration](D4C-Registration) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
+| <a href='D4C-Registration#getdiscovercloudcgpaccount' title='GetDiscoverCloudCGPAccount'>GetDiscoverCloudCGPAccount</a> | [D4C Registration](D4C-Registration) | Returns information about the current status of an GCP account. |
+| <a href='D4C-Registration#getdiscovercloudgcpuserscripts' title='GetDiscoverCloudGCPUserScripts'>GetDiscoverCloudGCPUserScripts</a> | [D4C Registration](D4C-Registration) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
+| <a href='D4C-Registration#getdiscovercloudgcpuserscriptsattachment' title='GetDiscoverCloudGCPUserScriptsAttachment'>GetDiscoverCloudGCPUserScriptsAttachment</a> | [D4C Registration](D4C-Registration) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
 | <a href='Drift-Indicators#getdriftindicatorsvaluesbydate' title='GetDriftIndicatorsValuesByDate'>GetDriftIndicatorsValuesByDate</a> | [Drift Indicators](Drift-Indicators) | Returns the count of Drift Indicators by the date. by default it's for 7 days. |
 | <a href='Deployments#getentityidsbyquerypost' title='GetEntityIDsByQueryPOST'>GetEntityIDsByQueryPOST</a> | [Deployments](Deployments) | returns the release notes for the IDs in the request. |
-<a href='Deployments#getentityidsbyquerypostv2' title='GetEntityIDsByQueryPOSTV2'>GetEntityIDsByQueryPOSTV2</a> | [Deployments](Deployments) | Get entity IDs by query (v2). |
+| <a href='Deployments#getentityidsbyquerypostv2' title='GetEntityIDsByQueryPOSTV2'>GetEntityIDsByQueryPOSTV2</a> | [Deployments](Deployments) | Get entity IDs by query (v2). |
 | <a href='ASPM#getexecutornodes' title='GetExecutorNodes'>GetExecutorNodes</a> | [ASPM](ASPM) | Get all the relay nodes |
 | <a href='Spotlight-Evaluation-Logic#getevaluationlogic' title='getEvaluationLogic'>getEvaluationLogic</a> | [Spotlight Evaluation Logic](Spotlight-Evaluation-Logic) | Get details on evaluation logic items by providing one or more IDs. |
 | <a href='Configuration-Assessment-Evaluation-Logic#getevaluationlogicmixin0' title='getEvaluationLogicMixin0'>getEvaluationLogicMixin0</a> | [Configuration Assessment Evaluation Logic](Configuration-Assessment-Evaluation-Logic) | Get details on evaluation logic items by providing one or more finding IDs. |
@@ -506,9 +518,11 @@
 | <a href='Host-Migration#gethostmigrationidsv1' title='GetHostMigrationIDsV1'>GetHostMigrationIDsV1</a> | [Host Migration](Host-Migration) | Query host migration IDs. |
 | <a href='Host-Migration#gethostmigrationsv1' title='GetHostMigrationsV1'>GetHostMigrationsV1</a> | [Host Migration](Host-Migration) | Get host migration details. |
 | <a href='CAO-Hunting#gethuntingguides' title='GetHuntingGuides'>GetHuntingGuides</a> | [CAO Hunting](CAO-Hunting) | Get hunting guides. |
+| <a href='Falcon-Container#getimageassessmentreport' title='GetImageAssessmentReport'>GetImageAssessmentReport</a> | [Falcon Container](Falcon-Container) | Retrieve an assessment report for an image by specifying repository and tag. |
 | <a href='Incidents#getincidents' title='GetIncidents'>GetIncidents</a> | [Incidents](Incidents) | Get details on incidents by providing incident IDs |
 | <a href='Intelligence-Indicator-Graph#getindicatoraggregates' title='GetIndicatorAggregates'>GetIndicatorAggregates</a> | [Intelligence Indicator Graph](Intelligence-Indicator-Graph) | Get indicator aggregates as specified via json in request body. |
 | <a href='Ioc#getindicatorsreport' title='GetIndicatorsReport'>GetIndicatorsReport</a> | [IOC](IOC) | Launch an indicators report creation job |
+| <a href='IOCs#getioc' title='GetIOC'>GetIOC</a> | [IOCs](IOCs) | This operation has been superseded by the [IOC.indicator_get_v1](IOC#indicator_get_v1) operation and is no longer used. |
 | <a href='ASPM#getintegrations' title='GetIntegrations'>GetIntegrations</a> | [ASPM](ASPM) | Get a list of all the integrations |
 | <a href='ASPM#getintegrationsv2' title='GetIntegrationsV2'>GetIntegrationsV2</a> | [ASPM](ASPM) | Get a list of all the integrations. |
 | <a href='ASPM#getintegrationtasks' title='GetIntegrationTasks'>GetIntegrationTasks</a> | [ASPM](ASPM) | Get all the integration tasks |
@@ -698,6 +712,7 @@
 | <a href='Ioc#indicator_get_v1' title='indicator_get_v1'>indicator_get_v1</a> | [IOC](IOC) | Get Indicators by ids. |
 | <a href='Ioc#indicator_search_v1' title='indicator_search_v1'>indicator_search_v1</a> | [IOC](IOC) | Search for Indicators. |
 | <a href='Ioc#indicator_update_v1' title='indicator_update_v1'>indicator_update_v1</a> | [IOC](IOC) | Update Indicators. |
+| <a href='Falcon-Container#imagematchespolicy' title='ImageMatchesPolicy'>ImageMatchesPolicy</a> | [Falcon Container](Falcon-Container) | Check if an image matches a policy by specifying repository and tag. |
 | <a href='Foundry-Logscale#ingestdatav1' title='IngestDataV1'>IngestDataV1</a> | [Foundry LogScale](Foundry-LogScale) | Ingest data into the application repository |
 | <a href='Foundry-Logscale#ingestdataasyncv1' title='IngestDataAsyncV1'>IngestDataAsyncV1</a> | [Foundry LogScale](Foundry-LogScale) | Ingest data into the application repository asynchronously |
 | <a href='SaaS-Security#integrationbuilderendtransactionv3' title='IntegrationBuilderEndTransactionV3'>IntegrationBuilderEndTransactionV3</a> | [SaaS Security](SaaS-Security) | End integration builder transaction. |
@@ -906,6 +921,7 @@
 | <a href='Intel#queryintelreportids' title='QueryIntelReportIds'>QueryIntelReportIds</a> | [Intel](Intel) | Get report IDs that match provided FQL filters. |
 | <a href='Intel#queryintelruleids' title='QueryIntelRuleIds'>QueryIntelRuleIds</a> | [Intel](Intel) | Search for rule IDs that match provided filter criteria. |
 | <a href='IOA-Exclusions#queryioaexclusionsv1' title='queryIOAExclusionsV1'>queryIOAExclusionsV1</a> | [IOA Exclusions](IOA-Exclusions) | Search for IOA exclusions. |
+| <a href='IOCs#queryiocs' title='QueryIOCs'>QueryIOCs</a> | [IOCs](IOCs) | This operation has been superseded by the [IOC.indicator_search_v1](IOC#indicator_search_v1) operation and is no longer used. |
 | <a href='Intel#querymalware' title='QueryMalware'>QueryMalware</a> | [Intel](Intel) | Get malware family names that match provided FQL filters. |
 | <a href='Intel#querymalwareentities' title='QueryMalwareEntities'>QueryMalwareEntities</a> | [Intel](Intel) | Get malware entities that match provided FQL filters. |
 | <a href='Intel#querymitreattacksformalware' title='QueryMitreAttacksForMalware'>QueryMitreAttacksForMalware</a> | [Intel](Intel) | Gets MITRE tactics and techniques for the given malware. |
@@ -924,7 +940,7 @@
 | <a href='MSSP#queryroles' title='queryRoles'>queryRoles</a> | [MSSP (Flight Control)](MSSP) | Query links between user groups and CID groups. At least one of CID group ID or user group ID should also be provided. Role ID is optional. |
 | <a href='Response-Policies#queryrtresponsepolicies' title='queryRTResponsePolicies'>queryRTResponsePolicies</a> | [Response Policies](Response-Policies) | Search for Response Policies in your environment by providing a FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
 | <a href='Response-Policies#queryrtresponsepolicymembers' title='queryRTResponsePolicyMembers'>queryRTResponsePolicyMembers</a> | [Response Policies](Response-Policies) | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Filevantage#queryrulegroups' title='queryRuleGroups'>queryRuleGroups</a> | [Filevantage](Filevantage) | Retrieve the ids of all rule groups that are of the provided rule group type. |
+| <a href='Filevantage#queryrulegroups' title='queryRulesGroups'>queryRulesGroups</a> | [Filevantage](Filevantage) | Retrieve the IDs of all rule groups that are of the provided rule group type. |
 | <a href='Cloud-Policies#queryrule' title='QueryRule'>QueryRule</a> | [Cloud Policies](Cloud-Policies) | Query for rules by various parameters. |
 | <a href='Tailored-Intelligence#queryrules' title='QueryRules'>QueryRules</a> | [Tailored Intelligence](Tailored-Intelligence) | Get rules ids that match the provided filter criteria. |
 | <a href='Recon#queryrulesv1' title='QueryRulesV1'>QueryRulesV1</a> | [Recon](Recon) | Query monitoring rules based on provided criteria. Use the IDs from this response to fetch the rules on /entities/rules/v1. |
@@ -1154,6 +1170,7 @@
 | <a href='Content-Update-Policies#updatecontentupdatepolicies' title='updateContentUpdatePolicies'>updateContentUpdatePolicies</a> | [Content Update Policies](Content-Update-Policies) | Update Content Update Policies by specifying the ID of the policy and details to update. |
 | <a href='CSPM-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | [CSPM Registration](CSPM-Registration) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <a href='CSPM-Registration#updatecspmazuretenantdefaultsubscriptionid' title='UpdateCSPMAzureTenantDefaultSubscriptionID'>UpdateCSPMAzureTenantDefaultSubscriptionID</a> | [CSPM Registration](CSPM-Registration) | Update an Azure default subscription_id in our system for given tenant_id |
+| <a href='Message-Center#updatecase' title='UpdateCase'>UpdateCase</a> | [Message Center](Message-Center) | update an existing case |
 | <a href='Cloud-Security#updatecloudgroupexternal' title='UpdateCloudGroupExternal'>UpdateCloudGroupExternal</a> | [Cloud Security](Cloud-Security) | Update an existing Cloud Group's properties. |
 | <a href='CSPM-Registration#updatecspmgcpaccount' title='UpdateCSPMGCPAccount'>UpdateCSPMGCPAccount</a> | [CSPM Registration](CSPM-Registration) | Patches a existing account in our system for a customer. |
 | <a href='CSPM-Registration#updatecspmgcpserviceaccountsext' title='UpdateCSPMGCPServiceAccountsExt'>UpdateCSPMGCPServiceAccountsExt</a> | [CSPM Registration](CSPM-Registration) | Updates an existing GCP service account. |
@@ -1173,6 +1190,7 @@
 | <a href='IOA-Exclusions#updateioaexclusionsv1' title='updateIOAExclusionsV1'>updateIOAExclusionsV1</a> | [IOA Exclusions](IOA-Exclusions) | Update the IOA exclusions |
 | <a href='ASPM#updateintegration' title='UpdateIntegration'>UpdateIntegration</a> | [ASPM](ASPM) | Update an existing integration by its ID |
 | <a href='ASPM#updateintegrationtask' title='UpdateIntegrationTask'>UpdateIntegrationTask</a> | [ASPM](ASPM) | Update an existing integration task by its ID |
+| <a href='IOCs#updateioc' title='UpdateIOC'>UpdateIOC</a> | [IOCs](IOCs) | This operation has been superseded by the [IOC.indicator_update_v1](IOC#indicator_update_v1) operation and is no longer used. |
 | <a href='ML-Exclusions#updatemlexclusionsv1' title='updateMLExclusionsV1'>updateMLExclusionsV1</a> | [ML Exclusions](ML-Exclusions) | Update the ML exclusions |
 | <a href='Recon#updatenotificationsv1' title='UpdateNotificationsV1'>UpdateNotificationsV1</a> | [Recon](Recon) | Update notification status or assignee. Accepts bulk requests |
 | <a href='Filevantage#updatepolicies' title='updatePolicies'>updatePolicies</a> | [Filevantage](Filevantage) | Updates the general information of the provided policy. |
@@ -1206,6 +1224,7 @@
 | <a href='MSSP#updateusergroups' title='updateUserGroups'>updateUserGroups</a> | [MSSP (Flight Control)](MSSP) | Update existing user group(s). User group ID is expected for each user group definition provided in request body. Name is a required field but description is an optional field. Empty description will override existing value. User group member(s) remain unaffected. |
 | <a href='User-Management#updateuserv1' title='updateUserV1'>updateUserV1</a> | [User Management](User-Management) | Modify an existing user's first or last name. |
 | <a href='Quick-Scan-Pro#uploadfilemixin0mixin93' title='UploadFileMixin0Mixin93'>UploadFileMixin0Mixin93</a> | [Quick Scan Pro](Quick-Scan-Pro) | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
+| <a href='Quick-Scan-Pro#uploadfilequickscanpro' title='UploadFileQuickScanPro'>UploadFileQuickScanPro</a> | [Quick Scan Pro](Quick-Scan-Pro) | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
 | <a href='NGSIEM#uploadlookupv1' title='UploadLookupV1'>UploadLookupV1</a> | [NGSIEM](NGSIEM) | Upload a lookup file to NGSIEM. |
 | <a href='Falconx-Sandbox#uploadsamplev2' title='UploadSampleV2'>UploadSampleV2</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file. |
 | <a href='Sample-Uploads#uploadsamplev3' title='UploadSampleV3'>UploadSampleV3</a> | [Sample Uploads](Sample-Uploads) | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
