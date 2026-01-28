@@ -211,6 +211,8 @@
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_download_azure_script' title='cloud_registration_azure_download_azure_script'>cloud_registration_azure_download_azure_script</a> | Download Azure deployment script. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_download_script' title='cloud_registration_azure_download_script'>cloud_registration_azure_download_script</a> | Retrieve script to create resources. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_trigger_health_check' title='cloud_registration_azure_trigger_health_check'>cloud_registration_azure_trigger_health_check</a> | Trigger a health check for Azure accounts. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_delete_legacy_subscription' title='cloud_registration_azure_delete_legacy_subscription'>cloud_registration_azure_delete_legacy_subscription</a> | Delete legacy Azure subscriptions. |
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_validate_registration' title='cloud_registration_azure_validate_registration'>cloud_registration_azure_validate_registration</a> | Validate Azure registration configuration. |
 
 > Back to [Table of Contents](#table-of-contents)
 
