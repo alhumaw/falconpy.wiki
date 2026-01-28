@@ -113,9 +113,12 @@
 ## CAO Hunting
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='CAO-Hunting#aggregatehuntingguides' title='AggregateHuntingGuides'>AggregateHuntingGuides</a> | Aggregate hunting guides. |
 | <a href='CAO-Hunting#aggregateintelligencequeries' title='AggregateIntelligenceQueries'>AggregateIntelligenceQueries</a> | Aggregate intelligence queries. |
 | <a href='CAO-Hunting#getarchiveexport' title='GetArchiveExport'>GetArchiveExport</a> | Creates an Archive Export. |
+| <a href='CAO-Hunting#gethuntingguides' title='GetHuntingGuides'>GetHuntingGuides</a> | Retrieves a list of hunting guides. |
 | <a href='CAO-Hunting#getintelligencequeries' title='GetIntelligenceQueries'>GetIntelligenceQueries</a> | Retrieves a list of Intelligence queries. |
+| <a href='CAO-Hunting#searchhuntingguides' title='SearchHuntingGuides'>SearchHuntingGuides</a> | Search hunting guides that match the provided conditions. |
 | <a href='CAO-Hunting#searchintelligencequeries' title='SearchIntelligenceQueries'>SearchIntelligenceQueries</a> | Search intelligence queries that match the provided conditions. |
 
 > Back to [Table of Contents](#table-of-contents)
