@@ -159,6 +159,8 @@
 | <a href='Message-Center#createcase' title='CreateCase'>CreateCase</a> | [Message Center](Message-Center) | create a new case |
 | <a href='Message-Center#createcasev2' title='CreateCaseV2'>CreateCaseV2</a> | [Message Center](Message-Center) | create a new case |
 | <a href='MSSP#createcidgroups' title='createCIDGroups'>createCIDGroups</a> | [MSSP (Flight Control)](MSSP) | Create new CID groups. Name is a required field but description is an optional field. Maximum 500 CID groups allowed. |
+| <a href='Cloud-Policies#createcompliancecontrol' title='CreateComplianceControl'>CreateComplianceControl</a> | [Cloud Policies](Cloud-Policies) | Create a new custom compliance control. |
+| <a href='Cloud-Policies#createcomplianceframework' title='CreateComplianceFramework'>CreateComplianceFramework</a> | [Cloud Policies](Cloud-Policies) | Create a new custom compliance framework. |
 | <a href='Content-Update-Policies#createcontentupdatepolicies' title='createContentUpdatePolicies'>createContentUpdatePolicies</a> | [Content Update Policies](Content-Update-Policies) | Create Content Update Policies by specifying details about the policy to create. |
 | <a href='CSPM-Registration#createcspmawsaccount' title='CreateCSPMAwsAccount'>CreateCSPMAwsAccount</a> | [CSPM Registration](CSPM-Registration) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
 | <a href='CSPM-Registration#createcspmazureaccount' title='CreateCSPMAzureAccount'>CreateCSPMAzureAccount</a> | [CSPM Registration](CSPM-Registration) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
@@ -188,6 +190,8 @@
 | <a href='Filevantage#createrulegroups' title='createRuleGroups'>createRuleGroups</a> | [Filevantage](Filevantage) | Creates a new rule group of the specified type. |
 | <a href='Filevantage#createrules' title='createRules'>createRules</a> | [Filevantage](Filevantage) | Creates a new rule configuration within the specified rule group. |
 | <a href='Recon#createrulesv1' title='CreateRulesV1'>CreateRulesV1</a> | [Recon](Recon) | Create monitoring rules. |
+| <a href='Cloud-Policies#createrule' title='CreateRule'>CreateRule</a> | [Cloud Policies](Cloud-Policies) | Create a new rule. |
+| <a href='Cloud-Policies#createruleoverride' title='CreateRuleOverride'>CreateRuleOverride</a> | [Cloud Policies](Cloud-Policies) | Create a new rule override. |
 | <a href='Foundry-Logscale#createsavedsearchesdynamicexecutealtv1' title='CreateSavedSearchesDynamicExecuteAltV1'>CreateSavedSearchesDynamicExecuteAltV1</a> | [Foundry LogScale](Foundry-LogScale) | Execute a dynamic saved search |
 | <a href='Foundry-Logscale#createsavedsearchesdynamicexecutev1' title='CreateSavedSearchesDynamicExecuteV1'>CreateSavedSearchesDynamicExecuteV1</a> | [Foundry LogScale](Foundry-LogScale) | Execute a dynamic saved search |
 | <a href='Foundry-Logscale#createsavedsearchesexecutealtv1' title='CreateSavedSearchesExecuteAltV1'>CreateSavedSearchesExecuteAltV1</a> | [Foundry LogScale](Foundry-LogScale) | Execute a saved search |
@@ -222,6 +226,8 @@
 | <a href='MSSP#deletecidgroupmembersv2' title='deleteCIDGroupMembersV2'>deleteCIDGroupMembersV2</a> | [MSSP (Flight Control)](MSSP) | Delete CID group members. Prevents removal of a cid group a cid group if it is only part of one cid group. |
 | <a href='Content-Update-Policies#deletecontentupdatepolicies' title='deleteContentUpdatePolicies'>deleteContentUpdatePolicies</a> | [Content Update Policies](Content-Update-Policies) | Delete a set of Content Update Policies by specifying their IDs. |
 | <a href='MSSP#deletecidgroups' title='deleteCIDGroups'>deleteCIDGroups</a> | [MSSP (Flight Control)](MSSP) | Delete CID groups by ID. |
+| <a href='Cloud-Policies#deletecompliancecontrol' title='DeleteComplianceControl'>DeleteComplianceControl</a> | [Cloud Policies](Cloud-Policies) | Delete custom compliance controls. |
+| <a href='Cloud-Policies#deletecomplianceframework' title='DeleteComplianceFramework'>DeleteComplianceFramework</a> | [Cloud Policies](Cloud-Policies) | Delete a custom compliance framework and all associated controls and rule assignments. |
 | <a href='CSPM-Registration#deletecspmawsaccount' title='DeleteCSPMAwsAccount'>DeleteCSPMAwsAccount</a> | [CSPM Registration](CSPM-Registration) | Deletes an existing AWS account or organization in our system. |
 | <a href='CSPM-Registration#deletecspmazureaccount' title='DeleteCSPMAzureAccount'>DeleteCSPMAzureAccount</a> | [CSPM Registration](CSPM-Registration) | Deletes an Azure subscription from the system. |
 | <a href='D4C-Registration#deleted4cawsaccount' title='DeleteD4CAwsAccount'>DeleteD4CAwsAccount</a> | [D4C Registration](D4C-Registration) | Deletes an existing AWS account or organization in our system. |
@@ -252,6 +258,8 @@
 | <a href='Filevantage#deleterulegroups' title='deleteRuleGroups'>deleteRuleGroups</a> | [Filevantage](Filevantage) | Deletes 1 or more rule groups  |
 | <a href='Filevantage#deleterules' title='deleteRules'>deleteRules</a> | [Filevantage](Filevantage) | Deletes 1 or more rules from the specified rule group. |
 | <a href='Recon#deleterulesv1' title='DeleteRulesV1'>DeleteRulesV1</a> | [Recon](Recon) | Delete monitoring rules. |
+| <a href='Cloud-Policies#deleterulemixin0' title='DeleteRuleMixin0'>DeleteRuleMixin0</a> | [Cloud Policies](Cloud-Policies) | Delete a rule. |
+| <a href='Cloud-Policies#deleteruleoverride' title='DeleteRuleOverride'>DeleteRuleOverride</a> | [Cloud Policies](Cloud-Policies) | Delete a rule override. |
 | <a href='Falconx-Sandbox#deletesamplev2' title='DeleteSampleV2'>DeleteSampleV2</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Removes a sample, including file, meta and submissions from the collection |
 | <a href='Sample-Uploads#deletesamplev3' title='DeleteSampleV3'>DeleteSampleV3</a> | [Sample Uploads](Sample-Uploads) | Removes a sample, including file, meta and submissions from the collection |
 | <a href='Quick-Scan-Pro#deletescanresult' title='DeleteScanResult'>DeleteScanResult</a> | [Quick Scan Pro](Quick-Scan-Pro) | Deletes the result of an QuickScan Pro scan. |
@@ -382,6 +390,8 @@
 | <a href='MSSP#getcidgroupmembersbyv2' title='getCIDGroupMembersByV2'>getCIDGroupMembersByV2</a> | [MSSP (Flight Control)](MSSP) | Get CID group members by CID Group ID. |
 | <a href='ASPM#getcloudsecurityintegrationstate' title='GetCloudSecurityIntegrationState'>GetCloudSecurityIntegrationState</a> | [ASPM](ASPM) | Get Cloud Security integration state. |
 | <a href='Kubernetes-Protection#getclusters' title='GetClusters'>GetClusters</a> | [Kubernetes Protection](Kubernetes-Protection) | Provides the clusters acknowledged by the Kubernetes Protection service |
+| <a href='Cloud-Policies#getcompliancecontrols' title='GetComplianceControls'>GetComplianceControls</a> | [Cloud Policies](Cloud-Policies) | Get compliance controls by ID. |
+| <a href='Cloud-Policies#getcomplianceframeworks' title='GetComplianceFrameworks'>GetComplianceFrameworks</a> | [Cloud Policies](Cloud-Policies) | Get compliance frameworks by ID. |
 | <a href='Case-Management#aggregates_file_details_post_v1' title='aggregates_file_details_post_v1'>aggregates_file_details_post_v1</a> | [Case Management](Case-Management) | Aggregate file details. |
 | <a href='Case-Management#aggregates_notification_groups_post_v1' title='aggregates_notification_groups_post_v1'>aggregates_notification_groups_post_v1</a> | [Case Management](Case-Management) | Aggregate notification groups. |
 | <a href='Case-Management#aggregates_notification_groups_post_v2' title='aggregates_notification_groups_post_v2'>aggregates_notification_groups_post_v2</a> | [Case Management](Case-Management) | Aggregate notification groups (v2). |
@@ -445,6 +455,8 @@
 | <a href='ASPM#getexecutornodes' title='GetExecutorNodes'>GetExecutorNodes</a> | [ASPM](ASPM) | Get all the relay nodes |
 | <a href='Spotlight-Evaluation-Logic#getevaluationlogic' title='getEvaluationLogic'>getEvaluationLogic</a> | [Spotlight Evaluation Logic](Spotlight-Evaluation-Logic) | Get details on evaluation logic items by providing one or more IDs. |
 | <a href='Configuration-Assessment-Evaluation-Logic#getevaluationlogicmixin0' title='getEvaluationLogicMixin0'>getEvaluationLogicMixin0</a> | [Configuration Assessment Evaluation Logic](Configuration-Assessment-Evaluation-Logic) | Get details on evaluation logic items by providing one or more finding IDs. |
+| <a href='Cloud-Policies#getevaluationresult' title='GetEvaluationResult'>GetEvaluationResult</a> | [Cloud Policies](Cloud-Policies) | Get evaluation results based on the provided rule. |
+| <a href='Cloud-Policies#getenrichedasset' title='GetEnrichedAsset'>GetEnrichedAsset</a> | [Cloud Policies](Cloud-Policies) | Get enriched assets that combine a primary resource with all its related resources. |
 | <a href='Tailored-Intelligence#geteventsbody' title='GetEventsBody'>GetEventsBody</a> | [Tailored Intelligence](Tailored-Intelligence) | Get event body for the provided event ID |
 | <a href='Tailored-Intelligence#geteventsentities' title='GetEventsEntities'>GetEventsEntities</a> | [Tailored Intelligence](Tailored-Intelligence) | Get events entities for specified ids. |
 | <a href='ASPM#getexecutornodesmetadata' title='GetExecutorNodesMetadata'>GetExecutorNodesMetadata</a> | [ASPM](ASPM) | Get metadata about all executor nodes. |
@@ -514,8 +526,11 @@
 | <a href='Alerts#getqueriesalertsv2' title='GetQueriesAlertsV2'>GetQueriesAlertsV2</a> | [Alerts](Alerts) | retrieves all Alerts ids that match a given query |
 | <a href='Spotlight-Vulnerabilities#getremediationsv2' title='getRemediationsV2'>getRemediationsV2</a> | [Spotlight Vulnerabilities](Spotlight-Vulnerabilities) | Get details on remediation by providing one or more IDs |
 | <a href='Falconx-Sandbox#getreports' title='GetReports'>GetReports</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Get a full sandbox report. |
+| <a href='Cloud-Policies#getrule' title='GetRule'>GetRule</a> | [Cloud Policies](Cloud-Policies) | Get a rule by id. |
 | <a href='User-Management#getroles' title='GetRoles'>GetRoles</a> | [User Management](User-Management) | Deprecated : Please use GET /user-management/entities/roles/v1. Get info about a role |
 | <a href='MSSP#getrolesbyid' title='getRolesByID'>getRolesByID</a> | [MSSP (Flight Control)](MSSP) | Get link between user group and CID group by ID. Link ID is a string consisting of multiple components, but should be treated as opaque. |
+| <a href='Cloud-Policies#getruleinputschema' title='GetRuleInputSchema'>GetRuleInputSchema</a> | [Cloud Policies](Cloud-Policies) | Get rule input schema for given resource type. |
+| <a href='Cloud-Policies#getruleoverride' title='GetRuleOverride'>GetRuleOverride</a> | [Cloud Policies](Cloud-Policies) | Get a rule override. |
 | <a href='Kubernetes-Container-Compliance#getrulesmetadatabyid' title='getRulesMetadataByID'>getRulesMetadataByID</a> | [Kubernetes Container Compliance](Kubernetes-Container-Compliance) | Retrieve detailed compliance rule information by ID. Includes descriptions, remediation steps, and audit procedures by specifying rule identifiers. |
 | <a href='Container-Detections#getruntimedetectionscombinedv2' title='GetRuntimeDetectionsCombinedV2'>GetRuntimeDetectionsCombinedV2</a> | [Container Detections](Container-Detections) | Retrieve image assessment detections identified by the provided filter criteria. |
 | <a href='Response-Policies#getrtresponsepolicies' title='getRTResponsePolicies'>getRTResponsePolicies</a> | [Response Policies](Response-Policies) | Retrieve a set of Response Policies by specifying their IDs |
@@ -712,6 +727,8 @@
 | <a href='User-Management#queriesrolesv1' title='queriesRolesV1'>queriesRolesV1</a> | [User Management](User-Management) | Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to `/user-management/entities/roles/v1`. |
 | <a href='Discover#query_accounts' title='query_accounts'>query_accounts</a> | [Discover](Discover) | Search for accounts in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of account IDs which match the filter criteria. |
 | <a href='Discover#query_applications' title='query_applications'>query_applications</a> | [Discover](Discover) | Search for applications in your environment by providing a FQL filter and paging details. returns a set of application IDs which match the filter criteria. |
+| <a href='Cloud-Policies#querycompliancecontrols' title='QueryComplianceControls'>QueryComplianceControls</a> | [Cloud Policies](Cloud-Policies) | Query for compliance controls by various parameters. |
+| <a href='Cloud-Policies#querycomplianceframeworks' title='QueryComplianceFrameworks'>QueryComplianceFrameworks</a> | [Cloud Policies](Cloud-Policies) | Query for compliance frameworks by various parameters. |
 | <a href='Exposure-Management#query_ecosystem_subsidiaries' title='query_ecosystem_subsidiaries'>query_ecosystem_subsidiaries</a> | [Exposure Management](Exposure-Management) | Retrieves a list of IDs for ecosystem subsidiaries. |
 | <a href='Firewall-Management#query_events' title='query_events'>query_events</a> | [Firewall Management](Firewall-Management) | Find all event IDs matching the query with filter |
 | <a href='Firewall-Management#query_firewall_fields' title='query_firewall_fields'>query_firewall_fields</a> | [Firewall Management](Firewall-Management) | Get the firewall field specification IDs for the provided platform |
@@ -818,6 +835,7 @@
 | <a href='Response-Policies#queryrtresponsepolicies' title='queryRTResponsePolicies'>queryRTResponsePolicies</a> | [Response Policies](Response-Policies) | Search for Response Policies in your environment by providing a FQL filter with sort and/or paging details. This returns a set of Response Policy IDs that match the given criteria. |
 | <a href='Response-Policies#queryrtresponsepolicymembers' title='queryRTResponsePolicyMembers'>queryRTResponsePolicyMembers</a> | [Response Policies](Response-Policies) | Search for members of a Response policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
 | <a href='Filevantage#queryrulegroups' title='queryRuleGroups'>queryRuleGroups</a> | [Filevantage](Filevantage) | Retrieve the ids of all rule groups that are of the provided rule group type. |
+| <a href='Cloud-Policies#queryrule' title='QueryRule'>QueryRule</a> | [Cloud Policies](Cloud-Policies) | Query for rules by various parameters. |
 | <a href='Tailored-Intelligence#queryrules' title='QueryRules'>QueryRules</a> | [Tailored Intelligence](Tailored-Intelligence) | Get rules ids that match the provided filter criteria. |
 | <a href='Recon#queryrulesv1' title='QueryRulesV1'>QueryRulesV1</a> | [Recon](Recon) | Query monitoring rules based on provided criteria. Use the IDs from this response to fetch the rules on /entities/rules/v1. |
 | <a href='Falconx-Sandbox#querysamplev1' title='QuerySampleV1'>QuerySampleV1</a> | [Falcon Intelligence Sandbox](Falconx-Sandbox) | Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200 |
@@ -924,6 +942,8 @@
 | <a href='Event-Streams#refreshactivestreamsession' title='refreshActiveStreamSession'>refreshActiveStreamSession</a> | [Event Streams](Event-Streams) | Refresh an active event stream. Use the URL shown in a GET /sensors/entities/datafeed/v2 response. |
 | <a href='Kubernetes-Protection#regenerateapikey' title='RegenerateAPIKey'>RegenerateAPIKey</a> | [Kubernetes Protection](Kubernetes-Protection) | Regenerate API key for docker registry integrations |
 | <a href='Cloud-Snapshots#registercspmsnapshotaccount' title='RegisterCspmSnapshotAccount'>RegisterCspmSnapshotAccount</a> | [Cloud Snapshots](Cloud-Snapshots) | Register an account for snapshot scanning. |
+| <a href='Cloud-Policies#renamesectioncomplianceframework' title='RenameSectionComplianceFramework'>RenameSectionComplianceFramework</a> | [Cloud Policies](Cloud-Policies) | Rename a section in a custom compliance framework. |
+| <a href='Cloud-Policies#replacecontrolrules' title='ReplaceControlRules'>ReplaceControlRules</a> | [Cloud Policies](Cloud-Policies) | Assign rules to a compliance control (full replace). |
 | <a href='Report-Executions#report_executions_download_get' title='report_executions_download_get'>report_executions_download_get</a> | [Report Executions](Report-Executions) | Get report entity download |
 | <a href='Report-Executions#report_executions_get' title='report_executions_get'>report_executions_get</a> | [Report Executions](Report-Executions) | Retrieve report details for the provided report IDs. |
 | <a href='Report-Executions#report_executions_query' title='report_executions_query'>report_executions_query</a> | [Report Executions](Report-Executions) | Find all report execution IDs matching the query with filter |
@@ -1026,6 +1046,8 @@
 | <a href='Custom-IOA#update_rules_v2' title='update_rules_v2'>update_rules_v2</a> | [Custom IOA](Custom-IOA) | Update name, description, enabled or field_values for individual rules within a rule group. The v1 flavor of this call requires the caller to specify the complete state for all the rules in the rule group, instead the v2 flavor will accept the subset of rules in the rule group and apply the attribute updates to the subset of rules in the rule group. Returns the updated rules. |
 | <a href='Recon#updateactionv1' title='UpdateActionV1'>UpdateActionV1</a> | [Recon](Recon) | Update an action for a monitoring rule. |
 | <a href='Kubernetes-Protection#updateawsaccount' title='UpdateAWSAccount'>UpdateAWSAccount</a> | [Kubernetes Protection](Kubernetes-Protection) | Updates the AWS account per the query parameters provided |
+| <a href='Cloud-Policies#updatecompliancecontrol' title='UpdateComplianceControl'>UpdateComplianceControl</a> | [Cloud Policies](Cloud-Policies) | Update a custom compliance control. |
+| <a href='Cloud-Policies#updatecomplianceframework' title='UpdateComplianceFramework'>UpdateComplianceFramework</a> | [Cloud Policies](Cloud-Policies) | Update a custom compliance framework. |
 | <a href='Cloud-Connect-AWS#updateawsaccounts' title='UpdateAWSAccounts'>UpdateAWSAccounts</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Update AWS Accounts by specifying the ID of the account and details to update |
 | <a href='MSSP#updatecidgroups' title='updateCIDGroups'>updateCIDGroups</a> | [MSSP (Flight Control)](MSSP) | Update existing CID groups. CID group ID is expected for each CID group definition provided in request body. Name is a required field but description is an optional field. Empty description will override existing value. CID group member(s) remain unaffected. |
 | <a href='Content-Update-Policies#updatecontentupdatepolicies' title='updateContentUpdatePolicies'>updateContentUpdatePolicies</a> | [Content Update Policies](Content-Update-Policies) | Update Content Update Policies by specifying the ID of the policy and details to update. |
@@ -1066,6 +1088,8 @@
 | <a href='Response-Policies#updatertresponsepolicies' title='updateRTResponsePolicies'>updateRTResponsePolicies</a> | [Response Policies](Response-Policies) | Update Response Policies by specifying the ID of the policy and details to update |
 | <a href='Filevantage#updaterulegroupprecedence' title='updateRuleGroupPrecedence'>updateRuleGroupPrecedence</a> | [Filevantage](Filevantage) | Updates the rule precedence for all rules in the identified rule group. |
 | <a href='Filevantage#updaterulegroups' title='updateRuleGroups'>updateRuleGroups</a> | [Filevantage](Filevantage) | Updates the provided rule group. |
+| <a href='Cloud-Policies#updaterule' title='UpdateRule'>UpdateRule</a> | [Cloud Policies](Cloud-Policies) | Update a rule. |
+| <a href='Cloud-Policies#updateruleoverride' title='UpdateRuleOverride'>UpdateRuleOverride</a> | [Cloud Policies](Cloud-Policies) | Update a rule override. |
 | <a href='Filevantage#updaterules' title='updateRules'>updateRules</a> | [Filevantage](Filevantage) | Updates the provided rule configuration within the specified rule group. |
 | <a href='Recon#updaterulesv1' title='UpdateRulesV1'>UpdateRulesV1</a> | [Recon](Recon) | Update monitoring rules. |
 | <a href='Filevantage#updatescheduledexclusions' title='updateScheduledExclusions'>updateScheduledExclusions</a> | [Filevantage](Filevantage) | Updates the provided scheduled exclusion configuration within the provided policy. |
