@@ -13,7 +13,8 @@
 | :--- | :--- | :--- | :--- |
 | [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [CAO Hunting](#cao-hunting) | [Case Management](#case-management) |
 | [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) | [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
-| [Cloud GCP Registration](#cloud-gcp-registration) | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Snapshots](#cloud-snapshots) |
+| [Cloud GCP Registration](#cloud-gcp-registration) | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Security Compliance](#cloud-security-compliance) |
+| [Cloud Snapshots](#cloud-snapshots) |
 | [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
 | [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) |
 | [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
@@ -265,6 +266,14 @@
 | <a href='Cloud-Security-Assets#cloud_security_assets_combined_compliance_by_account' title='cloud_security_assets_combined_compliance_by_account'>cloud_security_assets_combined_compliance_by_account</a> | Gets combined compliance data aggregated by account and region. Results can be filtered and sorted. |
 | <a href='#cloud_security_assets_entities_get' title='cloud_security_assets_entities_get'>cloud_security_assets_entities_get</a> | Gets raw resources based on the provided IDs param.  Maximum of 100 resources can be requested with this method.  Use POST method with same path if more are required. |
 | <a href='#cloud_security_assets_queries' title='cloud_security_assets_queries'>cloud_security_assets_queries</a> | Gets a list of resource IDs for the given parameters, filters and sort criteria. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Cloud Security Compliance
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-Security-Compliance#cloud_compliance_framework_posture_summaries' title='cloud_compliance_framework_posture_summaries'>cloud_compliance_framework_posture_summaries</a> | Get cloud compliance framework posture summaries. |
+| <a href='Cloud-Security-Compliance#cloud_compliance_rule_posture_summaries' title='cloud_compliance_rule_posture_summaries'>cloud_compliance_rule_posture_summaries</a> | Get cloud compliance rule posture summaries. |
 
 > Back to [Table of Contents](#table-of-contents)
 
