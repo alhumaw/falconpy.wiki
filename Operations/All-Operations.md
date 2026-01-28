@@ -726,6 +726,11 @@
 | <a href='IT-Automation#itautomationupdatescheduledtask' title='ITAutomationUpdateScheduledTask'>ITAutomationUpdateScheduledTask</a> | [IT Automation](IT-Automation) | Update a scheduled task |
 | <a href='IT-Automation#itautomationupdatetask' title='ITAutomationUpdateTask'>ITAutomationUpdateTask</a> | [IT Automation](IT-Automation) | Update a task |
 | <a href='IT-Automation#itautomationupdatetaskgroup' title='ITAutomationUpdateTaskGroup'>ITAutomationUpdateTaskGroup</a> | [IT Automation](IT-Automation) | Update a task group |
+| <a href='IT-Automation#itautomationcreateusergroup' title='ITAutomationCreateUserGroup'>ITAutomationCreateUserGroup</a> | [IT Automation](IT-Automation) | Create a user group |
+| <a href='IT-Automation#itautomationdeleteusergroup' title='ITAutomationDeleteUserGroup'>ITAutomationDeleteUserGroup</a> | [IT Automation](IT-Automation) | Delete a user group |
+| <a href='IT-Automation#itautomationgetusergroup' title='ITAutomationGetUserGroup'>ITAutomationGetUserGroup</a> | [IT Automation](IT-Automation) | Retrieve a user group |
+| <a href='IT-Automation#itautomationsearchusergroup' title='ITAutomationSearchUserGroup'>ITAutomationSearchUserGroup</a> | [IT Automation](IT-Automation) | Search user groups |
+| <a href='IT-Automation#itautomationupdateusergroup' title='ITAutomationUpdateUserGroup'>ITAutomationUpdateUserGroup</a> | [IT Automation](IT-Automation) | Update a user group |
 | <a href='Falcon-Container#launchexportjob' title='LaunchExportJob'>LaunchExportJob</a> | [Falcon Container](Falcon-Container) | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource. |
 | <a href='Quick-Scan-Pro#launchscan' title='LaunchScan'>LaunchScan</a> | [Quick Scan Pro](Quick-Scan-Pro) | Starts scanning a file uploaded through [UploadFileQuickScanPro](Quick-Scan-Pro#uploadfilequickscanpro). |
 | <a href='Event-Streams#listavailablestreamsoauth2' title='listAvailableStreamsOAuth2'>listAvailableStreamsOAuth2</a> | [Event Streams](Event-Streams) | Discover all event streams in your environment |
