@@ -13,7 +13,8 @@
 | :--- | :--- | :--- | :--- |
 | [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [CAO Hunting](#cao-hunting) | [Case Management](#case-management) |
 | [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) | [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
-| [Cloud GCP Registration](#cloud-gcp-registration) | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Policies](#cloud-policies) | [Cloud Security Assets](#cloud-security-assets) |
+| [Cloud GCP Registration](#cloud-gcp-registration) | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Policies](#cloud-policies) | [Cloud Security](#cloud-security) |
+| [Cloud Security Assets](#cloud-security-assets) |
 | [Cloud Security Compliance](#cloud-security-compliance) | [Cloud Security Detections](#cloud-security-detections) | [Cloud Snapshots](#cloud-snapshots) |
 | [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
 | [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) |
@@ -287,6 +288,19 @@
 | <a href='Cloud-Connect-AWS#createorupdateawssettings' title='CreateOrUpdateAWSSettings'>CreateOrUpdateAWSSettings</a> | Create or update Global Settings which are applicable to all provisioned AWS accounts |
 | <a href='Cloud-Connect-AWS#verifyawsaccountaccess' title='VerifyAWSAccountAccess'>VerifyAWSAccountAccess</a> | Performs an Access Verification check on the specified AWS Account IDs |
 | <a href='Cloud-Connect-AWS#queryawsaccountsforids' title='QueryAWSAccountsForIDs'>QueryAWSAccountsForIDs</a> | Search for provisioned AWS Accounts by providing a FQL filter and paging details. Returns a set of AWS account IDs which match the filter criteria |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Cloud Security
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-Security#combined_cloud_risks' title='combined_cloud_risks'>combined_cloud_risks</a> | Get cloud risks with full details based on filters and sort criteria. |
+| <a href='Cloud-Security#listcloudgroupsexternal' title='ListCloudGroupsExternal'>ListCloudGroupsExternal</a> | Query Cloud Groups and return entities with full details. |
+| <a href='Cloud-Security#listcloudgroupsbyidexternal' title='ListCloudGroupsByIDExternal'>ListCloudGroupsByIDExternal</a> | Retrieve Cloud Groups by their UUIDs. |
+| <a href='Cloud-Security#createcloudgroupexternal' title='CreateCloudGroupExternal'>CreateCloudGroupExternal</a> | Create a new Cloud Group with specified properties and selectors. |
+| <a href='Cloud-Security#updatecloudgroupexternal' title='UpdateCloudGroupExternal'>UpdateCloudGroupExternal</a> | Update an existing Cloud Group's properties. |
+| <a href='Cloud-Security#deletecloudgroupsexternal' title='DeleteCloudGroupsExternal'>DeleteCloudGroupsExternal</a> | Delete Cloud Groups in batch by their UUIDs. |
+| <a href='Cloud-Security#listcloudgroupidsexternal' title='ListCloudGroupIDsExternal'>ListCloudGroupIDsExternal</a> | Query Cloud Groups and return only their IDs. |
 
 > Back to [Table of Contents](#table-of-contents)
 
