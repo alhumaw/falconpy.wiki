@@ -700,10 +700,10 @@
 ## Detects
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Detects#getaggregatedetects' title='GetAggregateDetects'>GetAggregateDetects</a> | Get detect aggregates as specified via json in request body. |
-| <a href='Detects#updatedetectsbyidsv2' title='UpdateDetectsByIdsV2'>UpdateDetectsByIdsV2</a> | Modify the state, assignee, and visibility of detections |
-| <a href='Detects#getdetectsummaries' title='GetDetectSummaries'>GetDetectSummaries</a> | View information about detections |
-| <a href='Detects#querydetects' title='QueryDetects'>QueryDetects</a> | Search for detection IDs that match a given query |
+| <a href='Detects#getaggregatedetects' title='GetAggregateDetects'>GetAggregateDetects</a></BR>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Get detect aggregates as specified via json in request body. |
+| <a href='Detects#updatedetectsbyidsv2' title='UpdateDetectsByIdsV2'>UpdateDetectsByIdsV2</a></BR>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Modify the state, assignee, and visibility of detections |
+| <a href='Detects#getdetectsummaries' title='GetDetectSummaries'>GetDetectSummaries</a></BR>![Deprecated](https://img.shields.io/badge/-deprecated-red) | View information about detections |
+| <a href='Detects#querydetects' title='QueryDetects'>QueryDetects</a></BR>![Deprecated](https://img.shields.io/badge/-deprecated-red) | Search for detection IDs that match a given query |
 
 > Back to [Table of Contents](#table-of-contents)
 
