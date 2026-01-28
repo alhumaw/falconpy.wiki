@@ -210,8 +210,7 @@
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_delete_registration' title='cloud_registration_azure_delete_registration'>cloud_registration_azure_delete_registration</a> | Deletes existing Azure registrations. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_download_azure_script' title='cloud_registration_azure_download_azure_script'>cloud_registration_azure_download_azure_script</a> | Download Azure deployment script. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_download_script' title='cloud_registration_azure_download_script'>cloud_registration_azure_download_script</a> | Retrieve script to create resources. |
-
-
+| <a href='Cloud-Azure-Registration#cloud_registration_azure_trigger_health_check' title='cloud_registration_azure_trigger_health_check'>cloud_registration_azure_trigger_health_check</a> | Trigger a health check for Azure accounts. |
 
 > Back to [Table of Contents](#table-of-contents)
 
