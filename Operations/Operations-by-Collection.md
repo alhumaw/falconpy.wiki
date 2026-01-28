@@ -4,7 +4,7 @@
 # All Operations by Service Collection
 
 ![Total Service Collections](https://img.shields.io/badge/collections-101-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-1092-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-1114-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
 
@@ -1446,13 +1446,35 @@
 ## NGSIEM
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='NGSIEM#uploadlookupv1' title='UploadLookupV1'>UploadLookupV1</a> | Upload a lookup file to NGSIEM. |
-| <a href='NGSIEM#getlookupv1' title='GetLookupV1'>GetLookupV1</a> | Download lookup file from NGSIEM. |
-| <a href='NGSIEM#getlookupfrompackagewithnamespacev1' title='GetLookupFromPackageWithNamespaceV1'>GetLookupFromPackageWithNamespaceV1</a> | Download lookup file in namespaced package from NGSIEM. |
+| <a href='NGSIEM#createdashboardfromtemplate' title='CreateDashboardFromTemplate'>CreateDashboardFromTemplate</a> | Create a dashboard from a template. |
+| <a href='NGSIEM#createlookupfile' title='CreateLookupFile'>CreateLookupFile</a> | Create a new lookup file. |
+| <a href='NGSIEM#createparser' title='CreateParser'>CreateParser</a> | Create a new parser. |
+| <a href='NGSIEM#createparserfromtemplate' title='CreateParserFromTemplate'>CreateParserFromTemplate</a> | Create a parser from a template. |
+| <a href='NGSIEM#createsavedquery' title='CreateSavedQuery'>CreateSavedQuery</a> | Create a new saved query. |
+| <a href='NGSIEM#deletedashboard' title='DeleteDashboard'>DeleteDashboard</a> | Delete a dashboard. |
+| <a href='NGSIEM#deletelookupfile' title='DeleteLookupFile'>DeleteLookupFile</a> | Delete a lookup file. |
+| <a href='NGSIEM#deleteparser' title='DeleteParser'>DeleteParser</a> | Delete a parser. |
+| <a href='NGSIEM#deletesavedquery' title='DeleteSavedQuery'>DeleteSavedQuery</a> | Delete a saved query. |
+| <a href='NGSIEM#getdashboardtemplate' title='GetDashboardTemplate'>GetDashboardTemplate</a> | Get a dashboard template. |
+| <a href='NGSIEM#getlookupfile' title='GetLookupFile'>GetLookupFile</a> | Get a lookup file. |
 | <a href='NGSIEM#getlookupfrompackagev1' title='GetLookupFromPackageV1'>GetLookupFromPackageV1</a> | Download lookup file in package from NGSIEM. |
-| <a href='NGSIEM#startsearchv1' title='StartSearchV1'>StartSearchV1</a> | Initiate a NGSIEM search. |
+| <a href='NGSIEM#getlookupfrompackagewithnamespacev1' title='GetLookupFromPackageWithNamespaceV1'>GetLookupFromPackageWithNamespaceV1</a> | Download lookup file in namespaced package from NGSIEM. |
+| <a href='NGSIEM#getlookupv1' title='GetLookupV1'>GetLookupV1</a> | Download lookup file from NGSIEM. |
+| <a href='NGSIEM#getparser' title='GetParser'>GetParser</a> | Get a parser. |
+| <a href='NGSIEM#getparsertemplate' title='GetParserTemplate'>GetParserTemplate</a> | Get a parser template. |
+| <a href='NGSIEM#getsavedquerytemplate' title='GetSavedQueryTemplate'>GetSavedQueryTemplate</a> | Get a saved query template. |
 | <a href='NGSIEM#getsearchstatusv1' title='GetSearchStatusV1'>GetSearchStatusV1</a> | Get status of a NGSIEM search. |
+| <a href='NGSIEM#listdashboards' title='ListDashboards'>ListDashboards</a> | List all dashboards. |
+| <a href='NGSIEM#listlookupfiles' title='ListLookupFiles'>ListLookupFiles</a> | List all lookup files. |
+| <a href='NGSIEM#listparsers' title='ListParsers'>ListParsers</a> | List all parsers. |
+| <a href='NGSIEM#listsavedqueries' title='ListSavedQueries'>ListSavedQueries</a> | List all saved queries. |
+| <a href='NGSIEM#startsearchv1' title='StartSearchV1'>StartSearchV1</a> | Initiate a NGSIEM search. |
 | <a href='NGSIEM#stopsearchv1' title='StopSearchV1'>StopSearchV1</a> | Stop a NGSIEM search. |
+| <a href='NGSIEM#updatedashboardfromtemplate' title='UpdateDashboardFromTemplate'>UpdateDashboardFromTemplate</a> | Update a dashboard from a template. |
+| <a href='NGSIEM#updatelookupfile' title='UpdateLookupFile'>UpdateLookupFile</a> | Update a lookup file. |
+| <a href='NGSIEM#updateparser' title='UpdateParser'>UpdateParser</a> | Update a parser. |
+| <a href='NGSIEM#updatesavedqueryfromtemplate' title='UpdateSavedQueryFromTemplate'>UpdateSavedQueryFromTemplate</a> | Update a saved query from a template. |
+| <a href='NGSIEM#uploadlookupv1' title='UploadLookupV1'>UploadLookupV1</a> | Upload a lookup file to NGSIEM. |
 
 > Back to [Table of Contents](#table-of-contents)
 
