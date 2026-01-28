@@ -307,6 +307,7 @@
 ## Cloud Security Assets
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Cloud-Security-Assets#cloud_security_assets_combined_application_findings' title='cloud_security_assets_combined_application_findings'>cloud_security_assets_combined_application_findings</a> | Get findings for an application resource with pagination. |
 | <a href='Cloud-Security-Assets#cloud_security_assets_combined_compliance_by_account' title='cloud_security_assets_combined_compliance_by_account'>cloud_security_assets_combined_compliance_by_account</a> | Gets combined compliance data aggregated by account and region. Results can be filtered and sorted. |
 | <a href='#cloud_security_assets_entities_get' title='cloud_security_assets_entities_get'>cloud_security_assets_entities_get</a> | Gets raw resources based on the provided IDs param.  Maximum of 100 resources can be requested with this method.  Use POST method with same path if more are required. |
 | <a href='#cloud_security_assets_queries' title='cloud_security_assets_queries'>cloud_security_assets_queries</a> | Gets a list of resource IDs for the given parameters, filters and sort criteria. |
