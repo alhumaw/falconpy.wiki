@@ -42,6 +42,7 @@
 | <a href='Container-Images#aggregateimagecountbybaseos' title='AggregateImageCountByBaseOS'>AggregateImageCountByBaseOS</a> | [Container Images](Container-Images) | Aggregate count of images grouped by Base OS distribution |
 | <a href='Container-Images#aggregateimagecountbystate' title='AggregateImageCountByState'>AggregateImageCountByState</a> | [Container Images](Container-Images) | Aggregate count of images grouped by state |
 | <a href='CAO-Hunting#aggregateintelligencequeries' title='AggregateIntelligenceQueries'>AggregateIntelligenceQueries</a> | [CAO Hunting](CAO-Hunting) | Aggregate intelligence queries. |
+| <a href='CAO-Hunting#aggregatehuntingguides' title='AggregateHuntingGuides'>AggregateHuntingGuides</a> | [CAO Hunting](CAO-Hunting) | Aggregate hunting guides. |
 | <a href='Recon#aggregatenotificationsexposeddatarecordsv1' title='AggregateNotificationsExposedDataRecordsV1'>AggregateNotificationsExposedDataRecordsV1</a> | [Recon](Recon) | Get notification exposed data record aggregates as specified via JSON in request body. The valid aggregation fields are: [cid notification_id created_date rule.id rule.name rule.topic source_category site author file.name credential_status bot.operating_system.hardware_id bot.bot_id] |
 | <a href='Recon#aggregatenotificationsv1' title='AggregateNotificationsV1'>AggregateNotificationsV1</a> | [Recon](Recon) | Get notification aggregates as specified via JSON in request body. |
 | <a href='Falcon-Complete-Dashboard#aggregatepreventionpolicy' title='AggregatePreventionPolicy'>AggregatePreventionPolicy</a> | [Falcon Complete Dashboard](Falcon-Complete-Dashboard) | Retrieve prevention policies aggregate values based on the matched filter |
@@ -435,6 +436,7 @@
 | <a href='Host-Group#gethostgroups' title='getHostGroups'>getHostGroups</a> | [Host Group](Host-Group) | Retrieve a set of Host Groups by specifying their IDs |
 | <a href='Host-Migration#gethostmigrationidsv1' title='GetHostMigrationIDsV1'>GetHostMigrationIDsV1</a> | [Host Migration](Host-Migration) | Query host migration IDs. |
 | <a href='Host-Migration#gethostmigrationsv1' title='GetHostMigrationsV1'>GetHostMigrationsV1</a> | [Host Migration](Host-Migration) | Get host migration details. |
+| <a href='CAO-Hunting#gethuntingguides' title='GetHuntingGuides'>GetHuntingGuides</a> | [CAO Hunting](CAO-Hunting) | Get hunting guides. |
 | <a href='Incidents#getincidents' title='GetIncidents'>GetIncidents</a> | [Incidents](Incidents) | Get details on incidents by providing incident IDs |
 | <a href='Intelligence-Indicator-Graph#getindicatoraggregates' title='GetIndicatorAggregates'>GetIndicatorAggregates</a> | [Intelligence Indicator Graph](Intelligence-Indicator-Graph) | Get indicator aggregates as specified via json in request body. |
 | <a href='Ioc#getindicatorsreport' title='GetIndicatorsReport'>GetIndicatorsReport</a> | [IOC](IOC) | Launch an indicators report creation job |
@@ -924,6 +926,7 @@
 | <a href='Drift-Indicators#searchdriftindicators' title='SearchDriftIndicators'>SearchDriftIndicators</a> | [Drift Indicators](Drift-Indicators) | Retrieve all drift indicators that match the given query |
 | <a href='Intelligence-Indicator-Graph#searchindicators' title='SearchIndicators'>SearchIndicators</a> | [Intelligence Indicator Graph](Intelligence-Indicator-Graph) | Search indicators based on FQL filter. |
 | <a href='CAO-Hunting#searchintelligencequeries' title='SearchIntelligenceQueries'>SearchIntelligenceQueries</a> | [CAO Hunting](CAO-Hunting) | Search intelligence queries that match the provided conditions. |
+| <a href='CAO-Hunting#searchhuntingguides' title='SearchHuntingGuides'>SearchHuntingGuides</a> | [CAO Hunting](CAO-Hunting) | Search hunting guides. |
 | <a href='Kubernetes-Protection#searchkubernetesioms' title='SearchKubernetesIoms'>SearchKubernetesIoms</a> | [Kubernetes Protection](Kubernetes-Protection) | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
 | <a href='Custom-Storage#searchobjects' title='SearchObjects'>SearchObjects</a> | [Custom Storage](Custom-Storage) | Search for objects that match the specified filter criteria (returns metadata, not actual objects) |
 | <a href="Custom-Storage#searchobjectsbyversion" title="SearchObjectsByVersion">SearchObjectsByVersion</a> | [Custom Storage](Custom-Storage) | Search for objects that match the specified filter criteria (returns metadata, not actual objects). |
