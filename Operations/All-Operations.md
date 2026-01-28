@@ -313,6 +313,7 @@
 | <a href='Data-Protection-Configuration#entities_web_location_get_v2' title='entities_web_location_get_v2'>entities_web_location_get_v2</a> | [Data Protection Configuration](Data-Protection-Configuration) | Get web-location entities matching the provided ID(s). |
 | <a href='Data-Protection-Configuration#entities_web_location_patch_v2' title='entities_web_location_patch_v2'>entities_web_location_patch_v2</a> | [Data Protection Configuration](Data-Protection-Configuration) | Update a web-location. |
 | <a href='User-Management#entitiesrolesv1' title='entitiesRolesV1'>entitiesRolesV1</a> | [User Management](User-Management) | Get info about a role |
+| <a href='User-Management#entitiesrolesgetv2' title='entitiesRolesGETV2'>entitiesRolesGETV2</a> | [User Management](User-Management) | Get info about a role |
 | <a href='Downloads#enumeratefile' title='EnumerateFile'>EnumerateFile</a> | [Downloads](Downloads) | Enumerate a list of files available for CID. |
 | <a href='API-Integrations#executecommand' title='ExecuteCommand'>ExecuteCommand</a> | [API Integrations](API-Integrations) | Execute a command. |
 | <a href='API-Integrations#executecommandproxy' title='ExecuteCommandProxy'>ExecuteCommandProxy</a> | [API Integrations](API-Integrations) | Execute a command and proxy the response directly. |
