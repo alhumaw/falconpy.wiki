@@ -13,7 +13,7 @@
 | :--- | :--- | :--- | :--- |
 | [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [CAO Hunting](#cao-hunting) | [Case Management](#case-management) |
 | [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) | [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
-| [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Snapshots](#cloud-snapshots) | [Compliance Assessments](#compliance-assessments) |
+| [Cloud GCP Registration](#cloud-gcp-registration) | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Snapshots](#cloud-snapshots) |
 | [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
 | [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) |
 | [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
@@ -213,6 +213,18 @@
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_trigger_health_check' title='cloud_registration_azure_trigger_health_check'>cloud_registration_azure_trigger_health_check</a> | Trigger a health check for Azure accounts. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_delete_legacy_subscription' title='cloud_registration_azure_delete_legacy_subscription'>cloud_registration_azure_delete_legacy_subscription</a> | Delete legacy Azure subscriptions. |
 | <a href='Cloud-Azure-Registration#cloud_registration_azure_validate_registration' title='cloud_registration_azure_validate_registration'>cloud_registration_azure_validate_registration</a> | Validate Azure registration configuration. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Cloud GCP Registration
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_get_registration' title='cloud_registration_gcp_get_registration'>cloud_registration_gcp_get_registration</a> | Retrieve existing GCP registration for a project. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_create_registration' title='cloud_registration_gcp_create_registration'>cloud_registration_gcp_create_registration</a> | Create a GCP registration for a project. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_put_registration' title='cloud_registration_gcp_put_registration'>cloud_registration_gcp_put_registration</a> | Replace an existing GCP registration for a project. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_update_registration' title='cloud_registration_gcp_update_registration'>cloud_registration_gcp_update_registration</a> | Update an existing GCP registration for a project. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_delete_registration' title='cloud_registration_gcp_delete_registration'>cloud_registration_gcp_delete_registration</a> | Delete existing GCP registrations. |
+| <a href='Cloud-GCP-Registration#cloud_registration_gcp_trigger_health_check' title='cloud_registration_gcp_trigger_health_check'>cloud_registration_gcp_trigger_health_check</a> | Trigger a health check for GCP accounts. |
 
 > Back to [Table of Contents](#table-of-contents)
 
