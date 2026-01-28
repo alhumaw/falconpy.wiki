@@ -1043,7 +1043,9 @@
 | <a href='Real-Time-Response-Admin#rtr_checkadmincommandstatus' title='RTR_CheckAdminCommandStatus'>RTR_CheckAdminCommandStatus</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Get status of an executed RTR administrator command on a single host. |
 | <a href='Real-Time-Response#rtr_checkcommandstatus' title='RTR_CheckCommandStatus'>RTR_CheckCommandStatus</a> | [Real Time Response](Real-Time-Response) | Get status of an executed command on a single host. |
 | <a href='Real-Time-Response-Admin#rtr_createput_files' title='RTR_CreatePut_Files'>RTR_CreatePut_Files</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Upload a new put-file to use for the RTR `put` command. |
+| <a href='Real-Time-Response-Admin#rtr_createput_filesv2' title='RTR_CreatePut_FilesV2'>RTR_CreatePut_FilesV2</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Upload a new put-file to use for the RTR `put` command. |
 | <a href='Real-Time-Response-Admin#rtr_createscripts' title='RTR_CreateScripts'>RTR_CreateScripts</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Upload a new custom-script to use for the RTR `runscript` command. |
+| <a href='Real-Time-Response-Admin#rtr_createscriptsv2' title='RTR_CreateScriptsV2'>RTR_CreateScriptsV2</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Upload a new custom-script to use for the RTR `runscript` command. |
 | <a href='Real-Time-Response#rtr_deletefile' title='RTR_DeleteFile'>RTR_DeleteFile</a> | [Real Time Response](Real-Time-Response) | Delete a RTR session file. |
 | <a href='Real-Time-Response#rtr_deletefilev2' title='RTR_DeleteFileV2'>RTR_DeleteFileV2</a> | [Real Time Response](Real-Time-Response) | Delete a RTR session file. |
 | <a href='Real-Time-Response-Admin#rtr_deleteput_files' title='RTR_DeletePut_Files'>RTR_DeletePut_Files</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Delete a put-file based on the ID given.  Can only delete one file at a time. |
@@ -1071,6 +1073,7 @@
 | <a href='Real-Time-Response#rtr_listsessions' title='RTR_ListSessions'>RTR_ListSessions</a> | [Real Time Response](Real-Time-Response) | Get session metadata by session id. |
 | <a href='Real-Time-Response#rtr_pulsesession' title='RTR_PulseSession'>RTR_PulseSession</a> | [Real Time Response](Real-Time-Response) | Refresh a session timeout on a single host. |
 | <a href='Real-Time-Response-Admin#rtr_updatescripts' title='RTR_UpdateScripts'>RTR_UpdateScripts</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Upload a new scripts to replace an existing one. |
+| <a href='Real-Time-Response-Admin#rtr_updatescriptsv2' title='RTR_UpdateScriptsV2'>RTR_UpdateScriptsV2</a> | [Real Time Response Admin](Real-Time-Response-Admin) | Upload a new scripts to replace an existing one. |
 | <a href='Real-Time-Response-Audit#rtrauditsessions' title='RTRAuditSessions'>RTRAuditSessions</a> | [Real Time Response Audit](Real-Time-Response-Audit) | Get all the RTR sessions created for a customer in a specified duration |
 | <a href='ASPM#runintegrationtask' title='RunIntegrationTask'>RunIntegrationTask</a> | [ASPM](ASPM) | Run an integration task by its ID |
 | <a href='ASPM#runintegrationtaskadmin' title='RunIntegrationTaskAdmin'>RunIntegrationTaskAdmin</a> | [ASPM](ASPM) | Run an integration task by its ID with admin scope |
