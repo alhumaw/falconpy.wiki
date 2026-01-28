@@ -18,7 +18,8 @@
 | [Cloud Security Compliance](#cloud-security-compliance) | [Cloud Security Detections](#cloud-security-detections) | [Cloud Snapshots](#cloud-snapshots) |
 | [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
 | [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) |
-| [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
+| [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [Correlation Rules Admin](#correlation-rules-admin) | [CSPM Registration](#cspm-registration) |
+| [Custom IOA](#custom-ioa) |
 | [Custom Storage](#custom-storage) | [D4C Registration](#d4c-registration)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Data Scanner](#data-scanner)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [Delivery Settings](#delivery-settings) |
 | [Deployments](#deployments) | [Detects](#detects) | [Device Control Policies](#device-control-policies) | [Discover](#discover) |
 | [Downloads](#downloads) | [Drift Indicators](#drift-indicators) | [Event Streams](#event-streams) | [Exposure Management](#exposure-management) |
@@ -481,6 +482,13 @@
 | <a href='Correlation-Rules#entities_rules_get_v2' title='entities_rules_get_v2'>entities_rules_get_v2</a> | Retrieve rule versions by IDs. |
 | <a href='Correlation-Rules#queries_rules_get_v1' title='queries_rules_get_v1'>queries_rules_get_v1</a> | Find all rule IDs matching the query and filter. |
 | <a href='Correlation-Rules#queries_rules_get_v2' title='queries_rules_get_v2'>queries_rules_get_v2</a> | Find all rule version IDs matching the query and filter. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Correlation Rules Admin
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Correlation-Rules-Admin#entities_rules_ownership_put_v1' title='entities_rules_ownership_put_v1'>entities_rules_ownership_put_v1</a> | Change the owner of an existing Correlation Rule. |
 
 > Back to [Table of Contents](#table-of-contents)
 
