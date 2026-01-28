@@ -180,6 +180,7 @@
 | <a href='IOA-Exclusions#createioaexclusionsv1' title='createIOAExclusionsV1'>createIOAExclusionsV1</a> | [IOA Exclusions](IOA-Exclusions) | Create the IOA exclusions |
 | <a href='Host-Migration#createmigrationv1' title='CreateMigrationV1'>CreateMigrationV1</a> | [Host Migration](Host-Migration) | Create a device migration job. |
 | <a href='ML-Exclusions#createmlexclusionsv1' title='createMLExclusionsV1'>createMLExclusionsV1</a> | [ML Exclusions](ML-Exclusions) | Create the ML exclusions |
+| <a href='Cloud-Security#combined_cloud_risks' title='combined_cloud_risks'>combined_cloud_risks</a> | [Cloud Security](Cloud-Security) | Get cloud risks with full details based on filters and sort criteria. |
 | <a href='Cloud-Connect-AWS#createorupdateawssettings' title='CreateOrUpdateAWSSettings'>CreateOrUpdateAWSSettings</a> | [Cloud Connect AWS](Cloud-Connect-AWS) | Create or update Global Settings which are applicable to all provisioned AWS accounts |
 | <a href='Filevantage#createpolicies' title='createPolicies'>createPolicies</a> | [Filevantage](Filevantage) | Creates a new policy of the specified type. New policies are always added at the end of the precedence list for the provided policy type. |
 | <a href='Image-Assessment-Policies#createpolicies' title='CreatePolicies'>CreatePolicies</a> | [Image Assessment Policies](Image-Assessment-Policies) | Create Image Assessment policies |
@@ -228,6 +229,7 @@
 | <a href='MSSP#deletecidgroups' title='deleteCIDGroups'>deleteCIDGroups</a> | [MSSP (Flight Control)](MSSP) | Delete CID groups by ID. |
 | <a href='Cloud-Policies#deletecompliancecontrol' title='DeleteComplianceControl'>DeleteComplianceControl</a> | [Cloud Policies](Cloud-Policies) | Delete custom compliance controls. |
 | <a href='Cloud-Policies#deletecomplianceframework' title='DeleteComplianceFramework'>DeleteComplianceFramework</a> | [Cloud Policies](Cloud-Policies) | Delete a custom compliance framework and all associated controls and rule assignments. |
+| <a href='Cloud-Security#deletecloudgroupsexternal' title='DeleteCloudGroupsExternal'>DeleteCloudGroupsExternal</a> | [Cloud Security](Cloud-Security) | Delete Cloud Groups in batch by their UUIDs. |
 | <a href='CSPM-Registration#deletecspmawsaccount' title='DeleteCSPMAwsAccount'>DeleteCSPMAwsAccount</a> | [CSPM Registration](CSPM-Registration) | Deletes an existing AWS account or organization in our system. |
 | <a href='CSPM-Registration#deletecspmazureaccount' title='DeleteCSPMAzureAccount'>DeleteCSPMAzureAccount</a> | [CSPM Registration](CSPM-Registration) | Deletes an Azure subscription from the system. |
 | <a href='D4C-Registration#deleted4cawsaccount' title='DeleteD4CAwsAccount'>DeleteD4CAwsAccount</a> | [D4C Registration](D4C-Registration) | Deletes an existing AWS account or organization in our system. |
@@ -419,6 +421,7 @@
 | <a href='CSPM-Registration#getcspmawsconsolesetupurls' title='GetCSPMAwsConsoleSetupURLs'>GetCSPMAwsConsoleSetupURLs</a> | [CSPM Registration](CSPM-Registration) | Return a URL for customer to visit in their cloud environment to grant us access to their AWS environment. |
 | <a href='CSPM-Registration#getcspmazureaccount' title='GetCSPMAzureAccount'>GetCSPMAzureAccount</a> | [CSPM Registration](CSPM-Registration) | Return information about Azure account registration |
 | <a href='CSPM-Registration#getcspmazuremanagementgroup' title='GetCSPMAzureManagementGroup'>GetCSPMAzureManagementGroup</a> | [CSPM Registration](CSPM-Registration) | Return information about Azure management group registration |
+| <a href='Cloud-Security#createcloudgroupexternal' title='CreateCloudGroupExternal'>CreateCloudGroupExternal</a> | [Cloud Security](Cloud-Security) | Create a new Cloud Group with specified properties and selectors. |
 | <a href='CSPM-Registration#createcspmazuremanagementgroup' title='CreateCSPMAzureManagementGroup'>CreateCSPMAzureManagementGroup</a> | [CSPM Registration](CSPM-Registration) | Creates a new management group in our system for a customer. |
 | <a href='CSPM-Registration#getcspmazureuserscriptsattachment' title='GetCSPMAzureUserScriptsAttachment'>GetCSPMAzureUserScriptsAttachment</a> | [CSPM Registration](CSPM-Registration) | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
 | <a href='CSPM-Registration#getcspmcgpaccount' title='GetCSPMCGPAccount'>GetCSPMCGPAccount</a> | [CSPM Registration](CSPM-Registration) | Returns information about the current status of an GCP account. |
@@ -676,6 +679,9 @@
 | <a href="Custom-Storage#listobjectsbyversion" title="ListObjectsByVersion">ListObjectsByVersion</a> | [Custom Storage](Custom-Storage) | List the object keys in the specified collection in alphabetical order. |
 | <a href='Foundry-Logscale#listreposv1' title='ListReposV1'>ListReposV1</a> | [Foundry LogScale](Foundry-LogScale) | Lists available repositories and views |
 | <a href="Custom-Storage#listschemas" title="ListSchemas">ListSchemas</a> | [Custom Storage](Custom-Storage) | Get the list of schemas for the requested collection in reverse version order (latest first). |
+| <a href='Cloud-Security#listcloudgroupidsexternal' title='ListCloudGroupIDsExternal'>ListCloudGroupIDsExternal</a> | [Cloud Security](Cloud-Security) | Query Cloud Groups and return only their IDs. |
+| <a href='Cloud-Security#listcloudgroupsbyidexternal' title='ListCloudGroupsByIDExternal'>ListCloudGroupsByIDExternal</a> | [Cloud Security](Cloud-Security) | Retrieve Cloud Groups by their UUIDs. |
+| <a href='Cloud-Security#listcloudgroupsexternal' title='ListCloudGroupsExternal'>ListCloudGroupsExternal</a> | [Cloud Security](Cloud-Security) | Query Cloud Groups and return entities with full details. |
 | <a href='Foundry-Logscale#listviewv1' title='ListViewV1'>ListViewV1</a> | [Foundry LogScale](Foundry-LogScale) | List views |
 | <a href='Intelligence-Indicator-Graph#lookupindicators' title='LookupIndicators'>LookupIndicators</a> | [Intelligence Indicator Graph](Intelligence-Indicator-Graph) | Get indicators based on their value. |
 | <a href='Host-Migration#migrationsactionsv1' title='MigrationsActionsV1'>MigrationsActionsV1</a> | [Host Migration](Host-Migration) | Perform an action on a migration job. |
@@ -1053,6 +1059,7 @@
 | <a href='Content-Update-Policies#updatecontentupdatepolicies' title='updateContentUpdatePolicies'>updateContentUpdatePolicies</a> | [Content Update Policies](Content-Update-Policies) | Update Content Update Policies by specifying the ID of the policy and details to update. |
 | <a href='CSPM-Registration#updatecspmazureaccountclientid' title='UpdateCSPMAzureAccountClientID'>UpdateCSPMAzureAccountClientID</a> | [CSPM Registration](CSPM-Registration) | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <a href='CSPM-Registration#updatecspmazuretenantdefaultsubscriptionid' title='UpdateCSPMAzureTenantDefaultSubscriptionID'>UpdateCSPMAzureTenantDefaultSubscriptionID</a> | [CSPM Registration](CSPM-Registration) | Update an Azure default subscription_id in our system for given tenant_id |
+| <a href='Cloud-Security#updatecloudgroupexternal' title='UpdateCloudGroupExternal'>UpdateCloudGroupExternal</a> | [Cloud Security](Cloud-Security) | Update an existing Cloud Group's properties. |
 | <a href='CSPM-Registration#updatecspmgcpaccount' title='UpdateCSPMGCPAccount'>UpdateCSPMGCPAccount</a> | [CSPM Registration](CSPM-Registration) | Patches a existing account in our system for a customer. |
 | <a href='CSPM-Registration#updatecspmgcpserviceaccountsext' title='UpdateCSPMGCPServiceAccountsExt'>UpdateCSPMGCPServiceAccountsExt</a> | [CSPM Registration](CSPM-Registration) | Updates an existing GCP service account. |
 | <a href='CSPM-Registration#updatecspmpolicysettings' title='UpdateCSPMPolicySettings'>UpdateCSPMPolicySettings</a> | [CSPM Registration](CSPM-Registration) | Updates a policy setting - can be used to override policy severity or to disable a policy entirely. |
