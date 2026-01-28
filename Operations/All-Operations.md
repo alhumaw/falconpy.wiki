@@ -530,6 +530,8 @@
 | <a href='NGSIEM#getlookupv1' title='GetLookupV1'>GetLookupV1</a> | [NGSIEM](NGSIEM) | Download lookup file from NGSIEM. |
 | <a href='NGSIEM#getlookupfrompackagewithnamespacev1' title='GetLookupFromPackageWithNamespaceV1'>GetLookupFromPackageWithNamespaceV1</a> | [NGSIEM](NGSIEM) | Download lookup file in namespaced package from NGSIEM. |
 | <a href='NGSIEM#getlookupfrompackagev1' title='GetLookupFromPackageV1'>GetLookupFromPackageV1</a> | [NGSIEM](NGSIEM) | Download lookup file in package from NGSIEM. |
+| <a href='NGSIEM#getparser' title='GetParser'>GetParser</a> | [NGSIEM](NGSIEM) | Get a parser. |
+| <a href='NGSIEM#getparsertemplate' title='GetParserTemplate'>GetParserTemplate</a> | [NGSIEM](NGSIEM) | Get a parser template. |
 | <a href='Malquery#getmalquerydownloadv1' title='GetMalQueryDownloadV1'>GetMalQueryDownloadV1</a> | [MalQuery](MalQuery) | Download a file indexed by MalQuery. Specify the file using its SHA256. Only one file is supported at this time |
 | <a href='Malquery#getmalqueryentitiessamplesfetchv1' title='GetMalQueryEntitiesSamplesFetchV1'>GetMalQueryEntitiesSamplesFetchV1</a> | [MalQuery](MalQuery) | Fetch a zip archive with password 'infected' containing the samples. Call this once the /entities/samples-multidownload request has finished processing |
 | <a href='Malquery#getmalquerymetadatav1' title='GetMalQueryMetadataV1'>GetMalQueryMetadataV1</a> | [MalQuery](MalQuery) | Retrieve indexed files metadata by their hash |
@@ -586,6 +588,7 @@
 | <a href='Foundry-Logscale#getsavedsearchesexecutev1' title='GetSavedSearchesExecuteV1'>GetSavedSearchesExecuteV1</a> | [Foundry LogScale](Foundry-LogScale) | Get the results of a saved search |
 | <a href='Foundry-Logscale#getsavedsearchesjobresultsdownloadaltv1' title='GetSavedSearchesJobResultsDownloadAltV1'>GetSavedSearchesJobResultsDownloadAltV1</a> | [Foundry LogScale](Foundry-LogScale) | Get the results of a saved search as a file |
 | <a href='Foundry-Logscale#getsavedsearchesjobresultsdownloadv1' title='GetSavedSearchesJobResultsDownloadV1'>GetSavedSearchesJobResultsDownloadV1</a> | [Foundry LogScale](Foundry-LogScale) | Get the results of a saved search as a file |
+| <a href='NGSIEM#getsavedquerytemplate' title='GetSavedQueryTemplate'>GetSavedQueryTemplate</a> | [NGSIEM](NGSIEM) | Get a saved query template. |
 | <a href='Quick-Scan-Pro#getscanresult' title='GetScanResult'>GetScanResult</a> | [Quick Scan Pro](Quick-Scan-Pro) | Gets the result of an QuickScan Pro scan. |
 | <a href='Quick-Scan#getscans' title='GetScans'>GetScans</a> | [Quick Scan](Quick-Scan) | Check the status of a volume scan. Time required for analysis increases with the number of samples in a volume but usually it should take less than 1 minute |
 | <a href='Quick-Scan#getscansaggregates' title='GetScansAggregates'>GetScansAggregates</a> | [Quick Scan](Quick-Scan) | Get scans aggregations as specified via json in request body. |
@@ -747,6 +750,10 @@
 | <a href='Falcon-Container#launchexportjob' title='LaunchExportJob'>LaunchExportJob</a> | [Falcon Container](Falcon-Container) | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource. |
 | <a href='Quick-Scan-Pro#launchscan' title='LaunchScan'>LaunchScan</a> | [Quick Scan Pro](Quick-Scan-Pro) | Starts scanning a file uploaded through [UploadFileQuickScanPro](Quick-Scan-Pro#uploadfilequickscanpro). |
 | <a href='Event-Streams#listavailablestreamsoauth2' title='listAvailableStreamsOAuth2'>listAvailableStreamsOAuth2</a> | [Event Streams](Event-Streams) | Discover all event streams in your environment |
+| <a href='NGSIEM#listdashboards' title='ListDashboards'>ListDashboards</a> | [NGSIEM](NGSIEM) | List all dashboards. |
+| <a href='NGSIEM#listlookupfiles' title='ListLookupFiles'>ListLookupFiles</a> | [NGSIEM](NGSIEM) | List all lookup files. |
+| <a href='NGSIEM#listparsers' title='ListParsers'>ListParsers</a> | [NGSIEM](NGSIEM) | List all parsers. |
+| <a href='NGSIEM#listsavedqueries' title='ListSavedQueries'>ListSavedQueries</a> | [NGSIEM](NGSIEM) | List all saved queries. |
 | <a href='Kubernetes-Protection#listazureaccounts' title='ListAzureAccounts'>ListAzureAccounts</a> | [Kubernetes Protection](Kubernetes-Protection) | Provides the azure subscriptions registered to Kubernetes Protection |
 | <a href="Custom-Storage#listcollections" title="ListCollections">ListCollections</a> | [Custom Storage](Custom-Storage) | List available collection names in alphabetical order. |
 | <a href='Intelligence-Feeds#listfeedtypes' title='ListFeedTypes'>ListFeedTypes</a> | [Intelligence Feeds](Intelligence-Feeds) | Lists the accessible feeds for a given customer. |
@@ -1192,6 +1199,10 @@
 | <a href='Sensor-Update-Policies#updatesensorupdatepoliciesv2' title='updateSensorUpdatePoliciesV2'>updateSensorUpdatePoliciesV2</a> | [Sensor Update Policy](Sensor-Update-Policy) | Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection |
 | <a href='Sensor-Visibility-Exclusions#updatesensorvisibilityexclusionsv1' title='updateSensorVisibilityExclusionsV1'>updateSensorVisibilityExclusionsV1</a> | [Sensor Visibility Exclusions](Sensor-Visibility-Exclusions) | Update the sensor visibility exclusions |
 | <a href='User-Management#updateuser' title='UpdateUser'>UpdateUser</a> | [User Management](User-Management) | Deprecated : Please use PATCH /user-management/entities/users/v1. Modify an existing user's first or last name |
+| <a href='NGSIEM#updatedashboardfromtemplate' title='UpdateDashboardFromTemplate'>UpdateDashboardFromTemplate</a> | [NGSIEM](NGSIEM) | Update a dashboard from a template. |
+| <a href='NGSIEM#updatelookupfile' title='UpdateLookupFile'>UpdateLookupFile</a> | [NGSIEM](NGSIEM) | Update a lookup file. |
+| <a href='NGSIEM#updateparser' title='UpdateParser'>UpdateParser</a> | [NGSIEM](NGSIEM) | Update a parser. |
+| <a href='NGSIEM#updatesavedqueryfromtemplate' title='UpdateSavedQueryFromTemplate'>UpdateSavedQueryFromTemplate</a> | [NGSIEM](NGSIEM) | Update a saved query from a template. |
 | <a href='MSSP#updateusergroups' title='updateUserGroups'>updateUserGroups</a> | [MSSP (Flight Control)](MSSP) | Update existing user group(s). User group ID is expected for each user group definition provided in request body. Name is a required field but description is an optional field. Empty description will override existing value. User group member(s) remain unaffected. |
 | <a href='User-Management#updateuserv1' title='updateUserV1'>updateUserV1</a> | [User Management](User-Management) | Modify an existing user's first or last name. |
 | <a href='Quick-Scan-Pro#uploadfilemixin0mixin93' title='UploadFileMixin0Mixin93'>UploadFileMixin0Mixin93</a> | [Quick Scan Pro](Quick-Scan-Pro) | Uploads a file to be further analyzed with QuickScan Pro. The samples expire after 90 days. |
