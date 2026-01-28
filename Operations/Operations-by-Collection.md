@@ -13,8 +13,8 @@
 | :--- | :--- | :--- | :--- |
 | [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [CAO Hunting](#cao-hunting) | [Case Management](#case-management) |
 | [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) | [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
-| [Cloud GCP Registration](#cloud-gcp-registration) | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Security Compliance](#cloud-security-compliance) |
-| [Cloud Security Detections](#cloud-security-detections) | [Cloud Snapshots](#cloud-snapshots) |
+| [Cloud GCP Registration](#cloud-gcp-registration) | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Policies](#cloud-policies) | [Cloud Security Assets](#cloud-security-assets) |
+| [Cloud Security Compliance](#cloud-security-compliance) | [Cloud Security Detections](#cloud-security-detections) | [Cloud Snapshots](#cloud-snapshots) |
 | [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
 | [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) |
 | [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
@@ -239,6 +239,36 @@
 | <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_delete_account' title='cloud_security_registration_oci_delete_account'>cloud_security_registration_oci_delete_account</a> | Delete an existing OCI tenancy in CSPM. |
 | <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_update_account' title='cloud_security_registration_oci_update_account'>cloud_security_registration_oci_update_account</a> | Update an existing OCI account. |
 | <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_download_script' title='cloud_security_registration_oci_download_script'>cloud_security_registration_oci_download_script</a> | Retrieve script to create resources in tenancy OCID. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Cloud Policies
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-Policies#replacecontrolrules' title='ReplaceControlRules'>ReplaceControlRules</a> | Assign rules to a compliance control (full replace). |
+| <a href='Cloud-Policies#getcompliancecontrols' title='GetComplianceControls'>GetComplianceControls</a> | Get compliance controls by ID. |
+| <a href='Cloud-Policies#createcompliancecontrol' title='CreateComplianceControl'>CreateComplianceControl</a> | Create a new custom compliance control. |
+| <a href='Cloud-Policies#updatecompliancecontrol' title='UpdateComplianceControl'>UpdateComplianceControl</a> | Update a custom compliance control. |
+| <a href='Cloud-Policies#deletecompliancecontrol' title='DeleteComplianceControl'>DeleteComplianceControl</a> | Delete custom compliance controls. |
+| <a href='Cloud-Policies#renamesectioncomplianceframework' title='RenameSectionComplianceFramework'>RenameSectionComplianceFramework</a> | Rename a section in a custom compliance framework. |
+| <a href='Cloud-Policies#getcomplianceframeworks' title='GetComplianceFrameworks'>GetComplianceFrameworks</a> | Get compliance frameworks by ID. |
+| <a href='Cloud-Policies#createcomplianceframework' title='CreateComplianceFramework'>CreateComplianceFramework</a> | Create a new custom compliance framework. |
+| <a href='Cloud-Policies#updatecomplianceframework' title='UpdateComplianceFramework'>UpdateComplianceFramework</a> | Update a custom compliance framework. |
+| <a href='Cloud-Policies#deletecomplianceframework' title='DeleteComplianceFramework'>DeleteComplianceFramework</a> | Delete a custom compliance framework and all associated controls and rule assignments. |
+| <a href='Cloud-Policies#getevaluationresult' title='GetEvaluationResult'>GetEvaluationResult</a> | Get evaluation results based on the provided rule. |
+| <a href='Cloud-Policies#getruleoverride' title='GetRuleOverride'>GetRuleOverride</a> | Get a rule override. |
+| <a href='Cloud-Policies#createruleoverride' title='CreateRuleOverride'>CreateRuleOverride</a> | Create a new rule override. |
+| <a href='Cloud-Policies#updateruleoverride' title='UpdateRuleOverride'>UpdateRuleOverride</a> | Update a rule override. |
+| <a href='Cloud-Policies#deleteruleoverride' title='DeleteRuleOverride'>DeleteRuleOverride</a> | Delete a rule override. |
+| <a href='Cloud-Policies#getrule' title='GetRule'>GetRule</a> | Get a rule by id. |
+| <a href='Cloud-Policies#createrule' title='CreateRule'>CreateRule</a> | Create a new rule. |
+| <a href='Cloud-Policies#updaterule' title='UpdateRule'>UpdateRule</a> | Update a rule. |
+| <a href='Cloud-Policies#deleterulemixin0' title='DeleteRuleMixin0'>DeleteRuleMixin0</a> | Delete a rule. |
+| <a href='Cloud-Policies#querycompliancecontrols' title='QueryComplianceControls'>QueryComplianceControls</a> | Query for compliance controls by various parameters. |
+| <a href='Cloud-Policies#querycomplianceframeworks' title='QueryComplianceFrameworks'>QueryComplianceFrameworks</a> | Query for compliance frameworks by various parameters. |
+| <a href='Cloud-Policies#queryrule' title='QueryRule'>QueryRule</a> | Query for rules by various parameters. |
+| <a href='Cloud-Policies#getruleinputschema' title='GetRuleInputSchema'>GetRuleInputSchema</a> | Get rule input schema for given resource type. |
+| <a href='Cloud-Policies#getenrichedasset' title='GetEnrichedAsset'>GetEnrichedAsset</a> | Get enriched assets that combine a primary resource with all its related resources. |
 
 > Back to [Table of Contents](#table-of-contents)
 
