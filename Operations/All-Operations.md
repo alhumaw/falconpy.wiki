@@ -346,6 +346,8 @@
 | <a href='Field-Schema#fdrschema_entities_field_get' title='fdrschema_entities_field_get'>fdrschema_entities_field_get</a> | [Field Schema](Field-Schema) | Fetch field schema by ID |
 | <a href='Event-Schema#fdrschema_queries_event_get' title='fdrschema_queries_event_get'>fdrschema_queries_event_get</a> | [Event Schema](Event-Schema) | Get list of event IDs given a particular query. |
 | <a href='Field-Schema#fdrschema_queries_field_get' title='fdrschema_queries_field_get'>fdrschema_queries_field_get</a> | [Field Schema](Field-Schema) | Get list of field IDs given a particular query. |
+| <a href='Downloads#fetchfilesdownloadinfo' title='FetchFilesDownloadInfo'>FetchFilesDownloadInfo</a> | [Downloads](Downloads) | Get files info and pre-signed download URLs. |
+| <a href='Downloads#fetchfilesdownloadinfov2' title='FetchFilesDownloadInfoV2'>FetchFilesDownloadInfoV2</a> | [Downloads](Downloads) | Get cloud security tools info and pre-signed download URLs. |
 | <a href='Kubernetes-Protection#findcontainersbycontainerruntimeversion' title='FindContainersByContainerRunTimeVersion'>FindContainersByContainerRunTimeVersion</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve containers by container_runtime_version |
 | <a href='Kubernetes-Protection#findcontainerscountaffectedbyzerodayvulnerabilities' title='FindContainersCountAffectedByZeroDayVulnerabilities'>FindContainersCountAffectedByZeroDayVulnerabilities</a> | [Kubernetes Protection](Kubernetes-Protection) | Retrieve containers count affected by zero day vulnerabilities |
 | <a href='Discover#get_accounts' title='get_accounts'>get_accounts</a> | [Discover](Discover) | Get details on accounts by providing one or more IDs. |
