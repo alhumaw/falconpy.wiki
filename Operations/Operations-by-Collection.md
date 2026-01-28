@@ -4,7 +4,7 @@
 # All Operations by Service Collection
 
 ![Total Service Collections](https://img.shields.io/badge/collections-101-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-![Total Operations](https://img.shields.io/badge/operations-1086-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+![Total Operations](https://img.shields.io/badge/operations-1091-yellowgreen?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
 
@@ -1223,43 +1223,48 @@
 ## IT Automation
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='IT-Automation#itautomationgetassociatedtasks' title='ITAutomationGetAssociatedTasks'>ITAutomationGetAssociatedTasks</a> | Retrieve tasks associated with the provided file ID |
 | <a href='IT-Automation#itautomationcombinedscheduledtasks' title='ITAutomationCombinedScheduledTasks'>ITAutomationCombinedScheduledTasks</a> | Returns full details of scheduled tasks matching the filter query parameter |
-| <a href='IT-Automation#itautomationrunlivequery' title='ITAutomationRunLiveQuery'>ITAutomationRunLiveQuery</a> | Run a live query |
-| <a href='IT-Automation#itautomationgetpolicies' title='ITAutomationGetPolicies'>ITAutomationGetPolicies</a> | Retrieve policies |
-| <a href='IT-Automation#itautomationcreatepolicy' title='ITAutomationCreatePolicy'>ITAutomationCreatePolicy</a> | Create a policy |
-| <a href='IT-Automation#itautomationupdatepolicies' title='ITAutomationUpdatePolicies'>ITAutomationUpdatePolicies</a> | Update policies |
-| <a href='IT-Automation#itautomationdeletepolicy' title='ITAutomationDeletePolicy'>ITAutomationDeletePolicy</a> | Delete a policy |
-| <a href='IT-Automation#itautomationgetscheduledtasks' title='ITAutomationGetScheduledTasks'>ITAutomationGetScheduledTasks</a> | Retrieve scheduled tasks |
-| <a href='IT-Automation#itautomationcreatescheduledtask' title='ITAutomationCreateScheduledTask'>ITAutomationCreateScheduledTask</a> | Create a scheduled task |
-| <a href='IT-Automation#itautomationupdatescheduledtask' title='ITAutomationUpdateScheduledTask'>ITAutomationUpdateScheduledTask</a> | Update a scheduled task |
-| <a href='IT-Automation#itautomationdeletescheduledtasks' title='ITAutomationDeleteScheduledTasks'>ITAutomationDeleteScheduledTasks</a> | Delete scheduled tasks |
-| <a href='IT-Automation#itautomationgettaskexecution' title='ITAutomationGetTaskExecution'>ITAutomationGetTaskExecution</a> | Retrieve a task execution |
-| <a href='IT-Automation#itautomationstarttaskexecution' title='ITAutomationStartTaskExecution'>ITAutomationStartTaskExecution</a> | Start a task execution |
 | <a href='IT-Automation#itautomationcanceltaskexecution' title='ITAutomationCancelTaskExecution'>ITAutomationCancelTaskExecution</a> | Cancel a task execution |
-| <a href='IT-Automation#itautomationreruntaskexecution' title='ITAutomationRerunTaskExecution'>ITAutomationRerunTaskExecution</a> | Rerun a task execution |
-| <a href='IT-Automation#itautomationgettaskexecutionhoststatus' title='ITAutomationGetTaskExecutionHostStatus'>ITAutomationGetTaskExecutionHostStatus</a> | Retrieve task execution host status |
-| <a href='IT-Automation#itautomationgetexecutionresultssearchstatus' title='ITAutomationGetExecutionResultsSearchStatus'>ITAutomationGetExecutionResultsSearchStatus</a> | Retrieve execution results search status |
-| <a href='IT-Automation#itautomationstartexecutionresultssearch' title='ITAutomationStartExecutionResultsSearch'>ITAutomationStartExecutionResultsSearch</a> | Start an execution results search |
-| <a href='IT-Automation#itautomationgetexecutionresults' title='ITAutomationGetExecutionResults'>ITAutomationGetExecutionResults</a> | Retrieve execution results |
-| <a href='IT-Automation#itautomationgettaskexecutionsbyquery' title='ITAutomationGetTaskExecutionsByQuery'>ITAutomationGetTaskExecutionsByQuery</a> | Retrieve task executions by query |
-| <a href='IT-Automation#itautomationgettaskgroupsbyquery' title='ITAutomationGetTaskGroupsByQuery'>ITAutomationGetTaskGroupsByQuery</a> | Retrieve task groups by query |
-| <a href='IT-Automation#itautomationgettasksbyquery' title='ITAutomationGetTasksByQuery'>ITAutomationGetTasksByQuery</a> | Retrieve tasks by query |
-| <a href='IT-Automation#itautomationupdatepolicyhostgroups' title='ITAutomationUpdatePolicyHostGroups'>ITAutomationUpdatePolicyHostGroups</a> | Update policy host groups |
-| <a href='IT-Automation#itautomationupdatepoliciesprecedence' title='ITAutomationUpdatePoliciesPrecedence'>ITAutomationUpdatePoliciesPrecedence</a> | Update policies precedence |
-| <a href='IT-Automation#itautomationgettaskgroups' title='ITAutomationGetTaskGroups'>ITAutomationGetTaskGroups</a> | Retrieve task groups |
-| <a href='IT-Automation#itautomationcreatetaskgroup' title='ITAutomationCreateTaskGroup'>ITAutomationCreateTaskGroup</a> | Create a task group |
-| <a href='IT-Automation#itautomationupdatetaskgroup' title='ITAutomationUpdateTaskGroup'>ITAutomationUpdateTaskGroup</a> | Update a task group |
-| <a href='IT-Automation#itautomationdeletetaskgroups' title='ITAutomationDeleteTaskGroups'>ITAutomationDeleteTaskGroups</a> | Delete task groups |
-| <a href='IT-Automation#itautomationgettasks' title='ITAutomationGetTasks'>ITAutomationGetTasks</a> | Retrieve tasks |
+| <a href='IT-Automation#itautomationcreatepolicy' title='ITAutomationCreatePolicy'>ITAutomationCreatePolicy</a> | Create a policy |
+| <a href='IT-Automation#itautomationcreatescheduledtask' title='ITAutomationCreateScheduledTask'>ITAutomationCreateScheduledTask</a> | Create a scheduled task |
 | <a href='IT-Automation#itautomationcreatetask' title='ITAutomationCreateTask'>ITAutomationCreateTask</a> | Create a task |
-| <a href='IT-Automation#itautomationupdatetask' title='ITAutomationUpdateTask'>ITAutomationUpdateTask</a> | Update a task |
+| <a href='IT-Automation#itautomationcreatetaskgroup' title='ITAutomationCreateTaskGroup'>ITAutomationCreateTaskGroup</a> | Create a task group |
+| <a href='IT-Automation#itautomationcreateusergroup' title='ITAutomationCreateUserGroup'>ITAutomationCreateUserGroup</a> | Create a user group |
+| <a href='IT-Automation#itautomationdeletepolicy' title='ITAutomationDeletePolicy'>ITAutomationDeletePolicy</a> | Delete a policy |
+| <a href='IT-Automation#itautomationdeletescheduledtasks' title='ITAutomationDeleteScheduledTasks'>ITAutomationDeleteScheduledTasks</a> | Delete scheduled tasks |
 | <a href='IT-Automation#itautomationdeletetask' title='ITAutomationDeleteTask'>ITAutomationDeleteTask</a> | Delete a task |
+| <a href='IT-Automation#itautomationdeletetaskgroups' title='ITAutomationDeleteTaskGroups'>ITAutomationDeleteTaskGroups</a> | Delete task groups |
+| <a href='IT-Automation#itautomationdeleteusergroup' title='ITAutomationDeleteUserGroup'>ITAutomationDeleteUserGroup</a> | Delete a user group |
+| <a href='IT-Automation#itautomationgetassociatedtasks' title='ITAutomationGetAssociatedTasks'>ITAutomationGetAssociatedTasks</a> | Retrieve tasks associated with the provided file ID |
+| <a href='IT-Automation#itautomationgetexecutionresults' title='ITAutomationGetExecutionResults'>ITAutomationGetExecutionResults</a> | Retrieve execution results |
+| <a href='IT-Automation#itautomationgetexecutionresultssearchstatus' title='ITAutomationGetExecutionResultsSearchStatus'>ITAutomationGetExecutionResultsSearchStatus</a> | Retrieve execution results search status |
+| <a href='IT-Automation#itautomationgetpolicies' title='ITAutomationGetPolicies'>ITAutomationGetPolicies</a> | Retrieve policies |
+| <a href='IT-Automation#itautomationgetscheduledtasks' title='ITAutomationGetScheduledTasks'>ITAutomationGetScheduledTasks</a> | Retrieve scheduled tasks |
+| <a href='IT-Automation#itautomationgettaskexecution' title='ITAutomationGetTaskExecution'>ITAutomationGetTaskExecution</a> | Retrieve a task execution |
+| <a href='IT-Automation#itautomationgettaskexecutionhoststatus' title='ITAutomationGetTaskExecutionHostStatus'>ITAutomationGetTaskExecutionHostStatus</a> | Retrieve task execution host status |
+| <a href='IT-Automation#itautomationgettaskexecutionsbyquery' title='ITAutomationGetTaskExecutionsByQuery'>ITAutomationGetTaskExecutionsByQuery</a> | Retrieve task executions by query |
+| <a href='IT-Automation#itautomationgettaskgroups' title='ITAutomationGetTaskGroups'>ITAutomationGetTaskGroups</a> | Retrieve task groups |
+| <a href='IT-Automation#itautomationgettaskgroupsbyquery' title='ITAutomationGetTaskGroupsByQuery'>ITAutomationGetTaskGroupsByQuery</a> | Retrieve task groups by query |
+| <a href='IT-Automation#itautomationgettasks' title='ITAutomationGetTasks'>ITAutomationGetTasks</a> | Retrieve tasks |
+| <a href='IT-Automation#itautomationgettasksbyquery' title='ITAutomationGetTasksByQuery'>ITAutomationGetTasksByQuery</a> | Retrieve tasks by query |
+| <a href='IT-Automation#itautomationgetusergroup' title='ITAutomationGetUserGroup'>ITAutomationGetUserGroup</a> | Retrieve a user group |
 | <a href='IT-Automation#itautomationquerypolicies' title='ITAutomationQueryPolicies'>ITAutomationQueryPolicies</a> | Query policies |
+| <a href='IT-Automation#itautomationreruntaskexecution' title='ITAutomationRerunTaskExecution'>ITAutomationRerunTaskExecution</a> | Rerun a task execution |
+| <a href='IT-Automation#itautomationrunlivequery' title='ITAutomationRunLiveQuery'>ITAutomationRunLiveQuery</a> | Run a live query |
 | <a href='IT-Automation#itautomationsearchscheduledtasks' title='ITAutomationSearchScheduledTasks'>ITAutomationSearchScheduledTasks</a> | Search scheduled tasks |
 | <a href='IT-Automation#itautomationsearchtaskexecutions' title='ITAutomationSearchTaskExecutions'>ITAutomationSearchTaskExecutions</a> | Search task executions |
 | <a href='IT-Automation#itautomationsearchtaskgroups' title='ITAutomationSearchTaskGroups'>ITAutomationSearchTaskGroups</a> | Search task groups |
 | <a href='IT-Automation#itautomationsearchtasks' title='ITAutomationSearchTasks'>ITAutomationSearchTasks</a> | Search tasks |
+| <a href='IT-Automation#itautomationsearchusergroup' title='ITAutomationSearchUserGroup'>ITAutomationSearchUserGroup</a> | Search user groups |
+| <a href='IT-Automation#itautomationstartexecutionresultssearch' title='ITAutomationStartExecutionResultsSearch'>ITAutomationStartExecutionResultsSearch</a> | Start an execution results search |
+| <a href='IT-Automation#itautomationstarttaskexecution' title='ITAutomationStartTaskExecution'>ITAutomationStartTaskExecution</a> | Start a task execution |
+| <a href='IT-Automation#itautomationupdatepolicies' title='ITAutomationUpdatePolicies'>ITAutomationUpdatePolicies</a> | Update policies |
+| <a href='IT-Automation#itautomationupdatepoliciesprecedence' title='ITAutomationUpdatePoliciesPrecedence'>ITAutomationUpdatePoliciesPrecedence</a> | Update policies precedence |
+| <a href='IT-Automation#itautomationupdatepolicyhostgroups' title='ITAutomationUpdatePolicyHostGroups'>ITAutomationUpdatePolicyHostGroups</a> | Update policy host groups |
+| <a href='IT-Automation#itautomationupdatescheduledtask' title='ITAutomationUpdateScheduledTask'>ITAutomationUpdateScheduledTask</a> | Update a scheduled task |
+| <a href='IT-Automation#itautomationupdatetask' title='ITAutomationUpdateTask'>ITAutomationUpdateTask</a> | Update a task |
+| <a href='IT-Automation#itautomationupdatetaskgroup' title='ITAutomationUpdateTaskGroup'>ITAutomationUpdateTaskGroup</a> | Update a task group |
+| <a href='IT-Automation#itautomationupdateusergroup' title='ITAutomationUpdateUserGroup'>ITAutomationUpdateUserGroup</a> | Update a user group |
 
 
 
