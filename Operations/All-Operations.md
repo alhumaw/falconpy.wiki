@@ -171,6 +171,11 @@
 | <a href='D4C-Registration#created4cawsaccount' title='CreateD4CAwsAccount'>CreateD4CAwsAccount</a> | [D4C Registration](D4C-Registration) | Creates a new account in our system for a customer and generates a script for them to run in their AWS cloud environment to grant us access. |
 | <a href='D4C-Registration#created4cgcpaccount' title='CreateD4CGCPAccount'>CreateD4CGCPAccount</a> | [D4C Registration](D4C-Registration) | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
 | <a href='Cloud-Snapshots#createdeploymententity' title='CreateDeploymentEntity'>CreateDeploymentEntity</a> | [Cloud Snapshots](Cloud-Snapshots) | Launch a snapshot scan for a given cloud asset. |
+| <a href='NGSIEM#createdashboardfromtemplate' title='CreateDashboardFromTemplate'>CreateDashboardFromTemplate</a> | [NGSIEM](NGSIEM) | Create a dashboard from a template. |
+| <a href='NGSIEM#createlookupfile' title='CreateLookupFile'>CreateLookupFile</a> | [NGSIEM](NGSIEM) | Create a new lookup file. |
+| <a href='NGSIEM#createparser' title='CreateParser'>CreateParser</a> | [NGSIEM](NGSIEM) | Create a new parser. |
+| <a href='NGSIEM#createparserfromtemplate' title='CreateParserFromTemplate'>CreateParserFromTemplate</a> | [NGSIEM](NGSIEM) | Create a parser from a template. |
+| <a href='NGSIEM#createsavedquery' title='CreateSavedQuery'>CreateSavedQuery</a> | [NGSIEM](NGSIEM) | Create a new saved query. |
 | <a href='Device-Control-Policies#createdevicecontrolpolicies' title='createDeviceControlPolicies'>createDeviceControlPolicies</a> | [Device Control Policies](Device-Control-Policies) | Create Device Control Policies by specifying details about the policy to create |
 | <a href='D4C-Registration#creatediscovercloudazureaccount' title='CreateDiscoverCloudAzureAccount'>CreateDiscoverCloudAzureAccount</a> | [D4C Registration](D4C-Registration) | Creates a new account in our system for a customer and generates a script for them to run in their cloud environment to grant us access. |
 | <a href='ASPM#createexecutornode' title='CreateExecutorNode'>CreateExecutorNode</a> | [ASPM](ASPM) | Create a new relay node |
@@ -239,6 +244,10 @@
 | <a href='CSPM-Registration#deletecspmazuremanagementgroup' title='DeleteCSPMAzureManagementGroup'>DeleteCSPMAzureManagementGroup</a> | [CSPM Registration](CSPM-Registration) | Deletes Azure management groups from the system. |
 | <a href='CSPM-Registration#deletecspmgcpaccount' title='DeleteCSPMGCPAccount'>DeleteCSPMGCPAccount</a> | [CSPM Registration](CSPM-Registration) | Deletes a GCP account from the system. |
 | <a href='D4C-Registration#deleted4cgcpaccount' title='DeleteD4CGCPAccount'>DeleteD4CGCPAccount</a> | [D4C Registration](D4C-Registration) | Deletes a GCP account from the system. |
+| <a href='NGSIEM#deletedashboard' title='DeleteDashboard'>DeleteDashboard</a> | [NGSIEM](NGSIEM) | Delete a dashboard. |
+| <a href='NGSIEM#deletelookupfile' title='DeleteLookupFile'>DeleteLookupFile</a> | [NGSIEM](NGSIEM) | Delete a lookup file. |
+| <a href='NGSIEM#deleteparser' title='DeleteParser'>DeleteParser</a> | [NGSIEM](NGSIEM) | Delete a parser. |
+| <a href='NGSIEM#deletesavedquery' title='DeleteSavedQuery'>DeleteSavedQuery</a> | [NGSIEM](NGSIEM) | Delete a saved query. |
 | <a href='Device-Control-Policies#deletedevicecontrolpolicies' title='deleteDeviceControlPolicies'>deleteDeviceControlPolicies</a> | [Device Control Policies](Device-Control-Policies) | Delete a set of Device Control Policies by specifying their IDs |
 | <a href='MSSP#deletedroles' title='deletedRoles'>deletedRoles</a> | [MSSP (Flight Control)](MSSP) | Delete links or additional roles between user groups and CID groups. User group ID and CID group ID have to be specified in request. Only specified roles are removed if specified in request payload, else association between User Group and CID group is dissolved completely (if no roles specified). |
 | <a href='Recon#deleteexportjobsv1' title='DeleteExportJobsV1'>DeleteExportJobsV1</a> | [Recon](Recon) | Delete export jobs (and their associated file(s)) based on their IDs. |
@@ -461,6 +470,7 @@
 | <a href='D4C-Registration#getd4cgcpuserscripts' title='GetD4CGCPUserScripts'>GetD4CGCPUserScripts</a> | [D4C Registration](D4C-Registration) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment |
 | <a href='D4C-Registration#getd4cgcpserviceaccountsext' title='GetD4CGCPServiceAccountsExt'>GetD4CGCPServiceAccountsExt</a> | [D4C Registration](D4C-Registration) | Returns the service account id and client email for external clients. |
 | <a href='D4C-Registration#getd4cgcpuserscriptsattachment' title='GetD4CGCPUserScriptsAttachment'>GetD4CGCPUserScriptsAttachment</a> | [D4C Registration](D4C-Registration) | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+| <a href='NGSIEM#getdashboardtemplate' title='GetDashboardTemplate'>GetDashboardTemplate</a> | [NGSIEM](NGSIEM) | Get a dashboard template. |
 | <a href='Device-Control-Policies#getdefaultdevicecontrolpolicies' title='getDefaultDeviceControlPolicies'>getDefaultDeviceControlPolicies</a> | [Device Control Policies](Device-Control-Policies) | Retrieve the configuration for a Default Device Control Policy |
 | <a href='Device-Control-Policies#getdefaultdevicecontrolsettings' title='getDefaultDeviceControlSettings'>getDefaultDeviceControlSettings</a> | [Device Control Policies](Device-Control-Policies) | Get default device control settings (USB and Bluetooth). |
 | <a href='Delivery-Settings#getdeliverysettings' title='GetDeliverySettings'>GetDeliverySettings</a> | [Delivery Settings](Delivery-Settings) | Get Delivery Settings. |
@@ -516,6 +526,7 @@
 | <a href='IOA-Exclusions#getioaexclusionsv1' title='getIOAExclusionsV1'>getIOAExclusionsV1</a> | [IOA Exclusions](IOA-Exclusions) | Get a set of IOA Exclusions by specifying their IDs |
 | <a href='Intel#getlatestintelrulefile' title='GetLatestIntelRuleFile'>GetLatestIntelRuleFile</a> | [Intel](Intel) | Download the latest rule set. |
 | <a href='Kubernetes-Protection#getlocations' title='GetLocations'>GetLocations</a> | [Kubernetes Protection](Kubernetes-Protection) | Provides the cloud locations acknowledged by the Kubernetes Protection service |
+| <a href='NGSIEM#getlookupfile' title='GetLookupFile'>GetLookupFile</a> | [NGSIEM](NGSIEM) | Get a lookup file. |
 | <a href='NGSIEM#getlookupv1' title='GetLookupV1'>GetLookupV1</a> | [NGSIEM](NGSIEM) | Download lookup file from NGSIEM. |
 | <a href='NGSIEM#getlookupfrompackagewithnamespacev1' title='GetLookupFromPackageWithNamespaceV1'>GetLookupFromPackageWithNamespaceV1</a> | [NGSIEM](NGSIEM) | Download lookup file in namespaced package from NGSIEM. |
 | <a href='NGSIEM#getlookupfrompackagev1' title='GetLookupFromPackageV1'>GetLookupFromPackageV1</a> | [NGSIEM](NGSIEM) | Download lookup file in package from NGSIEM. |
