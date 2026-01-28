@@ -333,6 +333,7 @@
 ## Cloud Snapshots
 | Operation ID | Description |
 | :--- | :--- |
+| <a href='Cloud-Snapshots#combineddetections' title='CombinedDetections'>CombinedDetections</a> | Search IaC Detections using a query in Falcon Query Language. |
 | <a href='Cloud-Snapshots#getcredentialsmixin0' title='GetCredentialsMixin0'>GetCredentialsMixin0</a> | Retrieve the registry credentials. |
 | <a href='Cloud-Snapshots#getcredentialsiac' title='GetCredentialsIAC'>GetCredentialsIAC</a> | Retrieve the registry credentials (external endpoint). |
 | <a href='Cloud-Snapshots#createdeploymententity' title='CreateDeploymentEntity'>CreateDeploymentEntity</a> | Launch a snapshot scan for a given cloud asset. |
