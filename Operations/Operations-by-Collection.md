@@ -196,6 +196,8 @@
 | <a href='Cloud-AWS-Registration#cloud_registration_aws_delete_account' title='cloud_registration_aws_delete_account'>cloud_registration_aws_delete_account</a> | Deletes an existing AWS account or organization in our system. |
 | <a href='Cloud-AWS-Registration#cloud_registration_aws_update_account' title='cloud_registration_aws_update_account'>cloud_registration_aws_update_account</a> | Patches a existing account in our system for a customer. |
 | <a href='Cloud-AWS-Registration#cloud_registration_aws_query_accounts' title='cloud_registration_aws_query_accounts'>cloud_registration_aws_query_accounts</a> | Retrieve existing AWS accounts by account IDs. |
+| <a href='Cloud-AWS-Registration#cloud_registration_aws_trigger_health_check' title='cloud_registration_aws_trigger_health_check'>cloud_registration_aws_trigger_health_check</a> | Trigger a health check for AWS accounts. |
+| <a href='Cloud-AWS-Registration#cloud_registration_aws_validate_accounts' title='cloud_registration_aws_validate_accounts'>cloud_registration_aws_validate_accounts</a> | Validate AWS account configuration. |
 
 > Back to [Table of Contents](#table-of-contents)
 
