@@ -14,7 +14,7 @@
 | [Alerts](#alerts) | [API Integrations](#api-integrations) | [ASPM](#aspm) | [CAO Hunting](#cao-hunting) | [Case Management](#case-management) |
 | [Certificate Based Exclusions](#certificate-based-exclusions) | [Cloud AWS Registration](#cloud-aws-registration) | [Cloud Azure Registration](#cloud-azure-registration) | [Cloud Connect AWS](#cloud-connect-aws)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) |
 | [Cloud GCP Registration](#cloud-gcp-registration) | [Cloud OCI Registration](#cloud-oci-registration) | [Cloud Security Assets](#cloud-security-assets) | [Cloud Security Compliance](#cloud-security-compliance) |
-| [Cloud Snapshots](#cloud-snapshots) |
+| [Cloud Security Detections](#cloud-security-detections) | [Cloud Snapshots](#cloud-snapshots) |
 | [Configuration Assessment](#configuration-assessment) | [Configuration Assessment Evaluation Logic](#configuration-assessment-evaluation-logic) | [Container Alerts](#container-alerts) | [Container Detections](#container-detections) |
 | [Container Image Compliance](#container-image-compliance) | [Container Images](#container-images) | [Container Packages](#container-packages) | [Container Vulnerabilities](#container-vulnerabilities) |
 | [Content Update Policies](#content-update-policies) | [Correlation Rules](#correlation-rules) | [CSPM Registration](#cspm-registration) | [Custom IOA](#custom-ioa) |
@@ -274,6 +274,14 @@
 | :--- | :--- |
 | <a href='Cloud-Security-Compliance#cloud_compliance_framework_posture_summaries' title='cloud_compliance_framework_posture_summaries'>cloud_compliance_framework_posture_summaries</a> | Get cloud compliance framework posture summaries. |
 | <a href='Cloud-Security-Compliance#cloud_compliance_rule_posture_summaries' title='cloud_compliance_rule_posture_summaries'>cloud_compliance_rule_posture_summaries</a> | Get cloud compliance rule posture summaries. |
+
+> Back to [Table of Contents](#table-of-contents)
+
+## Cloud Security Detections
+| Operation ID | Description |
+| :--- | :--- |
+| <a href='Cloud-Security-Detections#cspm_evaluations_iom_entities' title='cspm_evaluations_iom_entities'>cspm_evaluations_iom_entities</a> | Get CSPM evaluation IOM entities. |
+| <a href='Cloud-Security-Detections#cspm_evaluations_iom_queries' title='cspm_evaluations_iom_queries'>cspm_evaluations_iom_queries</a> | Query CSPM evaluation IOMs. |
 
 > Back to [Table of Contents](#table-of-contents)
 
