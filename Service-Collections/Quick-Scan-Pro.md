@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.3-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.5-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -47,6 +47,7 @@ Uploads a file to be further analyzed with QuickScan Pro. The samples expire aft
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __file__ | ![Service Class Support](https://img.shields.io/badge/-Required-red) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _file_ | Binary file to be uploaded. Max file size: 256 MB. |
+| __file_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _string_ | Name of the file being uploaded. |
 | __scan__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _boolean_ | If `True`, after upload, it starts scanning immediately. Default scan mode is `False`. |
 
 #### Usage
@@ -63,7 +64,7 @@ falcon = QuickScanPro(client_id=CLIENT_ID,
 scan_file = "file_to_scan.ext"
 
 with open(scan_file, "rb") as file_upload:
-    response = falcon.upload_file(file=file_upload.read(), scan=boolean)
+    response = falcon.upload_file(file=file_upload.read(), file_name=scan_file, scan=boolean)
 
 print(response)
 ```
@@ -80,7 +81,7 @@ falcon = QuickScanPro(client_id=CLIENT_ID,
 scan_file = "file_to_scan.ext"
 
 with open(scan_file, "rb") as file_upload:
-    response = falcon.UploadFileQuickScanPro(file=file_upload.read(), scan=boolean)
+    response = falcon.UploadFileQuickScanPro(file=file_upload.read(), file_name=scan_file, scan=boolean)
 
 print(response)
 ```
@@ -95,6 +96,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 form_payload = {
+    "file_name": scan_file,
     "scan": boolean
 }
 
