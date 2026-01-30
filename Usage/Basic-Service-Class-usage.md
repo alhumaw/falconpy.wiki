@@ -216,8 +216,10 @@ Documentation regarding specific API operations can be found in the related serv
 | Name | Purpose | Returns |
 | :-- | :-- | :-- |
 | `authenticated`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)  | Method handler that returns the current authentication state. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
-| `login` | Performs a request for a bearer token and updates the authentication objects current state. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
-| `logout` | Revokes the current API bearer token and updates the objects current state. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
+| `login` | This method allows login using existing parent credentials to a child tenant by providing the member_cid argument only. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
+| `logout` | This method allows logout using existing parent credentials to a child tenant by providing the member_cid argument only. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
+| `child_login` | Performs a request for a bearer token and updates the authentication objects current state. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
+| `child_logout` | Revokes the current API bearer token and updates the objects current state. | ![Dictionary](https://img.shields.io/badge/-dictionary-grey) |
 | `token_expired`<BR/><BR/>![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Method handler that returns the current token expiration status. | ![Boolean](https://img.shields.io/badge/-boolean-blue) |
 
 ### Properties
