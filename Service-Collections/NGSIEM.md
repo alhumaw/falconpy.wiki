@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.5-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -17,6 +17,28 @@
 | <table><tr><td colspan='2'>__[StartSearchV1](#startsearchv1)__</td></tr><tr><td>PEP8</td><td>[start_search](#startsearchv1)</td></tr></table> | Initiate a NGSIEM search. |
 | <table><tr><td colspan='2'>__[GetSearchStatusV1](#getsearchstatusv1)__</td></tr><tr><td>PEP8</td><td>[get_search_status](#getsearchstatusv1)</td></tr></table> | Get status of a NGSIEM search. |
 | <table><tr><td colspan='2'>__[StopSearchV1](#stopsearchv1)__</td></tr><tr><td>PEP8</td><td>[stop_search](#stopsearchv1)</td></tr></table> | Stop a NGSIEM search. |
+| <table><tr><td colspan='2'>__[GetDashboardTemplate](#getdashboardtemplate)__</td></tr><tr><td>PEP8</td><td>[get_dashboard_template](#getdashboardtemplate)</td></tr></table> | Get dashboard template by ID. |
+| <table><tr><td colspan='2'>__[CreateDashboardFromTemplate](#createdashboardfromtemplate)__</td></tr><tr><td>PEP8</td><td>[create_dashboard_from_template](#createdashboardfromtemplate)</td></tr></table> | Create dashboard from template. |
+| <table><tr><td colspan='2'>__[UpdateDashboardFromTemplate](#updatedashboardfromtemplate)__</td></tr><tr><td>PEP8</td><td>[update_dashboard_from_template](#updatedashboardfromtemplate)</td></tr></table> | Update dashboard from template. |
+| <table><tr><td colspan='2'>__[DeleteDashboard](#deletedashboard)__</td></tr><tr><td>PEP8</td><td>[delete_dashboard](#deletedashboard)</td></tr></table> | Delete dashboard. |
+| <table><tr><td colspan='2'>__[GetLookupFile](#getlookupfile)__</td></tr><tr><td>PEP8</td><td>[get_lookup_file](#getlookupfile)</td></tr></table> | Get lookup file by ID. |
+| <table><tr><td colspan='2'>__[CreateLookupFile](#createlookupfile)__</td></tr><tr><td>PEP8</td><td>[create_lookup_file](#createlookupfile)</td></tr></table> | Create lookup file. |
+| <table><tr><td colspan='2'>__[UpdateLookupFile](#updatelookupfile)__</td></tr><tr><td>PEP8</td><td>[update_lookup_file](#updatelookupfile)</td></tr></table> | Update lookup file. |
+| <table><tr><td colspan='2'>__[DeleteLookupFile](#deletelookupfile)__</td></tr><tr><td>PEP8</td><td>[delete_lookup_file](#deletelookupfile)</td></tr></table> | Delete lookup file. |
+| <table><tr><td colspan='2'>__[GetParserTemplate](#getparsertemplate)__</td></tr><tr><td>PEP8</td><td>[get_parser_template](#getparsertemplate)</td></tr></table> | Get parser template by ID. |
+| <table><tr><td colspan='2'>__[CreateParserFromTemplate](#createparserfromtemplate)__</td></tr><tr><td>PEP8</td><td>[create_parser_from_template](#createparserfromtemplate)</td></tr></table> | Create Parser in NGSIEM.from template. |
+| <table><tr><td colspan='2'>__[GetParser](#getparser)__</td></tr><tr><td>PEP8</td><td>[get_parser](#getparser)</td></tr></table> | Get parser by ID. |
+| <table><tr><td colspan='2'>__[CreateParser](#createparser)__</td></tr><tr><td>PEP8</td><td>[create_parser](#createparser)</td></tr></table> | Create Parser in NGSIEM. |
+| <table><tr><td colspan='2'>__[UpdateParser](#updateparser)__</td></tr><tr><td>PEP8</td><td>[update_parser](#updateparser)</td></tr></table> | Update parser. |
+| <table><tr><td colspan='2'>__[DeleteParser](#deleteparser)__</td></tr><tr><td>PEP8</td><td>[delete_parser](#deleteparser)</td></tr></table> | Delete Parser in NGSIEM. |
+| <table><tr><td colspan='2'>__[GetSavedQueryTemplate](#getsavedquerytemplate)__</td></tr><tr><td>PEP8</td><td>[get_saved_query_template](#getsavedquerytemplate)</td></tr></table> | Retrieve Saved Query in NGSIEM as LogScale YAML Template.by ID. |
+| <table><tr><td colspan='2'>__[CreateSavedQuery](#createsavedquery)__</td></tr><tr><td>PEP8</td><td>[create_saved_query](#createsavedquery)</td></tr></table> | Create Saved Query from LogScale YAML Template in NGSIEM. |
+| <table><tr><td colspan='2'>__[UpdateSavedQueryFromTemplate](#updatesavedqueryfromtemplate)__</td></tr><tr><td>PEP8</td><td>[update_saved_query_from_template](#updatesavedqueryfromtemplate)</td></tr></table> | Update Saved Query from LogScale YAML Template in NGSIEM. |
+| <table><tr><td colspan='2'>__[DeleteSavedQuery](#deletesavedquery)__</td></tr><tr><td>PEP8</td><td>[delete_saved_query](#deletesavedquery)</td></tr></table> | Delete Saved Query in NGSIEM. |
+| <table><tr><td colspan='2'>__[ListDashboards](#listdashboards)__</td></tr><tr><td>PEP8</td><td>[list_dashboards](#listdashboards)</td></tr></table> | List dashboards. |
+| <table><tr><td colspan='2'>__[ListLookupFiles](#listlookupfiles)__</td></tr><tr><td>PEP8</td><td>[list_lookup_files](#listlookupfiles)</td></tr></table> | List lookup files. |
+| <table><tr><td colspan='2'>__[ListParsers](#listparsers)__</td></tr><tr><td>PEP8</td><td>[list_parsers](#listparsers)</td></tr></table> | List parsers. |
+| <table><tr><td colspan='2'>__[ListSavedQueries](#listsavedqueries)__</td></tr><tr><td>PEP8</td><td>[list_saved_queries](#listsavedqueries)</td></tr></table> | List saved queries. |
 
 #### Passing credentials
 > **WARNING**
@@ -580,3 +602,1839 @@ response = falcon.command("StopSearchV1", repository="string", id="string")
 print(response)
 ```
 
+### GetDashboardTemplate
+Get dashboard template by ID.
+
+#### PEP8 method name
+*get_dashboard_template*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ngsiem-content/entities/dashboards-template/v1`|
+
+#### Required Scope
+![ngsiem:read](https://img.shields.io/badge/NGSIEM_Dashboards-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Dashboard ID value. |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of search domain (view or repo), options; all, falcon, third-party, dashboards. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.get_dashboard_template(ids="string", search_domain="string")
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.GetDashboardTemplate(ids="string", search_domain="string")
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetDashboardTemplate", ids="string", search_domain="string")
+
+print(response)
+```
+
+### CreateDashboardFromTemplate
+Create Dashboard from LogScale YAML Template in NGSIEM.
+
+#### PEP8 method name
+*create_dashboard_from_template*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ngsiem-content/entities/dashboards-template/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Dashboards-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG+i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Name of search domain (view or repo), options; all, falcon, third-party. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Name of the dashboard. |
+| __yaml_template__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | LogScale dashboard YAML template content, see schema at https://schemas.humio.com/. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+yaml_content = """
+name: Sample Dashboard
+description: A sample dashboard for testing
+widgets:
+  - query: "source=falcon | stats count"
+    type: chart
+"""
+
+response = falcon.create_dashboard_from_template(search_domain="falcon",
+                                                 name="My Dashboard",
+                                                 yaml_template=yaml_content
+                                                 )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+yaml_content = """
+name: Sample Dashboard
+description: A sample dashboard for testing
+widgets:
+  - query: "source=falcon | stats count"
+    type: chart
+"""
+
+response = falcon.CreateDashboardFromTemplate(search_domain="falcon",
+                                              name="My Dashboard",
+                                              yaml_template=yaml_content
+                                              )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+yaml_content = """
+name: Sample Dashboard
+description: A sample dashboard for testing
+widgets:
+  - query: "source=falcon | stats count"
+    type: chart
+"""
+
+response = falcon.command("CreateDashboardFromTemplate",
+                          search_domain="falcon",
+                          name="My Dashboard",
+                          yaml_template=yaml_content
+                          )
+
+print(response)
+```
+
+### UpdateDashboardFromTemplate
+Update Dashboard from LogScale YAML Template in NGSIEM. Please note a successful update will result in a new ID value being returned.
+
+#### PEP8 method name
+*update_dashboard_from_template*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-purple) | `/ngsiem-content/entities/dashboards-template/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Dashboards-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Name of search domain (view or repo), options; all, falcon, third-party. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | ID of the dashboard. |
+| __yaml_template__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | LogScale dashboard YAML template content, see schema at https://schemas.humio.com/. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.update_dashboard_from_template(search_domain="string",
+                                                 name="string",
+                                                 yaml_template="string"
+                                                 )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.UpdateDashboardFromTemplate(search_domain="string",
+                                              name="string",
+                                              yaml_template="string"
+                                              )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("UpdateDashboardFromTemplate",
+                          search_domain="string",
+                          name="string",
+                          yaml_template="string"
+                          )
+
+print(response)
+```
+
+### DeleteDashboard
+Delete Dashboard in NGSIEM.
+
+#### PEP8 method name
+*delete_dashboard*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/ngsiem-content/entities/dashboards/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Dashboards-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Dashboard ID value. |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of search domain (view or repo), options; all, falcon, third-party. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.delete_dashboard(ids="string",
+                                   search_domain="string"
+                                   )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.DeleteDashboard(ids="string",
+                                  search_domain="string"
+                                  )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("DeleteDashboard",
+                          ids="string",
+                          search_domain="string"
+                          )
+
+print(response)
+```
+
+### GetLookupFile
+Retrieve Lookup File in NGSIEM.
+
+#### PEP8 method name
+*get_lookup_file*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ngsiem-content/entities/lookupfiles/v1`|
+
+#### Required Scope
+![ngsiem:read](https://img.shields.io/badge/NGSIEM_Lookup_Files-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filename__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Lookup file filename. |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of search domain (view or repo), options; all, falcon, third-party, dashboards, parsers-repository. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.get_lookup_file(filename="string",
+                                  search_domain="string"
+                                  )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.GetLookupFile(filename="string",
+                                search_domain="string"
+                                )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetLookupFile",
+                          filename="string",
+                          search_domain="string"
+                          )
+
+print(response)
+```
+
+### CreateLookupFile
+Create Lookup File in NGSIEM.
+
+#### PEP8 method name
+*create_lookup_file*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ngsiem-content/entities/lookupfiles/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Lookup_Files-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Name of search domain (view or repo), options; all, falcon, third-party, parsers-repository. |
+| __filename__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Filename of the lookup file to create. |
+| __file__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | File content to upload. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+with open("file", "rb") as file:
+    binary_data = file.read()
+
+response = falcon.create_lookup_file(search_domain="string",
+                                     filename="file",
+                                     file=binary_data
+                                     )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+with open("file", "rb") as file:
+    binary_data = file.read()
+
+response = falcon.CreateLookupFile(search_domain="string",
+                                   filename="file",
+                                   file=binary_data
+                                   )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+with open("file", "rb") as file:
+    binary_data = file.read()
+
+response = falcon.command("CreateLookupFile",
+                          search_domain="string",
+                          filename="file",
+                          file=binary_data
+                          )
+
+print(response)
+```
+
+### UpdateLookupFile
+Update Lookup File in NGSIEM.
+
+#### PEP8 method name
+*update_lookup_file*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-purple) | `/ngsiem-content/entities/lookupfiles/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Lookup_Files-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Name of search domain (view or repo), options; all, falcon, third-party, parsers-repository. |
+| __filename__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Filename of the lookup file to update. |
+| __file__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | File content to upload. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.update_lookup_file(search_domain="string",
+                                     filename="string",
+                                     file="string"
+                                     )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.UpdateLookupFile(search_domain="string",
+                                   filename="string",
+                                   file="string"
+                                   )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "search_domain": "string",
+    "filename": "string",
+    "file": "string"
+}
+
+response = falcon.command("UpdateLookupFile", data=body_payload)
+
+print(response)
+```
+
+### DeleteLookupFile
+Delete Lookup File in NGSIEM.
+
+#### PEP8 method name
+*delete_lookup_file*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/ngsiem-content/entities/lookupfiles/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Lookup_Files-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filename__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Lookup file filename. |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of search domain (view or repo), options; all, falcon, third-party, parsers-repository. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.delete_lookup_file(filename="string",
+                                     search_domain="string"
+                                     )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.DeleteLookupFile(filename="string",
+                                   search_domain="string"
+                                   )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("DeleteLookupFile",
+                          filename="string",
+                          search_domain="string"
+                          )
+
+print(response)
+```
+
+### GetParserTemplate
+Retrieve Parser in NGSIEM as LogScale YAML Template.
+
+#### PEP8 method name
+*get_parser_template*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ngsiem-content/entities/parsers-template/v1`|
+
+#### Required Scope
+![ngsiem:read](https://img.shields.io/badge/NGSIEM_Parsers-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Parser ID value |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of repository, options; parsers-repository |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.get_parser_template(ids="string",
+                                      repository="string"
+                                      )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.GetParserTemplate(ids="string",
+                                    repository="string"
+                                    )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetParserTemplate",
+                          ids="string",
+                          repository="string"
+                          )
+
+print(response)
+```
+
+### CreateParserFromTemplate
+Create Parser from LogScale YAML Template in NGSIEM.
+
+#### PEP8 method name
+*create_parser_from_template*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ngsiem-content/entities/parsers-template/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Parsers-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Name of repository, options; parsers-repository. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Name of the parser. |
+| __yaml_template__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | LogScale Parser YAML template content, see schema at https://schemas.humio.com/. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.create_parser_from_template(repository="string",
+                                              name="string",
+                                              yaml_template="string"
+                                              )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.CreateParserFromTemplate(repository="string",
+                                           name="string",
+                                           yaml_template="string"
+                                           )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "repository": "string",
+    "name": "string",
+    "yaml_template": "string"
+}
+
+response = falcon.command("CreateParserFromTemplate", data=body_payload)
+
+print(response)
+```
+
+### GetParser
+Retrieve Parser in NGSIEM.
+
+#### PEP8 method name
+*get_parser*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ngsiem-content/entities/parsers/v1`|
+
+#### Required Scope
+![ngsiem:read](https://img.shields.io/badge/NGSIEM_Parsers-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Parser ID value |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of repository, options; parsers-repository |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.get_parser(ids="string",
+                             repository="string"
+                             )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.GetParser(ids="string",
+                            repository="string"
+                            )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetParser",
+                          ids="string",
+                          repository="string"
+                          )
+
+print(response)
+```
+
+### CreateParser
+Create Parser in NGSIEM.
+
+#### PEP8 method name
+*create_parser*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ngsiem-content/entities/parsers/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Parsers-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. Not required if using other keywords. |
+| __fields_to_be_removed_before_parsing__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to remove before parsing. String or list of strings. |
+| __fields_to_tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to tag. String or list of strings. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser name. |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser repository. |
+| __script__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser script. |
+| __test_cases__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list_ | List of test cases to apply to the parser. List of dictionaries. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.create_parser(name="MyParser",
+                                repository="parsers-repository",
+                                script="parseJson()",
+                                fields_to_tag=["field1", "field2"]
+                                )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.CreateParser(name="MyParser",
+                               repository="parsers-repository",
+                               script="parseJson()",
+                               fields_to_tag=["field1", "field2"]
+                               )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "name": "MyParser",
+    "repository": "parsers-repository",
+    "script": "parseJson()",
+    "fields_to_tag": ["field1", "field2"]
+}
+
+response = falcon.command("CreateParser", body=body_payload)
+
+print(response)
+```
+
+### UpdateParser
+Update Parser in NGSIEM. Please note that name changes are not supported, but rather should be created as a new parser.
+
+#### PEP8 method name
+*update_parser*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-purple) | `/ngsiem-content/entities/parsers/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Parsers-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. Not required if using other keywords. |
+| __fields_to_be_removed_before_parsing__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to remove before parsing. String or list of strings. |
+| __fields_to_tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to tag. String or list of strings. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | ID of the parser to be updated. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser name. |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser repository. |
+| __script__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser script. |
+| __test_cases__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list_ | List of test cases to apply to the parser. List of dictionaries. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.update_parser(id="parser_id_string",
+                                script="parseJson() | updated script",
+                                fields_to_tag=["field1", "field2", "field3"]
+                                )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.UpdateParser(id="parser_id_string",
+                               script="parseJson() | updated script",
+                               fields_to_tag=["field1", "field2", "field3"]
+                               )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "id": "parser_id_string",
+    "script": "parseJson() | updated script",
+    "fields_to_tag": ["field1", "field2", "field3"]
+}
+
+response = falcon.command("UpdateParser", body=body_payload)
+
+print(response)
+```
+
+### DeleteParser
+Delete Parser in NGSIEM.
+
+#### PEP8 method name
+*delete_parser*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/ngsiem-content/entities/parsers/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Parsers-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Parser ID value |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of repository, options; parsers-repository |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.delete_parser(ids="string",
+                                repository="string"
+                                )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.DeleteParser(ids="string",
+                               repository="string"
+                               )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("DeleteParser",
+                          ids="string",
+                          repository="string"
+                          )
+
+print(response)
+```
+
+### GetSavedQueryTemplate
+Retrieve Saved Query in NGSIEM as LogScale YAML Template.by ID.
+
+#### PEP8 method name
+*get_saved_query_template*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ngsiem-content/entities/savedqueries-template/v1`|
+
+#### Required Scope
+![ngsiem:read](https://img.shields.io/badge/NGSIEM_Saved_Queries-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Saved query ID value |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of search domain (view or repo), options; all, falcon, third-party, dashboards |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.get_saved_query_template(ids="string",
+                                           search_domain="string"
+                                           )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.GetSavedQueryTemplate(ids="string",
+                                        search_domain="string"
+                                        )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetSavedQueryTemplate",
+                          ids="string",
+                          search_domain="string"
+                          )
+
+print(response)
+```
+
+### CreateSavedQuery
+Create Saved Query from LogScale YAML Template in NGSIEM.
+
+#### PEP8 method name
+*create_saved_query*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ngsiem-content/entities/savedqueries-template/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Saved_Queries-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Name of search domain (view or repo), options; all, falcon, third-party |
+| __yaml_template__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | LogScale Saved Query YAML template content, see schema at https://schemas.humio.com/ |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.create_saved_query(search_domain="string",
+                                     yaml_template="string"
+                                     )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.CreateSavedQuery(search_domain="string",
+                                   yaml_template="string"
+                                   )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+
+response = falcon.command("CreateSavedQuery",
+                          search_domain="string",
+                          yaml_template="string"
+                          )
+
+print(response)
+```
+
+### UpdateSavedQueryFromTemplate
+Update Saved Query from LogScale YAML Template in NGSIEM.
+
+#### PEP8 method name
+*update_saved_query_from_template*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-purple) | `/ngsiem-content/entities/savedqueries-template/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Saved_Queries-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Name of search domain (view or repo), options; all, falcon, third-party |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | ID of the dashboard |
+| __yaml_template__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | LogScale Saved Query YAML template content, see schema at https://schemas.humio.com/ |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.update_saved_query_from_template(search_domain="string",
+                                                   ids="string",
+                                                   yaml_template="string"
+                                                   )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.UpdateSavedQueryFromTemplate(search_domain="string",
+                                               ids="string",
+                                               yaml_template="string"
+                                               )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+
+response = falcon.command("UpdateSavedQueryFromTemplate", 
+                          search_domain="string",
+                          ids="string",
+                          yaml_template="string"
+                          )
+
+print(response)
+```
+
+### DeleteSavedQuery
+Delete Saved Query in NGSIEM.
+
+#### PEP8 method name
+*delete_saved_query*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/ngsiem-content/entities/savedqueries/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM_Saved_Queries-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Saved query ID value |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of search domain (view or repo), options; all, falcon, third-party |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.delete_saved_query(ids="string",
+                                     search_domain="string"
+                                     )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.DeleteSavedQuery(ids="string",
+                                   search_domain="string"
+                                   )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("DeleteSavedQuery",
+                          ids="string",
+                          search_domain="string"
+                          )
+
+print(response)
+```
+
+### ListDashboards
+List dashboards.
+
+#### PEP8 method name
+*list_dashboards*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ngsiem-content/queries/dashboards/v1`|
+
+#### Required Scope
+![ngsiem:read](https://img.shields.io/badge/NGSIEM_Dashboards-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Maximum number of results to return (default: 50, max: 9999) |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Number of results to offset the returned results by (default: 0, max: 9999) |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter to apply to the name of the content, only currently support text match on name field: name:~'value' |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of search domain (view or repo), options; all, falcon, third-party, dashboards |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.list_dashboards(limit="string",
+                                  offset="string",
+                                  filter="string",
+                                  search_domain="string"
+                                  )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.ListDashboards(limit="string",
+                                 offset="string",
+                                 filter="string",
+                                 search_domain="string"
+                                 )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ListDashboards",
+                          limit="string",
+                          offset="string",
+                          filter="string",
+                          search_domain="string"
+                          )
+
+print(response)
+```
+
+### ListLookupFiles
+List lookup files.
+
+#### PEP8 method name
+*list_lookup_files*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ngsiem-content/queries/lookupfiles/v1`|
+
+#### Required Scope
+![ngsiem:read](https://img.shields.io/badge/NGSIEM_Lookup_Files-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Maximum number of results to return (default: 50, max: 9999) |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Number of results to offset the returned results by (default: 0, max: 9999) |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter to apply to the name of the content, only currently support text match on name field: name:~'value' |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of search domain (view or repo), options; all, falcon, third-party, dashboards, parsers-repository |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.list_lookup_files(limit="string",
+                                    offset="string",
+                                    filter="string",
+                                    search_domain="string"
+                                    )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.ListLookupFiles(limit="string",
+                                  offset="string",
+                                  filter="string",
+                                  search_domain="string"
+                                  )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ListLookupFiles",
+                          limit="string",
+                          offset="string",
+                          filter="string",
+                          search_domain="string"
+                          )
+
+print(response)
+```
+
+### ListParsers
+List parsers.
+
+#### PEP8 method name
+*list_parsers*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ngsiem-content/queries/parsers/v1`|
+
+#### Required Scope
+![ngsiem:read](https://img.shields.io/badge/NGSIEM_Parsers-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Maximum number of results to return (default: 50, max: 9999) |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Number of results to offset the returned results by (default: 0, max: 9999) |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter to apply to the name of the content, only currently support text match on name field: name:~'value' |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of repository, options; parsers-repository |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.list_parsers(limit="string",
+                               offset="string",
+                               filter="string",
+                               repository="string"
+                               )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.ListParsers(limit="string",
+                              offset="string",
+                              filter="string",
+                              repository="string"
+                              )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ListParsers",
+                          limit="string",
+                          offset="string",
+                          filter="string",
+                          repository="string"
+                          )
+
+print(response)
+```
+
+### ListSavedQueries
+List saved queries.
+
+#### PEP8 method name
+*list_saved_queries*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/ngsiem-content/queries/savedqueries/v1`|
+
+#### Required Scope
+![ngsiem:read](https://img.shields.io/badge/NGSIEM_Saved_Queries-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG+i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Maximum number of results to return (default: 50, max: 9999) |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Number of results to offset the returned results by (default: 0, max: 9999) |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter to apply to the name of the content, only currently support text match on name field: name:~'value' |
+| __search_domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of search domain (view or repo), options; all, falcon, third-party, dashboards |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.list_saved_queries(limit="string",
+                                     offset="string",
+                                     filter="string",
+                                     search_domain="string"
+                                     )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.ListSavedQueries(limit="string",
+                                   offset="string",
+                                   filter="string",
+                                   search_domain="string"
+                                   )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ListSavedQueries",
+                          limit="string",
+                          offset="string",
+                          filter="string",
+                          search_domain="string"
+                          )
+
+print(response)
+```
