@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.4-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.5-19F?logo=gitbook&logoColor=white)
 [![Samples Available](https://img.shields.io/badge/-Sample_Code-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)](https://github.com/CrowdStrike/falconpy/tree/main/samples/rtr)
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/rtr) posted to the repository.
@@ -21,13 +21,16 @@
 | <table><tr><td colspan='2'>__[RTR_GetPut_FilesV2](#rtr_getput_filesv2)__</td></tr><tr><td>PEP 8</td><td>[get_put_files_v2](#rtr_getput_filesv2)</td></tr></table> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <table><tr><td colspan='2'>__[RTR_GetPutFileContents](#rtr_getputfilecontents)__</td></tr><tr><td>PEP 8</td><td>[get_put_file_contents](#rtr_getputfilecontents)</td></tr></table> | Get the contents of a put-file based on the ID given. |
 | <table><tr><td colspan='2'>__[RTR_CreatePut_Files](#rtr_createput_files)__</td></tr><tr><td>PEP 8</td><td>[create_put_files](#rtr_createput_files)</td></tr></table> | Upload a new put-file to use for the RTR `put` command. |
+| <table><tr><td colspan='2'>__[RTR_CreatePut_FilesV2](#rtr_createput_filesv2)__</td></tr><tr><td>PEP 8</td><td>[create_put_files_v2](#rtr_createput_filesv2)</td></tr></table> | Upload a new put-file to use for the RTR `put` command. |
 | <table><tr><td colspan='2'>__[RTR_DeletePut_Files](#rtr_deleteput_files)__</td></tr><tr><td>PEP 8</td><td>[delete_put_files](#rtr_deleteput_files)</td></tr></table> | Delete a put-file based on the ID given.  Can only delete one file at a time. |
 | <table><tr><td colspan='2'>__[RTR_GetScripts](#rtr_getscripts)__</td></tr><tr><td>PEP 8</td><td>[get_scripts](#rtr_getscripts)</td></tr></table> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
 | <table><tr><td colspan='2'>__[RTR_GetScriptsV2](#rtr_getscriptsv2)__</td></tr><tr><td>PEP 8</td><td>[get_scripts_v2](#rtr_getscriptsv2)</td></tr></table> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
 | <table><tr><td colspan='2'>__[RTR_ListFalconScripts](#rtr_listfalconscripts)__</td></tr><tr><td>PEP8</td><td>[list_falcon_scripts](#rtr_listfalconscripts)</td></tr></table> | Get a list of Falcon script IDs available to the user to run |
 | <table><tr><td colspan='2'>__[RTR_CreateScripts](#rtr_createscripts)__</td></tr><tr><td>PEP 8</td><td>[create_scripts](#rtr_createscripts)</td></tr></table> | Upload a new custom-script to use for the RTR `runscript` command. |
+| <table><tr><td colspan='2'>__[RTR_CreateScriptsV2](#rtr_createscriptsv2)__</td></tr><tr><td>PEP 8</td><td>[create_scripts_v2](#rtr_createscriptsv2)</td></tr></table> | Upload a new custom-script to use for the RTR `runscript` command. |
 | <table><tr><td colspan='2'>__[RTR_DeleteScripts](#rtr_deletescripts)__</td></tr><tr><td>PEP 8</td><td>[delete_scripts](#rtr_deletescripts)</td></tr></table> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
 | <table><tr><td colspan='2'>__[RTR_UpdateScripts](#rtr_updatescripts)__</td></tr><tr><td>PEP 8</td><td>[update_scripts](#rtr_updatescripts)</td></tr></table> | Upload a new scripts to replace an existing one. |
+| <table><tr><td colspan='2'>__[RTR_UpdateScriptsV2](#rtr_updatescriptsv2)__</td></tr><tr><td>PEP 8</td><td>[update_scripts_v2](#rtr_updatescriptsv2)</td></tr></table> | Upload a new scripts to replace an existing one. |
 | <table><tr><td colspan='2'>__[RTR_ListPut_Files](#rtr_listput_files)__</td></tr><tr><td>PEP 8</td><td>[list_put_files](#rtr_listput_files)</td></tr></table> | Get a list of put-file ID's that are available to the user for the `put` command. |
 | <table><tr><td colspan='2'>__[RTR_ListScripts](#rtr_listscripts)__</td></tr><tr><td>PEP 8</td><td>[list_scripts](#rtr_listscripts)</td></tr></table> | Get a list of custom-script ID's that are available to the user for the `runscript` command. |
 
@@ -1617,6 +1620,302 @@ response = falcon.command("RTR_ListScripts",
                           )
 print(response)
 
+```
+
+### RTR_CreatePut_FilesV2
+Upload a new put-file to use for the RTR `put` command.
+
+#### PEP8 method name
+*create_put_files_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/put-files/v2` |
+
+#### Required Scope
+![real-time-response:write](https://img.shields.io/badge/Real_Time_Response_Admin-WRITE-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | data | _dictionary_ | Full body payload in JSON format. |
+| __files__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _string_ | File to be uploaded. List of tuples.  Ex: ('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))|
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | File description |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | File name (if different than actual file name) |
+| __comments_for_audit_log__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | The audit log comment |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import RealTimeResponseAdmin
+
+# Do not hardcode API credentials!
+falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+response = falcon.create_put_files_v2(files=('file.ext', open('file.ext','rb').read(), 'application/script'),
+                                      description="string",
+                                      name="string",
+                                      comments_for_audit_log="string"
+                                      )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import RealTimeResponseAdmin
+
+# Do not hardcode API credentials!
+falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+response = falcon.RTR_CreatePut_FilesV2(files=('file.ext', open('file.ext','rb').read(), 'application/script'),
+                                        description="string",
+                                        name="string",
+                                        comments_for_audit_log="string"
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+with open("some_file.ext", "rb") as upload_file:
+    file_extended = {"file": upload_file}
+    response = falcon.command("RTR_CreatePut_FilesV2",
+                              files=('file.ext', open('file.ext','rb').read(), 'application/script'),
+                              description="string",
+                              name="string",
+                              comments_for_audit_log="string"
+                              )
+
+  
+print(response)
+```
+
+### RTR_CreateScriptsV2
+Upload a new custom-script to use for the RTR `runscript` command.
+
+#### PEP8 method name
+*create_scripts_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/real-time-response/entities/scripts/v2` |
+
+#### Required Scope
+![real-time-response:write](https://img.shields.io/badge/Real_Time_Response_Admin-WRITE-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __file__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _string_ | Custom-script file to upload. These should be powershell scripts |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | **Required parameter**.<BR/><BR/>File description |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | File name (if different than actual file name) |
+| __comments_for_audit_log__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | The audit log comment |
+| __content__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | The script text that you want to use to upload |
+| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _list of strings_ | Platforms for the file. Currently supports: windows, mac, linux |
+| __permission_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | Permission type for the custom-script. Valid permission types are private, group, public |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import RealTimeResponseAdmin
+
+# Do not hardcode API credentials!
+falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+filename = "script.ps1"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyScript.ps1', upload_file.read(), 'application/script'))]
+
+response = falcon.create_scripts_v2(files=file_upload,
+                                    description="Custom PowerShell script",
+                                    content="string",
+                                    name="MyScript",
+                                    comments_for_audit_log="Uploading new script",
+                                    platform=["windows"],
+                                    permission_type="private"
+                                    )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import RealTimeResponseAdmin
+
+# Do not hardcode API credentials!
+falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+filename = "script.ps1"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyScript.ps1', upload_file.read(), 'application/script'))]
+
+response = falcon.RTR_CreateScriptsV2(files=file_upload,
+                                      description="Custom PowerShell script",
+                                      content="string",
+                                      name="MyScript",
+                                      comments_for_audit_log="Uploading new script",
+                                      platform=["windows"],
+                                      permission_type="private"
+                                      )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+PAYLOAD = {
+    "description": "Custom PowerShell script",
+    "name": "MyScript",
+    "comments_for_audit_log": "Uploading new script",
+    "permission_type": "private",
+    "platform": ["windows"],
+    "content": "string"
+}
+
+filename = "script.ps1"
+with open(filename, "rb") as upload_file:
+    file_upload = [('file', ('MyScript.ps1', upload_file.read(), 'application/script'))]
+
+response = falcon.command("RTR_CreateScriptsV2", data=PAYLOAD, files=file_upload)
+print(response)
+```
+
+### RTR_UpdateScriptsV2
+Upload a new scripts to replace an existing one.
+
+#### PEP8 method name
+*update_scripts_v2*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-purple) | `/real-time-response/entities/scripts/v2` |
+
+#### Required Scope
+![real-time-response:write](https://img.shields.io/badge/Real_Time_Response_Admin-WRITE-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _multipart/form-data_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _dictionary_ | Full formData payload. Not required if using other keywords. |
+| __files__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="170"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="160"> | formData | _list of tuples_ | File to be uploaded. |
+| __description__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | File description. |
+| __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | File name (if different than actual file name). |
+| __comments_for_audit_log__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | Audit log comment. |
+| __permission_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | Permission for the custom-script. Valid permission values include:<ul><li>`private` - usable only by the user who uploaded it</li><li>`group` - usable by all RTR admins</li><li>`public` - usable by all active-responders and RTR admins</li></ul> |
+| __content__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _string_ | The script text that you want to use to upload. |
+| __platform__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | formData | _list of strings_ | Platforms for the file. Currently supports: `windows`, `mac`, `linux`. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import RealTimeResponseAdmin
+
+# Do not hardcode API credentials!
+falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+response = falcon.update_scripts_v2(id="string",
+                                    file="string",
+                                    description="string",
+                                    name="string",
+                                    comments_for_audit_log="string",
+                                    platform=["string", "string"],
+                                    permission_type="string"
+                                    )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import RealTimeResponseAdmin
+
+# Do not hardcode API credentials!
+falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
+                               client_secret=CLIENT_SECRET
+                               )
+
+response = falcon.RTR_UpdateScriptsV2(id="string",
+                                      file="string",
+                                      description="string",
+                                      name="string",
+                                      comments_for_audit_log="string",
+                                      platform=["string", "string"],
+                                      permission_type="string"
+                                      )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+with open("updated_script.ps1", "rb") as upload_file:
+    file_extended = {"file": upload_file}
+    response = falcon.command("RTR_UpdateScriptsV2",
+                              id="string",
+                              files=file_extended,
+                              description="string",
+                              name="string",
+                              comments_for_audit_log="string",
+                              platform=["string", "string"],
+                              permission_type="string"
+                              )
+
+print(response)
 ```
 
 > Back to [Table of Contents](#table-of-contents)
