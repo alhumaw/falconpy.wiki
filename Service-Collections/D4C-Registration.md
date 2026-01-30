@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.5-19F?logo=gitbook&logoColor=white)
 
 [![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)](CSPM-Registration.html)
 
@@ -450,6 +450,9 @@ This operation has been superseded by the [GetCSPMAwsAccountScriptsAttachment](C
 | __aws_region__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The AWS region to be used during registration. |
 | __behavior_assessment_enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Enable behavior assessment. Allowed values: `true` or `false` |
 | __dspm_enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Enable DSPM. Allowed values: `true` or `false` |
+| __dspm_host_account_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | DSPM host account ID. |
+| __dspm_host_integration_role_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | DSPM host integration role name. |
+| __dspm_host_scanner_role_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | DSPM host scanner role name. |
 | __dspm_regions__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | DSPM regions. |
 | __dspm_role__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | DSPM role. |
 | __falcon_client_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The Falcon client ID used during registration. |
@@ -485,6 +488,9 @@ response = falcon.get_aws_account_scripts(accounts=account_list,
                                           aws_region="string",
                                           behavior_assessment_enabled="string",
                                           dspm_enabled="string",
+                                          dspm_host_account_id="string",
+                                          dspm_host_integration_role_name="string",
+                                          dspm_host_scanner_role_name="string",
                                           dspm_regions=dspm_region_list,
                                           dspm_role="string",
                                           falcon_client_id="string",
@@ -520,6 +526,9 @@ response = falcon.GetD4CAWSAccountScriptsAttachment(accounts=account_list,
                                                     aws_region="string",
                                                     behavior_assessment_enabled="string",
                                                     dspm_enabled="string",
+                                                    dspm_host_account_id="string",
+                                                    dspm_host_integration_role_name="string",
+                                                    dspm_host_scanner_role_name="string",
                                                     dspm_regions=dspm_region_list,
                                                     dspm_role="string",
                                                     falcon_client_id="string",
@@ -557,6 +566,9 @@ response = falcon.command("GetD4CAWSAccountScriptsAttachment",
                           aws_region="string",
                           behavior_assessment_enabled="string",
                           dspm_enabled="string",
+                          dspm_host_account_id="string",
+                          dspm_host_integration_role_name="string",
+                          dspm_host_scanner_role_name="string",
                           dspm_regions=dspm_region_list,
                           dspm_role="string",
                           falcon_client_id="string",
