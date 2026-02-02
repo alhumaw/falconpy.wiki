@@ -142,8 +142,7 @@ body = {
 }
 
 response = falcon.command("aggregates_file_details_post_v1",
-                          ids=id_list,
-                          filter="string"
+                          body=body
                           )
 
 print(response)
