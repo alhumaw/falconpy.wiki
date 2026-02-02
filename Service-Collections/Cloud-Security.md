@@ -291,13 +291,13 @@ Create a new Cloud Group with specified properties and selectors.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _dictionary_ | Full body payload in JSON format. Not required if using other keywords. |
-| __business_impact__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Business impact. |
-| __business_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Business unit. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Description. |
-| __environment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Environment. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Name. |
-| __owners__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | array (_string_) | Owners. |
-| __selectors__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _dictionary_ | Selectors. |
+| __business_impact__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Business impact. |
+| __business_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Business unit. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Description. |
+| __environment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Environment. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Name. |
+| __owners__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | array (_string_) | Owners. |
+| __selectors__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _dictionary_ | Selectors. |
 
 #### Usage
 
@@ -493,13 +493,13 @@ Update an existing Cloud Group's properties.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __group__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _dictionary_ | Complete group payload to update. |
-| __business_impact__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Business impact. |
-| __business_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Business unit. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Description. |
-| __environment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Environment. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _string_ | Name. |
-| __owners__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | array (_string_) | Owners. |
-| __selectors__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="40"> | query | _dictionary_ | Selectors. |
+| __business_impact__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Business impact. |
+| __business_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Business unit. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Description. |
+| __environment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Environment. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Name. |
+| __owners__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | array (_string_) | Owners. |
+| __selectors__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _dictionary_ | Selectors. |
 
 #### Usage
 
