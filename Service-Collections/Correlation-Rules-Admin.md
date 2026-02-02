@@ -42,10 +42,10 @@ Change the owner of an existing Correlation Rule
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. Not required if using other keywords. |
-| __api_client_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red) | query | _string_ | The API client ID. |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red) | query | _string_ | The rule ID. |
-| __user_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red) | query | _string_ | The user ID. |
-| __user_uuid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-red) | query | _string_ | The user UUID. |
+| __api_client_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _string_ | The API client ID. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _string_ | The rule ID. |
+| __user_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _string_ | The user ID. |
+| __user_uuid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _string_ | The user UUID. |
 
 #### Usage
 
