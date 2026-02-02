@@ -136,7 +136,10 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+body = {
+    "id": "string",
+    "filter": "string"
+}
 
 response = falcon.command("aggregates_file_details_post_v1",
                           ids=id_list,
