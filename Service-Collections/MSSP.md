@@ -432,7 +432,7 @@ falcon = FlightControl(client_id=CLIENT_ID,
                        )
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
-response = falcon.deleteCIDGroupMembers(body=BODY)
+response = falcon.deleteCIDGroupMembers(cid_group_id="string", cids=id_list)
 
 print(response)
 ```
