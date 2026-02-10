@@ -286,17 +286,10 @@ falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
 
-body = {
-    "resources": [
-        {
-            "retain_client": true,
-            "subscription_id": "string",
-            "tenant_id": "string"
-        }
-    ]
-}
-
-response = falcon.delete_legacy_subscription(body=body)
+response = falcon.delete_legacy_subscription(retain_client=True,
+                                             subscription_id="string",
+                                             tenant_id="string"
+                                             )
 
 print(response)
 ```
@@ -310,18 +303,10 @@ falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
 
-body = {
-    "resources": [
-        {
-            "retain_client": true,
-            "subscription_id": "string",
-            "tenant_id": "string"
-        }
-    ]
-}
-
-
-response = falcon.cloud_registration_azure_delete_legacy_subscription(body=body)
+response = falcon.cloud_registration_azure_delete_legacy_subscription(retain_client=True,
+                                                                      subscription_id="string",
+                                                                      tenant_id="string"
+                                                                      )
 
 print(response)
 ```
