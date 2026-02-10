@@ -79,13 +79,9 @@ falcon = SaasSecurityService(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-body_payload = {
-    "entities": "string",
-    "reason": "string"
-}
-
-response = falcon.dismiss_affected_entity_v3(body=body_payload,
-                                             id="string"
+response = falcon.dismiss_affected_entity_v3(entities="string",
+                                             id="string",
+                                             reason="string"
                                              )
 print(response)
 ```
@@ -100,13 +96,9 @@ falcon = SaasSecurityService(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-body_payload = {
-    "entities": "string",
-    "reason": "string"
-}
-
-response = falcon.DismissAffectedEntityV3(body=body_payload,
-                                          id="string"
+response = falcon.DismissAffectedEntityV3(entities="string",
+                                          id="string",
+                                          reason="string"
                                           )
 print(response)
 ```
@@ -171,12 +163,8 @@ falcon = SaasSecurityService(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-body_payload = {
-    "reason": "string"
-}
-
-response = falcon.dismiss_security_check_v3(body=body_payload,
-                                            id="string"
+response = falcon.dismiss_security_check_v3(id="string",
+                                            reason="string"
                                             )
 print(response)
 ```
@@ -191,12 +179,8 @@ falcon = SaasSecurityService(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-body_payload = {
-    "reason": "string"
-}
-
-response = falcon.DismissSecurityCheckV3(body=body_payload,
-                                         id="string"
+response = falcon.DismissSecurityCheckV3(id="string",
+                                         reason="string"
                                          )
 print(response)
 ```
@@ -1786,11 +1770,7 @@ falcon = SaasSecurityService(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-body_payload = {
-    "data": "string"
-}
-
-response = falcon.integration_builder_upload_v3(body=body_payload,
+response = falcon.integration_builder_upload_v3(data="string",
                                                 id="string",
                                                 source_id="string"
                                                 )
@@ -1807,11 +1787,7 @@ falcon = SaasSecurityService(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
-body_payload = {
-    "data": "string"
-}
-
-response = falcon.IntegrationBuilderUploadV3(body=body_payload,
+response = falcon.IntegrationBuilderUploadV3(data="string",
                                              id="string",
                                              source_id="string"
                                              )
