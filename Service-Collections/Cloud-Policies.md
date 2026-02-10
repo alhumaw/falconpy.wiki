@@ -160,14 +160,8 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    'rule_ids': [
-        'string'
-    ]
-}
-
 response = falcon.replace_control_rules(ids="string",
-                                        body=BODY
+                                        rule_ids=["string"]
                                         )
 print(response)
 ```
@@ -181,14 +175,8 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    'rule_ids': [
-        'string'
-    ]
-}
-
 response = falcon.ReplaceControlRules(ids="string",
-                                      body=BODY
+                                      rule_ids=["string"]
                                       )
 print(response)
 ```
@@ -327,14 +315,11 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "description": "string",
-    "framework_id": "string",
-    "name": "string",
-    "section_name": "string"
-}
-
-response = falcon.create_compliance_control(body=BODY)
+response = falcon.create_compliance_control(description="string",
+                                            framework_id="string",
+                                            name="string",
+                                            section_name="string"
+                                            )
 print(response)
 ```
 
@@ -347,14 +332,11 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "description": "string",
-    "framework_id": "string",
-    "name": "string",
-    "section_name": "string"
-}
-
-response = falcon.CreateComplianceControl(body=BODY)
+response = falcon.CreateComplianceControl(description="string",
+                                          framework_id="string",
+                                          name="string",
+                                          section_name="string"
+                                          )
 print(response)
 ```
 
@@ -416,12 +398,9 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "description": "string",
-    "name": "string"
-}
 response = falcon.update_compliance_control(ids="string",
-                                            body=BODY
+                                            description="string",
+                                            name="string"
                                             )
 print(response)
 ```
@@ -435,13 +414,9 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "description": "string",
-    "name": "string"
-}
-
 response = falcon.UpdateComplianceControl(ids="string",
-                                          body=BODY
+                                          description="string",
+                                          name="string"
                                           )
 print(response)
 ```
@@ -735,13 +710,9 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "section_name": "New Section Name"
-}
-
 response = falcon.rename_section_compliance_framework(ids="framework_uuid",
                                                       sectionName="Old Section Name",
-                                                      body=BODY
+                                                      section_name="New Section Name"
                                                       )
 print(response)
 ```
@@ -755,13 +726,9 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "section_name": "New Section Name"
-}
-
 response = falcon.RenameSectionComplianceFramework(ids="framework_uuid",
                                                    sectionName="Old Section Name",
-                                                   body=BODY
+                                                   section_name="New Section Name"
                                                    )
 print(response)
 ```
@@ -898,13 +865,10 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "active": True,
-    "description": "Custom compliance framework description",
-    "name": "My Custom Framework"
-}
-
-response = falcon.create_compliance_framework(body=BODY)
+response = falcon.create_compliance_framework(active=True,
+                                              description="Custom compliance framework description",
+                                              name="My Custom Framework"
+                                              )
 print(response)
 ```
 
@@ -917,13 +881,10 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "active": True,
-    "description": "Custom compliance framework description",
-    "name": "My Custom Framework"
-}
-
-response = falcon.CreateComplianceFramework(body=BODY)
+response = falcon.CreateComplianceFramework(active=True,
+                                            description="Custom compliance framework description",
+                                            name="My Custom Framework"
+                                            )
 print(response)
 ```
 
@@ -985,14 +946,10 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "active": False,
-    "description": "Updated compliance framework description",
-    "name": "Updated Framework Name"
-}
-
 response = falcon.update_compliance_framework(ids="framework_uuid",
-                                              body=BODY
+                                              active=False,
+                                              description="Updated compliance framework description",
+                                              name="Updated Framework Name"
                                               )
 print(response)
 ```
@@ -1006,14 +963,10 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "active": False,
-    "description": "Updated compliance framework description",
-    "name": "Updated Framework Name"
-}
-
 response = falcon.UpdateComplianceFramework(ids="framework_uuid",
-                                            body=BODY
+                                            active=False,
+                                            description="Updated compliance framework description",
+                                            name="Updated Framework Name"
                                             )
 print(response)
 ```
@@ -1228,15 +1181,11 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "input": {"key": "value"},
-    "logic": "resource.key == 'value'"
-}
-
 response = falcon.get_evaluation_result(cloud_provider="aws",
                                         resource_type="ec2-instance",
                                         ids=["asset_id_1", "asset_id_2"],
-                                        body=BODY
+                                        input={"key": "value"},
+                                        logic="resource.key == 'value'"
                                         )
 print(response)
 ```
@@ -1250,15 +1199,11 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "input": {"key": "value"},
-    "logic": "resource.key == 'value'"
-}
-
 response = falcon.GetEvaluationResult(cloud_provider="aws",
                                       resource_type="ec2-instance",
                                       ids=["asset_id_1", "asset_id_2"],
-                                      body=BODY
+                                      input={"key": "value"},
+                                      logic="resource.key == 'value'"
                                       )
 print(response)
 ```
@@ -1392,22 +1337,18 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "overrides": [
-        {
-            "comment": "Override comment",
-            "crn": "aws::us-east-1::ec2::instance/i-1234567890",
-            "expires_at": "2025-12-31T23:59:59.999Z",
-            "override_type": "exception",
-            "overrides_details": "Override details",
-            "reason": "Business requirement",
-            "rule_id": "rule_uuid_here",
-            "target_region": "us-east-1"
-        }
-    ]
-}
-
-response = falcon.create_rule_override(body=BODY)
+response = falcon.create_rule_override(overrides=[
+                                           {
+                                               "comment": "Override comment",
+                                               "crn": "aws::us-east-1::ec2::instance/i-1234567890",
+                                               "expires_at": "2025-12-31T23:59:59.999Z",
+                                               "override_type": "exception",
+                                               "overrides_details": "Override details",
+                                               "reason": "Business requirement",
+                                               "rule_id": "rule_uuid_here",
+                                               "target_region": "us-east-1"
+                                           }
+                                       ])
 print(response)
 ```
 
@@ -1420,22 +1361,18 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "overrides": [
-        {
-            "comment": "Override comment",
-            "crn": "aws::us-east-1::ec2::instance/i-1234567890",
-            "expires_at": "2025-12-31T23:59:59.999Z",
-            "override_type": "exception",
-            "overrides_details": "Override details",
-            "reason": "Business requirement",
-            "rule_id": "rule_uuid_here",
-            "target_region": "us-east-1"
-        }
-    ]
-}
-
-response = falcon.CreateRuleOverride(body=BODY)
+response = falcon.CreateRuleOverride(overrides=[
+                                         {
+                                             "comment": "Override comment",
+                                             "crn": "aws::us-east-1::ec2::instance/i-1234567890",
+                                             "expires_at": "2025-12-31T23:59:59.999Z",
+                                             "override_type": "exception",
+                                             "overrides_details": "Override details",
+                                             "reason": "Business requirement",
+                                             "rule_id": "rule_uuid_here",
+                                             "target_region": "us-east-1"
+                                         }
+                                     ])
 print(response)
 ```
 
@@ -1502,22 +1439,18 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "overrides": [
-        {
-            "comment": "Updated override comment",
-            "crn": "aws::us-east-1::ec2::instance/i-1234567890",
-            "expires_at": "2026-12-31T23:59:59.999Z",
-            "override_type": "exception",
-            "overrides_details": "Updated override details",
-            "reason": "Updated business requirement",
-            "rule_id": "rule_uuid_here",
-            "target_region": "us-east-1"
-        }
-    ]
-}
-
-response = falcon.update_rule_override(body=BODY)
+response = falcon.update_rule_override(overrides=[
+                                           {
+                                               "comment": "Updated override comment",
+                                               "crn": "aws::us-east-1::ec2::instance/i-1234567890",
+                                               "expires_at": "2026-12-31T23:59:59.999Z",
+                                               "override_type": "exception",
+                                               "overrides_details": "Updated override details",
+                                               "reason": "Updated business requirement",
+                                               "rule_id": "rule_uuid_here",
+                                               "target_region": "us-east-1"
+                                           }
+                                       ])
 print(response)
 ```
 
@@ -1530,22 +1463,18 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "overrides": [
-        {
-            "comment": "Updated override comment",
-            "crn": "aws::us-east-1::ec2::instance/i-1234567890",
-            "expires_at": "2026-12-31T23:59:59.999Z",
-            "override_type": "exception",
-            "overrides_details": "Updated override details",
-            "reason": "Updated business requirement",
-            "rule_id": "rule_uuid_here",
-            "target_region": "us-east-1"
-        }
-    ]
-}
-
-response = falcon.UpdateRuleOverride(body=BODY)
+response = falcon.UpdateRuleOverride(overrides=[
+                                         {
+                                             "comment": "Updated override comment",
+                                             "crn": "aws::us-east-1::ec2::instance/i-1234567890",
+                                             "expires_at": "2026-12-31T23:59:59.999Z",
+                                             "override_type": "exception",
+                                             "overrides_details": "Updated override details",
+                                             "reason": "Updated business requirement",
+                                             "rule_id": "rule_uuid_here",
+                                             "target_region": "us-east-1"
+                                         }
+                                     ])
 print(response)
 ```
 
@@ -1772,29 +1701,26 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "alert_info": "Alert information",
-    "attack_types": "Privilege Escalation",
-    "controls": [
-        {
-            "Authority": "NIST",
-            "Code": "AC-1"
-        }
-    ],
-    "description": "Rule description",
-    "domain": "CloudSecurity",
-    "logic": "resource.tags.Environment != 'Production'",
-    "name": "Custom Rule Name",
-    "platform": "aws",
-    "provider": "aws",
-    "remediation_info": "Add Environment tag",
-    "remediation_url": "https://docs.aws.amazon.com/",
-    "resource_type": "ec2-instance",
-    "severity": 2,
-    "subdomain": "Compute"
-}
-
-response = falcon.create_rule(body=BODY)
+response = falcon.create_rule(alert_info="Alert information",
+                              attack_types="Privilege Escalation",
+                              controls=[
+                                  {
+                                      "Authority": "NIST",
+                                      "Code": "AC-1"
+                                  }
+                              ],
+                              description="Rule description",
+                              domain="CloudSecurity",
+                              logic="resource.tags.Environment != 'Production'",
+                              name="Custom Rule Name",
+                              platform="aws",
+                              provider="aws",
+                              remediation_info="Add Environment tag",
+                              remediation_url="https://docs.aws.amazon.com/",
+                              resource_type="ec2-instance",
+                              severity=2,
+                              subdomain="Compute"
+                              )
 print(response)
 ```
 
@@ -1807,29 +1733,26 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "alert_info": "Alert information",
-    "attack_types": "Privilege Escalation",
-    "controls": [
-        {
-            "Authority": "NIST",
-            "Code": "AC-1"
-        }
-    ],
-    "description": "Rule description",
-    "domain": "CloudSecurity",
-    "logic": "resource.tags.Environment != 'Production'",
-    "name": "Custom Rule Name",
-    "platform": "aws",
-    "provider": "aws",
-    "remediation_info": "Add Environment tag",
-    "remediation_url": "https://docs.aws.amazon.com/",
-    "resource_type": "ec2-instance",
-    "severity": 2,
-    "subdomain": "Compute"
-}
-
-response = falcon.CreateRuleMixin0(body=BODY)
+response = falcon.CreateRuleMixin0(alert_info="Alert information",
+                                   attack_types="Privilege Escalation",
+                                   controls=[
+                                       {
+                                           "Authority": "NIST",
+                                           "Code": "AC-1"
+                                       }
+                                   ],
+                                   description="Rule description",
+                                   domain="CloudSecurity",
+                                   logic="resource.tags.Environment != 'Production'",
+                                   name="Custom Rule Name",
+                                   platform="aws",
+                                   provider="aws",
+                                   remediation_info="Add Environment tag",
+                                   remediation_url="https://docs.aws.amazon.com/",
+                                   resource_type="ec2-instance",
+                                   severity=2,
+                                   subdomain="Compute"
+                                   )
 print(response)
 ```
 
@@ -1910,30 +1833,27 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "alert_info": "Updated alert information",
-    "attack_types": ["Privilege Escalation", "Data Exfiltration"],
-    "controls": [
-        {
-            "authority": "NIST",
-            "code": "AC-2"
-        }
-    ],
-    "description": "Updated rule description",
-    "name": "Updated Rule Name",
-    "rule_logic_list": [
-        {
-            "logic": "resource.tags.Environment == 'Production'",
-            "platform": "aws",
-            "remediation_info": "Ensure proper tagging",
-            "remediation_url": "https://docs.aws.amazon.com/tagging/"
-        }
-    ],
-    "severity": 3,
-    "uuid": "rule_uuid_here"
-}
-
-response = falcon.update_rule(body=BODY)
+response = falcon.update_rule(alert_info="Updated alert information",
+                              attack_types=["Privilege Escalation", "Data Exfiltration"],
+                              controls=[
+                                  {
+                                      "authority": "NIST",
+                                      "code": "AC-2"
+                                  }
+                              ],
+                              description="Updated rule description",
+                              name="Updated Rule Name",
+                              rule_logic_list=[
+                                  {
+                                      "logic": "resource.tags.Environment == 'Production'",
+                                      "platform": "aws",
+                                      "remediation_info": "Ensure proper tagging",
+                                      "remediation_url": "https://docs.aws.amazon.com/tagging/"
+                                  }
+                              ],
+                              severity=3,
+                              uuid="rule_uuid_here"
+                              )
 print(response)
 ```
 
@@ -1946,30 +1866,27 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-BODY = {
-    "alert_info": "Updated alert information",
-    "attack_types": ["Privilege Escalation", "Data Exfiltration"],
-    "controls": [
-        {
-            "authority": "NIST",
-            "code": "AC-2"
-        }
-    ],
-    "description": "Updated rule description",
-    "name": "Updated Rule Name",
-    "rule_logic_list": [
-        {
-            "logic": "resource.tags.Environment == 'Production'",
-            "platform": "aws",
-            "remediation_info": "Ensure proper tagging",
-            "remediation_url": "https://docs.aws.amazon.com/tagging/"
-        }
-    ],
-    "severity": 3,
-    "uuid": "rule_uuid_here"
-}
-
-response = falcon.UpdateRule(body=BODY)
+response = falcon.UpdateRule(alert_info="Updated alert information",
+                             attack_types=["Privilege Escalation", "Data Exfiltration"],
+                             controls=[
+                                 {
+                                     "authority": "NIST",
+                                     "code": "AC-2"
+                                 }
+                             ],
+                             description="Updated rule description",
+                             name="Updated Rule Name",
+                             rule_logic_list=[
+                                 {
+                                     "logic": "resource.tags.Environment == 'Production'",
+                                     "platform": "aws",
+                                     "remediation_info": "Ensure proper tagging",
+                                     "remediation_url": "https://docs.aws.amazon.com/tagging/"
+                                 }
+                             ],
+                             severity=3,
+                             uuid="rule_uuid_here"
+                             )
 print(response)
 ```
 
