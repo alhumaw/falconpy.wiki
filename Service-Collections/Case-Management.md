@@ -338,12 +338,9 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "id": "file_id",
-    "description": "Updated file description"
-}
-
-response = falcon.update_file_details(body=body_payload)
+response = falcon.update_file_details(id="file_id",
+                                      description="Updated file description"
+                                      )
 print(response)
 ```
 
@@ -356,13 +353,9 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "id": "file_id",
-    "description": "Updated file description"
-}
-
-
-response = falcon.entities_file_details_patch_v1(body=body_payload)
+response = falcon.entities_file_details_patch_v1(id="file_id",
+                                                 description="Updated file description"
+                                                 )
 print(response)
 ```
 
@@ -492,11 +485,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "ids": ["file_id_1", "file_id_2", "file_id_3"]
-}
-
-response = falcon.bulk_download_files(body=body_payload)
+response = falcon.bulk_download_files(ids=["file_id_1", "file_id_2", "file_id_3"])
 print(response)
 ```
 
@@ -509,11 +498,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "ids": ["file_id_1", "file_id_2", "file_id_3"]
-}
-
-response = falcon.entities_files_bulk_download_post_v1(body=body_payload)
+response = falcon.entities_files_bulk_download_post_v1(ids=["file_id_1", "file_id_2", "file_id_3"])
 print(response)
 ```
 
@@ -793,23 +778,19 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "date_ranges": [
-        {
-            "from": "2024-01-01T00:00:00Z",
-            "to": "2024-12-31T23:59:59Z"
-        }
-    ],
-    "field": "status",
-    "filter": "string",
-    "from": 0,
-    "name": "string",
-    "size": 0,
-    "sort": "string",
-    "type": "terms"
-}
-
-response = falcon.get_notification_groups_aggregation(body=body_payload)
+response = falcon.get_notification_groups_aggregation(date_ranges=[
+                                                          {
+                                                              "from": "2024-01-01T00:00:00Z",
+                                                              "to": "2024-12-31T23:59:59Z"
+                                                          }
+                                                      ],
+                                                      field="status",
+                                                      filter="string",
+                                                      name="string",
+                                                      size=0,
+                                                      sort="string",
+                                                      type="terms"
+                                                      )
 print(response)
 ```
 
@@ -822,23 +803,19 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "date_ranges": [
-        {
-            "from": "2024-01-01T00:00:00Z",
-            "to": "2024-12-31T23:59:59Z"
-        }
-    ],
-    "field": "status",
-    "filter": "string",
-    "from": 0,
-    "name": "string",
-    "size": 0,
-    "sort": "string",
-    "type": "terms"
-}
-
-response = falcon.aggregates_notification_groups_post_v1(body=body_payload)
+response = falcon.aggregates_notification_groups_post_v1(date_ranges=[
+                                                            {
+                                                                "from": "2024-01-01T00:00:00Z",
+                                                                "to": "2024-12-31T23:59:59Z"
+                                                            }
+                                                        ],
+                                                        field="status",
+                                                        filter="string",
+                                                        name="string",
+                                                        size=0,
+                                                        sort="string",
+                                                        type="terms"
+                                                        )
 print(response)
 ```
 
@@ -986,23 +963,19 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "date_ranges": [
-        {
-            "from": "2024-01-01T00:00:00Z",
-            "to": "2024-12-31T23:59:59Z"
-        }
-    ],
-    "field": "status",
-    "filter": "string",
-    "from": 0,
-    "name": "string",
-    "size": 0,
-    "sort": "string",
-    "type": "terms"
-}
-
-response = falcon.get_sla_aggregations(body=body_payload)
+response = falcon.get_sla_aggregations(date_ranges=[
+                                          {
+                                              "from": "2024-01-01T00:00:00Z",
+                                              "to": "2024-12-31T23:59:59Z"
+                                          }
+                                      ],
+                                      field="status",
+                                      filter="string",
+                                      name="string",
+                                      size=0,
+                                      sort="string",
+                                      type="terms"
+                                      )
 print(response)
 ```
 
@@ -1015,23 +988,19 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "date_ranges": [
-        {
-            "from": "2024-01-01T00:00:00Z",
-            "to": "2024-12-31T23:59:59Z"
-        }
-    ],
-    "field": "status",
-    "filter": "string",
-    "from": 0,
-    "name": "string",
-    "size": 0,
-    "sort": "string",
-    "type": "terms"
-}
-
-response = falcon.aggregates_slas_post_v1(body=body_payload)
+response = falcon.aggregates_slas_post_v1(date_ranges=[
+                                             {
+                                                 "from": "2024-01-01T00:00:00Z",
+                                                 "to": "2024-12-31T23:59:59Z"
+                                             }
+                                         ],
+                                         field="status",
+                                         filter="string",
+                                         name="string",
+                                         size=0,
+                                         sort="string",
+                                         type="terms"
+                                         )
 print(response)
 ```
 
@@ -1107,23 +1076,19 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "date_ranges": [
-        {
-            "from": "2024-01-01T00:00:00Z",
-            "to": "2024-12-31T23:59:59Z"
-        }
-    ],
-    "field": "status",
-    "filter": "string",
-    "from": 0,
-    "name": "string",
-    "size": 0,
-    "sort": "string",
-    "type": "terms"
-}
-
-response = falcon.get_template_aggregations(body=body_payload)
+response = falcon.get_template_aggregations(date_ranges=[
+                                                {
+                                                    "from": "2024-01-01T00:00:00Z",
+                                                    "to": "2024-12-31T23:59:59Z"
+                                                }
+                                            ],
+                                            field="status",
+                                            filter="string",
+                                            name="string",
+                                            size=0,
+                                            sort="string",
+                                            type="terms"
+                                            )
 print(response)
 ```
 
@@ -1136,23 +1101,19 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "date_ranges": [
-        {
-            "from": "2024-01-01T00:00:00Z",
-            "to": "2024-12-31T23:59:59Z"
-        }
-    ],
-    "field": "status",
-    "filter": "string",
-    "from": 0,
-    "name": "string",
-    "size": 0,
-    "sort": "string",
-    "type": "terms"
-}
-
-response = falcon.aggregates_templates_post_v1(body=body_payload)
+response = falcon.aggregates_templates_post_v1(date_ranges=[
+                                                  {
+                                                      "from": "2024-01-01T00:00:00Z",
+                                                      "to": "2024-12-31T23:59:59Z"
+                                                  }
+                                              ],
+                                              field="status",
+                                              filter="string",
+                                              name="string",
+                                              size=0,
+                                              sort="string",
+                                              type="terms"
+                                              )
 print(response)
 ```
 
@@ -1294,23 +1255,20 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "channels": [
-        {
-            "config_id": "string",
-            "config_name": "string",
-            "recipients": [
-                "string"
-            ],
-            "severity": "string",
-            "type": "email"
-        }
-    ],
-    "description": "string",
-    "name": "string"
-}
-
-response = falcon.create_notification_group(body=body_payload)
+response = falcon.create_notification_group(channels=[
+                                               {
+                                                   "config_id": "string",
+                                                   "config_name": "string",
+                                                   "recipients": [
+                                                       "string"
+                                                   ],
+                                                   "severity": "string",
+                                                   "type": "email"
+                                               }
+                                           ],
+                                           description="string",
+                                           name="string"
+                                           )
 print(response)
 ```
 
@@ -1323,23 +1281,20 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "channels": [
-        {
-            "config_id": "string",
-            "config_name": "string",
-            "recipients": [
-                "string"
-            ],
-            "severity": "string",
-            "type": "email"
-        }
-    ],
-    "description": "string",
-    "name": "string"
-}
-
-response = falcon.entities_notification_groups_post_v1(body=body_payload)
+response = falcon.entities_notification_groups_post_v1(channels=[
+                                                          {
+                                                              "config_id": "string",
+                                                              "config_name": "string",
+                                                              "recipients": [
+                                                                  "string"
+                                                              ],
+                                                              "severity": "string",
+                                                              "type": "email"
+                                                          }
+                                                      ],
+                                                      description="string",
+                                                      name="string"
+                                                      )
 print(response)
 ```
 
@@ -1411,24 +1366,21 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "channels": [
-        {
-        "config_id": "string",
-        "config_name": "string",
-        "recipients": [
-            "string"
-        ],
-        "severity": "string",
-        "type": "email"
-        }
-    ],
-    "description": "string",
-    "id": "string",
-    "name": "string"
-}
-
-response = falcon.update_notification_group(body=body_payload)
+response = falcon.update_notification_group(channels=[
+                                               {
+                                                   "config_id": "string",
+                                                   "config_name": "string",
+                                                   "recipients": [
+                                                       "string"
+                                                   ],
+                                                   "severity": "string",
+                                                   "type": "email"
+                                               }
+                                           ],
+                                           description="string",
+                                           id="string",
+                                           name="string"
+                                           )
 print(response)
 ```
 
@@ -1441,24 +1393,21 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "channels": [
-        {
-        "config_id": "string",
-        "config_name": "string",
-        "recipients": [
-            "string"
-        ],
-        "severity": "string",
-        "type": "email"
-        }
-    ],
-    "description": "string",
-    "id": "string",
-    "name": "string"
-}
-
-response = falcon.entities_notification_groups_patch_v1(body=body_payload)
+response = falcon.entities_notification_groups_patch_v1(channels=[
+                                                           {
+                                                               "config_id": "string",
+                                                               "config_name": "string",
+                                                               "recipients": [
+                                                                   "string"
+                                                               ],
+                                                               "severity": "string",
+                                                               "type": "email"
+                                                           }
+                                                       ],
+                                                       description="string",
+                                                       id="string",
+                                                       name="string"
+                                                       )
 print(response)
 ```
 
@@ -1601,20 +1550,17 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "channels": [
-        {
-        "config_id": "string",
-        "config_name": "string",
-        "params": {},
-        "type": "email"
-        }
-    ],
-    "description": "string",
-    "name": "string"
-}
-
-response = falcon.create_notification_group_v2(body=body_payload)
+response = falcon.create_notification_group_v2(channels=[
+                                                  {
+                                                      "config_id": "string",
+                                                      "config_name": "string",
+                                                      "params": {},
+                                                      "type": "email"
+                                                  }
+                                              ],
+                                              description="string",
+                                              name="string"
+                                              )
 print(response)
 ```
 
@@ -1627,21 +1573,17 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "channels": [
-        {
-        "config_id": "string",
-        "config_name": "string",
-        "params": {},
-        "type": "email"
-        }
-    ],
-    "description": "string",
-    "name": "string"
-}
-
-
-response = falcon.entities_notification_groups_post_v2(body=body_payload)
+response = falcon.entities_notification_groups_post_v2(channels=[
+                                                          {
+                                                              "config_id": "string",
+                                                              "config_name": "string",
+                                                              "params": {},
+                                                              "type": "email"
+                                                          }
+                                                      ],
+                                                      description="string",
+                                                      name="string"
+                                                      )
 print(response)
 ```
 
@@ -1711,20 +1653,17 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "channels": [
-        {
-        "config_id": "string",
-        "config_name": "string",
-        "params": {},
-        "type": "email"
-        }
-    ],
-    "description": "string",
-    "name": "string"
-}
-
-response = falcon.update_notification_group_v2(body=body_payload)
+response = falcon.update_notification_group_v2(channels=[
+                                                  {
+                                                      "config_id": "string",
+                                                      "config_name": "string",
+                                                      "params": {},
+                                                      "type": "email"
+                                                  }
+                                              ],
+                                              description="string",
+                                              name="string"
+                                              )
 print(response)
 ```
 
@@ -1737,20 +1676,17 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "channels": [
-        {
-        "config_id": "string",
-        "config_name": "string",
-        "params": {},
-        "type": "email"
-        }
-    ],
-    "description": "string",
-    "name": "string"
-}
-
-response = falcon.entities_notification_groups_patch_v2(body=body_payload)
+response = falcon.entities_notification_groups_patch_v2(channels=[
+                                                           {
+                                                               "config_id": "string",
+                                                               "config_name": "string",
+                                                               "params": {},
+                                                               "type": "email"
+                                                           }
+                                                       ],
+                                                       description="string",
+                                                       name="string"
+                                                       )
 print(response)
 ```
 
@@ -2031,26 +1967,23 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "description": "string",
-    "goals": [
-        {
-        "duration_seconds": 0,
-        "escalation_policy": {
-            "steps": [
-            {
-                "escalate_after_seconds": 0,
-                "notification_group_id": "string"
-            }
-            ]
-        },
-        "type": "string"
-        }
-    ],
-    "name": "string"
-}
-
-response = falcon.create_sla(body=body_payload)
+response = falcon.create_sla(description="string",
+                             goals=[
+                                 {
+                                     "duration_seconds": 0,
+                                     "escalation_policy": {
+                                         "steps": [
+                                             {
+                                                 "escalate_after_seconds": 0,
+                                                 "notification_group_id": "string"
+                                             }
+                                         ]
+                                     },
+                                     "type": "string"
+                                 }
+                             ],
+                             name="string"
+                             )
 print(response)
 ```
 
@@ -2063,27 +1996,23 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "description": "string",
-    "goals": [
-        {
-        "duration_seconds": 0,
-        "escalation_policy": {
-            "steps": [
-            {
-                "escalate_after_seconds": 0,
-                "notification_group_id": "string"
-            }
-            ]
-        },
-        "type": "string"
-        }
-    ],
-    "name": "string"
-}
-
-
-response = falcon.entities_slas_post_v1(body=body_payload)
+response = falcon.entities_slas_post_v1(description="string",
+                                       goals=[
+                                           {
+                                               "duration_seconds": 0,
+                                               "escalation_policy": {
+                                                   "steps": [
+                                                       {
+                                                           "escalate_after_seconds": 0,
+                                                           "notification_group_id": "string"
+                                                       }
+                                                   ]
+                                               },
+                                               "type": "string"
+                                           }
+                                       ],
+                                       name="string"
+                                       )
 print(response)
 ```
 
@@ -2157,26 +2086,23 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "description": "string",
-    "goals": [
-        {
-        "duration_seconds": 0,
-        "escalation_policy": {
-            "steps": [
-            {
-                "escalate_after_seconds": 0,
-                "notification_group_id": "string"
-            }
-            ]
-        },
-        "type": "string"
-        }
-    ],
-    "name": "string"
-}
-
-response = falcon.update_sla(body=body_payload)
+response = falcon.update_sla(description="string",
+                             goals=[
+                                 {
+                                     "duration_seconds": 0,
+                                     "escalation_policy": {
+                                         "steps": [
+                                             {
+                                                 "escalate_after_seconds": 0,
+                                                 "notification_group_id": "string"
+                                             }
+                                         ]
+                                     },
+                                     "type": "string"
+                                 }
+                             ],
+                             name="string"
+                             )
 print(response)
 ```
 
@@ -2189,26 +2115,23 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "description": "string",
-    "goals": [
-        {
-        "duration_seconds": 0,
-        "escalation_policy": {
-            "steps": [
-            {
-                "escalate_after_seconds": 0,
-                "notification_group_id": "string"
-            }
-            ]
-        },
-        "type": "string"
-        }
-    ],
-    "name": "string"
-}
-
-response = falcon.entities_slas_patch_v1(body=body_payload)
+response = falcon.entities_slas_patch_v1(description="string",
+                                        goals=[
+                                            {
+                                                "duration_seconds": 0,
+                                                "escalation_policy": {
+                                                    "steps": [
+                                                        {
+                                                            "escalate_after_seconds": 0,
+                                                            "notification_group_id": "string"
+                                                        }
+                                                    ]
+                                                },
+                                                "type": "string"
+                                            }
+                                        ],
+                                        name="string"
+                                        )
 print(response)
 ```
 
@@ -2674,28 +2597,25 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "description": "string",
-    "fields": [
-        {
-        "data_type": "string",
-        "default_value": "string",
-        "input_type": "string",
-        "multivalued": true,
-        "name": "string",
-        "options": [
-            {
-            "value": "string"
-            }
-        ],
-        "required": true
-        }
-    ],
-    "name": "string",
-    "sla_id": "string"
-}
-
-response = falcon.create_template(body=body_payload)
+response = falcon.create_template(description="string",
+                                  fields=[
+                                      {
+                                          "data_type": "string",
+                                          "default_value": "string",
+                                          "input_type": "string",
+                                          "multivalued": true,
+                                          "name": "string",
+                                          "options": [
+                                              {
+                                                  "value": "string"
+                                              }
+                                          ],
+                                          "required": true
+                                      }
+                                  ],
+                                  name="string",
+                                  sla_id="string"
+                                  )
 print(response)
 ```
 
@@ -2708,28 +2628,25 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "description": "string",
-    "fields": [
-        {
-        "data_type": "string",
-        "default_value": "string",
-        "input_type": "string",
-        "multivalued": true,
-        "name": "string",
-        "options": [
-            {
-            "value": "string"
-            }
-        ],
-        "required": true
-        }
-    ],
-    "name": "string",
-    "sla_id": "string"
-}
-
-response = falcon.entities_templates_post_v1(body=body_payload)
+response = falcon.entities_templates_post_v1(description="string",
+                                            fields=[
+                                                {
+                                                    "data_type": "string",
+                                                    "default_value": "string",
+                                                    "input_type": "string",
+                                                    "multivalued": true,
+                                                    "name": "string",
+                                                    "options": [
+                                                        {
+                                                            "value": "string"
+                                                        }
+                                                    ],
+                                                    "required": true
+                                                }
+                                            ],
+                                            name="string",
+                                            sla_id="string"
+                                            )
 print(response)
 ```
 
@@ -2807,29 +2724,26 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "description": "string",
-    "fields": [
-        {
-        "data_type": "string",
-        "default_value": "string",
-        "input_type": "string",
-        "multivalued": true,
-        "name": "string",
-        "options": [
-            {
-            "value": "string"
-            }
-        ],
-        "required": true
-        }
-    ],
-    "id": "string",
-    "name": "string",
-    "sla_id": "string"
-}
-
-response = falcon.update_template(body=body_payload)
+response = falcon.update_template(description="string",
+                                  fields=[
+                                      {
+                                          "data_type": "string",
+                                          "default_value": "string",
+                                          "input_type": "string",
+                                          "multivalued": true,
+                                          "name": "string",
+                                          "options": [
+                                              {
+                                                  "value": "string"
+                                              }
+                                          ],
+                                          "required": true
+                                      }
+                                  ],
+                                  id="string",
+                                  name="string",
+                                  sla_id="string"
+                                  )
 print(response)
 ```
 
@@ -2842,29 +2756,26 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "description": "string",
-    "fields": [
-        {
-        "data_type": "string",
-        "default_value": "string",
-        "input_type": "string",
-        "multivalued": true,
-        "name": "string",
-        "options": [
-            {
-            "value": "string"
-            }
-        ],
-        "required": true
-        }
-    ],
-    "id": "string",
-    "name": "string",
-    "sla_id": "string"
-}
-
-response = falcon.entities_templates_patch_v1(body=body_payload)
+response = falcon.entities_templates_patch_v1(description="string",
+                                             fields=[
+                                                 {
+                                                     "data_type": "string",
+                                                     "default_value": "string",
+                                                     "input_type": "string",
+                                                     "multivalued": true,
+                                                     "name": "string",
+                                                     "options": [
+                                                         {
+                                                             "value": "string"
+                                                         }
+                                                     ],
+                                                     "required": true
+                                                 }
+                                             ],
+                                             id="string",
+                                             name="string",
+                                             sla_id="string"
+                                             )
 print(response)
 ```
 
@@ -3488,16 +3399,13 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "alerts": [
-        {
-        "id": "string"
-        }
-    ],
-    "id": "string"
-}
-
-response = falcon.add_case_alert_evidence(body=body_payload)
+response = falcon.add_case_alert_evidence(alerts=[
+                                             {
+                                                 "id": "string"
+                                             }
+                                         ],
+                                         id="string"
+                                         )
 print(response)
 ```
 
@@ -3510,16 +3418,13 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "alerts": [
-        {
-        "id": "string"
-        }
-    ],
-    "id": "string"
-}
-
-response = falcon.entities_alert_evidence_post_v1(body=body_payload)
+response = falcon.entities_alert_evidence_post_v1(alerts=[
+                                                     {
+                                                         "id": "string"
+                                                     }
+                                                 ],
+                                                 id="string"
+                                                 )
 print(response)
 ```
 
@@ -3582,14 +3487,9 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "id": "string",
-    "tags": [
-        "string"
-    ]
-}
-
-response = falcon.add_case_tags(body=body_payload)
+response = falcon.add_case_tags(id="string",
+                                tags=["string"]
+                                )
 print(response)
 ```
 
@@ -3602,14 +3502,9 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "id": "string",
-    "tags": [
-        "string"
-    ]
-}
-
-response = falcon.entities_case_tags_post_v1(body=body_payload)
+response = falcon.entities_case_tags_post_v1(id="string",
+                                            tags=["string"]
+                                            )
 print(response)
 ```
 
@@ -3748,39 +3643,36 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "assigned_to_user_uuid": "12345678-1234-1234-1234-123456789012",
-    "description": "Detailed description of the case",
-    "evidence": {
-        "alerts": [
-            {
-                "id": "alert_id_123"
-            }
-        ],
-        "events": [
-            {
-                "id": "event_id_456"
-            }
-        ],
-        "leads": [
-            {
-                "id": "lead_id_789"
-            }
-        ]
-    },
-    "name": "New Security Case",
-    "severity": 3,
-    "status": "new",
-    "tags": [
-        "security",
-        "incident"
-    ],
-    "template": {
-        "id": "template_id_abc"
-    }
-}
-
-response = falcon.create_case(body=body_payload)
+response = falcon.create_case(assigned_to_user_uuid="12345678-1234-1234-1234-123456789012",
+                              description="Detailed description of the case",
+                              evidence={
+                                  "alerts": [
+                                      {
+                                          "id": "alert_id_123"
+                                      }
+                                  ],
+                                  "events": [
+                                      {
+                                          "id": "event_id_456"
+                                      }
+                                  ],
+                                  "leads": [
+                                      {
+                                          "id": "lead_id_789"
+                                      }
+                                  ]
+                              },
+                              name="New Security Case",
+                              severity=3,
+                              status="new",
+                              tags=[
+                                  "security",
+                                  "incident"
+                              ],
+                              template={
+                                  "id": "template_id_abc"
+                              }
+                              )
 print(response)
 ```
 
@@ -3793,39 +3685,36 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "assigned_to_user_uuid": "12345678-1234-1234-1234-123456789012",
-    "description": "Detailed description of the case",
-    "evidence": {
-        "alerts": [
-            {
-                "id": "alert_id_123"
-            }
-        ],
-        "events": [
-            {
-                "id": "event_id_456"
-            }
-        ],
-        "leads": [
-            {
-                "id": "lead_id_789"
-            }
-        ]
-    },
-    "name": "New Security Case",
-    "severity": 3,
-    "status": "new",
-    "tags": [
-        "security",
-        "incident"
-    ],
-    "template": {
-        "id": "template_id_abc"
-    }
-}
-
-response = falcon.entities_cases_put_v2(body=body_payload)
+response = falcon.entities_cases_put_v2(assigned_to_user_uuid="12345678-1234-1234-1234-123456789012",
+                                       description="Detailed description of the case",
+                                       evidence={
+                                           "alerts": [
+                                               {
+                                                   "id": "alert_id_123"
+                                               }
+                                           ],
+                                           "events": [
+                                               {
+                                                   "id": "event_id_456"
+                                               }
+                                           ],
+                                           "leads": [
+                                               {
+                                                   "id": "lead_id_789"
+                                               }
+                                           ]
+                                       },
+                                       name="New Security Case",
+                                       severity=3,
+                                       status="new",
+                                       tags=[
+                                           "security",
+                                           "incident"
+                                       ],
+                                       template={
+                                           "id": "template_id_abc"
+                                       }
+                                       )
 print(response)
 ```
 
@@ -3910,11 +3799,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "ids": ["case_id_1", "case_id_2", "case_id_3"]
-}
-
-response = falcon.get_cases(body=body_payload)
+response = falcon.get_cases(ids=["case_id_1", "case_id_2", "case_id_3"])
 print(response)
 ```
 
@@ -3927,11 +3812,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "ids": ["case_id_1", "case_id_2", "case_id_3"]
-}
-
-response = falcon.entities_cases_post_v2(body=body_payload)
+response = falcon.entities_cases_post_v2(ids=["case_id_1", "case_id_2", "case_id_3"])
 print(response)
 ```
 
@@ -3991,34 +3872,31 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "expected_consistency_version": 0,
-    "expected_version": 1,
-    "fields": {
-        "assigned_to_user_uuid": "12345678-1234-1234-1234-123456789012",
-        "custom_fields": [
-            {
-                "id": "custom_field_1",
-                "values": [
-                    "custom_value_1",
-                    "custom_value_2"
-                ]
-            }
-        ],
-        "description": "Updated case description",
-        "name": "Updated Case Name",
-        "remove_user_assignment": false,
-        "severity": 2,
-        "slas_active": true,
-        "status": "in_progress",
-        "template": {
-            "id": "template_id_abc"
-        }
-    },
-    "id": "case_id_here"
-}
-
-response = falcon.update_case_fields(body=body_payload)
+response = falcon.update_case_fields(expected_consistency_version=0,
+                                     expected_version=1,
+                                     fields={
+                                         "assigned_to_user_uuid": "12345678-1234-1234-1234-123456789012",
+                                         "custom_fields": [
+                                             {
+                                                 "id": "custom_field_1",
+                                                 "values": [
+                                                     "custom_value_1",
+                                                     "custom_value_2"
+                                                 ]
+                                             }
+                                         ],
+                                         "description": "Updated case description",
+                                         "name": "Updated Case Name",
+                                         "remove_user_assignment": false,
+                                         "severity": 2,
+                                         "slas_active": true,
+                                         "status": "in_progress",
+                                         "template": {
+                                             "id": "template_id_abc"
+                                         }
+                                     },
+                                     id="case_id_here"
+                                     )
 print(response)
 ```
 
@@ -4031,34 +3909,31 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "expected_consistency_version": 0,
-    "expected_version": 1,
-    "fields": {
-        "assigned_to_user_uuid": "12345678-1234-1234-1234-123456789012",
-        "custom_fields": [
-            {
-                "id": "custom_field_1",
-                "values": [
-                    "custom_value_1",
-                    "custom_value_2"
-                ]
-            }
-        ],
-        "description": "Updated case description",
-        "name": "Updated Case Name",
-        "remove_user_assignment": false,
-        "severity": 2,
-        "slas_active": true,
-        "status": "in_progress",
-        "template": {
-            "id": "template_id_abc"
-        }
-    },
-    "id": "case_id_here"
-}
-
-response = falcon.entities_cases_patch_v2(body=body_payload)
+response = falcon.entities_cases_patch_v2(expected_consistency_version=0,
+                                         expected_version=1,
+                                         fields={
+                                             "assigned_to_user_uuid": "12345678-1234-1234-1234-123456789012",
+                                             "custom_fields": [
+                                                 {
+                                                     "id": "custom_field_1",
+                                                     "values": [
+                                                         "custom_value_1",
+                                                         "custom_value_2"
+                                                     ]
+                                                 }
+                                             ],
+                                             "description": "Updated case description",
+                                             "name": "Updated Case Name",
+                                             "remove_user_assignment": false,
+                                             "severity": 2,
+                                             "slas_active": true,
+                                             "status": "in_progress",
+                                             "template": {
+                                                 "id": "template_id_abc"
+                                             }
+                                         },
+                                         id="case_id_here"
+                                         )
 print(response)
 ```
 
@@ -4139,16 +4014,13 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "events": [
-        {
-        "id": "string"
-        }
-    ],
-    "id": "string"
-}
-
-response = falcon.add_case_event_evidence(body=body_payload)
+response = falcon.add_case_event_evidence(events=[
+                                             {
+                                                 "id": "string"
+                                             }
+                                         ],
+                                         id="string"
+                                         )
 print(response)
 ```
 
@@ -4161,16 +4033,13 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-body_payload = {
-    "events": [
-        {
-        "id": "string"
-        }
-    ],
-    "id": "string"
-}
-
-response = falcon.entities_event_evidence_post_v1(body=body_payload)
+response = falcon.entities_event_evidence_post_v1(events=[
+                                                     {
+                                                         "id": "string"
+                                                     }
+                                                 ],
+                                                 id="string"
+                                                 )
 print(response)
 ```
 
