@@ -158,57 +158,36 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "resources": [
-        {
-        "classification_properties": {
-            "content_patterns": [
-            "string"
-            ],
-            "evidence_duplication_enabled": true,
-            "file_types": [
-            "string"
-            ],
-            "protection_mode": "monitor",
-            "rules": [
-            {
-                "ad_groups": [
-                "string"
-                ],
-                "ad_users": [
-                "string"
-                ],
-                "created_time_stamp": "string",
-                "description": "string",
-                "detection_severity": "informational",
-                "enable_printer_egress": true,
-                "enable_usb_devices": true,
-                "enable_web_locations": true,
-                "id": "string",
-                "modified_time_stamp": "string",
-                "notify_end_user": true,
-                "response_action": "allow",
-                "trigger_detection": true,
-                "user_scope": "all",
-                "web_locations": [
-                "string"
-                ],
-                "web_locations_scope": "all"
-            }
-            ],
-            "sensitivity_labels": [
-            "string"
-            ],
-            "web_sources": [
-            "string"
-            ]
-        },
-        "name": "string"
-        }
-    ]
-}
-
-response = falcon.create_classifications(body=BODY)
+response = falcon.create_classifications(classification_properties={
+                                             "content_patterns": ["string"],
+                                             "evidence_duplication_enabled": True,
+                                             "file_types": ["string"],
+                                             "protection_mode": "monitor",
+                                             "rules": [
+                                                 {
+                                                     "ad_groups": ["string"],
+                                                     "ad_users": ["string"],
+                                                     "created_time_stamp": "string",
+                                                     "description": "string",
+                                                     "detection_severity": "informational",
+                                                     "enable_printer_egress": True,
+                                                     "enable_usb_devices": True,
+                                                     "enable_web_locations": True,
+                                                     "id": "string",
+                                                     "modified_time_stamp": "string",
+                                                     "notify_end_user": True,
+                                                     "response_action": "allow",
+                                                     "trigger_detection": True,
+                                                     "user_scope": "all",
+                                                     "web_locations": ["string"],
+                                                     "web_locations_scope": "all"
+                                                 }
+                                             ],
+                                             "sensitivity_labels": ["string"],
+                                             "web_sources": ["string"]
+                                         },
+                                         name="string"
+                                         )
 print(response)
 ```
 
@@ -221,58 +200,36 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-
-BODY = {
-    "resources": [
-        {
-        "classification_properties": {
-            "content_patterns": [
-            "string"
-            ],
-            "evidence_duplication_enabled": true,
-            "file_types": [
-            "string"
-            ],
-            "protection_mode": "monitor",
-            "rules": [
-            {
-                "ad_groups": [
-                "string"
-                ],
-                "ad_users": [
-                "string"
-                ],
-                "created_time_stamp": "string",
-                "description": "string",
-                "detection_severity": "informational",
-                "enable_printer_egress": true,
-                "enable_usb_devices": true,
-                "enable_web_locations": true,
-                "id": "string",
-                "modified_time_stamp": "string",
-                "notify_end_user": true,
-                "response_action": "allow",
-                "trigger_detection": true,
-                "user_scope": "all",
-                "web_locations": [
-                "string"
-                ],
-                "web_locations_scope": "all"
-            }
-            ],
-            "sensitivity_labels": [
-            "string"
-            ],
-            "web_sources": [
-            "string"
-            ]
-        },
-        "name": "string"
-        }
-    ]
-}
-
-response = falcon.entities_classification_post_v2(body=BODY)
+response = falcon.entities_classification_post_v2(classification_properties={
+                                                      "content_patterns": ["string"],
+                                                      "evidence_duplication_enabled": True,
+                                                      "file_types": ["string"],
+                                                      "protection_mode": "monitor",
+                                                      "rules": [
+                                                          {
+                                                              "ad_groups": ["string"],
+                                                              "ad_users": ["string"],
+                                                              "created_time_stamp": "string",
+                                                              "description": "string",
+                                                              "detection_severity": "informational",
+                                                              "enable_printer_egress": True,
+                                                              "enable_usb_devices": True,
+                                                              "enable_web_locations": True,
+                                                              "id": "string",
+                                                              "modified_time_stamp": "string",
+                                                              "notify_end_user": True,
+                                                              "response_action": "allow",
+                                                              "trigger_detection": True,
+                                                              "user_scope": "all",
+                                                              "web_locations": ["string"],
+                                                              "web_locations_scope": "all"
+                                                          }
+                                                      ],
+                                                      "sensitivity_labels": ["string"],
+                                                      "web_sources": ["string"]
+                                                  },
+                                                  name="string"
+                                                  )
 print(response)
 ```
 
@@ -378,57 +335,36 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "resources": [
-        {
-        "classification_properties": {
-            "content_patterns": [
-            "string"
-            ],
-            "evidence_duplication_enabled": true,
-            "file_types": [
-            "string"
-            ],
-            "protection_mode": "monitor",
-            "rules": [
-            {
-                "ad_groups": [
-                "string"
-                ],
-                "ad_users": [
-                "string"
-                ],
-                "created_time_stamp": "string",
-                "description": "string",
-                "detection_severity": "informational",
-                "enable_printer_egress": true,
-                "enable_usb_devices": true,
-                "enable_web_locations": true,
-                "id": "string",
-                "modified_time_stamp": "string",
-                "notify_end_user": true,
-                "response_action": "allow",
-                "trigger_detection": true,
-                "user_scope": "all",
-                "web_locations": [
-                "string"
-                ],
-                "web_locations_scope": "all"
-            }
-            ],
-            "sensitivity_labels": [
-            "string"
-            ],
-            "web_sources": [
-            "string"
-            ]
-        },
-        "name": "string"
-        }
-    ]
-}
-
-response = falcon.update_classifications(body=BODY)
+response = falcon.update_classifications(classification_properties={
+                                             "content_patterns": ["string"],
+                                             "evidence_duplication_enabled": True,
+                                             "file_types": ["string"],
+                                             "protection_mode": "monitor",
+                                             "rules": [
+                                                 {
+                                                     "ad_groups": ["string"],
+                                                     "ad_users": ["string"],
+                                                     "created_time_stamp": "string",
+                                                     "description": "string",
+                                                     "detection_severity": "informational",
+                                                     "enable_printer_egress": True,
+                                                     "enable_usb_devices": True,
+                                                     "enable_web_locations": True,
+                                                     "id": "string",
+                                                     "modified_time_stamp": "string",
+                                                     "notify_end_user": True,
+                                                     "response_action": "allow",
+                                                     "trigger_detection": True,
+                                                     "user_scope": "all",
+                                                     "web_locations": ["string"],
+                                                     "web_locations_scope": "all"
+                                                 }
+                                             ],
+                                             "sensitivity_labels": ["string"],
+                                             "web_sources": ["string"]
+                                         },
+                                         name="string"
+                                         )
 print(response)
 ```
 
@@ -441,58 +377,36 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-
-BODY = {
-    "resources": [
-        {
-        "classification_properties": {
-            "content_patterns": [
-            "string"
-            ],
-            "evidence_duplication_enabled": true,
-            "file_types": [
-            "string"
-            ],
-            "protection_mode": "monitor",
-            "rules": [
-            {
-                "ad_groups": [
-                "string"
-                ],
-                "ad_users": [
-                "string"
-                ],
-                "created_time_stamp": "string",
-                "description": "string",
-                "detection_severity": "informational",
-                "enable_printer_egress": true,
-                "enable_usb_devices": true,
-                "enable_web_locations": true,
-                "id": "string",
-                "modified_time_stamp": "string",
-                "notify_end_user": true,
-                "response_action": "allow",
-                "trigger_detection": true,
-                "user_scope": "all",
-                "web_locations": [
-                "string"
-                ],
-                "web_locations_scope": "all"
-            }
-            ],
-            "sensitivity_labels": [
-            "string"
-            ],
-            "web_sources": [
-            "string"
-            ]
-        },
-        "name": "string"
-        }
-    ]
-}
-
-response = falcon.entities_classification_patch_v2(body=BODY)
+response = falcon.entities_classification_patch_v2(classification_properties={
+                                                       "content_patterns": ["string"],
+                                                       "evidence_duplication_enabled": True,
+                                                       "file_types": ["string"],
+                                                       "protection_mode": "monitor",
+                                                       "rules": [
+                                                           {
+                                                               "ad_groups": ["string"],
+                                                               "ad_users": ["string"],
+                                                               "created_time_stamp": "string",
+                                                               "description": "string",
+                                                               "detection_severity": "informational",
+                                                               "enable_printer_egress": True,
+                                                               "enable_usb_devices": True,
+                                                               "enable_web_locations": True,
+                                                               "id": "string",
+                                                               "modified_time_stamp": "string",
+                                                               "notify_end_user": True,
+                                                               "response_action": "allow",
+                                                               "trigger_detection": True,
+                                                               "user_scope": "all",
+                                                               "web_locations": ["string"],
+                                                               "web_locations_scope": "all"
+                                                           }
+                                                       ],
+                                                       "sensitivity_labels": ["string"],
+                                                       "web_sources": ["string"]
+                                                   },
+                                                   name="string"
+                                                   )
 print(response)
 ```
 
@@ -734,18 +648,15 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "description": "string",
-    "name": "string",
-    "urls": [
-        {
-        "fqdn": "string",
-        "path": "string"
-        }
-    ]
-}
-
-response = falcon.create_cloud_application(body=BODY)
+response = falcon.create_cloud_application(description="string",
+                                           name="string",
+                                           urls=[
+                                               {
+                                                   "fqdn": "string",
+                                                   "path": "string"
+                                               }
+                                           ]
+                                           )
 print(response)
 ```
 
@@ -758,18 +669,15 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "description": "string",
-    "name": "string",
-    "urls": [
-        {
-        "fqdn": "string",
-        "path": "string"
-        }
-    ]
-}
-
-response = falcon.entities_cloud_application_create(body=BODY)
+response = falcon.entities_cloud_application_create(description="string",
+                                                    name="string",
+                                                    urls=[
+                                                        {
+                                                            "fqdn": "string",
+                                                            "path": "string"
+                                                        }
+                                                    ]
+                                                    )
 print(response)
 ```
 
@@ -838,19 +746,15 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "description": "Updated cloud application description",
-    "name": "Updated Cloud App Name",
-    "urls": [
-        {
-            "fqdn": "updated-app.example.com",
-            "path": "/updated-path"
-        }
-    ]
-}
-
 response = falcon.update_cloud_application(id="app_id_here",
-                                           body=BODY
+                                           description="Updated cloud application description",
+                                           name="Updated Cloud App Name",
+                                           urls=[
+                                               {
+                                                   "fqdn": "updated-app.example.com",
+                                                   "path": "/updated-path"
+                                               }
+                                           ]
                                            )
 print(response)
 ```
@@ -864,19 +768,15 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "description": "Updated cloud application description",
-    "name": "Updated Cloud App Name",
-    "urls": [
-        {
-            "fqdn": "updated-app.example.com",
-            "path": "/updated-path"
-        }
-    ]
-}
-
 response = falcon.entities_cloud_application_patch(id="app_id_here",
-                                                   body=BODY
+                                                   description="Updated cloud application description",
+                                                   name="Updated Cloud App Name",
+                                                   urls=[
+                                                       {
+                                                           "fqdn": "updated-app.example.com",
+                                                           "path": "/updated-path"
+                                                       }
+                                                   ]
                                                    )
 print(response)
 ```
@@ -1090,19 +990,16 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "category": "pii",
-    "description": "Social Security Number pattern",
-    "example": "123-45-6789",
-    "min_match_threshold": 3,
-    "name": "SSN Pattern",
-    "regexes": [
-        "\\b\\d{3}-\\d{2}-\\d{4}\\b"
-    ],
-    "region": "us"
-}
-
-response = falcon.create_content_pattern(body=BODY)
+response = falcon.create_content_pattern(category="pii",
+                                         description="Social Security Number pattern",
+                                         example="123-45-6789",
+                                         min_match_threshold=3,
+                                         name="SSN Pattern",
+                                         regexes=[
+                                             "\\b\\d{3}-\\d{2}-\\d{4}\\b"
+                                         ],
+                                         region="us"
+                                         )
 print(response)
 ```
 
@@ -1115,19 +1012,16 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "category": "pii",
-    "description": "Social Security Number pattern",
-    "example": "123-45-6789",
-    "min_match_threshold": 3,
-    "name": "SSN Pattern",
-    "regexes": [
-        "\\b\\d{3}-\\d{2}-\\d{4}\\b"
-    ],
-    "region": "us"
-}
-
-response = falcon.entities_content_pattern_create(body=BODY)
+response = falcon.entities_content_pattern_create(category="pii",
+                                                  description="Social Security Number pattern",
+                                                  example="123-45-6789",
+                                                  min_match_threshold=3,
+                                                  name="SSN Pattern",
+                                                  regexes=[
+                                                      "\\b\\d{3}-\\d{2}-\\d{4}\\b"
+                                                  ],
+                                                  region="us"
+                                                  )
 print(response)
 ```
 
@@ -1199,20 +1093,16 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "category": "financial",
-    "description": "Updated credit card pattern",
-    "example": "4123-4567-8901-2345",
-    "min_match_threshold": 2,
-    "name": "Updated CC Pattern",
-    "regexes": [
-        "\\b\\d{4}-\\d{4}-\\d{4}-\\d{4}\\b"
-    ],
-    "region": "global"
-}
-
 response = falcon.update_content_pattern(id="pattern_id_here",
-                                         body=BODY
+                                         category="financial",
+                                         description="Updated credit card pattern",
+                                         example="4123-4567-8901-2345",
+                                         min_match_threshold=2,
+                                         name="Updated CC Pattern",
+                                         regexes=[
+                                             "\\b\\d{4}-\\d{4}-\\d{4}-\\d{4}\\b"
+                                         ],
+                                         region="global"
                                          )
 print(response)
 ```
@@ -1226,20 +1116,16 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "category": "financial",
-    "description": "Updated credit card pattern",
-    "example": "4123-4567-8901-2345",
-    "min_match_threshold": 2,
-    "name": "Updated CC Pattern",
-    "regexes": [
-        "\\b\\d{4}-\\d{4}-\\d{4}-\\d{4}\\b"
-    ],
-    "region": "global"
-}
-
 response = falcon.entities_content_pattern_patch(id="pattern_id_here",
-                                                 body=BODY
+                                                 category="financial",
+                                                 description="Updated credit card pattern",
+                                                 example="4123-4567-8901-2345",
+                                                 min_match_threshold=2,
+                                                 name="Updated CC Pattern",
+                                                 regexes=[
+                                                     "\\b\\d{4}-\\d{4}-\\d{4}-\\d{4}\\b"
+                                                 ],
+                                                 region="global"
                                                  )
 print(response)
 ```
@@ -1451,17 +1337,14 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "application_group_id": "app_group_123",
-    "domains": [
-        "example.com",
-        "subdomain.example.com"
-    ],
-    "name": "Enterprise Account Name",
-    "plugin_config_id": "plugin_config_456"
-}
-
-response = falcon.create_enterprise_account(body=BODY)
+response = falcon.create_enterprise_account(application_group_id="app_group_123",
+                                            domains=[
+                                                "example.com",
+                                                "subdomain.example.com"
+                                            ],
+                                            name="Enterprise Account Name",
+                                            plugin_config_id="plugin_config_456"
+                                            )
 print(response)
 ```
 
@@ -1474,17 +1357,14 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "application_group_id": "app_group_123",
-    "domains": [
-        "example.com",
-        "subdomain.example.com"
-    ],
-    "name": "Enterprise Account Name",
-    "plugin_config_id": "plugin_config_456"
-}
-
-response = falcon.entities_enterprise_account_create(body=BODY)
+response = falcon.entities_enterprise_account_create(application_group_id="app_group_123",
+                                                     domains=[
+                                                         "example.com",
+                                                         "subdomain.example.com"
+                                                     ],
+                                                     name="Enterprise Account Name",
+                                                     plugin_config_id="plugin_config_456"
+                                                     )
 print(response)
 ```
 
@@ -1551,19 +1431,14 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "application_group_id": "updated_app_group_123",
-    "domains": [
-        "newdomain.com",
-        "updated.example.com"
-    ],
-    "id": "enterprise_account_id",
-    "name": "Updated Enterprise Account Name",
-    "plugin_config_id": "updated_plugin_config_456"
-}
-
 response = falcon.update_enterprise_account(id="enterprise_account_id",
-                                            body=BODY
+                                            application_group_id="updated_app_group_123",
+                                            domains=[
+                                                "newdomain.com",
+                                                "updated.example.com"
+                                            ],
+                                            name="Updated Enterprise Account Name",
+                                            plugin_config_id="updated_plugin_config_456"
                                             )
 print(response)
 ```
@@ -1577,19 +1452,14 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "application_group_id": "updated_app_group_123",
-    "domains": [
-        "newdomain.com",
-        "updated.example.com"
-    ],
-    "id": "enterprise_account_id",
-    "name": "Updated Enterprise Account Name",
-    "plugin_config_id": "updated_plugin_config_456"
-}
-
 response = falcon.entities_enterprise_account_patch(id="enterprise_account_id",
-                                                    body=BODY
+                                                    application_group_id="updated_app_group_123",
+                                                    domains=[
+                                                        "newdomain.com",
+                                                        "updated.example.com"
+                                                    ],
+                                                    name="Updated Enterprise Account Name",
+                                                    plugin_config_id="updated_plugin_config_456"
                                                     )
 print(response)
 ```
@@ -1870,17 +1740,14 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "co_authoring": True,
-    "display_name": "Confidential Label",
-    "external_id": "ext_id_123",
-    "label_provider": "Microsoft",
-    "name": "Confidential",
-    "plugins_configuration_id": "plugin_config_789",
-    "synced": True
-}
-
-response = falcon.create_sensitivity_label(body=BODY)
+response = falcon.create_sensitivity_label(co_authoring=True,
+                                           display_name="Confidential Label",
+                                           external_id="ext_id_123",
+                                           label_provider="Microsoft",
+                                           name="Confidential",
+                                           plugins_configuration_id="plugin_config_789",
+                                           synced=True
+                                           )
 print(response)
 ```
 
@@ -1893,17 +1760,14 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "co_authoring": True,
-    "display_name": "Confidential Label",
-    "external_id": "ext_id_123",
-    "label_provider": "Microsoft",
-    "name": "Confidential",
-    "plugins_configuration_id": "plugin_config_789",
-    "synced": True
-}
-
-response = falcon.entities_sensitivity_label_create_v2(body=BODY)
+response = falcon.entities_sensitivity_label_create_v2(co_authoring=True,
+                                                       display_name="Confidential Label",
+                                                       external_id="ext_id_123",
+                                                       label_provider="Microsoft",
+                                                       name="Confidential",
+                                                       plugins_configuration_id="plugin_config_789",
+                                                       synced=True
+                                                       )
 print(response)
 ```
 
@@ -2111,60 +1975,52 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "resources": [
-        {
-            "description": "Data protection policy for Windows endpoints",
-            "name": "Windows DLP Policy",
-            "policy_properties": {
-                "allow_notifications": "default",
-                "be_exclude_domains": "example.com",
-                "be_paste_clipboard_max_size": 1048576,
-                "be_paste_clipboard_max_size_unit": "Bytes",
-                "be_paste_clipboard_min_size": 0,
-                "be_paste_clipboard_min_size_unit": "Bytes",
-                "be_paste_clipboard_over_size_behaviour_block": True,
-                "be_paste_timeout_duration_milliseconds": 5000,
-                "be_paste_timeout_response": "block",
-                "be_splash_custom_message": "Data protection policy enforced",
-                "be_splash_enabled": True,
-                "be_splash_message_source": "default",
-                "be_upload_timeout_duration_seconds": 30,
-                "be_upload_timeout_response": "block",
-                "block_all_data_access": False,
-                "block_notifications": "default",
-                "browsers_without_active_extension": "allow",
-                "classifications": [
-                    "classification_id_here"
-                ],
-                "custom_allow_notification": "Access allowed",
-                "custom_block_notification": "Access blocked",
-                "enable_clipboard_inspection": True,
-                "enable_content_inspection": True,
-                "enable_context_inspection": True,
-                "enable_end_user_notifications_unsupported_browser": True,
-                "enable_network_inspection": True,
-                "evidence_download_enabled": True,
-                "evidence_duplication_enabled_default": True,
-                "evidence_encrypted_enabled": True,
-                "evidence_storage_free_disk_perc": 10,
-                "evidence_storage_max_size": 1073741824,
-                "inspection_depth": "balanced",
-                "max_file_size_to_inspect": 10485760,
-                "max_file_size_to_inspect_unit": "Bytes",
-                "min_confidence_level": "medium",
-                "network_inspection_files_exceeding_size_limit": "block",
-                "similarity_detection": True,
-                "similarity_threshold": "10",
-                "unsupported_browsers_action": "allow"
-            },
-            "precedence": 1
-        }
-    ]
-}
-
 response = falcon.create_policy(platform_name="win",
-                                body=BODY
+                                description="Data protection policy for Windows endpoints",
+                                name="Windows DLP Policy",
+                                policy_properties={
+                                    "allow_notifications": "default",
+                                    "be_exclude_domains": "example.com",
+                                    "be_paste_clipboard_max_size": 1048576,
+                                    "be_paste_clipboard_max_size_unit": "Bytes",
+                                    "be_paste_clipboard_min_size": 0,
+                                    "be_paste_clipboard_min_size_unit": "Bytes",
+                                    "be_paste_clipboard_over_size_behaviour_block": True,
+                                    "be_paste_timeout_duration_milliseconds": 5000,
+                                    "be_paste_timeout_response": "block",
+                                    "be_splash_custom_message": "Data protection policy enforced",
+                                    "be_splash_enabled": True,
+                                    "be_splash_message_source": "default",
+                                    "be_upload_timeout_duration_seconds": 30,
+                                    "be_upload_timeout_response": "block",
+                                    "block_all_data_access": False,
+                                    "block_notifications": "default",
+                                    "browsers_without_active_extension": "allow",
+                                    "classifications": [
+                                        "classification_id_here"
+                                    ],
+                                    "custom_allow_notification": "Access allowed",
+                                    "custom_block_notification": "Access blocked",
+                                    "enable_clipboard_inspection": True,
+                                    "enable_content_inspection": True,
+                                    "enable_context_inspection": True,
+                                    "enable_end_user_notifications_unsupported_browser": True,
+                                    "enable_network_inspection": True,
+                                    "evidence_download_enabled": True,
+                                    "evidence_duplication_enabled_default": True,
+                                    "evidence_encrypted_enabled": True,
+                                    "evidence_storage_free_disk_perc": 10,
+                                    "evidence_storage_max_size": 1073741824,
+                                    "inspection_depth": "balanced",
+                                    "max_file_size_to_inspect": 10485760,
+                                    "max_file_size_to_inspect_unit": "Bytes",
+                                    "min_confidence_level": "medium",
+                                    "network_inspection_files_exceeding_size_limit": "block",
+                                    "similarity_detection": True,
+                                    "similarity_threshold": "10",
+                                    "unsupported_browsers_action": "allow"
+                                },
+                                precedence=1
                                 )
 print(response)
 ```
@@ -2178,24 +2034,16 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "resources": [
-        {
-            "description": "Data protection policy for Windows endpoints",
-            "name": "Windows DLP Policy",
-            "policy_properties": {
-                "allow_notifications": "default",
-                "enable_content_inspection": True,
-                "enable_network_inspection": True,
-                "min_confidence_level": "medium"
-            },
-            "precedence": 1
-        }
-    ]
-}
-
 response = falcon.entities_policy_post_v2(platform_name="win",
-                                          body=BODY
+                                          description="Data protection policy for Windows endpoints",
+                                          name="Windows DLP Policy",
+                                          policy_properties={
+                                              "allow_notifications": "default",
+                                              "enable_content_inspection": True,
+                                              "enable_network_inspection": True,
+                                              "min_confidence_level": "medium"
+                                          },
+                                          precedence=1
                                           )
 print(response)
 ```
@@ -2272,33 +2120,25 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "resources": [
-        {
-            "description": "Updated data protection policy for Mac endpoints",
-            "name": "Updated Mac DLP Policy",
-            "policy_properties": {
-                "allow_notifications": "custom",
-                "custom_allow_notification": "Updated: Access granted",
-                "custom_block_notification": "Updated: Access denied",
-                "enable_content_inspection": True,
-                "enable_network_inspection": True,
-                "enable_clipboard_inspection": False,
-                "min_confidence_level": "high",
-                "max_file_size_to_inspect": 5242880,
-                "max_file_size_to_inspect_unit": "Bytes",
-                "evidence_download_enabled": False,
-                "evidence_encrypted_enabled": True,
-                "similarity_detection": False,
-                "similarity_threshold": "15"
-            },
-            "precedence": 2
-        }
-    ]
-}
-
 response = falcon.update_policies(platform_name="mac",
-                                  body=BODY
+                                  description="Updated data protection policy for Mac endpoints",
+                                  name="Updated Mac DLP Policy",
+                                  policy_properties={
+                                      "allow_notifications": "custom",
+                                      "custom_allow_notification": "Updated: Access granted",
+                                      "custom_block_notification": "Updated: Access denied",
+                                      "enable_content_inspection": True,
+                                      "enable_network_inspection": True,
+                                      "enable_clipboard_inspection": False,
+                                      "min_confidence_level": "high",
+                                      "max_file_size_to_inspect": 5242880,
+                                      "max_file_size_to_inspect_unit": "Bytes",
+                                      "evidence_download_enabled": False,
+                                      "evidence_encrypted_enabled": True,
+                                      "similarity_detection": False,
+                                      "similarity_threshold": "15"
+                                  },
+                                  precedence=2
                                   )
 print(response)
 ```
@@ -2312,24 +2152,16 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "resources": [
-        {
-            "description": "Updated data protection policy for Mac endpoints",
-            "name": "Updated Mac DLP Policy",
-            "policy_properties": {
-                "allow_notifications": "custom",
-                "enable_content_inspection": True,
-                "enable_network_inspection": True,
-                "min_confidence_level": "high"
-            },
-            "precedence": 2
-        }
-    ]
-}
-
 response = falcon.entities_policy_patch_v2(platform_name="mac",
-                                           body=BODY
+                                           description="Updated data protection policy for Mac endpoints",
+                                           name="Updated Mac DLP Policy",
+                                           policy_properties={
+                                               "allow_notifications": "custom",
+                                               "enable_content_inspection": True,
+                                               "enable_network_inspection": True,
+                                               "min_confidence_level": "high"
+                                           },
+                                           precedence=2
                                            )
 print(response)
 ```
@@ -2553,22 +2385,15 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "web_locations": [
-        {
-            "application_id": "app_123",
-            "deleted": False,
-            "enterprise_account_id": "enterprise_456",
-            "location_type": "custom",
-            "name": "SharePoint Site",
-            "provider_location_id": "site_789",
-            "provider_location_name": "Corporate SharePoint",
-            "type": "sharepoint"
-        }
-    ]
-}
-
-response = falcon.create_web_location(application_id="app_123", body=BODY)
+response = falcon.create_web_location(application_id="app_123",
+                                      deleted=False,
+                                      enterprise_account_id="enterprise_456",
+                                      location_type="custom",
+                                      name="SharePoint Site",
+                                      provider_location_id="site_789",
+                                      provider_location_name="Corporate SharePoint",
+                                      type="sharepoint"
+                                      )
 print(response)
 ```
 
@@ -2581,22 +2406,15 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "web_locations": [
-        {
-            "application_id": "app_123",
-            "deleted": False,
-            "enterprise_account_id": "enterprise_456",
-            "location_type": "custom",
-            "name": "SharePoint Site",
-            "provider_location_id": "site_789",
-            "provider_location_name": "Corporate SharePoint",
-            "type": "sharepoint"
-        }
-    ]
-}
-
-response = falcon.entities_web_location_create_v2(application_id="app_123", body=BODY)
+response = falcon.entities_web_location_create_v2(application_id="app_123",
+                                                  deleted=False,
+                                                  enterprise_account_id="enterprise_456",
+                                                  location_type="custom",
+                                                  name="SharePoint Site",
+                                                  provider_location_id="site_789",
+                                                  provider_location_name="Corporate SharePoint",
+                                                  type="sharepoint"
+                                                  )
 print(response)
 ```
 
@@ -2674,23 +2492,14 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "web_locations": [
-        {
-            "application_id": "app_123",
-            "deleted": False,
-            "enterprise_account_id": "updated_enterprise_456",
-            "location_type": "predefined",
-            "name": "Updated SharePoint Site",
-            "provider_location_id": "updated_site_789",
-            "provider_location_name": "Updated Corporate SharePoint",
-            "type": "sharepoint"
-        }
-    ]
-}
-
 response = falcon.update_web_location(application_id="app_123",
-                                      body=BODY
+                                      deleted=False,
+                                      enterprise_account_id="updated_enterprise_456",
+                                      location_type="predefined",
+                                      name="Updated SharePoint Site",
+                                      provider_location_id="updated_site_789",
+                                      provider_location_name="Updated Corporate SharePoint",
+                                      type="sharepoint"
                                       )
 print(response)
 ```
@@ -2704,24 +2513,15 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-BODY = {
-    "web_locations": [
-        {
-            "application_id": "app_123",
-            "deleted": False,
-            "enterprise_account_id": "updated_enterprise_456",
-            "location_type": "predefined",
-            "name": "Updated SharePoint Site",
-            "provider_location_id": "updated_site_789",
-            "provider_location_name": "Updated Corporate SharePoint",
-            "type": "sharepoint"
-        }
-    ]
-}
-
 response = falcon.entities_web_location_patch_v2(application_id="app_123",
-                                                  body=BODY
-                                                  )
+                                                 deleted=False,
+                                                 enterprise_account_id="updated_enterprise_456",
+                                                 location_type="predefined",
+                                                 name="Updated SharePoint Site",
+                                                 provider_location_id="updated_site_789",
+                                                 provider_location_name="Updated Corporate SharePoint",
+                                                 type="sharepoint"
+                                                 )
 print(response)
 ```
 
