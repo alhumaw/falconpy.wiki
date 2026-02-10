@@ -71,11 +71,9 @@ falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
 
-body_payload = { }
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.aggregate_rule_versions(body=body_payload, filter="string", ids=id_list)
+response = falcon.aggregate_rule_versions(filter="string", ids=id_list)
 
 print(response)
 ```
@@ -89,11 +87,9 @@ falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
 
-body_payload = { }
-
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.aggregates_rule_versions_post_v1(body=body_payload, filter="string", ids=id_list)
+response = falcon.aggregates_rule_versions_post_v1(filter="string", ids=id_list)
 
 print(response)
 ```
