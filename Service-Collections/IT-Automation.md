@@ -3743,12 +3743,9 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "description": "string",
-    "name": "string"
-}
-
-response = falcon.create_user_group(body=body)
+response = falcon.create_user_group(description="string",
+                                    name="string"
+                                    )
 print(response)
 ```
 
@@ -3761,12 +3758,10 @@ from falconpy import ITAutomation
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
-body = {
-    "description": "string",
-    "name": "string"
-}
 
-response = falcon.ITAutomationCreateUserGroup(body=body)
+response = falcon.ITAutomationCreateUserGroup(description="string",
+                                              name="string"
+                                              )
 print(response)
 ```
 
@@ -3831,19 +3826,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "add_user_ids": [
-        "string"
-    ],
-    "description": "string",
-    "name": "string",
-    "remove_user_ids": [
-        "string"
-    ]
-}
-
-response = falcon.update_user_group(add_user_ids="string",
-                                    body=body
+response = falcon.update_user_group(add_user_ids=["string"],
+                                    description="string",
+                                    name="string",
+                                    remove_user_ids=["string"]
                                     )
 print(response)
 ```
@@ -3858,19 +3844,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "add_user_ids": [
-        "string"
-    ],
-    "description": "string",
-    "name": "string",
-    "remove_user_ids": [
-        "string"
-    ]
-}
-
-response = falcon.ITAutomationUpdateUserGroup(add_user_ids="string",
-                                              body=body
+response = falcon.ITAutomationUpdateUserGroup(add_user_ids=["string"],
+                                              description="string",
+                                              name="string",
+                                              remove_user_ids=["string"]
                                               )
 print(response)
 ```
