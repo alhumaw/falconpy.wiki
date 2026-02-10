@@ -58,14 +58,11 @@ falcon = CorrelationRulesAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-body_payload = {
-    "api_client_id": "string",
-    "id": "string",
-    "user_id": "string",
-    "user_uuid": "string"
-}
-
-response = falcon.change_correlation_rule_owner(body=body_payload)
+response = falcon.change_correlation_rule_owner(api_client_id="string",
+                                                id="string",
+                                                user_id="string",
+                                                user_uuid="string"
+                                                )
 
 print(response)
 ```
@@ -79,14 +76,11 @@ falcon = CorrelationRulesAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-body_payload = {
-    "api_client_id": "string",
-    "id": "string",
-    "user_id": "string",
-    "user_uuid": "string"
-}
-
-response = falcon.entities_rules_ownership_put_v1(body=body_payload)
+response = falcon.entities_rules_ownership_put_v1(api_client_id="string",
+                                                  id="string",
+                                                  user_id="string",
+                                                  user_uuid="string"
+                                                  )
 
 print(response)
 ```
