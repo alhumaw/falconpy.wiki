@@ -1084,10 +1084,6 @@ falcon = SensorUpdatePolicy(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
 response = falcon.updateSensorUpdatePolicies(build="string",
                                              description="string",
                                              name="string",
