@@ -2055,10 +2055,6 @@ falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
 
-BODY = {
-    "Body Payload": "See body description above"
-}
-
 response = falcon.UpdateRulesV1(breach_monitoring_enabled=boolean,
                                 filter="string",
                                 id="string",
