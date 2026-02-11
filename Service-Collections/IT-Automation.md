@@ -2377,12 +2377,6 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-body = {
-    "name": "string",
-    "description": "string",
-    "task_ids":"string
-}
-
 response = falcon.create_task_group(name="string",
                                     description="string",
                                     task_ids="string"
