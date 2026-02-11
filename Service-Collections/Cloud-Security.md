@@ -311,48 +311,34 @@ falcon = CloudSecurity(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-body_payload = {
-    "business_impact": "high",
-    "business_unit": "string",
-    "description": "string",
-    "environment": "dev",
-    "name": "string",
-    "owners": [
-        "string"
-    ],
-    "selectors": {
-        "cloud_resources": [
-        {
-            "account_ids": [
-            "string"
-            ],
-            "cloud_provider": "aws",
-            "filters": {
-                "region": [
-                    "string"
-                ],
-                "tags": [
-                    "string"
-                ]
-            }
-        }
-        ],
-        "images": [
-        {
-            "filters": {
-                "repository": [
-                    "string"
-                ],
-                "tag": [
-                    "string"
-                ]
-            },
-            "registry": "string"
-        }
-        ]
-    }
-}
-response = falcon.create_cloud_group(body=body_payload)
+response = falcon.create_cloud_group(business_impact="high",
+                                      business_unit="string",
+                                      description="string",
+                                      environment="dev",
+                                      name="string",
+                                      owners=["string"],
+                                      selectors={
+                                          "cloud_resources": [
+                                              {
+                                                  "account_ids": ["string"],
+                                                  "cloud_provider": "aws",
+                                                  "filters": {
+                                                      "region": ["string"],
+                                                      "tags": ["string"]
+                                                  }
+                                              }
+                                          ],
+                                          "images": [
+                                              {
+                                                  "filters": {
+                                                      "repository": ["string"],
+                                                      "tag": ["string"]
+                                                  },
+                                                  "registry": "string"
+                                              }
+                                          ]
+                                      }
+                                      )
 
 print(response)
 ```
@@ -367,49 +353,34 @@ falcon = CloudSecurity(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-body_payload = {
-    "business_impact": "high",
-    "business_unit": "string",
-    "description": "string",
-    "environment": "dev",
-    "name": "string",
-    "owners": [
-        "string"
-    ],
-    "selectors": {
-        "cloud_resources": [
-        {
-            "account_ids": [
-            "string"
-            ],
-            "cloud_provider": "aws",
-            "filters": {
-                "region": [
-                    "string"
-                ],
-                "tags": [
-                    "string"
-                ]
-            }
-        }
-        ],
-        "images": [
-        {
-            "filters": {
-                "repository": [
-                    "string"
-                ],
-                "tag": [
-                    "string"
-                ]
-            },
-            "registry": "string"
-        }
-        ]
-    }
-}
-
-response = falcon.CreateCloudGroupExternal(body=body_payload)
+response = falcon.CreateCloudGroupExternal(business_impact="high",
+                                            business_unit="string",
+                                            description="string",
+                                            environment="dev",
+                                            name="string",
+                                            owners=["string"],
+                                            selectors={
+                                                "cloud_resources": [
+                                                    {
+                                                        "account_ids": ["string"],
+                                                        "cloud_provider": "aws",
+                                                        "filters": {
+                                                            "region": ["string"],
+                                                            "tags": ["string"]
+                                                        }
+                                                    }
+                                                ],
+                                                "images": [
+                                                    {
+                                                        "filters": {
+                                                            "repository": ["string"],
+                                                            "tag": ["string"]
+                                                        },
+                                                        "registry": "string"
+                                                    }
+                                                ]
+                                            }
+                                            )
 
 print(response)
 ```
