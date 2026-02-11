@@ -242,10 +242,6 @@ from falconpy import Workflows
 # Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-workflow_schema = {
-    "schema details": "go here"
-}
-
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.execute(definition_id=["string", "string"],
@@ -253,8 +249,7 @@ response = falcon.execute(definition_id=["string", "string"],
                           name="string",
                           key="string",
                           depth=integer,
-                          source_event_url="string",
-                          body=workflow_schema
+                          source_event_url="string"
                           )
 
 print(response)
@@ -268,10 +263,6 @@ from falconpy import Workflows
 # Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-workflow_schema = {
-    "schema details": "go here"
-}
-
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.WorkflowExecute(definition_id=["string", "string"],
@@ -279,8 +270,7 @@ response = falcon.WorkflowExecute(definition_id=["string", "string"],
                                   name="string",
                                   key="string",
                                   depth=integer,
-                                  source_event_url="string",
-                                  body=workflow_schema
+                                  source_event_url="string"
                                   )
 
 print(response)
@@ -354,10 +344,6 @@ from falconpy import Workflows
 # Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-workflow_schema = {
-    "schema details": "go here"
-}
-
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.execute_internal(batch_size=integer,
@@ -366,8 +352,7 @@ response = falcon.execute_internal(batch_size=integer,
                                    name="string",
                                    key="string",
                                    depth=integer,
-                                   source_event_url="string",
-                                   body=workflow_schema
+                                   source_event_url="string"
                                    )
 print(response)
 ```
@@ -380,10 +365,6 @@ from falconpy import Workflows
 # Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-workflow_schema = {
-    "schema details": "go here"
-}
-
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.WorkflowExecuteInternal(batch_size=integer,
@@ -392,8 +373,7 @@ response = falcon.WorkflowExecuteInternal(batch_size=integer,
                                           name="string",
                                           key="string",
                                           depth=integer,
-                                          source_event_url="string",
-                                          body=workflow_schema
+                                          source_event_url="string"
                                           )
 print(response)
 ```
@@ -468,14 +448,6 @@ from falconpy import Workflows
 # Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-body_payload = {
-    "definition" {
-        Workflow schema
-    },
-    "mocks": "string",
-    "on_demand_trigger": "string"
-}
-
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.mock_execute(definition_id=["string", "string"],
@@ -484,7 +456,6 @@ response = falcon.mock_execute(definition_id=["string", "string"],
                                key="string",
                                depth=integer,
                                source_event_url="string",
-                               body=body_payload,
                                validate_only=boolean
                                )
 
@@ -499,14 +470,6 @@ from falconpy import Workflows
 # Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-body_payload = {
-    "definition" {
-        Workflow schema
-    },
-    "mocks": "string",
-    "on_demand_trigger": "string"
-}
-
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
 response = falcon.WorkflowMockExecute(definition_id=["string", "string"],
@@ -515,7 +478,6 @@ response = falcon.WorkflowMockExecute(definition_id=["string", "string"],
                                       key="string",
                                       depth=integer,
                                       source_event_url="string",
-                                      body=body_payload,
                                       validate_only=boolean
                                       )
 print(response)
@@ -1621,15 +1583,9 @@ falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
 
-body_payload = {
-    "ids": [
-        "string"
-    ]
-}
-
 response = falcon.workflow_definition_action(action_name="enable",
-                                           body=body_payload
-                                           )
+                                             ids=["string"]
+                                             )
 print(response)
 
 ```
@@ -1644,15 +1600,9 @@ falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
 
-body_payload = {
-    "ids": [
-        "string"
-    ]
-}
-
 response = falcon.WorkflowDefinitionsStatus(action_name="enable",
-                                          body=body_payload
-                                          )
+                                            ids=["string"]
+                                            )
 print(response)
 
 ```
