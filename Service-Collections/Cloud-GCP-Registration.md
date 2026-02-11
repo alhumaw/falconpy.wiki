@@ -215,48 +215,33 @@ falcon = CloudGCPRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-body_payload = {
-    "resources": [
-        {
-            "deployment_method": "string",
-            "entity_id": [
-                "string"
-            ],
-            "excluded_project_patterns": [
-                "string"
-            ],
-            "falcon_client_key_id": "string",
-            "falcon_client_key_type": "string",
-            "infra_manager_region": "string",
-            "infra_project_id": "string",
-            "labels": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "products": [
-                {
-                "features": [
-                    "string"
-                ],
-                "product": "string"
-                }
-            ],
-            "registration_name": "string",
-            "registration_scope": "string",
-            "resource_name_prefix": "string",
-            "resource_name_suffix": "string",
-            "tags": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "wif_project_id": "string"
-        }
-    ]
-}
-
-response = falcon.cloud_registration_gcp_put_registration(body=body_payload)
+response = falcon.cloud_registration_gcp_put_registration(deployment_method="string",
+                                                           entity_id=["string"],
+                                                           excluded_project_patterns=["string"],
+                                                           falcon_client_key_id="string",
+                                                           falcon_client_key_type="string",
+                                                           infra_manager_region="string",
+                                                           infra_project_id="string",
+                                                           labels={
+                                                               "additionalProp1": "string",
+                                                               "additionalProp2": "string",
+                                                               "additionalProp3": "string"
+                                                           },
+                                                           products=[{
+                                                               "features": ["string"],
+                                                               "product": "string"
+                                                           }],
+                                                           registration_name="string",
+                                                           registration_scope="string",
+                                                           resource_name_prefix="string",
+                                                           resource_name_suffix="string",
+                                                           tags={
+                                                               "additionalProp1": "string",
+                                                               "additionalProp2": "string",
+                                                               "additionalProp3": "string"
+                                                           },
+                                                           wif_project_id="string"
+                                                           )
 
 print(response)
 ```
@@ -270,48 +255,33 @@ falcon = CloudGCPRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-body_payload = {
-    "resources": [
-        {
-            "deployment_method": "string",
-            "entity_id": [
-                "string"
-            ],
-            "excluded_project_patterns": [
-                "string"
-            ],
-            "falcon_client_key_id": "string",
-            "falcon_client_key_type": "string",
-            "infra_manager_region": "string",
-            "infra_project_id": "string",
-            "labels": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "products": [
-                {
-                "features": [
-                    "string"
-                ],
-                "product": "string"
-                }
-            ],
-            "registration_name": "string",
-            "registration_scope": "string",
-            "resource_name_prefix": "string",
-            "resource_name_suffix": "string",
-            "tags": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "wif_project_id": "string"
-        }
-    ]
-}
-
-response = falcon.cloud_registration_gcp_put_registration(body=body_payload)
+response = falcon.cloud_registration_gcp_put_registration(deployment_method="string",
+                                                           entity_id=["string"],
+                                                           excluded_project_patterns=["string"],
+                                                           falcon_client_key_id="string",
+                                                           falcon_client_key_type="string",
+                                                           infra_manager_region="string",
+                                                           infra_project_id="string",
+                                                           labels={
+                                                               "additionalProp1": "string",
+                                                               "additionalProp2": "string",
+                                                               "additionalProp3": "string"
+                                                           },
+                                                           products=[{
+                                                               "features": ["string"],
+                                                               "product": "string"
+                                                           }],
+                                                           registration_name="string",
+                                                           registration_scope="string",
+                                                           resource_name_prefix="string",
+                                                           resource_name_suffix="string",
+                                                           tags={
+                                                               "additionalProp1": "string",
+                                                               "additionalProp2": "string",
+                                                               "additionalProp3": "string"
+                                                           },
+                                                           wif_project_id="string"
+                                                           )
 
 print(response)
 ```
@@ -420,48 +390,33 @@ falcon = CloudGCPRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-body_payload = {
-    "resources": [
-        {
-            "deployment_method": "string",
-            "entity_id": [
-                "string"
-            ],
-            "excluded_project_patterns": [
-                "string"
-            ],
-            "falcon_client_key_id": "string",
-            "falcon_client_key_type": "string",
-            "infra_manager_region": "string",
-            "infra_project_id": "string",
-            "labels": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "products": [
-                {
-                "features": [
-                    "string"
-                ],
-                "product": "string"
-                }
-            ],
-            "registration_name": "string",
-            "registration_scope": "string",
-            "resource_name_prefix": "string",
-            "resource_name_suffix": "string",
-            "tags": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "wif_project_id": "string"
-        }
-    ]
-}
-
-response = falcon.create_registration(body=body_payload)
+response = falcon.create_registration(deployment_method="string",
+                                       entity_id=["string"],
+                                       excluded_project_patterns=["string"],
+                                       falcon_client_key_id="string",
+                                       falcon_client_key_type="string",
+                                       infra_manager_region="string",
+                                       infra_project_id="string",
+                                       labels={
+                                           "additionalProp1": "string",
+                                           "additionalProp2": "string",
+                                           "additionalProp3": "string"
+                                       },
+                                       products=[{
+                                           "features": ["string"],
+                                           "product": "string"
+                                       }],
+                                       registration_name="string",
+                                       registration_scope="string",
+                                       resource_name_prefix="string",
+                                       resource_name_suffix="string",
+                                       tags={
+                                           "additionalProp1": "string",
+                                           "additionalProp2": "string",
+                                           "additionalProp3": "string"
+                                       },
+                                       wif_project_id="string"
+                                       )
 
 print(response)
 ```
@@ -475,48 +430,33 @@ falcon = CloudGCPRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-body_payload = {
-    "resources": [
-        {
-            "deployment_method": "string",
-            "entity_id": [
-                "string"
-            ],
-            "excluded_project_patterns": [
-                "string"
-            ],
-            "falcon_client_key_id": "string",
-            "falcon_client_key_type": "string",
-            "infra_manager_region": "string",
-            "infra_project_id": "string",
-            "labels": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "products": [
-                {
-                "features": [
-                    "string"
-                ],
-                "product": "string"
-                }
-            ],
-            "registration_name": "string",
-            "registration_scope": "string",
-            "resource_name_prefix": "string",
-            "resource_name_suffix": "string",
-            "tags": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "wif_project_id": "string"
-        }
-    ]
-}
-
-response = falcon.cloud_registration_gcp_create_registration(body=body_payload)
+response = falcon.cloud_registration_gcp_create_registration(deployment_method="string",
+                                                              entity_id=["string"],
+                                                              excluded_project_patterns=["string"],
+                                                              falcon_client_key_id="string",
+                                                              falcon_client_key_type="string",
+                                                              infra_manager_region="string",
+                                                              infra_project_id="string",
+                                                              labels={
+                                                                  "additionalProp1": "string",
+                                                                  "additionalProp2": "string",
+                                                                  "additionalProp3": "string"
+                                                              },
+                                                              products=[{
+                                                                  "features": ["string"],
+                                                                  "product": "string"
+                                                              }],
+                                                              registration_name="string",
+                                                              registration_scope="string",
+                                                              resource_name_prefix="string",
+                                                              resource_name_suffix="string",
+                                                              tags={
+                                                                  "additionalProp1": "string",
+                                                                  "additionalProp2": "string",
+                                                                  "additionalProp3": "string"
+                                                              },
+                                                              wif_project_id="string"
+                                                              )
 
 print(response)
 ```
@@ -626,50 +566,34 @@ falcon = CloudGCPRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-body_payload = {
-    "resources": [
-        {
-            "deployment_method": "string",
-            "entity_id": [
-                "string"
-            ],
-            "excluded_project_patterns": [
-                "string"
-            ],
-            "falcon_client_key_id": "string",
-            "falcon_client_key_type": "string",
-            "infra_manager_region": "string",
-            "infra_project_id": "string",
-            "labels": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "products": [
-                {
-                "features": [
-                    "string"
-                ],
-                "product": "string"
-                }
-            ],
-            "registration_name": "string",
-            "registration_scope": "string",
-            "resource_name_prefix": "string",
-            "resource_name_suffix": "string",
-            "tags": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "wif_project_id": "string"
-        }
-    ]
-}
-
-response = falcon.update_registration(body=body_payload,
-                                      ids="string"
-                                      )
+response = falcon.update_registration(ids="string",
+                                       deployment_method="string",
+                                       entity_id=["string"],
+                                       excluded_project_patterns=["string"],
+                                       falcon_client_key_id="string",
+                                       falcon_client_key_type="string",
+                                       infra_manager_region="string",
+                                       infra_project_id="string",
+                                       labels={
+                                           "additionalProp1": "string",
+                                           "additionalProp2": "string",
+                                           "additionalProp3": "string"
+                                       },
+                                       products=[{
+                                           "features": ["string"],
+                                           "product": "string"
+                                       }],
+                                       registration_name="string",
+                                       registration_scope="string",
+                                       resource_name_prefix="string",
+                                       resource_name_suffix="string",
+                                       tags={
+                                           "additionalProp1": "string",
+                                           "additionalProp2": "string",
+                                           "additionalProp3": "string"
+                                       },
+                                       wif_project_id="string"
+                                       )
 
 print(response)
 ```
@@ -683,50 +607,34 @@ falcon = CloudGCPRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-body_payload = {
-    "resources": [
-        {
-            "deployment_method": "string",
-            "entity_id": [
-                "string"
-            ],
-            "excluded_project_patterns": [
-                "string"
-            ],
-            "falcon_client_key_id": "string",
-            "falcon_client_key_type": "string",
-            "infra_manager_region": "string",
-            "infra_project_id": "string",
-            "labels": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "products": [
-                {
-                "features": [
-                    "string"
-                ],
-                "product": "string"
-                }
-            ],
-            "registration_name": "string",
-            "registration_scope": "string",
-            "resource_name_prefix": "string",
-            "resource_name_suffix": "string",
-            "tags": {
-                "additionalProp1": "string",
-                "additionalProp2": "string",
-                "additionalProp3": "string"
-            },
-            "wif_project_id": "string"
-        }
-    ]
-}
-
-response = falcon.cloud_registration_gcp_update_registration(body=body_payload,
-                                                             ids="string"
-                                                             )
+response = falcon.cloud_registration_gcp_update_registration(ids="string",
+                                                              deployment_method="string",
+                                                              entity_id=["string"],
+                                                              excluded_project_patterns=["string"],
+                                                              falcon_client_key_id="string",
+                                                              falcon_client_key_type="string",
+                                                              infra_manager_region="string",
+                                                              infra_project_id="string",
+                                                              labels={
+                                                                  "additionalProp1": "string",
+                                                                  "additionalProp2": "string",
+                                                                  "additionalProp3": "string"
+                                                              },
+                                                              products=[{
+                                                                  "features": ["string"],
+                                                                  "product": "string"
+                                                              }],
+                                                              registration_name="string",
+                                                              registration_scope="string",
+                                                              resource_name_prefix="string",
+                                                              resource_name_suffix="string",
+                                                              tags={
+                                                                  "additionalProp1": "string",
+                                                                  "additionalProp2": "string",
+                                                                  "additionalProp3": "string"
+                                                              },
+                                                              wif_project_id="string"
+                                                              )
 
 print(response)
 ```
