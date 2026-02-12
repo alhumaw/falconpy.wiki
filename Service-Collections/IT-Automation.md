@@ -11,30 +11,30 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[ITAutomationGetAssociatedTasks](#itautomationgetassociatedtasks)__</td></tr><tr><td>PEP8</td><td>[get_associated_tasks](#itautomationgetassociatedtasks)</td></tr></table> | Retrieve tasks associated with the provided file ID |
-| <table><tr><td colspan='2'>__[ITAutomationCombinedScheduledTasks](#itautomationcombinedscheduledtasks)__</td></tr><tr><td>PEP8</td><td>[combined_scheduled_tasks](#itautomationcombinedscheduledtasks)</td></tr></table> | Returns full details of scheduled tasks matching the filter query parameter |
+| <table><tr><td colspan='2'>__[ITAutomationCombinedScheduledTasks](#itautomationcombinedscheduledtasks)__</td></tr><tr><td>PEP8</td><td>[scheduled_task_details](#itautomationcombinedscheduledtasks)</td></tr></table> | Returns full details of scheduled tasks matching the filter query parameter |
 | <table><tr><td colspan='2'>__[ITAutomationRunLiveQuery](#itautomationrunlivequery)__</td></tr><tr><td>PEP8</td><td>[run_live_query](#itautomationrunlivequery)</td></tr></table> | Run a live query |
 | <table><tr><td colspan='2'>__[ITAutomationGetPolicies](#itautomationgetpolicies)__</td></tr><tr><td>PEP8</td><td>[get_policies](#itautomationgetpolicies)</td></tr></table> | Retrieve policies |
 | <table><tr><td colspan='2'>__[ITAutomationCreatePolicy](#itautomationcreatepolicy)__</td></tr><tr><td>PEP8</td><td>[create_policy](#itautomationcreatepolicy)</td></tr></table> | Create a policy |
-| <table><tr><td colspan='2'>__[ITAutomationUpdatePolicies](#itautomationupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[update_policies](#itautomationupdatepolicies)</td></tr></table> | Update policies |
+| <table><tr><td colspan='2'>__[ITAutomationUpdatePolicies](#itautomationupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[update_policy](#itautomationupdatepolicies)</td></tr></table> | Update policies |
 | <table><tr><td colspan='2'>__[ITAutomationDeletePolicy](#itautomationdeletepolicy)__</td></tr><tr><td>PEP8</td><td>[delete_policy](#itautomationdeletepolicy)</td></tr></table> | Delete a policy |
-| <table><tr><td colspan='2'>__[ITAutomationGetScheduledTasks](#itautomationgetscheduledtasks)__</td></tr><tr><td>PEP8</td><td>[get_scheduled_tasks](#itautomationgetscheduledtasks)</td></tr></table> | Retrieve scheduled tasks |
+| <table><tr><td colspan='2'>__[ITAutomationGetScheduledTasks](#itautomationgetscheduledtasks)__</td></tr><tr><td>PEP8</td><td>[get_scheduled_task](#itautomationgetscheduledtasks)</td></tr></table> | Retrieve scheduled tasks |
 | <table><tr><td colspan='2'>__[ITAutomationCreateScheduledTask](#itautomationcreatescheduledtask)__</td></tr><tr><td>PEP8</td><td>[create_scheduled_task](#itautomationcreatescheduledtask)</td></tr></table> | Create a scheduled task |
 | <table><tr><td colspan='2'>__[ITAutomationUpdateScheduledTask](#itautomationupdatescheduledtask)__</td></tr><tr><td>PEP8</td><td>[update_scheduled_task](#itautomationupdatescheduledtask)</td></tr></table> | Update a scheduled task |
-| <table><tr><td colspan='2'>__[ITAutomationDeleteScheduledTasks](#itautomationdeletescheduledtasks)__</td></tr><tr><td>PEP8</td><td>[delete_scheduled_tasks](#itautomationdeletescheduledtasks)</td></tr></table> | Delete scheduled tasks |
-| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecution](#itautomationgettaskexecution)__</td></tr><tr><td>PEP8</td><td>[get_task_execution](#itautomationgettaskexecution)</td></tr></table> | Retrieve a task execution |
-| <table><tr><td colspan='2'>__[ITAutomationStartTaskExecution](#itautomationstarttaskexecution)__</td></tr><tr><td>PEP8</td><td>[start_task_execution](#itautomationstarttaskexecution)</td></tr></table> | Start a task execution |
-| <table><tr><td colspan='2'>__[ITAutomationCancelTaskExecution](#itautomationcanceltaskexecution)__</td></tr><tr><td>PEP8</td><td>[cancel_task_execution](#itautomationcanceltaskexecution)</td></tr></table> | Cancel a task execution |
-| <table><tr><td colspan='2'>__[ITAutomationRerunTaskExecution](#itautomationreruntaskexecution)__</td></tr><tr><td>PEP8</td><td>[rerun_task_execution](#itautomationreruntaskexecution)</td></tr></table> | Rerun a task execution |
-| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecutionHostStatus](#itautomationgettaskexecutionhoststatus)__</td></tr><tr><td>PEP8</td><td>[get_task_execution_host_status](#itautomationgettaskexecutionhoststatus)</td></tr></table> | Retrieve task execution host status |
+| <table><tr><td colspan='2'>__[ITAutomationDeleteScheduledTasks](#itautomationdeletescheduledtasks)__</td></tr><tr><td>PEP8</td><td>[delete_scheduled_task](#itautomationdeletescheduledtasks)</td></tr></table> | Delete scheduled tasks |
+| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecution](#itautomationgettaskexecution)__</td></tr><tr><td>PEP8</td><td>[get_execution](#itautomationgettaskexecution)</td></tr></table> | Retrieve a task execution |
+| <table><tr><td colspan='2'>__[ITAutomationStartTaskExecution](#itautomationstarttaskexecution)__</td></tr><tr><td>PEP8</td><td>[start_execution](#itautomationstarttaskexecution)</td></tr></table> | Start a task execution |
+| <table><tr><td colspan='2'>__[ITAutomationCancelTaskExecution](#itautomationcanceltaskexecution)__</td></tr><tr><td>PEP8</td><td>[cancel_execution](#itautomationcanceltaskexecution)</td></tr></table> | Cancel a task execution |
+| <table><tr><td colspan='2'>__[ITAutomationRerunTaskExecution](#itautomationreruntaskexecution)__</td></tr><tr><td>PEP8</td><td>[rerun_execution](#itautomationreruntaskexecution)</td></tr></table> | Rerun a task execution |
+| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecutionHostStatus](#itautomationgettaskexecutionhoststatus)__</td></tr><tr><td>PEP8</td><td>[get_execution_host_status](#itautomationgettaskexecutionhoststatus)</td></tr></table> | Retrieve task execution host status |
 | <table><tr><td colspan='2'>__[ITAutomationGetExecutionResultsSearchStatus](#itautomationgetexecutionresultssearchstatus)__</td></tr><tr><td>PEP8</td><td>[get_execution_results_search_status](#itautomationgetexecutionresultssearchstatus)</td></tr></table> | Retrieve execution results search status |
-| <table><tr><td colspan='2'>__[ITAutomationStartExecutionResultsSearch](#itautomationstartexecutionresultssearch)__</td></tr><tr><td>PEP8</td><td>[start_execution_results_search](#itautomationstartexecutionresultssearch)</td></tr></table> | Start an execution results search |
+| <table><tr><td colspan='2'>__[ITAutomationStartExecutionResultsSearch](#itautomationstartexecutionresultssearch)__</td></tr><tr><td>PEP8</td><td>[execution_results_search](#itautomationstartexecutionresultssearch)</td></tr></table> | Start an execution results search |
 | <table><tr><td colspan='2'>__[ITAutomationGetExecutionResults](#itautomationgetexecutionresults)__</td></tr><tr><td>PEP8</td><td>[get_execution_results](#itautomationgetexecutionresults)</td></tr></table> | Retrieve execution results |
-| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecutionsByQuery](#itautomationgettaskexecutionsbyquery)__</td></tr><tr><td>PEP8</td><td>[get_task_executions_by_query](#itautomationgettaskexecutionsbyquery)</td></tr></table> | Retrieve task executions by query |
+| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecutionsByQuery](#itautomationgettaskexecutionsbyquery)__</td></tr><tr><td>PEP8</td><td>[get_executions_by_query](#itautomationgettaskexecutionsbyquery)</td></tr></table> | Retrieve task executions by query |
 | <table><tr><td colspan='2'>__[ITAutomationGetTaskGroupsByQuery](#itautomationgettaskgroupsbyquery)__</td></tr><tr><td>PEP8</td><td>[get_task_groups_by_query](#itautomationgettaskgroupsbyquery)</td></tr></table> | Retrieve task groups by query |
 | <table><tr><td colspan='2'>__[ITAutomationGetTasksByQuery](#itautomationgettasksbyquery)__</td></tr><tr><td>PEP8</td><td>[get_tasks_by_query](#itautomationgettasksbyquery)</td></tr></table> | Retrieve tasks by query |
 | <table><tr><td colspan='2'>__[ITAutomationUpdatePolicyHostGroups](#itautomationupdatepolicyhostgroups)__</td></tr><tr><td>PEP8</td><td>[update_policy_host_groups](#itautomationupdatepolicyhostgroups)</td></tr></table> | Update policy host groups |
 | <table><tr><td colspan='2'>__[ITAutomationUpdatePoliciesPrecedence](#itautomationupdatepoliciesprecedence)__</td></tr><tr><td>PEP8</td><td>[update_policies_precedence](#itautomationupdatepoliciesprecedence)</td></tr></table> | Update policies precedence |
-| <table><tr><td colspan='2'>__[ITAutomationGetTaskGroups](#itautomationgettaskgroups)__</td></tr><tr><td>PEP8</td><td>[get_task_groups](#itautomationgettaskgroups)</td></tr></table> | Retrieve task groups |
+| <table><tr><td colspan='2'>__[ITAutomationGetTaskGroups](#itautomationgettaskgroups)__</td></tr><tr><td>PEP8</td><td>[get_task_group](#itautomationgettaskgroups)</td></tr></table> | Retrieve task groups |
 | <table><tr><td colspan='2'>__[ITAutomationCreateTaskGroup](#itautomationcreatetaskgroup)__</td></tr><tr><td>PEP8</td><td>[create_task_group](#itautomationcreatetaskgroup)</td></tr></table> | Create a task group |
 | <table><tr><td colspan='2'>__[ITAutomationUpdateTaskGroup](#itautomationupdatetaskgroup)__</td></tr><tr><td>PEP8</td><td>[update_task_group](#itautomationupdatetaskgroup)</td></tr></table> | Update a task group |
 | <table><tr><td colspan='2'>__[ITAutomationDeleteTaskGroups](#itautomationdeletetaskgroups)__</td></tr><tr><td>PEP8</td><td>[delete_task_groups](#itautomationdeletetaskgroups)</td></tr></table> | Delete task groups |
@@ -45,13 +45,13 @@
 | <table><tr><td colspan='2'>__[ITAutomationUpdateTask](#itautomationupdatetask)__</td></tr><tr><td>PEP8</td><td>[update_task](#itautomationupdatetask)</td></tr></table> | Update a task |
 | <table><tr><td colspan='2'>__[ITAutomationUpdateUserGroup](#itautomationupdateusergroup)__</td></tr><tr><td>PEP8</td><td>[update_user_group](#itautomationupdateusergroup)</td></tr></table> | Update a user group for a given id |
 | <table><tr><td colspan='2'>__[ITAutomationDeleteTask](#itautomationdeletetask)__</td></tr><tr><td>PEP8</td><td>[delete_task](#itautomationdeletetask)</td></tr></table> | Delete a task |
-| <table><tr><td colspan='2'>__[ITAutomationDeleteUserGroup](#itautomationdeleteusergroup)__</td></tr><tr><td>PEP8</td><td>[delete_user_group](#itautomationdeleteusergroup)</td></tr></table> | Deletes user groups for each provided ids |
+| <table><tr><td colspan='2'>__[ITAutomationDeleteUserGroup](#itautomationdeleteusergroup)__</td></tr><tr><td>PEP8</td><td>[delete_user_groups](#itautomationdeleteusergroup)</td></tr></table> | Deletes user groups for each provided ids |
 | <table><tr><td colspan='2'>__[ITAutomationQueryPolicies](#itautomationquerypolicies)__</td></tr><tr><td>PEP8</td><td>[query_policies](#itautomationquerypolicies)</td></tr></table> | Query policies |
 | <table><tr><td colspan='2'>__[ITAutomationSearchScheduledTasks](#itautomationsearchscheduledtasks)__</td></tr><tr><td>PEP8</td><td>[search_scheduled_tasks](#itautomationsearchscheduledtasks)</td></tr></table> | Search scheduled tasks |
 | <table><tr><td colspan='2'>__[ITAutomationSearchTaskExecutions](#itautomationsearchtaskexecutions)__</td></tr><tr><td>PEP8</td><td>[search_task_executions](#itautomationsearchtaskexecutions)</td></tr></table> | Search task executions |
 | <table><tr><td colspan='2'>__[ITAutomationSearchTaskGroups](#itautomationsearchtaskgroups)__</td></tr><tr><td>PEP8</td><td>[search_task_groups](#itautomationsearchtaskgroups)</td></tr></table> | Search task groups |
 | <table><tr><td colspan='2'>__[ITAutomationSearchTasks](#itautomationsearchtasks)__</td></tr><tr><td>PEP8</td><td>[search_tasks](#itautomationsearchtasks)</td></tr></table> | Search tasks |
-| <table><tr><td colspan='2'>__[ITAutomationSearchUserGroup](#itautomationsearchusergroup)__</td></tr><tr><td>PEP8</td><td>[search_user_group](#itautomationsearchusergroup)</td></tr></table> | Returns the list of user group ids matching the filter query parameter. It can be used together with the entities endpoint to retrieve full information on user groups |
+| <table><tr><td colspan='2'>__[ITAutomationSearchUserGroup](#itautomationsearchusergroup)__</td></tr><tr><td>PEP8</td><td>[search_user_groups](#itautomationsearchusergroup)</td></tr></table> | Returns the list of user group ids matching the filter query parameter. It can be used together with the entities endpoint to retrieve full information on user groups |
 
 #### Passing credentials
 > **WARNING**
@@ -149,7 +149,7 @@ print(response)
 Returns full details of scheduled tasks matching the filter query parameter
 
 #### PEP8 method name
-*combined_scheduled_tasks*
+*scheduled_task_details*
 
 #### Endpoint
 | Method | Route |
@@ -183,7 +183,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.combined_scheduled_tasks(filter="string",
+response = falcon.scheduled_task_details(filter="string",
                                            sort="string",
                                            offset=0,
                                            limit=100
@@ -235,7 +235,7 @@ Start a new task execution from the provided query data in the request and retur
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/it-automation/entities/live-query/v1`|
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/it-automation/entities/live-query-execution/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -444,12 +444,12 @@ print(response)
 Retrieve task executions by query
 
 #### PEP8 method name
-*get_task_executions_by_query*
+*get_executions_by_query*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/queries/task-executions/v1`|
+| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/combined/task-executions/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -478,7 +478,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.get_task_executions_by_query(filter="string",
+response = falcon.get_executions_by_query(filter="string",
                                                sort="string",
                                                offset=0,
                                                limit=100
@@ -530,7 +530,7 @@ Retrieve task groups by query
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/queries/task-groups/v1`|
+| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/combined/task-groups/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -611,7 +611,7 @@ Retrieve tasks by query
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/queries/tasks/v1`|
+| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/combined/tasks/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -896,7 +896,7 @@ print(response)
 Update a new policy of the specified type
 
 #### PEP8 method name
-*update_policies*
+*update_policy*
 
 #### Endpoint
 | Method | Route |
@@ -944,7 +944,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.update_policies(id="string",
+response = falcon.update_policy(id="string",
                                   name="string",
                                   description="string",
                                   is_enabled=True,
@@ -1110,7 +1110,7 @@ Update policy host groups
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/it-automation/entities/policies/host-groups/v1`|
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/it-automation/entities/policies-host-groups/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1193,7 +1193,7 @@ Update policies precedence
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/it-automation/entities/policies/precedence/v1`|
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/it-automation/entities/policies-precedence/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1208,7 +1208,7 @@ Update policies precedence
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _array_ | List of policy IDs in precedence order |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full body payload in JSON format |
-| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The policy platform for which to set the precedence order |
+| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The policy platform for which to set the precedence order |
 
 #### Usage
 
@@ -1266,7 +1266,7 @@ print(response)
 Retrieve scheduled tasks
 
 #### PEP8 method name
-*get_scheduled_tasks*
+*get_scheduled_task*
 
 #### Endpoint
 | Method | Route |
@@ -1297,7 +1297,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.get_scheduled_tasks(ids="string")
+response = falcon.get_scheduled_task(ids="string")
 print(response)
 ```
 
@@ -1349,7 +1349,7 @@ Create a scheduled task from the given request
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary |
-| __arguments__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Arguments to provide to the task when executed |
+| __execution_args__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Arguments to provide to the task when executed |
 | __discover_new_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Allow the task to discover new hosts |
 | __discover_offline_hosts__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Allow the task to discover offline hosts |
 | __distribute__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Distribute the task |
@@ -1408,7 +1408,7 @@ trigger_conditions = [
     }
 ]
 
-response = falcon.create_scheduled_task(arguments=arguments,
+response = falcon.create_scheduled_task(execution_args=arguments,
                                         discover_new_hosts=True,
                                         discover_offline_hosts=True,
                                         distribute=True,
@@ -1466,7 +1466,7 @@ trigger_conditions = [
     }
 ]
 
-response = falcon.ITAutomationCreateScheduledTask(arguments=arguments,
+response = falcon.ITAutomationCreateScheduledTask(execution_args=arguments,
                                                   discover_new_hosts=True,
                                                   discover_offline_hosts=True,
                                                   distribute=True,
@@ -1492,7 +1492,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 body = {
-    "arguments": {
+    "execution_args": {
         "additionalProp1": "string",
         "additionalProp2": "string",
         "additionalProp3": "string"
@@ -1566,7 +1566,7 @@ Update an existing scheduled task with the supplied info
 | __execution_args__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Arguments to provide to the task when executed |
 | __expiration_interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task expiration interval |
 | __guardrails__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Task execution guardrails (limiters) |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The id of the scheduled task to update |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The id of the scheduled task to update |
 | __is_active__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if the task is active |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full parameters payload dictionary. Not required if using other keywords |
 | __schedule__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Task schedule |
@@ -1757,7 +1757,7 @@ print(response)
 Delete scheduled tasks
 
 #### PEP8 method name
-*delete_scheduled_tasks*
+*delete_scheduled_task*
 
 #### Endpoint
 | Method | Route |
@@ -1788,7 +1788,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.delete_scheduled_tasks(ids="string")
+response = falcon.delete_scheduled_task(ids="string")
 print(response)
 ```
 
@@ -1822,12 +1822,12 @@ print(response)
 Cancel a task execution
 
 #### PEP8 method name
-*cancel_task_execution*
+*cancel_execution*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/it-automation/entities/task-executions/{id}/cancel/v1`|
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/it-automation/entities/task-execution-cancel/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1840,7 +1840,7 @@ Cancel a task execution
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
-| __task_execution_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | path | _string_ | Task execution ID |
+| __task_execution_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task execution ID |
 
 #### Usage
 
@@ -1853,7 +1853,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.cancel_task_execution(task_execution_id="string")
+response = falcon.cancel_execution(task_execution_id="string")
 print(response)
 ```
 
@@ -1891,12 +1891,12 @@ print(response)
 Retrieve task execution host status
 
 #### PEP8 method name
-*get_task_execution_host_status*
+*get_execution_host_status*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/entities/task-executions/{id}/host-status/v1`|
+| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/entities/task-execution-host-status/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1908,7 +1908,7 @@ Retrieve task execution host status
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ or _list_ | Task execution ID |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Task execution ID |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The filter expression that should be used to limit the results |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The sort expression that should be used to sort the results |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Starting index for record retrieval |
@@ -1926,7 +1926,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.get_task_execution_host_status(id="string",
+response = falcon.get_execution_host_status(id="string",
                                                  filter="string",
                                                  sort="string",
                                                  offset=0,
@@ -1976,12 +1976,12 @@ print(response)
 Rerun the task execution specified in the request
 
 #### PEP8 method name
-*rerun_task_execution*
+*rerun_execution*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/it-automation/entities/task-executions/{id}/rerun/v1`|
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/it-automation/entities/task-execution-rerun/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -2009,7 +2009,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.rerun_task_execution(run_type="string",
+response = falcon.rerun_execution(run_type="string",
                                        task_execution_id="string"
                                        )
 
@@ -2059,7 +2059,7 @@ Retrieve execution results search status
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/entities/execution-results/search-status/{id}/v1`|
+| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/entities/task-execution-results-search/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -2071,8 +2071,8 @@ Retrieve execution results search status
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Search ID |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _dictionary_ | Full path parameters payload in JSON format |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Search ID |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format |
 
 #### Usage
 
@@ -2126,7 +2126,7 @@ Poll `ITAutomationGetExecutionResultsSearchStatus` to determine when the search 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/it-automation/entities/execution-results/search/v1`|
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/it-automation/entities/task-execution-results-search/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -2225,7 +2225,7 @@ Retrieve execution results
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/entities/execution-results/{id}/v1`|
+| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/entities/task-execution-results/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -2237,7 +2237,7 @@ Retrieve execution results
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Search ID |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Search ID |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Starting index for record retrieval |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort results by one of the fields in the event results, either asc (ascending) or desc (descending) |
@@ -2301,12 +2301,12 @@ print(response)
 Retrieve a task execution
 
 #### PEP8 method name
-*get_task_execution*
+*get_execution*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/entities/task-executions/{id}/v1`|
+| ![GET](https://img.shields.io/badge/-GET-green) | `/it-automation/entities/task-executions/v1`|
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -2318,8 +2318,8 @@ Retrieve a task execution
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Task execution ID |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _dictionary_ | Full path parameters payload in JSON format |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Task execution ID |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format |
 
 #### Usage
 
@@ -2332,7 +2332,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.get_task_execution(id="string")
+response = falcon.get_execution(id="string")
 print(response)
 ```
 
@@ -2366,7 +2366,7 @@ print(response)
 Start a new task execution from an existing task provided in the request and returns the initiated task executions
 
 #### PEP8 method name
-*start_task_execution*
+*start_execution*
 
 #### Endpoint
 | Method | Route |
@@ -2440,7 +2440,7 @@ trigger_conditions = [
     }
 ]
 
-response = falcon.start_task_execution(arguments=arguments,
+response = falcon.start_execution(arguments=arguments,
                                        discover_new_hosts=True,
                                        discover_offline_hosts=True,
                                        distribute=True,
@@ -2564,7 +2564,7 @@ print(response)
 Retrieve task groups
 
 #### PEP8 method name
-*get_task_groups*
+*get_task_group*
 
 #### Endpoint
 | Method | Route |
@@ -2595,7 +2595,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.get_task_groups(ids="string")
+response = falcon.get_task_group(ids="string")
 print(response)
 ```
 
@@ -2647,6 +2647,9 @@ Create a task group
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __access_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Access type for the task group |
+| __assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Assigned user group IDs |
+| __assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Assigned user IDs |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group name |
 | __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group description |
 | __task_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task IDs to add to the group. String or list of strings. |
@@ -2664,7 +2667,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.create_task_group(name="string",
                                     description="string",
-                                    task_ids="string"
+                                    task_ids="string",
+                                    access_type="string",
+                                    assigned_user_group_ids=["string"],
+                                    assigned_user_ids=["string"]
                                     )
 print(response)
 ```
@@ -2681,7 +2687,10 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationCreateTaskGroup(name="string",
                                               description="string",
-                                              task_ids="string"
+                                              task_ids="string",
+                                              access_type="string",
+                                              assigned_user_group_ids=["string"],
+                                              assigned_user_ids=["string"]
                                               )
 
 print(response)
@@ -2742,7 +2751,7 @@ Update a task group for a given ID
 | __add_task_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Task IDs to add to the group |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
 | __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group description |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The ID of the task group to update |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The ID of the task group to update |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task group name |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Full parameters payload dictionary. Not required if using other keywords |
 | __remove_assigned_user_group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User group IDs to be removed |
@@ -3348,7 +3357,7 @@ Update a task with details from the given request
 | __add_assigned_user_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | User IDs to add |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. Not required if using other keywords |
 | __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task description |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | ID of the task to update. Use ITAutomationSearchTasks to fetch IDs |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | ID of the task to update. Use ITAutomationSearchTasks to fetch IDs |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Task name |
 | __os_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | OS query detail |
 | __output_parser_config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Parser output configuration |
@@ -3900,6 +3909,7 @@ Query policies
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The sort expression that should be used to sort the results |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Starting index for record retrieval |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return |
+| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Required. The platform of policies to retrieve. Allowed values: Windows, Mac, Linux |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format |
 
 #### Usage
@@ -3915,7 +3925,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.query_policies(sort="string",
                                  offset=0,
-                                 limit=100
+                                 limit=100,
+                                 platform="Windows"
                                  )
 print(response)
 ```
@@ -3931,7 +3942,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationQueryPolicies(sort="string",
                                             offset=0,
-                                            limit=100
+                                            limit=100,
+                                            platform="Windows"
                                             )
 print(response)
 ```
@@ -3948,7 +3960,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationQueryPolicies",
                            sort="string",
                            offset=0,
-                           limit=100
+                           limit=100,
+                           platform="Windows"
                            )
 print(response)
 ```
