@@ -350,14 +350,14 @@ falcon = UserManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-response = falcon.get_user_grants(cid="string",
-                                  direct_only=boolean,
-                                  filter="string",
-                                  limit=integer,
-                                  offset=integer,
-                                  sort="string",
-                                  user_uuid="string"
-                                  )
+response = falcon.get_user_grants_v1(cid="string",
+                                     direct_only=boolean,
+                                     filter="string",
+                                     limit=integer,
+                                     offset=integer,
+                                     sort="string",
+                                     user_uuid="string"
+                                     )
 print(response)
 ```
 
@@ -701,7 +701,7 @@ falcon = UserManagement(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_user_grants(cid="string", ids=id_list)
+response = falcon.get_roles_mssp_v1(cid="string", ids=id_list)
 
 print(response)
 ```
@@ -718,7 +718,7 @@ falcon = UserManagement(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.combinedUserRolesV1(cid="string", ids=id_list)
+response = falcon.entitiesRolesV1(cid="string", ids=id_list)
 
 print(response)
 ```
@@ -735,7 +735,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("combinedUserRolesV1", cid="string", ids=id_list)
+response = falcon.command("entitiesRolesV1", cid="string", ids=id_list)
 
 print(response)
 ```
@@ -780,7 +780,7 @@ falcon = UserManagement(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_roles_v2(cid="string", ids=id_list)
+response = falcon.get_roles_mssp(cid="string", ids=id_list)
 
 print(response)
 ```
@@ -814,7 +814,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("entitiesRolesGETV2", cid="string", cid="string", ids=id_list)
+response = falcon.command("entitiesRolesGETV2", cid="string", ids=id_list)
 
 print(response)
 ```
@@ -1407,8 +1407,8 @@ Get info about users including their name, UID and CID by providing user UUIDs.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | List of user IDs to retrieve. Find a user's ID using [RetrieveUserUUID](#retrieveuseruuid). Must be provided as an argument, keyword, or part of the `body` payload. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of user IDs to retrieve. Find a user's ID using [RetrieveUserUUID](#retrieveuseruuid). Must be provided as an argument, keyword, or part of the `body` payload. |
 
 #### Usage
 
@@ -1462,7 +1462,7 @@ BODY = {
     "ids": id_list
 }
 
-response = falcon.command("retrieveUsersGETV1", ids=id_list)
+response = falcon.command("retrieveUsersGETV1", body=BODY)
 print(response)
 
 ```
