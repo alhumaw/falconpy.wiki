@@ -311,8 +311,8 @@ Retrieves a list of Intelligence queries.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | array (_string_) | Intelligence queries IDs. |
-| __include_translated_content__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | array (_string_) | The AI translated language that should be returned if it exists. Accepted values are: `SPL`, `__all__`. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Intelligence queries IDs. |
+| __include_translated_content__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | The AI translated language that should be returned if it exists. Accepted values are: `SPL`, `__all__`. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required when using other keywords. |
 
 #### Usage
@@ -696,7 +696,7 @@ Retrieves a list of Hunting Guides
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | query | array (_string_) | Hunting Guides IDs. **Required parameter**. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | query | _string_ or _list of strings_ | Hunting Guides IDs. **Required parameter**. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required when using other keywords. |
 
 #### Usage
@@ -790,7 +790,8 @@ falcon = CAOHunting(client_id=CLIENT_ID,
 response = falcon.search_guides(offset="string",
                                 limit=integer,
                                 sort="string",
-                                filter="string"
+                                filter="string",
+                                q="string"
                                 )
 
 print(response)
@@ -808,7 +809,8 @@ falcon = CAOHunting(client_id=CLIENT_ID,
 response = falcon.SearchHuntingGuides(offset="string",
                                       limit=integer,
                                       sort="string",
-                                      filter="string"
+                                      filter="string",
+                                      q="string"
                                       )
 
 print(response)
@@ -827,7 +829,8 @@ response = falcon.command("SearchHuntingGuides",
                           offset="string",
                           limit=integer,
                           sort="string",
-                          filter="string"
+                          filter="string",
+                          q="string"
                           )
 print(response)
 ```
