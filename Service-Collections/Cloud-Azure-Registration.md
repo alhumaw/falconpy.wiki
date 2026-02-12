@@ -129,7 +129,7 @@ falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
 
-response = falcon.health_check(tenant_ids=["string1", "string2"])
+response = falcon.trigger_health_check(tenant_ids=["string1", "string2"])
 
 print(response)
 ```
