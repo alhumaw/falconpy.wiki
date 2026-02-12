@@ -44,7 +44,7 @@
 Dismiss affected entity for a security check.
 
 #### PEP8 method name
-*dismiss_affected_entity_v3*
+*dismiss_affected_entity*
 
 #### Endpoint
 | Method | Route |
@@ -72,14 +72,14 @@ Dismiss affected entity for a security check.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.dismiss_affected_entity_v3(entities="string",
+response = falcon.dismiss_affected_entity(entities="string",
                                              id="string",
                                              reason="string"
                                              )
@@ -89,10 +89,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -129,7 +129,7 @@ print(response)
 Dismiss security check by ID.
 
 #### PEP8 method name
-*dismiss_security_check_v3*
+*dismiss_security_check*
 
 #### Endpoint
 | Method | Route |
@@ -156,14 +156,14 @@ Dismiss security check by ID.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.dismiss_security_check_v3(id="string",
+response = falcon.dismiss_security_check(id="string",
                                             reason="string"
                                             )
 print(response)
@@ -172,10 +172,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -215,7 +215,7 @@ Get activity monitor data for SaaS security monitoring.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/monitor/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/monitor/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -241,10 +241,10 @@ Get activity monitor data for SaaS security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -263,10 +263,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
@@ -315,7 +315,7 @@ Get alerts for SaaS security monitoring.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/alerts/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/alerts/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -341,10 +341,10 @@ Get alerts for SaaS security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
@@ -364,10 +364,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
@@ -413,12 +413,12 @@ print(response)
 Get application inventory data.
 
 #### PEP8 method name
-*get_app_inventory*
+*get_application_inventory*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/apps/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/apps/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -445,14 +445,14 @@ Get application inventory data.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_app_inventory(type="string",
+response = falcon.get_application_inventory(type="string",
                                   limit=100,
                                   offset=0,
                                   status="approved,in review",
@@ -469,10 +469,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -520,12 +520,12 @@ print(response)
 Get application inventory users for a specific application.
 
 #### PEP8 method name
-*get_app_inventory_users*
+*get_application_users*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/app-users/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/app-users/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -543,24 +543,24 @@ Get application inventory users for a specific application.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_app_inventory_users(item_id="integration_id|||app_id")
+response = falcon.get_application_users(item_id="integration_id|||app_id")
 print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -594,7 +594,7 @@ Get data inventory from SaaS security monitoring.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/data/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/data/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -624,10 +624,10 @@ Get data inventory from SaaS security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
@@ -650,10 +650,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
@@ -704,12 +704,12 @@ print(response)
 Get device inventory from SaaS security monitoring.
 
 #### PEP8 method name
-*get_device_inventory_v3*
+*get_device_inventory*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/devices/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/devices/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -733,14 +733,14 @@ Get device inventory from SaaS security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_device_inventory_v3(integration_id="string",
+response = falcon.get_device_inventory(integration_id="string",
                                         limit=100,
                                         offset=0,
                                         email="user@example.com",
@@ -753,10 +753,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -796,12 +796,12 @@ print(response)
 Get integrations configured for SaaS security monitoring.
 
 #### PEP8 method name
-*get_integrations_v3*
+*get_integrations*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/integrations/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/integrations/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -820,24 +820,24 @@ Get integrations configured for SaaS security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_integrations_v3(saas_id="string")
+response = falcon.get_integrations(saas_id="string")
 print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -866,12 +866,12 @@ print(response)
 Get metrics for SaaS security checks and exposures.
 
 #### PEP8 method name
-*get_metrics_v3*
+*get_metrics*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/aggregates/check-metrics/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/aggregates/check-metrics/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -895,14 +895,14 @@ Get metrics for SaaS security checks and exposures.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_metrics_v3(status="Failed",
+response = falcon.get_metrics(status="Failed",
                                limit=100,
                                offset=0,
                                integration_id="string",
@@ -916,10 +916,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -961,12 +961,12 @@ print(response)
 Get affected resources for security checks.
 
 #### PEP8 method name
-*get_security_check_affected_v3*
+*get_security_check*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/check-affected/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/check-affected/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -986,14 +986,14 @@ Get affected resources for security checks.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_security_check_affected_v3(id="string",
+response = falcon.get_security_check(id="string",
                                                limit=100,
                                                offset=0
                                                )
@@ -1003,10 +1003,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1040,12 +1040,12 @@ print(response)
 Get security check compliance information.
 
 #### PEP8 method name
-*get_security_check_compliance_v3*
+*get_security_check_compliance*
 
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/compliance/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/compliance/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1063,24 +1063,24 @@ Get security check compliance information.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.get_security_check_compliance_v3(id="string")
+response = falcon.get_security_check_compliance(id="string")
 print(response)
 ```
 
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1114,7 +1114,7 @@ Get security checks from SaaS security monitoring.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/checks/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/checks/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1141,10 +1141,10 @@ Get security checks from SaaS security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1164,10 +1164,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
@@ -1218,7 +1218,7 @@ Get supported SaaS applications for security monitoring.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/supported-saas/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/supported-saas/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1236,10 +1236,10 @@ Get supported SaaS applications for security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1250,10 +1250,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1285,7 +1285,7 @@ Get system logs from SaaS security monitoring.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/system-logs/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/system-logs/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1309,10 +1309,10 @@ Get system logs from SaaS security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1328,10 +1328,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
@@ -1374,7 +1374,7 @@ Get system users from SaaS security monitoring.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/system-users/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/system-users/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1392,10 +1392,10 @@ Get system users from SaaS security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1406,10 +1406,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1441,7 +1441,7 @@ Get user inventory from SaaS security monitoring.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/users/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/users/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1464,10 +1464,10 @@ Get user inventory from SaaS security monitoring.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1483,10 +1483,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1548,10 +1548,10 @@ End data upload transaction for custom integration.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
@@ -1562,10 +1562,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
@@ -1599,7 +1599,7 @@ Get status of custom integration builder.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/saas-security/entities/custom-integration-status/v3` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/saas-security/entities/custom-integration-status/v3` |
 
 #### Required Scope
 ![saas-security:read](https://img.shields.io/badge/SaaS_Security-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1618,10 +1618,10 @@ Get status of custom integration builder.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1632,10 +1632,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1688,10 +1688,10 @@ Reset custom integration builder.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1702,10 +1702,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
@@ -1734,7 +1734,7 @@ print(response)
 Upload data for custom integration builder.
 
 #### PEP8 method name
-*integration_builder_upload_v3*
+*upload_integration_builder*
 
 #### Endpoint
 | Method | Route |
@@ -1752,7 +1752,7 @@ Upload data for custom integration builder.
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _dictionary_ | Full body payload in JSON format. |
-| __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Data. |
+| __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Data. |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Integration ID. |
 | __source_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Source ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-No-red)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full parameters payload in JSON format. |
@@ -1763,14 +1763,14 @@ Upload data for custom integration builder.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
 
-response = falcon.integration_builder_upload_v3(data="string",
+response = falcon.upload_integration_builder(data="string",
                                                 id="string",
                                                 source_id="string"
                                                 )
@@ -1780,10 +1780,10 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import SaasSecurityService
+from falconpy import SaasSecurity
 
 # Do not hardcode API credentials!
-falcon = SaasSecurityService(client_id=CLIENT_ID,
+falcon = SaasSecurity(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
 
