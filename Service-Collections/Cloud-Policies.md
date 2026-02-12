@@ -28,12 +28,17 @@
 | <table><tr><td colspan='2'>__[UpdateRuleOverride](#updateruleoverride)__</td></tr><tr><td>PEP8</td><td>[update_rule_override](#updateruleoverride)</td></tr></table> | Update a rule override. |
 | <table><tr><td colspan='2'>__[DeleteRuleOverride](#deleteruleoverride)__</td></tr><tr><td>PEP8</td><td>[delete_rule_override](#deleteruleoverride)</td></tr></table> | Delete a rule override. |
 | <table><tr><td colspan='2'>__[GetRule](#getrule)__</td></tr><tr><td>PEP8</td><td>[get_rule](#getrule)</td></tr></table> | Get a rule by id. |
-| <table><tr><td colspan='2'>__[CreateRule](#createrule)__</td></tr><tr><td>PEP8</td><td>[create_rule](#createrule)</td></tr></table> | Create a new rule. |
+| <table><tr><td colspan='2'>__[CreateRuleMixin0](#createrulemixin0)__</td></tr><tr><td>PEP8</td><td>[create_rule](#createrulemixin0)</td></tr></table> | Create a new rule. |
 | <table><tr><td colspan='2'>__[UpdateRule](#updaterule)__</td></tr><tr><td>PEP8</td><td>[update_rule](#updaterule)</td></tr></table> | Update a rule. |
-| <table><tr><td colspan='2'>__[DeleteRule](#deleterule)__</td></tr><tr><td>PEP8</td><td>[delete_rule](#deleterule)</td></tr></table> | Delete a rule. |
+| <table><tr><td colspan='2'>__[DeleteRuleMixin0](#deleterulemixin0)__</td></tr><tr><td>PEP8</td><td>[delete_rule](#deleterulemixin0)</td></tr></table> | Delete a rule. |
 | <table><tr><td colspan='2'>__[QueryComplianceControls](#querycompliancecontrols)__</td></tr><tr><td>PEP8</td><td>[query_compliance_controls](#querycompliancecontrols)</td></tr></table> | Query for compliance controls by various parameters. |
 | <table><tr><td colspan='2'>__[QueryComplianceFrameworks](#querycomplianceframeworks)__</td></tr><tr><td>PEP8</td><td>[query_compliance_frameworks](#querycomplianceframeworks)</td></tr></table> | Query for compliance frameworks by various parameters. |
 | <table><tr><td colspan='2'>__[QueryRule](#queryrule)__</td></tr><tr><td>PEP8</td><td>[query_rule](#queryrule)</td></tr></table> | Query for rules by various parameters. |
+| <table><tr><td colspan='2'>__[GetSuppressionRules](#getsuppressionrules)__</td></tr><tr><td>PEP8</td><td>[get_suppression_rules](#getsuppressionrules)</td></tr></table> | Get Suppression Rules by ID. |
+| <table><tr><td colspan='2'>__[CreateSuppressionRule](#createsuppressionrule)__</td></tr><tr><td>PEP8</td><td>[create_suppression_rule](#createsuppressionrule)</td></tr></table> | Create a new suppression rule. |
+| <table><tr><td colspan='2'>__[UpdateSuppressionRule](#updatesuppressionrule)__</td></tr><tr><td>PEP8</td><td>[update_suppression_rule](#updatesuppressionrule)</td></tr></table> | Update a suppression rule. |
+| <table><tr><td colspan='2'>__[DeleteSuppressionRules](#deletesuppressionrules)__</td></tr><tr><td>PEP8</td><td>[delete_suppression_rules](#deletesuppressionrules)</td></tr></table> | Delete Suppression Rules by ID. |
+| <table><tr><td colspan='2'>__[QuerySuppressionRules](#querysuppressionrules)__</td></tr><tr><td>PEP8</td><td>[query_suppression_rules](#querysuppressionrules)</td></tr></table> | Query suppression rules with filtering, sorting and pagination. |
 
 #### Passing credentials
 > **WARNING**
@@ -146,6 +151,7 @@ Assign rules to a compliance control (full replace).
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The UUID of the compliance control to assign rules to.  |
+| __rule_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of strings_ | The Rule ID. |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format.  |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -299,10 +305,10 @@ Create a new custom compliance control.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | The description of hte custom compliance control. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | The name of the custom compliance control. |
-| __framework_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | The framework ID of the custom compliance control. |
-| __section_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | The section name of the custom compliance control. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The description of hte custom compliance control. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The name of the custom compliance control. |
+| __framework_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The framework ID of the custom compliance control. |
+| __section_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The section name of the custom compliance control. |
 
 #### Usage
 
@@ -383,8 +389,8 @@ Update a custom compliance control.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The uuid of compliance control to update.  |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format.  |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | The description of hte custom compliance control. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | The name of the custom compliance control. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The description of hte custom compliance control. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The name of the custom compliance control. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -681,7 +687,7 @@ Rename a section in a custom compliance framework.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PATCH](https://img.shields.io/badge/-PATCH-orange) | `/cloud-policies/entities/compliance/frameworks/v1`|
+| ![PATCH](https://img.shields.io/badge/-PATCH-orange) | `/cloud-policies/entities/compliance/frameworks/section/v1`|
 
 #### Required Scope
 ![cloud-security-policies:write](https://img.shields.io/badge/Cloud_Security_Policies-WRITE-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1076,7 +1082,7 @@ Get enriched assets that combine a primary resource with all its related resourc
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-policies/entities/assets-enriched/v1`|
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-policies/entities/enriched-resources/v1`|
 
 #### Required Scope
 ![cloud-security-policies:read](https://img.shields.io/badge/Cloud_Security_Policies-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1150,7 +1156,7 @@ Get evaluation results based on the provided rule.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-policies/entities/policy-evaluation/v1`|
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-policies/entities/evaluation/v1`|
 
 #### Required Scope
 ![cloud-security-policies:read](https://img.shields.io/badge/Cloud_Security_Policies-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1240,7 +1246,7 @@ Get a rule override by ID.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-policies/entities/rule-overrides/v1`|
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-policies/entities/rule-overrides/v1`|
 
 #### Required Scope
 ![cloud-security-policies:read](https://img.shields.io/badge/Cloud_Security_Policies-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1252,7 +1258,7 @@ Get a rule override by ID.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | The uuids of rule overrides to delete. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | The uuids of rule overrides to retrieve. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1581,78 +1587,7 @@ print(response)
 ```
 
 
-### GetRule
-Get a rule by ID.
-
-#### PEP8 method name
-*get_rule_override*
-
-#### Endpoint
-| Method | Route |
-| :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-policies/entities/rules/v1`|
-
-#### Required Scope
-![cloud-security-policies:read](https://img.shields.io/badge/Cloud_Security_Policies-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-
-#### Content-Type
-- Consumes: _application/json_
-- Produces: _application/json_
-
-#### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Data type | Description |
-| :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | The uuids of rule overrides to delete. |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
-
-#### Usage
-
-##### Service class example (PEP8 syntax)
-
-```python
-from falconpy import CloudPolicies
-
-falcon = CloudPolicies(client_id=CLIENT_ID,
-                       client_secret=CLIENT_SECRET
-                       )
-
-ids = "random_id"
-
-response = falcon.get_rule(ids=ids)
-print(response)
-```
-
-##### Service class example (Operation ID syntax)
-
-```python
-from falconpy import CloudPolicies
-
-falcon = CloudPolicies(client_id=CLIENT_ID,
-                       client_secret=CLIENT_SECRET
-                       )
-
-ids = "random_id"
-
-response = falcon.GetRule(ids=ids)
-print(response)
-```
-
-##### Uber class example
-
-```python
-from falconpy import APIHarnessV2
-
-falcon = APIHarnessV2(client_id=CLIENT_ID,
-                      client_secret=CLIENT_SECRET
-                      )
-
-ids = "random_id"
-
-response = falcon.command("GetRule", ids=ids)
-print(response)
-```
-
-### CreateRule
+### CreateRuleMixin0
 Create a new rule.
 
 #### PEP8 method name
@@ -1815,6 +1750,7 @@ Update a rule.
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
 | __alert_info__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The info of the alert. |
 | __attack_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of strings_ | The type of attacks. |
+| __category__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Rule category. |
 | __controls__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | The authority and code of the rule. |
 | __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The description of the rule. |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The name of the rule. |
@@ -1835,6 +1771,7 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
 
 response = falcon.update_rule(alert_info="Updated alert information",
                               attack_types=["Privilege Escalation", "Data Exfiltration"],
+                              category="string",
                               controls=[
                                   {
                                       "authority": "NIST",
@@ -1868,6 +1805,7 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
 
 response = falcon.UpdateRule(alert_info="Updated alert information",
                              attack_types=["Privilege Escalation", "Data Exfiltration"],
+                             category="string",
                              controls=[
                                  {
                                      "authority": "NIST",
@@ -1902,6 +1840,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 BODY = {
     "alert_info": "Updated alert information",
     "attack_types": ["Privilege Escalation", "Data Exfiltration"],
+    "category": "string",
     "controls": [
         {
             "authority": "NIST",
@@ -1926,7 +1865,7 @@ response = falcon.command("UpdateRule", body=BODY)
 print(response)
 ```
 
-### DeleteRule
+### DeleteRuleMixin0
 Delete a rule.
 
 #### PEP8 method name
@@ -2154,6 +2093,594 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("QueryRule",
+                          filter="string",
+                          limit=integer,
+                          offset=integer,
+                          sort="string"
+                          )
+print(response)
+```
+
+### GetSuppressionRules
+Get Suppression Rules by ID.
+
+#### PEP8 method name
+*get_suppression_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-policies/entities/suppression-rules/v1`|
+
+#### Required Scope
+![cloud-security-policies:read](https://img.shields.io/badge/Cloud_Security_Policies-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | The uuids of the suppression rules to retrieve. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_suppression_rules(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.GetSuppressionRules(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("GetSuppressionRules", ids=id_list)
+
+print(response)
+```
+
+### CreateSuppressionRule
+Create a new suppression rule.
+
+#### PEP8 method name
+*create_suppression_rule*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-policies/entities/suppression-rules/v1`|
+
+#### Required Scope
+![cloud-security-policies:write](https://img.shields.io/badge/Cloud_Security_Policies-WRITE-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Description of the suppression rule. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The ID of the suppression rule. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name of the suppression rule. |
+| __rule_selection_filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Dictionary of lists defining rule selection criteria. |
+| __rule_selection_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Type of rule selection. |
+| __scope_asset_filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Dictionary of lists defining scope asset filter criteria. |
+| __scope_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Type of scope. |
+| __suppression_comment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Comment for the suppression. |
+| __suppression_expiration_date__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Expiration date for the suppression. |
+| __suppression_reason__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Reason for the suppression. |
+| __domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Domain. |
+| __subdomain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Subdomain. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+rule_selection_filter = {
+    "rule_ids": ["string"],
+    "rule_names": ["string"],
+    "rule_origins": ["string"],
+    "rule_providers": ["string"],
+    "rule_services": ["string"],
+    "rule_severities": ["string"]
+}
+
+scope_asset_filter = {
+    "account_ids": ["string"],
+    "cloud_group_ids": ["string"],
+    "cloud_providers": ["string"],
+    "regions": ["string"],
+    "resource_ids": ["string"],
+    "resource_names": ["string"],
+    "resource_types": ["string"],
+    "service_categories": ["string"],
+    "tags": ["string"]
+}
+
+response = falcon.create_suppression_rule(description="string",
+                                          id="string",
+                                          name="string",
+                                          rule_selection_filter=rule_selection_filter,
+                                          rule_selection_type="string",
+                                          scope_asset_filter=scope_asset_filter,
+                                          scope_type="string",
+                                          suppression_comment="string",
+                                          suppression_expiration_date="string",
+                                          suppression_reason="string",
+                                          domain="string",
+                                          subdomain="string"
+                                          )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+rule_selection_filter = {
+    "rule_ids": ["string"],
+    "rule_names": ["string"],
+    "rule_origins": ["string"],
+    "rule_providers": ["string"],
+    "rule_services": ["string"],
+    "rule_severities": ["string"]
+}
+
+scope_asset_filter = {
+    "account_ids": ["string"],
+    "cloud_group_ids": ["string"],
+    "cloud_providers": ["string"],
+    "regions": ["string"],
+    "resource_ids": ["string"],
+    "resource_names": ["string"],
+    "resource_types": ["string"],
+    "service_categories": ["string"],
+    "tags": ["string"]
+}
+
+response = falcon.CreateSuppressionRule(description="string",
+                                        id="string",
+                                        name="string",
+                                        rule_selection_filter=rule_selection_filter,
+                                        rule_selection_type="string",
+                                        scope_asset_filter=scope_asset_filter,
+                                        scope_type="string",
+                                        suppression_comment="string",
+                                        suppression_expiration_date="string",
+                                        suppression_reason="string",
+                                        domain="string",
+                                        subdomain="string"
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+BODY = {
+    "description": "string",
+    "id": "string",
+    "name": "string",
+    "rule_selection_filter": {
+        "rule_ids": ["string"],
+        "rule_names": ["string"],
+        "rule_origins": ["string"],
+        "rule_providers": ["string"],
+        "rule_services": ["string"],
+        "rule_severities": ["string"]
+    },
+    "rule_selection_type": "string",
+    "scope_asset_filter": {
+        "account_ids": ["string"],
+        "cloud_group_ids": ["string"],
+        "cloud_providers": ["string"],
+        "regions": ["string"],
+        "resource_ids": ["string"],
+        "resource_names": ["string"],
+        "resource_types": ["string"],
+        "service_categories": ["string"],
+        "tags": ["string"]
+    },
+    "scope_type": "string",
+    "suppression_comment": "string",
+    "suppression_expiration_date": "string",
+    "suppression_reason": "string"
+}
+
+response = falcon.command("CreateSuppressionRule", body=BODY)
+print(response)
+```
+
+### UpdateSuppressionRule
+Update a suppression rule.
+
+#### PEP8 method name
+*update_suppression_rule*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-purple) | `/cloud-policies/entities/suppression-rules/v1`|
+
+#### Required Scope
+![cloud-security-policies:write](https://img.shields.io/badge/Cloud_Security_Policies-WRITE-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Description of the suppression rule. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The ID of the suppression rule. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name of the suppression rule. |
+| __rule_selection_filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Dictionary of lists defining rule selection criteria. |
+| __rule_selection_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Type of rule selection. |
+| __scope_asset_filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Dictionary of lists defining scope asset filter criteria. |
+| __scope_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Type of scope. |
+| __suppression_comment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Comment for the suppression. |
+| __suppression_expiration_date__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Expiration date for the suppression. |
+| __suppression_reason__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Reason for the suppression. |
+| __domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Domain. |
+| __subdomain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Subdomain. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+rule_selection_filter = {
+    "rule_ids": ["string"],
+    "rule_names": ["string"],
+    "rule_origins": ["string"],
+    "rule_providers": ["string"],
+    "rule_services": ["string"],
+    "rule_severities": ["string"]
+}
+
+scope_asset_filter = {
+    "account_ids": ["string"],
+    "cloud_group_ids": ["string"],
+    "cloud_providers": ["string"],
+    "regions": ["string"],
+    "resource_ids": ["string"],
+    "resource_names": ["string"],
+    "resource_types": ["string"],
+    "service_categories": ["string"],
+    "tags": ["string"]
+}
+
+response = falcon.update_suppression_rule(description="string",
+                                          id="string",
+                                          name="string",
+                                          rule_selection_filter=rule_selection_filter,
+                                          rule_selection_type="string",
+                                          scope_asset_filter=scope_asset_filter,
+                                          scope_type="string",
+                                          suppression_comment="string",
+                                          suppression_expiration_date="string",
+                                          suppression_reason="string",
+                                          domain="string",
+                                          subdomain="string"
+                                          )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+rule_selection_filter = {
+    "rule_ids": ["string"],
+    "rule_names": ["string"],
+    "rule_origins": ["string"],
+    "rule_providers": ["string"],
+    "rule_services": ["string"],
+    "rule_severities": ["string"]
+}
+
+scope_asset_filter = {
+    "account_ids": ["string"],
+    "cloud_group_ids": ["string"],
+    "cloud_providers": ["string"],
+    "regions": ["string"],
+    "resource_ids": ["string"],
+    "resource_names": ["string"],
+    "resource_types": ["string"],
+    "service_categories": ["string"],
+    "tags": ["string"]
+}
+
+response = falcon.UpdateSuppressionRule(description="string",
+                                        id="string",
+                                        name="string",
+                                        rule_selection_filter=rule_selection_filter,
+                                        rule_selection_type="string",
+                                        scope_asset_filter=scope_asset_filter,
+                                        scope_type="string",
+                                        suppression_comment="string",
+                                        suppression_expiration_date="string",
+                                        suppression_reason="string",
+                                        domain="string",
+                                        subdomain="string"
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+BODY = {
+    "description": "string",
+    "id": "string",
+    "name": "string",
+    "rule_selection_filter": {
+        "rule_ids": ["string"],
+        "rule_names": ["string"],
+        "rule_origins": ["string"],
+        "rule_providers": ["string"],
+        "rule_services": ["string"],
+        "rule_severities": ["string"]
+    },
+    "rule_selection_type": "string",
+    "scope_asset_filter": {
+        "account_ids": ["string"],
+        "cloud_group_ids": ["string"],
+        "cloud_providers": ["string"],
+        "regions": ["string"],
+        "resource_ids": ["string"],
+        "resource_names": ["string"],
+        "resource_types": ["string"],
+        "service_categories": ["string"],
+        "tags": ["string"]
+    },
+    "scope_type": "string",
+    "suppression_comment": "string",
+    "suppression_expiration_date": "string",
+    "suppression_reason": "string"
+}
+
+response = falcon.command("UpdateSuppressionRule", body=BODY)
+print(response)
+```
+
+### DeleteSuppressionRules
+Delete Suppression Rules by ID.
+
+#### PEP8 method name
+*delete_suppression_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/cloud-policies/entities/suppression-rules/v1`|
+
+#### Required Scope
+![cloud-security-policies:write](https://img.shields.io/badge/Cloud_Security_Policies-WRITE-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | The uuids of the suppression rules to delete. A maximum of 10 IDs can be provided. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_suppression_rules(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.DeleteSuppressionRules(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("DeleteSuppressionRules", ids=id_list)
+
+print(response)
+```
+
+### QuerySuppressionRules
+Query suppression rules with filtering, sorting and pagination.
+
+#### PEP8 method name
+*query_suppression_rules*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-policies/queries/suppression-rules/v1`|
+
+#### Required Scope
+![cloud-security-policies:read](https://img.shields.io/badge/Cloud_Security_Policies-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL expression to filter suppression rules. Allowed properties: `name`, `description`, `domain`, `subdomain`, `suppression_reason`, `suppression_expiration_date`, `created_by`, `created_at`, `last_modified_at`, `disabled`, `groups`. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum number of resources to return. The maximum allowed is 50. Default: 20. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: 0. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to sort on. Sortable fields: `name`, `description`, `domain`, `subdomain`, `suppression_reason`, `suppression_expiration_date`, `created_by`, `created_at`, `last_modified_at`, `disabled`, `groups`. Use the .asc or .desc suffix to specify sort direction. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+response = falcon.query_suppression_rules(filter="string",
+                                          limit=integer,
+                                          offset=integer,
+                                          sort="string"
+                                          )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CloudPolicies
+
+# Do not hardcode API credentials!
+falcon = CloudPolicies(client_id=CLIENT_ID,
+                       client_secret=CLIENT_SECRET
+                       )
+
+response = falcon.QuerySuppressionRules(filter="string",
+                                        limit=integer,
+                                        offset=integer,
+                                        sort="string"
+                                        )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("QuerySuppressionRules",
                           filter="string",
                           limit=integer,
                           offset=integer,
