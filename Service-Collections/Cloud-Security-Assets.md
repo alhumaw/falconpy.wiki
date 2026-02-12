@@ -11,7 +11,7 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[cloud_security_assets_combined_application_findings](#cloud_security_assets_combined_application_findings)__</td></tr><tr><td>PEP8</td><td>[combined_application_findings](#cloud_security_assets_combined_application_findings)</td></tr></table> | Get findings for an application resource with pagination. |
-| <table><tr><td colspan='2'>__[cloud_security_assets_combined_compliance_by_account](#cloud_security_assets_combined_compliance_by_account)__</td></tr><tr><td>PEP8</td><td>[combined_compliance_by_account](#cloud_security_assets_combined_compliance_by_account)</td></tr></table> | Get combined compliance by account. |
+| <table><tr><td colspan='2'>__[cloud_security_assets_combined_compliance_by_account](#cloud_security_assets_combined_compliance_by_account)__</td></tr><tr><td>PEP8</td><td>[get_combined_compliance_by_account](#cloud_security_assets_combined_compliance_by_account)</td></tr></table> | Get combined compliance by account. |
 | <table><tr><td colspan='2'>__[cloud_security_assets_entities_get](#cloud_security_assets_entities_get)__</td></tr><tr><td>PEP8</td><td>[get_assets](#cloud_security_assets_entities_get)</td></tr></table> | Gets raw resources based on the provided IDs param.  Maximum of 100 resources can be requested with this method.  Use POST method with same path if more are required. |
 | <table><tr><td colspan='2'>__[cloud_security_assets_queries](#cloud_security_assets_queries)__</td></tr><tr><td>PEP8</td><td>[query_assets](#cloud_security_assets_queries)</td></tr></table> | Query cloud security assets. |
 
@@ -44,7 +44,8 @@ Get findings for an application resource with pagination.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __crn__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Application CRN. |
+| __crn__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Deprecated: Use `gcrn` instead. Application CRN. |
+| __gcrn__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Application GCRN. |
 | __type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Finding type. |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL string to filter findings. |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Pagination offset. |
@@ -63,6 +64,7 @@ falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              )
 
 response = falcon.combined_application_findings(crn="string",
+                                                gcrn="string",
                                                 type="string",
                                                 filter="string",
                                                 offset=integer,
@@ -81,6 +83,7 @@ falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              )
 
 response = falcon.cloud_security_assets_combined_application_findings(crn="string",
+                                                                      gcrn="string",
                                                                       type="string",
                                                                       filter="string",
                                                                       offset=integer,
@@ -100,6 +103,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("cloud_security_assets_combined_application_findings",
                           crn="string",
+                          gcrn="string",
                           type="string",
                           filter="string",
                           offset=integer,
