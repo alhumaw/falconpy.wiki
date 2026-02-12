@@ -25,10 +25,12 @@
 | <table><tr><td colspan='2'>__[WorkflowExecutionsCombined](#workflowexecutionscombined)__</td></tr><tr><td>PEP8</td><td>[search_executions](#workflowexecutionscombined)</td></tr></table> | Search workflow executions based on the provided filter |
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsExport](#workflowdefinitionsexport)__</td></tr><tr><td>PEP8</td><td>[export_definition](#workflowdefinitionsexport)</td></tr></table> | Exports a workflow definition for the given definition ID |
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsImport](#workflowdefinitionsimport)__</td></tr><tr><td>PEP8</td><td>[import_definition](#workflowdefinitionsimport)</td></tr></table> | Imports a workflow definition based on the provided model |
-| <table><tr><td colspan='2'>__[WorkflowDefinitionsStatus](#workflowdefinitionsstatus)__</td></tr><tr><td>PEP8</td><td>[workflow_definition_action](#workflowdefinitionsstatus)</td></tr></table> | Enable or disable a workflow definition, or stop all executions for a definition. |
+| <table><tr><td colspan='2'>__[WorkflowDefinitionsStatus](#workflowdefinitionsaction)__</td></tr><tr><td>PEP8</td><td>[workflow_definition_action](#workflowdefinitionsaction)</td></tr></table> | Enable or disable a workflow definition, or stop all executions for a definition. |
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsUpdate](#workflowdefinitionsupdate)__</td></tr><tr><td>PEP8</td><td>[update_definition](#workflowdefinitionsupdate)</td></tr></table> | Updates a workflow definition based on the provided model. |
 | <table><tr><td colspan='2'>__[WorkflowGetHumanInputV1](#workflowgethumaninputv1)__</td></tr><tr><td>PEP8</td><td>[get_human_input](#workflowgethumaninputv1)</td></tr></table> | Gets one or more specific human inputs by their IDs. |
 | <table><tr><td colspan='2'>__[WorkflowUpdateHumanInputV1](#workflowupdatehumaninputv1)__</td></tr><tr><td>PEP8</td><td>[update_human_input](#workflowupdatehumaninputv1)</td></tr></table> | Provides an input in response to a human input action. Depending on action configuration, one or more of Approve, Decline, and/or Escalate are permitted. |
+| <table><tr><td colspan='2'>__[WorkflowExecuteSingleNodeV1](#workflowexecutesinglenodeV1)__</td></tr><tr><td>PEP8</td><td>[execute_single_activity_node](#workflowexecutesinglenodeV1)</td></tr></table> | Executes a single activity node. |
+| <table><tr><td colspan='2'>__[v1_child_executions_query](#v1_child_executions_query)__</td></tr><tr><td>PEP8</td><td>[query_child_executions](#v1_child_executions_query)</td></tr></table> | Search for child executions by providing a FQL filter and paging details. |
 
 #### Passing credentials
 > **WARNING**
@@ -412,7 +414,7 @@ Execute an on-demand workflow with mocks.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/workflows/entities/execute/v1`|
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/workflows/entities/mock-executions/v1`|
 
 #### Required Scope
 ![workflow:write](https://img.shields.io/badge/Workflow-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1339,6 +1341,8 @@ Search for triggers by namespaced identifier, i.e. `FalconAudit`, `Detection`, o
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL query specifying filter parameters. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Starting pagination offset of records to return. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of records to return. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1353,7 +1357,7 @@ falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
 
-response = falcon.search_activities(filter="string")
+response = falcon.search_triggers(filter="string")
 
 print(response)
 ```
@@ -1368,7 +1372,7 @@ falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
 
-response = falcon.WorkflowActivitiesCombined(filter="string")
+response = falcon.WorkflowTriggersCombined(filter="string")
 
 print(response)
 ```
@@ -1383,7 +1387,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("WorkflowActivitiesCombined", filter="string")
+response = falcon.command("WorkflowTriggersCombined", filter="string")
 
 print(response)
 ```
@@ -1565,7 +1569,7 @@ When a definition is disabled it will not execute against any new trigger events
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | query | _string_ | Specify one of these actions: `enable` - enable the workflow(s) specified in ids, `disable` - disable the workflow(s) specified in ids, `cancel` - cancel all in-flight executions for the workflow specified in ids. **Required parameter**. |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | ID(s) of human inputs to retrieve. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | ID(s) of workflow definitions to perform the action against. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _dictionary_ | Full body payload in JSON format. **Required parameter**. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -1598,7 +1602,7 @@ falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
 
-response = falcon.WorkflowDefinitionsStatus(action_name="enable",
+response = falcon.WorkflowDefinitionsAction(action_name="enable",
                                             ids=["string"]
                                             )
 print(response)
@@ -1621,7 +1625,7 @@ body_payload = {
     ]
 }
 
-response = falcon.command("WorkflowDefinitionsStatus",
+response = falcon.command("WorkflowDefinitionsAction",
                           action_name="enable",
                           body=body_payload
                           )
@@ -1633,7 +1637,7 @@ print(response)
 Updates a workflow definition based on the provided model.
 
 #### PEP8 method name
-*WorkflowDefinitionsUpdate*
+*update_definition*
 
 #### Endpoint
 | Method | Route |
@@ -1913,6 +1917,184 @@ body_payload = {
 
 response = falcon.command("WorkflowUpdateHumanInputV1", id="string", body=body_payload)
 
+print(response)
+```
+
+### WorkflowExecuteSingleNodeV1
+Executes a single activity node.
+
+Results in an execution where test_mode=true and single_node_execution=true, associated with a definition ID if provided.
+
+#### PEP8 method name
+*execute_single_activity_node*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/workflows/entities/single-node-executions/v1`|
+
+#### Required Scope
+![workflow:write](https://img.shields.io/badge/Workflow-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __execution_cid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | CID(s) to execute on. This can be a child if this is a flight control enabled definition. |
+| __definition_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Definition ID to execute, either a name or an ID, or the definition itself in the request body, can be specified. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Workflow name to execute, either a name or an ID, or the definition itself in the request body, can be specified. |
+| __key__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Key used to help deduplicate executions, if unset a new UUID is used. |
+| __depth__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Used to record the execution depth to help limit execution loops when a workflow triggers another. The maximum depth is 4. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __definition__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | The workflow definition. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.execute_single_activity_node(execution_cid="string",
+                                               definition_id="string",
+                                               name="string",
+                                               key="string",
+                                               depth=integer
+                                               )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.WorkflowExecuteSingleNodeV1(execution_cid="string",
+                                               definition_id="string",
+                                               name="string",
+                                               key="string",
+                                               depth=integer
+                                               )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("WorkflowExecuteSingleNodeV1",
+                          execution_cid="string",
+                          definition_id="string",
+                          name="string",
+                          key="string",
+                          depth=integer
+                          )
+print(response)
+```
+
+
+### v1_child_executions_query
+Search for child executions by providing a FQL filter and paging details.
+
+Returns the set of child workflow execution IDs which match the filter criteria.
+
+#### PEP8 method name
+*query_child_executions*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/workflows/queries/child-executions/v1`|
+
+#### Required Scope
+![workflow:read](https://img.shields.io/badge/Workflow-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL query specifying filter parameters. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Starting pagination offset of records to return. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of records to return. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort items by providing a comma separated list of property and direction (eg name.desc,time.asc). |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.query_child_executions(filter="string",
+                                         offset="string",
+                                         limit=integer,
+                                         sort="string"
+                                         )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import Workflows
+
+# Do not hardcode API credentials!
+falcon = Workflows(client_id=CLIENT_ID,
+                   client_secret=CLIENT_SECRET
+                   )
+
+response = falcon.v1_child_executions_query(filter="string",
+                                             offset="string",
+                                             limit=integer,
+                                             sort="string"
+                                             )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("v1_child_executions_query",
+                          filter="string",
+                          offset="string",
+                          limit=integer,
+                          sort="string"
+                          )
 print(response)
 ```
 
