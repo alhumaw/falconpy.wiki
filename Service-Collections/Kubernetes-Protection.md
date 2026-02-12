@@ -36,7 +36,7 @@
 | <table><tr><td colspan='2'>__[ReadContainerImagesByMostUsed](#readcontainerimagesbymostused)__</td></tr><tr><td>PEP8</td><td>[read_images_by_most_used](#readcontainerimagesbymostused)</td></tr></table> | Bucket container by image-digest |
 | <table><tr><td colspan='2'>__[ReadKubernetesIomByDateRange](#readkubernetesiombydaterange)__</td></tr><tr><td>PEP8</td><td>[read_iom_count_by_date_range](#readkubernetesiombydaterange)</td></tr></table> | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
 | <table><tr><td colspan='2'>__[ReadKubernetesIomCount](#readkubernetesiomcount)__</td></tr><tr><td>PEP8</td><td>[read_iom_count](#readkubernetesiomcount)</td></tr></table> | Returns the total count of Kubernetes IOMs over the past seven days |
-| <table><tr><td colspan='2'>__[ReadNamespacesByDateRangeCount](#readnamespacesbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_namespaces_by_date_range](#readnamespacesbydaterangecount)</td></tr></table> | Retrieve namespaces by date range counts |
+| <table><tr><td colspan='2'>__[ReadNamespacesByDateRangeCount](#readnamespacesbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_namespaces_by_date_range_count](#readnamespacesbydaterangecount)</td></tr></table> | Retrieve namespaces by date range counts |
 | <table><tr><td colspan='2'>__[ReadNamespaceCount](#readnamespacecount)__</td></tr><tr><td>PEP8</td><td>[read_namespace_count](#readnamespacecount)</td></tr></table> | Retrieve namespace counts |
 | <table><tr><td colspan='2'>__[ReadNodesByCloudCount](#readnodesbycloudcount)__</td></tr><tr><td>PEP8</td><td>[read_node_counts_by_cloud](#readnodesbycloudcount)</td></tr></table> | Bucket nodes by cloud providers |
 | <table><tr><td colspan='2'>__[ReadNodesByContainerEngineVersionCount](#readnodesbycontainerengineversioncount)__</td></tr><tr><td>PEP8</td><td>[read_nodes_by_container_engine_version](#readnodesbycontainerengineversioncount)</td></tr></table> | Bucket nodes by their container engine version |
@@ -71,7 +71,7 @@
 | <table><tr><td colspan='2'>__[RegenerateAPIKey](#regenerateapikey)__</td></tr><tr><td>PEP 8</td><td>[regenerate](#regenerateapikey)</td></tr></table> | Regenerate API key for docker registry integrations. |
 | <table><tr><td colspan='2'>__[GetClusters](#getclusters)__</td></tr><tr><td>PEP 8</td><td>[get_clusters](#getclusters)</td></tr></table> | Provides the clusters acknowledged by the Kubernetes Protection service. |
 | <table><tr><td colspan='2'>__[TriggerScan](#triggerscan)__</td></tr><tr><td>PEP 8</td><td>[trigger_scan](#triggerscan)</td></tr></table> | Triggers a dry run or a full scan of a customer's kubernetes footprint. |
-| <table><tr><td colspan='2'>__[PostSearchKubernetesIOMEntities](#postsearchkubernetesiomentities)__</td></tr><tr><td>PEP 8</td><td>[search_kubernetes_iom_entities](#postsearchkubernetesiomentities)</td></tr></table> | Search Kubernetes IOM entities by filter criteria |
+| <table><tr><td colspan='2'>__[PostSearchKubernetesIOMEntities](#postsearchkubernetesiomentities)__</td></tr><tr><td>PEP 8</td><td>[search_kubernetes_ioms](#postsearchkubernetesiomentities)</td></tr></table> | Search Kubernetes IOM entities by filter criteria |
 | <table><tr><td colspan='2'>__[PatchAzureServicePrincipal](#patchazureserviceprincipal)__</td></tr><tr><td>PEP 8</td><td>[update_azure_service_principal](#patchazureserviceprincipal)</td></tr></table> | Adds the client ID for the given tenant ID to our system. |
 
 #### Passing credentials
@@ -466,7 +466,10 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-response = falcon.read_containers_by_registry(under_assessment=boolean, limit=integer)
+response = falcon.read_containers_by_registry(filter="string",
+                                              under_assessment=boolean,
+                                              limit=integer
+                                              )
 
 print(response)
 ```
@@ -481,7 +484,10 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-response = falcon.ReadContainerCountByRegistry(under_assessment=boolean, limit=integer)
+response = falcon.ReadContainerCountByRegistry(filter="string",
+                                               under_assessment=boolean,
+                                               limit=integer
+                                               )
 
 print(response)
 ```
@@ -496,7 +502,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("ReadContainerCountByRegistry", under_assessment=boolean, limit=integer)
+response = falcon.command("ReadContainerCountByRegistry",
+                          filter="string",
+                          under_assessment=boolean,
+                          limit=integer
+                          )
 
 print(response)
 ```
@@ -1877,7 +1887,7 @@ print(response)
 Retrieve namespaces by date range counts
 
 #### PEP8 method name
-*read_namespaces_by_date_range*
+*read_namespaces_by_date_range_count*
 
 #### Endpoint
 | Method | Route |
@@ -1905,7 +1915,7 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
-response = falcon.read_namespaces_by_date_range()
+response = falcon.read_namespaces_by_date_range_count()
 
 print(response)
 ```
@@ -2264,7 +2274,7 @@ print(response)
 Retrieve node counts
 
 #### PEP8 method name
-*read_node_counts*
+*read_node_count*
 
 #### Endpoint
 | Method | Route |
@@ -3160,7 +3170,7 @@ Retrieve Kubernetes IOM entities identified by the provided IDs
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | array (_string_) | Search Kubernetes IOMs by ids - The maximum amount is 100 IDs |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Search Kubernetes IOMs by ids - The maximum amount is 100 IDs |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -4457,7 +4467,7 @@ Provides a sample Helm values.yaml file for a customer to install alongside the 
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __cluster_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster name. For EKS this will be the cluster ARN. |
+| __cluster_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cluster name. For EKS this will be the cluster ARN. |
 | __is_self_managed_cluster__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Set to `True` if the cluster is not managed by a cloud provider, and `False` if it is. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -4604,7 +4614,7 @@ Provides the clusters acknowledged by the Kubernetes Protection service
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __cluster_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster name. For EKS this will be the cluster ARN. |
+| __cluster_names__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster name. For EKS this will be the cluster ARN. |
 | __account_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cluster account ID. For EKS this will be the AWS account ID. |
 | __locations__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | Cloud location. |
 | __cluster_service__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Cluster service. |
@@ -4790,7 +4800,7 @@ Search Kubernetes IOM entities by filter criteria
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/container-security/queries/kubernetes-iom/v1`|
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/container-security/combined/kubernetes-ioms/search/v1`|
 
 #### Required Scope
 ![falcon-container-image:read](https://img.shields.io/badge/Falcon-Container-Image-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -4803,9 +4813,9 @@ Search Kubernetes IOM entities by filter criteria
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
-| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | FQL filter to search Kubernetes IOM entities |
-| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Maximum number of entities to return |
-| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Sort specification for results |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter to search Kubernetes IOM entities |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Maximum number of entities to return |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort specification for results |
 
 #### Usage
 
@@ -4886,7 +4896,7 @@ Adds the client ID for the given tenant ID to our system.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PATCH](https://img.shields.io/badge/-POST-af0) | `/kubernetes-protection/entities/service-principal/azure/v1` |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/kubernetes-protection/entities/service-principal/azure/v1` |
 
 #### Required Scope 
 ![kubernetes-protection:write](https://img.shields.io/badge/Kubernetes_Protection-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
