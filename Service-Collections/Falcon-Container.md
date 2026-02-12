@@ -12,12 +12,12 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[DownloadExportFile](#downloadexportfile)__</td></tr><tr><td>PEP8</td><td>[download_export_file](#downloadexportfile)</td></tr></table> | Download an export file |
 | <table><tr><td colspan='2'>__[ReadExportJobs](#readexportjobs)__</td></tr><tr><td>PEP8</td><td>[read_export_jobs](#readexportjobs)</td></tr></table> | Read export jobs entities |
-| <table><tr><td colspan='2'>__[LaunchExportJob](#launchexportjob)__</td></tr><tr><td>PEP8</td><td>[FalconQueryLanguagesortstringdefiningtheexportsort.](#launchexportjob)</td></tr></table> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource |
+| <table><tr><td colspan='2'>__[LaunchExportJob](#launchexportjob)__</td></tr><tr><td>PEP8</td><td>[launch_export_job](#launchexportjob)</td></tr></table> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource |
 | <table><tr><td colspan='2'>__[QueryExportJobs](#queryexportjobs)__</td></tr><tr><td>PEP8</td><td>[query_export_jobs](#queryexportjobs)</td></tr></table> | Query export jobs entities |
 | <table><tr><td colspan='2'>__[PolicyChecks](#policychecks)__</td></tr><tr><td>PEP8</td><td>[check_prevention_policies](#policychecks)</td></tr></table> | Perform policy checks against container configurations |
 | <table><tr><td colspan='2'>__[GetReportByReference](#getreportbyreference)__</td></tr><tr><td>PEP8</td><td>[get_report_by_reference](#getreportbyreference)</td></tr></table> | Retrieve a report by its reference |
 | <table><tr><td colspan='2'>__[GetReportByScanID](#getreportbyscanid)__</td></tr><tr><td>PEP8</td><td>[get_report_by_id](#getreportbyscanid)</td></tr></table> | Retrieve a report by scan ID |
-| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Gets the registry credentials. |
+| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Retrieve registry entities identified by the customer ID. |
 | <table><tr><td colspan='2'>__[GetCredentials](#getcredentials)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentials)</td></tr></table> | Gets the registry credentials. |
 | <table><tr><td colspan='2'>__[GetImageAssessmentReport](#getimageassessmentreport)__</td></tr><tr><td>PEP 8</td><td>[get_assessment](#getimageassessmentreport)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
 | <table><tr><td colspan='2'>__[HeadImageScanInventory](#headimagescaninventory)__</td></tr><tr><td>PEP8</td><td>[get_scan_headers](#headimagescaninventory)</td></tr></table> | Get headers for POST request for image scan inventory |
@@ -44,7 +44,7 @@
 Download an export file
 
 #### PEP8 method name
-*DownloadExportFile*
+*download_export_file*
 
 #### Endpoint
 | Method | Route |
@@ -369,12 +369,12 @@ Get image assessment results by providing an FQL filter and paging details.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import Hosts
+from falconpy import FalconContainer
 
 # Do not hardcode API credentials!
-falcon = Hosts(client_id=CLIENT_ID,
-               client_secret=CLIENT_SECRET
-               )
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
 
 response = falcon.get_combined_images(offset=integer,
                                       limit=integer,
@@ -387,12 +387,12 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import Hosts
+from falconpy import FalconContainer
 
 # Do not hardcode API credentials!
-falcon = Hosts(client_id=CLIENT_ID,
-               client_secret=CLIENT_SECRET
-               )
+falcon = FalconContainer(client_id=CLIENT_ID,
+                         client_secret=CLIENT_SECRET
+                         )
 
 response = falcon.GetCombinedImages(offset=integer,
                                     limit=integer,
@@ -1576,7 +1576,7 @@ Update the registry entity, as identified by the entity UUID, using the provided
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/container-security/entities/registries/v1` |
+| ![PATCH](https://img.shields.io/badge/-PATCH-orange) | `/container-security/entities/registries/v1` |
 
 #### Required Scope
 ![falcon-container-image:write](https://img.shields.io/badge/Falcon_Container_Image-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
