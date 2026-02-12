@@ -17,7 +17,7 @@
 | <table><tr><td colspan='2'>__[CreateCloudGroupExternal](#createcloudgroupexternal)__</td></tr><tr><td>PEP8</td><td>[create_cloud_group](#createcloudgroupexternal)</td></tr></table> | Create a new Cloud Group with specified properties and selectors. |
 | <table><tr><td colspan='2'>__[UpdateCloudGroupExternal](#updatecloudgroupexternal)__</td></tr><tr><td>PEP8</td><td>[update_cloud_group](#updatecloudgroupexternal)</td></tr></table> | Update an existing Cloud Group's properties. |
 | <table><tr><td colspan='2'>__[DeleteCloudGroupsExternal](#deletecloudgroupsexternal)__</td></tr><tr><td>PEP 8</td><td>[delete_cloud_groups](#deletecloudgroupsexternal)</td></tr></table> | Delete Cloud Groups in batch by their UUIDs. |
-| <table><tr><td colspan='2'>__[ListCloudGroupIDsExternal](#listcloudgroupidsexternal)__</td></tr><tr><td>PEP8</td><td>[list_cloud_group_ids](#listcloudgroupidsexternal)</td></tr></table> | Query Cloud Groups and return only their IDs. |
+| <table><tr><td colspan='2'>__[ListCloudGroupIDsExternal](#listcloudgroupidsexternal)__</td></tr><tr><td>PEP8</td><td>[list_group_ids](#listcloudgroupidsexternal)</td></tr></table> | Query Cloud Groups and return only their IDs. |
 
 
 #### Passing credentials
@@ -114,7 +114,7 @@ print(response)
 Query Cloud Groups and return entities with full details.
 
 #### PEP8 method name
-*list_cloud_groups_external*
+*list_cloud_groups*
 
 #### Endpoint
 | Method | Route |
@@ -197,7 +197,7 @@ print(response)
 Retrieve Cloud Groups by their UUIDs.
 
 #### PEP8 method name
-*list_cloud_groups_by_id_external*
+*list_cloud_groups_by_id*
 
 #### Endpoint
 | Method | Route |
@@ -273,7 +273,7 @@ print(response)
 Create a new Cloud Group with specified properties and selectors.
 
 #### PEP8 method name
-*create_cloud_group_external*
+*create_cloud_group*
 
 #### Endpoint
 | Method | Route |
@@ -291,13 +291,13 @@ Create a new Cloud Group with specified properties and selectors.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _dictionary_ | Full body payload in JSON format. Not required if using other keywords. |
-| __business_impact__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Business impact. |
-| __business_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Business unit. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Description. |
-| __environment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Environment. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Name. |
-| __owners__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | array (_string_) | Owners. |
-| __selectors__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _dictionary_ | Selectors. |
+| __business_impact__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Business impact. |
+| __business_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Business unit. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Description. |
+| __environment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Environment. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Name. |
+| __owners__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _list of strings_ | Owners. |
+| __selectors__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _dictionary_ | Selectors. |
 
 #### Usage
 
@@ -450,7 +450,7 @@ print(response)
 Update an existing Cloud Group's properties.
 
 #### PEP8 method name
-*update_cloud_group_external*
+*update_cloud_group*
 
 #### Endpoint
 | Method | Route |
@@ -468,13 +468,13 @@ Update an existing Cloud Group's properties.
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __group__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _dictionary_ | Complete group payload to update. |
-| __business_impact__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Business impact. |
-| __business_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Business unit. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Description. |
-| __environment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Environment. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _string_ | Name. |
-| __owners__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | array (_string_) | Owners. |
-| __selectors__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | query | _dictionary_ | Selectors. |
+| __business_impact__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Business impact. |
+| __business_unit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Business unit. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Description. |
+| __environment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Environment. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Name. |
+| __owners__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _list of strings_ | Owners. |
+| __selectors__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _dictionary_ | Selectors. |
 
 #### Usage
 
@@ -653,7 +653,7 @@ print(response)
 Delete Cloud Groups in batch by their UUIDs.
 
 #### PEP8 method name
-*delete_cloud_groups_external*
+*delete_cloud_groups*
 
 #### Endpoint
 | Method | Route |
@@ -729,7 +729,7 @@ print(response)
 Query Cloud Groups and return only their IDs.
 
 #### PEP8 method name
-*list_cloud_group_ids_external*
+*list_group_ids*
 
 #### Endpoint
 | Method | Route |
