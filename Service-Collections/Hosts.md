@@ -796,7 +796,7 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 | ou | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory organizational unit name. |
 | platform_id | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
 | platform_name | String | ![No](https://img.shields.io/badge/-No-red) | Operating system platform.<BR/><BR/>Available options:<ul><li>_`Windows`_</li><li>_`Mac`_</li><li>_`Linux`_</li></ul> |
-| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. | <ul><li>_`Workstation`_</li><li>_`Server`_</li><li>_`Domain Controller`_</li></ul> |
+| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. <ul><li>_`Workstation`_</li><li>_`Server`_</li><li>_`Domain Controller`_</li></ul> |
 | reduced_functionality_mode | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Reduced functionality mode (RFM) status:<ul><li>_`yes`_</li><li>_`no`_</li><li>_Unknown_ (displayed as a blank string)</li><li>Unknown is used for hosts with an unavailable RFM status:<ul><li>The sensor was deployed less than 24 hours ago and has not yet provided an RFM status.</li><li>The sensor version does not support RFM.</li></ul></li></ul> |
 | release_group | String | ![No](https://img.shields.io/badge/-No-red) | Name of the Falcon deployment group, if the this machine is part of a Falcon sensor deployment group. |
 | serial_number | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Serial number of the device.<BR/><BR/>Ex: _`C42AFKEBM563`_ |
@@ -928,7 +928,7 @@ For more detail regarding filters and their usage, please review the [Falcon Que
 | ou | String | ![No](https://img.shields.io/badge/-No-red) | Active Directory organizational unit name. |
 | platform_id | String | ![No](https://img.shields.io/badge/-No-red) | CrowdStrike agent configuration notes |
 | platform_name | String | ![No](https://img.shields.io/badge/-No-red) | Operating system platform.<BR/><BR/>Available options:<ul><li>_`Windows`_</li><li>_`Mac`_</li><li>_`Linux`_</li></ul> |
-| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. | <ul><li>_`Workstation`_</li><li>_`Server`_</li><li>_`Domain Controller`_</li></ul> |
+| product_type_desc | String | ![No](https://img.shields.io/badge/-No-red) | Name of product type. <ul><li>_`Workstation`_</li><li>_`Server`_</li><li>_`Domain Controller`_</li></ul> |
 | reduced_functionality_mode | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Reduced functionality mode (RFM) status:<ul><li>_`yes`_</li><li>_`no`_</li><li>_Unknown_ (displayed as a blank string)</li><li>Unknown is used for hosts with an unavailable RFM status:<ul><li>The sensor was deployed less than 24 hours ago and has not yet provided an RFM status.</li><li>The sensor version does not support RFM.</li></ul></li></ul> |
 | release_group | String | ![No](https://img.shields.io/badge/-No-red) | Name of the Falcon deployment group, if the this machine is part of a Falcon sensor deployment group. |
 | serial_number | String | ![Yes](https://img.shields.io/badge/-Yes-green) | Serial number of the device.<BR/><BR/>Ex: _`C42AFKEBM563`_ |
