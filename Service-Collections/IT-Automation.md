@@ -270,7 +270,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-"output_parser_config" = {
+output_parser_config = {
     "columns": [
         {
             "name": "string"
@@ -280,7 +280,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
     "delimiter": "string"
 }
 
-"queries" = {
+queries = {
     "linux": {
         "action_type": "string",
         "args": "string",
@@ -330,7 +330,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 
-"output_parser_config" = {
+output_parser_config = {
     "columns": [
         {
             "name": "string"
@@ -340,7 +340,7 @@ falcon = ITAutomation(client_id=CLIENT_ID,
     "delimiter": "string"
 }
 
-"queries" = {
+queries = {
     "linux": {
         "action_type": "string",
         "args": "string",
