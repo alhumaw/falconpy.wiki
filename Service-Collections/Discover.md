@@ -249,7 +249,8 @@ falcon = Discover(client_id=CLIENT_ID,
 response = falcon.query_combined_hosts(after="string",
                                        limit=integer,
                                        sort="string",
-                                       filter="string"
+                                       filter="string",
+                                       facet="string"
                                        )
 print(response)
 ```
@@ -267,7 +268,8 @@ falcon = Discover(client_id=CLIENT_ID,
 response = falcon.combined_hosts(after="string",
                                  limit=integer,
                                  sort="string",
-                                 filter="string"
+                                 filter="string",
+                                 facet="string"
                                  )
 print(response)
 ```
@@ -286,7 +288,8 @@ response = falcon.command("combined_hosts",
                           after="string",
                           limit=integer,
                           sort="string",
-                          filter="string"
+                          filter="string",
+                          facet="string"
                           )
 print(response)
 ```
@@ -807,7 +810,6 @@ Search for assets in your environment by providing an FQL (Falcon Query Language
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __facet__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Select various details blocks to be returned for each host entity. <BR/><BR/> Supported values: system_insights, third_party, risk_factors. |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | Filter assets using a [FQL query](Falcon-Query-Language). <BR/><BR/>A complete list of available filters can be found [here](#available-fql-filters-1). |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _integer_ | The number of asset IDs to return in this response (Max: __100__, Default: __100__).<BR/><BR/> Use with the `offset` parameter to manage pagination of results. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| query | _string_ | An offset used with the `limit` parameter to manage pagination of results. On your first request, don’t provide an `offset`. On subsequent requests, provide the `offset` from the previous response to continue from that place in the results. |
@@ -858,8 +860,7 @@ falcon = Discover(client_id=CLIENT_ID,
 response = falcon.query_hosts(offset=integer,
                               limit=integer,
                               sort="string",
-                              filter="string",
-                              facet="string"
+                              filter="string"
                               )
 print(response)
 
@@ -879,8 +880,7 @@ response = falcon.command("query_hosts",
                           offset=integer,
                           limit=integer,
                           sort="string",
-                          filter="string",
-                          facet="string"
+                          filter="string"
                           )
 print(response)
 
