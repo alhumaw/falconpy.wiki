@@ -1064,3 +1064,5 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("DeleteBaseImages", ids=id_list)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)

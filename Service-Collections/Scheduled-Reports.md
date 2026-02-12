@@ -274,7 +274,8 @@ response = falcon.command("scheduled_reports_query",
                           offset="string",
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

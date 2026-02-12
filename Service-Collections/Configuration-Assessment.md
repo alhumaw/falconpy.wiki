@@ -184,3 +184,4 @@ response = falcon.command("getRuleDetails", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

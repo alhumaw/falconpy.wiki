@@ -1813,10 +1813,8 @@ response = falcon.command("IntegrationBuilderUploadV3",
                           id="string",
                           source_id="string"
                           )
+
 print(response)
 ```
-
-
----
 
 > Back to [Table of Contents](#table-of-contents)

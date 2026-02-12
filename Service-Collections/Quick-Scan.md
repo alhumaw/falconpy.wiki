@@ -432,7 +432,8 @@ response = falcon.command("QuerySubmissionsMixin0",
                           limit=integer,
                           sort="string"
                           )
-print(response)
 
+print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

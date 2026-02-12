@@ -106,4 +106,4 @@ response = falcon.command("entities_rules_ownership_put_v1", body=body_payload)
 print(response)
 ```
 
-![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/csfalcon.png)
+> Back to [Table of Contents](#table-of-contents)

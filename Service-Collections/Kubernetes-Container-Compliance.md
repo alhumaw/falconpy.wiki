@@ -724,6 +724,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("getRulesMetadataByID", ids=id_list)
+
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

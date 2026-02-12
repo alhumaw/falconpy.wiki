@@ -4864,7 +4864,13 @@ body_payload = {
     ]
 }
 
-response = falcon.command("PostSearchKubernetesIOMEntities", body=body_payload)
+response = falcon.command("PostSearchKubernetesIOMEntities",
+                          body=body_payload,
+                          filter="string",
+                          limit=100,
+                          offset=0,
+                          sort="string"
+                          )
 
 print(response)
 ```

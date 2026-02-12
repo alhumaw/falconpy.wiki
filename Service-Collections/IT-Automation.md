@@ -102,8 +102,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 response = falcon.get_associated_tasks(id="string",
                                        filter="string",
                                        sort="string",
-                                       offset=integer,
-                                       limit=integer
+                                       offset=0,
+                                       limit=100
                                        )
 print(response)
 ```
@@ -120,8 +120,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 response = falcon.ITAutomationGetAssociatedTasks(id="string",
                                                  filter="string",
                                                  sort="string",
-                                                 offset=integer,
-                                                 limit=integer
+                                                 offset=0,
+                                                 limit=100
                                                  )
 print(response)
 ```
@@ -139,8 +139,8 @@ response = falcon.command("ITAutomationGetAssociatedTasks",
                            id="string",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -185,8 +185,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.combined_scheduled_tasks(filter="string",
                                            sort="string",
-                                           offset=integer,
-                                           limit=integer
+                                           offset=0,
+                                           limit=100
                                            )
 print(response)
 ```
@@ -202,8 +202,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationCombinedScheduledTasks(filter="string",
                                                      sort="string",
-                                                     offset=integer,
-                                                     limit=integer
+                                                     offset=0,
+                                                     limit=100
                                                      )
 print(response)
 ```
@@ -220,8 +220,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationCombinedScheduledTasks",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -270,14 +270,51 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.run_live_query(discover_new_hosts=boolean,
-                                 discover_offline_hosts=boolean,
-                                 distribute=boolean,
+"output_parser_config" = {
+    "columns": [
+        {
+            "name": "string"
+        }
+    ],
+    "default_group_by": boolean,
+    "delimiter": "string"
+}
+
+"queries" = {
+    "linux": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    },
+    "mac": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    },
+    "windows": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    }
+}
+
+response = falcon.run_live_query(discover_new_hosts=True,
+                                 discover_offline_hosts=False,
+                                 distribute=True,
                                  expiration_interval="string",
-                                 guardrails={"key":"value"},
+                                 guardrails={"run_time_limit_millis": 0},
                                  osquery="string",
-                                 output_parser_config={"key":"value"},
-                                 queries={"key":"value"},
+                                 output_parser_config=output_parser_config,
+                                 queries=queries,
                                  target="string"
                                  )
 print(response)
@@ -292,14 +329,52 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.ITAutomationRunLiveQuery(discover_new_hosts=boolean,
-                                           discover_offline_hosts=boolean,
-                                           distribute=boolean,
+
+"output_parser_config" = {
+    "columns": [
+        {
+            "name": "string"
+        }
+    ],
+    "default_group_by": boolean,
+    "delimiter": "string"
+}
+
+"queries" = {
+    "linux": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    },
+    "mac": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    },
+    "windows": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    }
+}
+
+response = falcon.ITAutomationRunLiveQuery(discover_new_hosts=True,
+                                           discover_offline_hosts=False,
+                                           distribute=True,
                                            expiration_interval="string",
-                                           guardrails={"key":"value"},
+                                           guardrails={"run_time_limit_millis": 0},
                                            osquery="string",
-                                           output_parser_config={"key":"value"},
-                                           queries={"key":"value"},
+                                           output_parser_config=output_parser_config,
+                                           queries=queries,
                                            target="string"
                                            )
 print(response)
@@ -405,8 +480,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.get_task_executions_by_query(filter="string",
                                                sort="string",
-                                               offset=integer,
-                                               limit=integer
+                                               offset=0,
+                                               limit=100
                                                )
 print(response)
 ```
@@ -422,8 +497,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationGetTaskExecutionsByQuery(filter="string",
                                                        sort="string",
-                                                       offset=integer,
-                                                       limit=integer
+                                                       offset=0,
+                                                       limit=100
                                                        )
 print(response)
 ```
@@ -440,8 +515,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationGetTaskExecutionsByQuery",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -486,8 +561,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.get_task_groups_by_query(filter="string",
                                            sort="string",
-                                           offset=integer,
-                                           limit=integer
+                                           offset=0,
+                                           limit=100
                                            )
 print(response)
 ```
@@ -503,8 +578,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationGetTaskGroupsByQuery(filter="string",
                                                    sort="string",
-                                                   offset=integer,
-                                                   limit=integer
+                                                   offset=0,
+                                                   limit=100
                                                    )
 print(response)
 ```
@@ -521,8 +596,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationGetTaskGroupsByQuery",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -567,8 +642,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.get_tasks_by_query(filter="string",
                                      sort="string",
-                                     offset=integer,
-                                     limit=integer
+                                     offset=0,
+                                     limit=100
                                      )
 print(response)
 ```
@@ -584,8 +659,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationGetTasksByQuery(filter="string",
                                               sort="string",
-                                              offset=integer,
-                                              limit=integer
+                                              offset=0,
+                                              limit=100
                                               )
 print(response)
 ```
@@ -602,8 +677,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationGetTasksByQuery",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -730,19 +805,19 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 response = falcon.create_policy(name="string",
                                 description="string",
                                 platform="string",
-                                enable_script_execution=boolean,
-                                enable_python_execution=boolean,
-                                enable_os_query=boolean,
-                                execution_timeout=integer,
+                                enable_script_execution=True,
+                                enable_python_execution=False,
+                                enable_os_query=True,
+                                execution_timeout=60,
                                 execution_timeout_unit="string",
-                                cpu_throttle=integer,
+                                cpu_throttle=25,
                                 cpu_scheduling="string",
                                 memory_pressure_level="string",
-                                memory_allocation=integer,
+                                memory_allocation=2,
                                 memory_allocation_unit="string",
-                                concurrent_host_limit=integer,
-                                concurrent_task_limit=integer,
-                                concurrent_host_file_transfer_limit=integer
+                                concurrent_host_limit=8,
+                                concurrent_task_limit=2,
+                                concurrent_host_file_transfer_limit=3
                                 )
 print(response)
 ```
@@ -759,19 +834,19 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 response = falcon.ITAutomationCreatePolicy(name="string",
                                           description="string",
                                           platform="string",
-                                          enable_script_execution=boolean,
-                                          enable_python_execution=boolean,
-                                          enable_os_query=boolean,
-                                          execution_timeout=integer,
+                                          enable_script_execution=True,
+                                          enable_python_execution=False,
+                                          enable_os_query=True,
+                                          execution_timeout=60,
                                           execution_timeout_unit="string",
-                                          cpu_throttle=integer,
+                                          cpu_throttle=25,
                                           cpu_scheduling="string",
                                           memory_pressure_level="string",
-                                          memory_allocation=integer,
+                                          memory_allocation=2,
                                           memory_allocation_unit="string",
-                                          concurrent_host_limit=integer,
-                                          concurrent_task_limit=integer,
-                                          concurrent_host_file_transfer_limit=integer
+                                          concurrent_host_limit=8,
+                                          concurrent_task_limit=2,
+                                          concurrent_host_file_transfer_limit=3
                                           )
 print(response)
 ```
@@ -872,20 +947,20 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 response = falcon.update_policies(id="string",
                                   name="string",
                                   description="string",
-                                  is_enabled=boolean,
-                                  enable_script_execution=boolean,
-                                  enable_python_execution=boolean,
-                                  enable_os_query=boolean,
-                                  execution_timeout=integer,
+                                  is_enabled=True,
+                                  enable_script_execution=True,
+                                  enable_python_execution=False,
+                                  enable_os_query=True,
+                                  execution_timeout=60,
                                   execution_timeout_unit="string",
-                                  cpu_throttle=integer,
+                                  cpu_throttle=25,
                                   cpu_scheduling="string",
                                   memory_pressure_level="string",
-                                  memory_allocation=integer,
+                                  memory_allocation=2,
                                   memory_allocation_unit="string",
-                                  concurrent_host_limit=integer,
-                                  concurrent_task_limit=integer,
-                                  concurrent_host_file_transfer_limit=integer
+                                  concurrent_host_limit=8,
+                                  concurrent_task_limit=2,
+                                  concurrent_host_file_transfer_limit=3
                                   )
 print(response)
 ```
@@ -902,20 +977,20 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 response = falcon.ITAutomationUpdatePolicies(id="string",
                                              name="string",
                                              description="string",
-                                             is_enabled=boolean,
-                                             enable_script_execution=boolean,
-                                             enable_python_execution=boolean,
-                                             enable_os_query=boolean,
-                                             execution_timeout=integer,
+                                             is_enabled=True,
+                                             enable_script_execution=True,
+                                             enable_python_execution=False,
+                                             enable_os_query=True,
+                                             execution_timeout=60,
                                              execution_timeout_unit="string",
-                                             cpu_throttle=integer,
+                                             cpu_throttle=25,
                                              cpu_scheduling="string",
                                              memory_pressure_level="string",
-                                             memory_allocation=integer,
+                                             memory_allocation=2,
                                              memory_allocation_unit="string",
-                                             concurrent_host_limit=integer,
-                                             concurrent_task_limit=integer,
-                                             concurrent_host_file_transfer_limit=integer
+                                             concurrent_host_limit=8,
+                                             concurrent_task_limit=2,
+                                             concurrent_host_file_transfer_limit=3
                                              )
 print(response)
 ```
@@ -1299,17 +1374,51 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.create_scheduled_task(arguments=dict,
-                                        discover_new_hosts=boolean,
-                                        discover_offline_hosts=boolean,
-                                        distribute=boolean,
+arguments = {
+    "additionalProp1": "string",
+    "additionalProp2": "string",
+    "additionalProp3": "string"
+}
+guardrails = {
+    "run_time_limit_millis": 0
+}
+schedule = {
+    "day_of_month": 0,
+    "days_of_week": ["string"],
+    "end_time": "string",
+    "frequency": "string",
+    "interval": 0,
+    "start_time": "string",
+    "time": "string",
+    "timezone": "string"
+}
+trigger_conditions = [
+    {
+        "groups": [None],
+        "operator": "string",
+        "statements": [
+            {
+                "data_comparator": "string",
+                "data_type": "string",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
+response = falcon.create_scheduled_task(arguments=arguments,
+                                        discover_new_hosts=True,
+                                        discover_offline_hosts=True,
+                                        distribute=True,
                                         expiration_interval="string",
-                                        guardrails=dict,
-                                        is_active=boolean,
-                                        schedule=dict,
+                                        guardrails=guardrails,
+                                        is_active=True,
+                                        schedule=schedule,
                                         target="string",
                                         task_id="string",
-                                        trigger_conditions=list
+                                        trigger_conditions=trigger_conditions
                                         )
 print(response)
 ```
@@ -1323,17 +1432,51 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.ITAutomationCreateScheduledTask(arguments=dict,
-                                                  discover_new_hosts=boolean,
-                                                  discover_offline_hosts=boolean,
-                                                  distribute=boolean,
+arguments = {
+    "additionalProp1": "string",
+    "additionalProp2": "string",
+    "additionalProp3": "string"
+}
+guardrails = {
+    "run_time_limit_millis": 0
+}
+schedule = {
+    "day_of_month": 0,
+    "days_of_week": ["string"],
+    "end_time": "string",
+    "frequency": "string",
+    "interval": 0,
+    "start_time": "string",
+    "time": "string",
+    "timezone": "string"
+}
+trigger_conditions = [
+    {
+        "groups": [None],
+        "operator": "string",
+        "statements": [
+            {
+                "data_comparator": "string",
+                "data_type": "string",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
+response = falcon.ITAutomationCreateScheduledTask(arguments=arguments,
+                                                  discover_new_hosts=True,
+                                                  discover_offline_hosts=True,
+                                                  distribute=True,
                                                   expiration_interval="string",
-                                                  guardrails=dict,
-                                                  is_active=boolean,
-                                                  schedule=dict,
+                                                  guardrails=guardrails,
+                                                  is_active=True,
+                                                  schedule=schedule,
                                                   target="string",
                                                   task_id="string",
-                                                  trigger_conditions=list
+                                                  trigger_conditions=trigger_conditions
                                                   )
 
 print(response)
@@ -1442,18 +1585,52 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+execution_args = {
+    "additionalProp1": "string",
+    "additionalProp2": "string",
+    "additionalProp3": "string"
+}
+guardrails = {
+    "run_time_limit_millis": 0
+}
+schedule = {
+    "day_of_month": 0,
+    "days_of_week": ["string"],
+    "end_time": "string",
+    "frequency": "string",
+    "interval": 0,
+    "start_time": "string",
+    "time": "string",
+    "timezone": "string"
+}
+trigger_conditions = [
+    {
+        "groups": [None],
+        "operator": "string",
+        "statements": [
+            {
+                "data_comparator": "string",
+                "data_type": "string",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
 response = falcon.update_scheduled_task(id="string",
-                                        execution_args=dict,
-                                        discover_new_hosts=boolean,
-                                        discover_offline_hosts=boolean,
-                                        distribute=boolean,
+                                        execution_args=execution_args,
+                                        discover_new_hosts=True,
+                                        discover_offline_hosts=False,
+                                        distribute=True,
                                         expiration_interval="string",
-                                        guardrails=dict,
-                                        is_active=boolean,
-                                        schedule=dict,
+                                        guardrails=guardrails,
+                                        is_active=True,
+                                        schedule=schedule,
                                         target="string",
                                         task_id="string",
-                                        trigger_conditions=list
+                                        trigger_conditions=trigger_conditions
                                         )
 
 print(response)
@@ -1468,18 +1645,52 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+execution_args = {
+    "additionalProp1": "string",
+    "additionalProp2": "string",
+    "additionalProp3": "string"
+}
+guardrails = {
+    "run_time_limit_millis": 0
+}
+schedule = {
+    "day_of_month": 0,
+    "days_of_week": ["string"],
+    "end_time": "string",
+    "frequency": "string",
+    "interval": 0,
+    "start_time": "string",
+    "time": "string",
+    "timezone": "string"
+}
+trigger_conditions = [
+    {
+        "groups": [None],
+        "operator": "string",
+        "statements": [
+            {
+                "data_comparator": "string",
+                "data_type": "string",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
 response = falcon.ITAutomationUpdateScheduledTask(id="string",
-                                                  execution_args=dict,
-                                                  discover_new_hosts=boolean,
-                                                  discover_offline_hosts=boolean,
-                                                  distribute=boolean,
+                                                  execution_args=execution_args,
+                                                  discover_new_hosts=True,
+                                                  discover_offline_hosts=False,
+                                                  distribute=True,
                                                   expiration_interval="string",
-                                                  guardrails=dict,
-                                                  is_active=boolean,
-                                                  schedule=dict,
+                                                  guardrails=guardrails,
+                                                  is_active=True,
+                                                  schedule=schedule,
                                                   target="string",
                                                   task_id="string",
-                                                  trigger_conditions=list
+                                                  trigger_conditions=trigger_conditions
                                                   )
 
 print(response)
@@ -1718,8 +1929,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 response = falcon.get_task_execution_host_status(id="string",
                                                  filter="string",
                                                  sort="string",
-                                                 offset=integer,
-                                                 limit=integer
+                                                 offset=0,
+                                                 limit=100
                                                  )
 print(response)
 ```
@@ -1736,8 +1947,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 response = falcon.ITAutomationGetTaskExecutionHostStatus(id="string",
                                                          filter="string",
                                                          sort="string",
-                                                         offset=integer,
-                                                         limit=integer
+                                                         offset=0,
+                                                         limit=100
                                                          )
 print(response)
 ```
@@ -1755,8 +1966,8 @@ response = falcon.command("ITAutomationGetTaskExecutionHostStatus",
                            id="string",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -1946,9 +2157,12 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+filter_expressions = ["string"]
+group_by_fields = ["string"]
+
 response = falcon.execution_results_search(end="string",
-                                           filter_expressions=list,
-                                           group_by_fields=list,
+                                           filter_expressions=filter_expressions,
+                                           group_by_fields=group_by_fields,
                                            start="string",
                                            task_execution_id="string"
                                            )
@@ -1965,9 +2179,12 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+filter_expressions = ["string"]
+group_by_fields = ["string"]
+
 response = falcon.ITAutomationStartExecutionResultsSearch(end="string",
-                                                          filter_expressions=list,
-                                                          group_by_fields=list,
+                                                          filter_expressions=filter_expressions,
+                                                          group_by_fields=group_by_fields,
                                                           start="string",
                                                           task_execution_id="string"
                                                           )
@@ -2038,8 +2255,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.get_execution_results(id="string",
-                                        offset=integer,
-                                        limit=integer,
+                                        offset=0,
+                                        limit=100,
                                         sort="string"
                                         )
 print(response)
@@ -2055,8 +2272,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationGetExecutionResults(id="string",
-                                                  offset=integer,
-                                                  limit=integer,
+                                                  offset=0,
+                                                  limit=100,
                                                   sort="string"
                                                   )
 print(response)
@@ -2073,8 +2290,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("ITAutomationGetExecutionResults",
                            id="string",
-                           offset=integer,
-                           limit=integer,
+                           offset=0,
+                           limit=100,
                            sort="string"
                            )
 print(response)
@@ -2189,17 +2406,51 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.start_task_execution(arguments=dict,
-                                       discover_new_hosts=boolean,
-                                       discover_offline_hosts=boolean,
-                                       distribute=boolean,
+arguments = {
+    "additionalProp1": "string",
+    "additionalProp2": "string",
+    "additionalProp3": "string"
+}
+guardrails = {
+    "run_time_limit_millis": 0
+}
+schedule = {
+    "day_of_month": 0,
+    "days_of_week": ["string"],
+    "end_time": "string",
+    "frequency": "string",
+    "interval": 0,
+    "start_time": "string",
+    "time": "string",
+    "timezone": "string"
+}
+trigger_conditions = [
+    {
+        "groups": [None],
+        "operator": "string",
+        "statements": [
+            {
+                "data_comparator": "string",
+                "data_type": "string",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
+response = falcon.start_task_execution(arguments=arguments,
+                                       discover_new_hosts=True,
+                                       discover_offline_hosts=True,
+                                       distribute=True,
                                        expiration_interval="string",
-                                       guardrails=dict,
-                                       is_active=boolean,
-                                       schedule=dict,
+                                       guardrails=guardrails,
+                                       is_active=True,
+                                       schedule=schedule,
                                        target="string",
                                        task_id="string",
-                                       trigger_conditions=list
+                                       trigger_conditions=trigger_conditions
                                        )
 print(response)
 ```
@@ -2213,17 +2464,51 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.ITAutomationStartTaskExecution(arguments=dict,
-                                                 discover_new_hosts=boolean,
-                                                 discover_offline_hosts=boolean,
-                                                 distribute=boolean,
+arguments = {
+    "additionalProp1": "string",
+    "additionalProp2": "string",
+    "additionalProp3": "string"
+}
+guardrails = {
+    "run_time_limit_millis": 0
+}
+schedule = {
+    "day_of_month": 0,
+    "days_of_week": ["string"],
+    "end_time": "string",
+    "frequency": "string",
+    "interval": 0,
+    "start_time": "string",
+    "time": "string",
+    "timezone": "string"
+}
+trigger_conditions = [
+    {
+        "groups": [None],
+        "operator": "string",
+        "statements": [
+            {
+                "data_comparator": "string",
+                "data_type": "string",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
+response = falcon.ITAutomationStartTaskExecution(arguments=arguments,
+                                                 discover_new_hosts=True,
+                                                 discover_offline_hosts=True,
+                                                 distribute=True,
                                                  expiration_interval="string",
-                                                 guardrails=dict,
-                                                 is_active=boolean,
-                                                 schedule=dict,
+                                                 guardrails=guardrails,
+                                                 is_active=True,
+                                                 schedule=schedule,
                                                  target="string",
                                                  task_id="string",
-                                                 trigger_conditions=list
+                                                 trigger_conditions=trigger_conditions
                                                  )
 print(response)
 ```
@@ -2475,16 +2760,23 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+add_assigned_user_ids = ["string"]
+add_assigned_user_group_ids = ["string"]
+add_task_ids = ["string"]
+remove_assigned_user_ids = ["string"]
+remove_assigned_user_group_ids = ["string"]
+remove_task_ids = ["string"]
+
 response = falcon.update_task_group(id="string",
-                                    name="string,
+                                    name="string",
                                     description="string",
                                     access_type="string",
-                                    add_assigned_user_ids=list,
-                                    add_assigned_user_group_ids=list,
-                                    add_task_ids=list,
-                                    remove_assigned_user_ids=list,
-                                    remove_assigned_user_group_ids=list,
-                                    remove_task_ids=list
+                                    add_assigned_user_ids=add_assigned_user_ids,
+                                    add_assigned_user_group_ids=add_assigned_user_group_ids,
+                                    add_task_ids=add_task_ids,
+                                    remove_assigned_user_ids=remove_assigned_user_ids,
+                                    remove_assigned_user_group_ids=remove_assigned_user_group_ids,
+                                    remove_task_ids=remove_task_ids
                                     )
 print(response)
 ```
@@ -2498,17 +2790,23 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+add_assigned_user_ids = ["string"]
+add_assigned_user_group_ids = ["string"]
+add_task_ids = ["string"]
+remove_assigned_user_ids = ["string"]
+remove_assigned_user_group_ids = ["string"]
+remove_task_ids = ["string"]
 
 response = falcon.ITAutomationUpdateTaskGroup(id="string",
-                                              name="string,
+                                              name="string",
                                               description="string",
                                               access_type="string",
-                                              add_assigned_user_ids=list,
-                                              add_assigned_user_group_ids=list,
-                                              add_task_ids=list,
-                                              remove_assigned_user_ids=list,
-                                              remove_assigned_user_group_ids=list,
-                                              remove_task_ids=list
+                                              add_assigned_user_ids=add_assigned_user_ids,
+                                              add_assigned_user_group_ids=add_assigned_user_group_ids,
+                                              add_task_ids=add_task_ids,
+                                              remove_assigned_user_ids=remove_assigned_user_ids,
+                                              remove_assigned_user_group_ids=remove_assigned_user_group_ids,
+                                              remove_task_ids=remove_task_ids
                                               )
 print(response)
 ```
@@ -2733,19 +3031,80 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+add_assigned_user_ids = ["string"]
+add_assigned_user_group_ids = ["string"]
+output_parser_config = {
+    "columns": [{"name": "string"}],
+    "default_group_by": True,
+    "delimiter": "string"
+}
+queries = {
+    "linux": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    },
+    "mac": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    },
+    "windows": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    }
+}
+task_parameters = [
+    {
+        "custom_validation_message": "string",
+        "custom_validation_regex": "string",
+        "default_value": "string",
+        "input_type": "string",
+        "key": "string",
+        "label": "string",
+        "options": [{"key": "string", "value": "string"}],
+        "validation_type": "string"
+    }
+]
+trigger_condition = [
+    {
+        "groups": [None],
+        "operator": "string",
+        "statements": [
+            {
+                "data_comparator": "string",
+                "data_type": "string",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
 response = falcon.create_task(name="string",
                               description="string",
                               access_type="string",
                               task_type="string",
                               target="string",
                               os_query="string",
-                              add_assigned_user_ids=list,
-                              add_assigned_user_group_ids=list,
+                              add_assigned_user_ids=add_assigned_user_ids,
+                              add_assigned_user_group_ids=add_assigned_user_group_ids,
                               task_group_id="string",
-                              output_parser_config=dict,
-                              queries=dict
-                              task_parameters=dict
-                              trigger_condition=list
+                              output_parser_config=output_parser_config,
+                              queries=queries,
+                              task_parameters=task_parameters,
+                              trigger_condition=trigger_condition
                               )
 print(response)
 ```
@@ -2759,19 +3118,80 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+add_assigned_user_ids = ["string"]
+add_assigned_user_group_ids = ["string"]
+output_parser_config = {
+    "columns": [{"name": "string"}],
+    "default_group_by": True,
+    "delimiter": "string"
+}
+queries = {
+    "linux": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    },
+    "mac": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    },
+    "windows": {
+        "action_type": "string",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "string",
+        "script_file_id": "string"
+    }
+}
+task_parameters = [
+    {
+        "custom_validation_message": "string",
+        "custom_validation_regex": "string",
+        "default_value": "string",
+        "input_type": "string",
+        "key": "string",
+        "label": "string",
+        "options": [{"key": "string", "value": "string"}],
+        "validation_type": "string"
+    }
+]
+trigger_condition = [
+    {
+        "groups": [None],
+        "operator": "string",
+        "statements": [
+            {
+                "data_comparator": "string",
+                "data_type": "string",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
 response = falcon.ITAutomationCreateTask(name="string",
                                          description="string",
                                          access_type="string",
                                          task_type="string",
                                          target="string",
                                          os_query="string",
-                                         add_assigned_user_ids=list,
-                                         add_assigned_user_group_ids=list,
+                                         add_assigned_user_ids=add_assigned_user_ids,
+                                         add_assigned_user_group_ids=add_assigned_user_group_ids,
                                          task_group_id="string",
-                                         output_parser_config=dict,
-                                         queries=dict
-                                         task_parameters=dict
-                                         trigger_condition=list
+                                         output_parser_config=output_parser_config,
+                                         queries=queries,
+                                         task_parameters=task_parameters,
+                                         trigger_condition=trigger_condition
                                          )
 print(response)
 ```
@@ -2955,23 +3375,136 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+add_assigned_user_group_ids = ["string"]
+add_assigned_user_ids = ["string"]
+output_parser_config = {
+    "columns": [
+        {
+            "name": "string"
+        }
+    ],
+    "default_group_by": True,
+    "delimiter": "string"
+}
+queries = {
+    "linux": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    },
+    "mac": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    },
+    "windows": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    }
+}
+remediations = {
+    "linux": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    },
+    "mac": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    },
+    "windows": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    }
+}
+remove_assigned_user_group_ids = ["string"]
+remove_assigned_user_ids = ["string"]
+task_parameters = [
+    {
+        "custom_validation_message": "string",
+        "custom_validation_regex": "string",
+        "default_value": "string",
+        "input_type": "text",
+        "key": "string",
+        "label": "string",
+        "options": [
+            {
+                "key": "string",
+                "value": "string"
+            }
+        ],
+        "validation_type": "text"
+    }
+]
+trigger_condition = [
+    {
+        "groups": [None],
+        "operator": "AND",
+        "statements": [
+            {
+                "data_comparator": "LessThan",
+                "data_type": "StringType",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+verification_condition = [
+    {
+        "groups": [None],
+        "operator": "AND",
+        "statements": [
+            {
+                "data_comparator": "LessThan",
+                "data_type": "StringType",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
 response = falcon.update_task(access_type="string",
-                              add_assigned_user_group_ids=list,
-                              add_assigned_user_ids=list,
+                              add_assigned_user_group_ids=add_assigned_user_group_ids,
+                              add_assigned_user_ids=add_assigned_user_ids,
                               description="string",
                               name="string",
                               os_query="string",
-                              output_parser_config=dict,
-                              queries=dict,
-                              remediations=dict,
-                              remove_assigned_user_group_ids=list,
-                              remove_assigned_user_ids=list,
+                              output_parser_config=output_parser_config,
+                              queries=queries,
+                              remediations=remediations,
+                              remove_assigned_user_group_ids=remove_assigned_user_group_ids,
+                              remove_assigned_user_ids=remove_assigned_user_ids,
                               target="string",
                               task_group_id="string",
-                              task_parameters=list,
+                              task_parameters=task_parameters,
                               task_type="string",
-                              trigger_condition=list,
-                              verification_condition=list
+                              trigger_condition=trigger_condition,
+                              verification_condition=verification_condition
                               )
 print(response)
 ```
@@ -2985,23 +3518,136 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+add_assigned_user_group_ids = ["string"]
+add_assigned_user_ids = ["string"]
+output_parser_config = {
+    "columns": [
+        {
+            "name": "string"
+        }
+    ],
+    "default_group_by": True,
+    "delimiter": "string"
+}
+queries = {
+    "linux": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    },
+    "mac": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    },
+    "windows": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    }
+}
+remediations = {
+    "linux": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    },
+    "mac": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    },
+    "windows": {
+        "action_type": "script",
+        "args": "string",
+        "content": "string",
+        "file_ids": ["string"],
+        "language": "bash",
+        "script_file_id": "string"
+    }
+}
+remove_assigned_user_group_ids = ["string"]
+remove_assigned_user_ids = ["string"]
+task_parameters = [
+    {
+        "custom_validation_message": "string",
+        "custom_validation_regex": "string",
+        "default_value": "string",
+        "input_type": "text",
+        "key": "string",
+        "label": "string",
+        "options": [
+            {
+                "key": "string",
+                "value": "string"
+            }
+        ],
+        "validation_type": "text"
+    }
+]
+trigger_condition = [
+    {
+        "groups": [None],
+        "operator": "AND",
+        "statements": [
+            {
+                "data_comparator": "LessThan",
+                "data_type": "StringType",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+verification_condition = [
+    {
+        "groups": [None],
+        "operator": "AND",
+        "statements": [
+            {
+                "data_comparator": "LessThan",
+                "data_type": "StringType",
+                "key": "string",
+                "task_id": "string",
+                "value": "string"
+            }
+        ]
+    }
+]
+
 response = falcon.ITAutomationUpdateTask(access_type="string",
-                                         add_assigned_user_group_ids=list,
-                                         add_assigned_user_ids=list,
+                                         add_assigned_user_group_ids=add_assigned_user_group_ids,
+                                         add_assigned_user_ids=add_assigned_user_ids,
                                          description="string",
                                          name="string",
                                          os_query="string",
-                                         output_parser_config=dict,
-                                         queries=dict,
-                                         remediations=dict,
-                                         remove_assigned_user_group_ids=list,
-                                         remove_assigned_user_ids=list,
+                                         output_parser_config=output_parser_config,
+                                         queries=queries,
+                                         remediations=remediations,
+                                         remove_assigned_user_group_ids=remove_assigned_user_group_ids,
+                                         remove_assigned_user_ids=remove_assigned_user_ids,
                                          target="string",
                                          task_group_id="string",
-                                         task_parameters=list,
+                                         task_parameters=task_parameters,
                                          task_type="string",
-                                         trigger_condition=list,
-                                         verification_condition=list
+                                         trigger_condition=trigger_condition,
+                                         verification_condition=verification_condition
                                          )
 print(response)
 ```
@@ -3268,8 +3914,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.query_policies(sort="string",
-                                 offset=integer,
-                                 limit=integer
+                                 offset=0,
+                                 limit=100
                                  )
 print(response)
 ```
@@ -3284,8 +3930,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
                       )
 
 response = falcon.ITAutomationQueryPolicies(sort="string",
-                                            offset=integer,
-                                            limit=integer
+                                            offset=0,
+                                            limit=100
                                             )
 print(response)
 ```
@@ -3301,8 +3947,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("ITAutomationQueryPolicies",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -3347,8 +3993,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.search_scheduled_tasks(filter="string",
                                          sort="string",
-                                         offset=integer,
-                                         limit=integer
+                                         offset=0,
+                                         limit=100
                                          )
 print(response)
 ```
@@ -3364,8 +4010,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationSearchScheduledTasks(filter="string",
                                                    sort="string",
-                                                   offset=integer,
-                                                   limit=integer
+                                                   offset=0,
+                                                   limit=100
                                                    )
 print(response)
 ```
@@ -3382,8 +4028,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationSearchScheduledTasks",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -3428,8 +4074,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.search_task_executions(filter="string",
                                          sort="string",
-                                         offset=integer,
-                                         limit=integer
+                                         offset=0,
+                                         limit=100
                                          )
 print(response)
 ```
@@ -3445,8 +4091,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationSearchTaskExecutions(filter="string",
                                                    sort="string",
-                                                   offset=integer,
-                                                   limit=integer
+                                                   offset=0,
+                                                   limit=100
                                                    )
 print(response)
 ```
@@ -3463,8 +4109,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationSearchTaskExecutions",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -3509,8 +4155,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.search_task_groups(filter="string",
                                      sort="string",
-                                     offset=integer,
-                                     limit=integer
+                                     offset=0,
+                                     limit=100
                                      )
 print(response)
 ```
@@ -3526,8 +4172,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationSearchTaskGroups(filter="string",
                                                sort="string",
-                                               offset=integer,
-                                               limit=integer
+                                               offset=0,
+                                               limit=100
                                                )
 print(response)
 ```
@@ -3544,8 +4190,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationSearchTaskGroups",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -3590,8 +4236,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.search_tasks(filter="string",
                                sort="string",
-                               offset=integer,
-                               limit=integer
+                               offset=0,
+                               limit=100
                                )
 print(response)
 ```
@@ -3607,8 +4253,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationSearchTasks(filter="string",
                                           sort="string",
-                                          offset=integer,
-                                          limit=integer
+                                          offset=0,
+                                          limit=100
                                           )
 print(response)
 ```
@@ -3625,8 +4271,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationSearchTasks",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
@@ -3983,8 +4629,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.search_user_groups(filter="string",
                                      sort="string",
-                                     offset=integer,
-                                     limit=integer
+                                     offset=0,
+                                     limit=100
                                      )
 print(response)
 ```
@@ -4001,8 +4647,8 @@ falcon = ITAutomation(client_id=CLIENT_ID,
 
 response = falcon.ITAutomationSearchUserGroup(filter="string",
                                               sort="string",
-                                              offset=integer,
-                                              limit=integer
+                                              offset=0,
+                                              limit=100
                                               )
 print(response)
 ```
@@ -4020,8 +4666,10 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationSearchUserGroup",
                            filter="string",
                            sort="string",
-                           offset=integer,
-                           limit=integer
+                           offset=0,
+                           limit=100
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)

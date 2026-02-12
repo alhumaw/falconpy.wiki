@@ -421,9 +421,8 @@ response = falcon.command("QueryRules",
                           filter="string",
                           q="string"
                           )
+
 print(response)
-
 ```
-
 
 > Back to [Table of Contents](#table-of-contents)

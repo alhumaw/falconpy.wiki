@@ -494,6 +494,7 @@ response = falcon.command("QueryScanResults",
                           limit=integer,
                           sort="string"
                           )
+
 print(response)
 ```
 

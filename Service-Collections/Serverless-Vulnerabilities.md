@@ -97,6 +97,8 @@ response = falcon.command("GetCombinedVulnerabilitiesSARIF",
                           offset=integer,
                           sort="string"
                           )
+
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

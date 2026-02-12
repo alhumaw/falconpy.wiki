@@ -1508,7 +1508,8 @@ falcon = UserManagement(client_id=CLIENT_ID,
 
 response = falcon.create_user(first_name="string",
                               last_name="string",
-                              uid="username@domain.com"
+                              uid="username@domain.com",
+                              password="string"
                               )
 print(response)
 
@@ -1526,7 +1527,8 @@ falcon = UserManagement(client_id=CLIENT_ID,
 
 response = falcon.CreateUser(first_name="string",
                              last_name="string",
-                             uid="username@domain.com"
+                             uid="username@domain.com",
+                             password="string"
                              )
 print(response)
 
@@ -2154,6 +2156,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("RetrieveUserUUID", uid=id_list)
-print(response)
 
+print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)

@@ -677,6 +677,8 @@ response = falcon.command("GetScanReport", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 <!---### CreateInventory
 Create inventory from data received from a snapshot.
 

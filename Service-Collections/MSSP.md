@@ -2543,5 +2543,4 @@ response = falcon.command("queryUserGroups",
 print(response)
 ```
 
-
 > Back to [Table of Contents](#table-of-contents)

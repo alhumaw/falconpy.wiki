@@ -267,6 +267,9 @@ falcon = Detects(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
+behaviors = ['B1','B2','B3']
+
+
 response = falcon.UpdateDetectsByIdsV2(assigned_to_uuid="string",
                                        comment="string",
                                        ids=id_list,
@@ -535,6 +538,6 @@ response = falcon.command("QueryDetects",
                           q="string"
                           )
 print(response)
-
 ```
 
+> Back to [Table of Contents](#table-of-contents)

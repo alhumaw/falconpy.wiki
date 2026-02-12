@@ -1451,5 +1451,4 @@ response = falcon.command("query_scheduled_scans",
 print(response)
 ```
 
-
 > Back to [Table of Contents](#table-of-contents)

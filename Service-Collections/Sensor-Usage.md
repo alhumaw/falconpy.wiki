@@ -162,6 +162,8 @@ falcon = APIHarness(client_id=CLIENT_ID,
                     )
 
 response = falcon.command("GetSensorUsageWeekly", filter="string")
+
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

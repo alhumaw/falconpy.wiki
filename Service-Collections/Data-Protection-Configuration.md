@@ -158,34 +158,36 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-response = falcon.create_classifications(classification_properties={
-                                             "content_patterns": ["string"],
-                                             "evidence_duplication_enabled": True,
-                                             "file_types": ["string"],
-                                             "protection_mode": "monitor",
-                                             "rules": [
-                                                 {
-                                                     "ad_groups": ["string"],
-                                                     "ad_users": ["string"],
-                                                     "created_time_stamp": "string",
-                                                     "description": "string",
-                                                     "detection_severity": "informational",
-                                                     "enable_printer_egress": True,
-                                                     "enable_usb_devices": True,
-                                                     "enable_web_locations": True,
-                                                     "id": "string",
-                                                     "modified_time_stamp": "string",
-                                                     "notify_end_user": True,
-                                                     "response_action": "allow",
-                                                     "trigger_detection": True,
-                                                     "user_scope": "all",
-                                                     "web_locations": ["string"],
-                                                     "web_locations_scope": "all"
-                                                 }
-                                             ],
-                                             "sensitivity_labels": ["string"],
-                                             "web_sources": ["string"]
-                                         },
+classification_properties = {
+    "content_patterns": ["string"],
+    "evidence_duplication_enabled": True,
+    "file_types": ["string"],
+    "protection_mode": "monitor",
+    "rules": [
+        {
+            "ad_groups": ["string"],
+            "ad_users": ["string"],
+            "created_time_stamp": "string",
+            "description": "string",
+            "detection_severity": "informational",
+            "enable_printer_egress": True,
+            "enable_usb_devices": True,
+            "enable_web_locations": True,
+            "id": "string",
+            "modified_time_stamp": "string",
+            "notify_end_user": True,
+            "response_action": "allow",
+            "trigger_detection": True,
+            "user_scope": "all",
+            "web_locations": ["string"],
+            "web_locations_scope": "all"
+        }
+    ],
+    "sensitivity_labels": ["string"],
+    "web_sources": ["string"]
+}
+
+response = falcon.create_classifications(classification_properties=classification_properties,
                                          name="string"
                                          )
 print(response)
@@ -200,34 +202,36 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-response = falcon.entities_classification_post_v2(classification_properties={
-                                                      "content_patterns": ["string"],
-                                                      "evidence_duplication_enabled": True,
-                                                      "file_types": ["string"],
-                                                      "protection_mode": "monitor",
-                                                      "rules": [
-                                                          {
-                                                              "ad_groups": ["string"],
-                                                              "ad_users": ["string"],
-                                                              "created_time_stamp": "string",
-                                                              "description": "string",
-                                                              "detection_severity": "informational",
-                                                              "enable_printer_egress": True,
-                                                              "enable_usb_devices": True,
-                                                              "enable_web_locations": True,
-                                                              "id": "string",
-                                                              "modified_time_stamp": "string",
-                                                              "notify_end_user": True,
-                                                              "response_action": "allow",
-                                                              "trigger_detection": True,
-                                                              "user_scope": "all",
-                                                              "web_locations": ["string"],
-                                                              "web_locations_scope": "all"
-                                                          }
-                                                      ],
-                                                      "sensitivity_labels": ["string"],
-                                                      "web_sources": ["string"]
-                                                  },
+classification_properties = {
+    "content_patterns": ["string"],
+    "evidence_duplication_enabled": True,
+    "file_types": ["string"],
+    "protection_mode": "monitor",
+    "rules": [
+        {
+            "ad_groups": ["string"],
+            "ad_users": ["string"],
+            "created_time_stamp": "string",
+            "description": "string",
+            "detection_severity": "informational",
+            "enable_printer_egress": True,
+            "enable_usb_devices": True,
+            "enable_web_locations": True,
+            "id": "string",
+            "modified_time_stamp": "string",
+            "notify_end_user": True,
+            "response_action": "allow",
+            "trigger_detection": True,
+            "user_scope": "all",
+            "web_locations": ["string"],
+            "web_locations_scope": "all"
+        }
+    ],
+    "sensitivity_labels": ["string"],
+    "web_sources": ["string"]
+}
+
+response = falcon.entities_classification_post_v2(classification_properties=classification_properties,
                                                   name="string"
                                                   )
 print(response)
@@ -335,34 +339,37 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-response = falcon.update_classifications(classification_properties={
-                                             "content_patterns": ["string"],
-                                             "evidence_duplication_enabled": True,
-                                             "file_types": ["string"],
-                                             "protection_mode": "monitor",
-                                             "rules": [
-                                                 {
-                                                     "ad_groups": ["string"],
-                                                     "ad_users": ["string"],
-                                                     "created_time_stamp": "string",
-                                                     "description": "string",
-                                                     "detection_severity": "informational",
-                                                     "enable_printer_egress": True,
-                                                     "enable_usb_devices": True,
-                                                     "enable_web_locations": True,
-                                                     "id": "string",
-                                                     "modified_time_stamp": "string",
-                                                     "notify_end_user": True,
-                                                     "response_action": "allow",
-                                                     "trigger_detection": True,
-                                                     "user_scope": "all",
-                                                     "web_locations": ["string"],
-                                                     "web_locations_scope": "all"
-                                                 }
-                                             ],
-                                             "sensitivity_labels": ["string"],
-                                             "web_sources": ["string"]
-                                         },
+classification_properties = {
+    "content_patterns": ["string"],
+    "evidence_duplication_enabled": True,
+    "file_types": ["string"],
+    "protection_mode": "monitor",
+    "rules": [
+        {
+            "ad_groups": ["string"],
+            "ad_users": ["string"],
+            "created_time_stamp": "string",
+            "description": "string",
+            "detection_severity": "informational",
+            "enable_printer_egress": True,
+            "enable_usb_devices": True,
+            "enable_web_locations": True,
+            "id": "string",
+            "modified_time_stamp": "string",
+            "notify_end_user": True,
+            "response_action": "allow",
+            "trigger_detection": True,
+            "user_scope": "all",
+            "web_locations": ["string"],
+            "web_locations_scope": "all"
+        }
+    ],
+    "sensitivity_labels": ["string"],
+    "web_sources": ["string"]
+}
+
+
+response = falcon.update_classifications(classification_properties=classification_properties,
                                          name="string"
                                          )
 print(response)
@@ -377,34 +384,36 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-response = falcon.entities_classification_patch_v2(classification_properties={
-                                                       "content_patterns": ["string"],
-                                                       "evidence_duplication_enabled": True,
-                                                       "file_types": ["string"],
-                                                       "protection_mode": "monitor",
-                                                       "rules": [
-                                                           {
-                                                               "ad_groups": ["string"],
-                                                               "ad_users": ["string"],
-                                                               "created_time_stamp": "string",
-                                                               "description": "string",
-                                                               "detection_severity": "informational",
-                                                               "enable_printer_egress": True,
-                                                               "enable_usb_devices": True,
-                                                               "enable_web_locations": True,
-                                                               "id": "string",
-                                                               "modified_time_stamp": "string",
-                                                               "notify_end_user": True,
-                                                               "response_action": "allow",
-                                                               "trigger_detection": True,
-                                                               "user_scope": "all",
-                                                               "web_locations": ["string"],
-                                                               "web_locations_scope": "all"
-                                                           }
-                                                       ],
-                                                       "sensitivity_labels": ["string"],
-                                                       "web_sources": ["string"]
-                                                   },
+classification_properties = {
+    "content_patterns": ["string"],
+    "evidence_duplication_enabled": True,
+    "file_types": ["string"],
+    "protection_mode": "monitor",
+    "rules": [
+        {
+            "ad_groups": ["string"],
+            "ad_users": ["string"],
+            "created_time_stamp": "string",
+            "description": "string",
+            "detection_severity": "informational",
+            "enable_printer_egress": True,
+            "enable_usb_devices": True,
+            "enable_web_locations": True,
+            "id": "string",
+            "modified_time_stamp": "string",
+            "notify_end_user": True,
+            "response_action": "allow",
+            "trigger_detection": True,
+            "user_scope": "all",
+            "web_locations": ["string"],
+            "web_locations_scope": "all"
+        }
+    ],
+    "sensitivity_labels": ["string"],
+    "web_sources": ["string"]
+}
+
+response = falcon.entities_classification_patch_v2(classification_properties=classification_properties,
                                                    name="string"
                                                    )
 print(response)
@@ -3185,6 +3194,4 @@ response = falcon.command("queries_web_location_get_v2",
 print(response)
 ```
 
----
-
-Back to [Table of Contents](Operations-by-Collection#table-of-contents)
+Back to [Table of Contents](#table-of-contents)

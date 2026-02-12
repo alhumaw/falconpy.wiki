@@ -440,7 +440,8 @@ response = falcon.command("queryVulnerabilities",
                           sort="string",
                           filter="string"
                           )
-print(response)
 
+print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

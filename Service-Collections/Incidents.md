@@ -605,7 +605,8 @@ response = falcon.command("QueryIncidents",
                           offset="string",
                           limit=integer
                           )
-print(response)
 
+print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

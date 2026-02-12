@@ -1913,6 +1913,6 @@ response = falcon.command("query_rulesMixin0",
                           limit=integer
                           )
 print(response)
-
 ```
 
+> Back to [Table of Contents](#table-of-contents)

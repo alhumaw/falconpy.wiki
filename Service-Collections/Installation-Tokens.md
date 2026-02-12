@@ -616,5 +616,4 @@ response = falcon.command("tokens_query",
 print(response)
 ```
 
-
 > Back to [Table of Contents](#table-of-contents)

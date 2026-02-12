@@ -2225,7 +2225,8 @@ response = falcon.command("RTR_ListAllSessions",
                           sort="string",
                           filter="string"
                           )
-print(response)
 
+print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)

@@ -183,4 +183,4 @@ response = falcon.command("cloud_compliance_rule_posture_summaries",
 print(response)
 ```
 
-![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/csfalcon.png)
+> Back to [Table of Contents](#table-of-contents)
