@@ -254,7 +254,7 @@ BODY = {
             "content_patterns": [
             "string"
             ],
-            "evidence_duplication_enabled": true,
+            "evidence_duplication_enabled": True,
             "file_types": [
             "string"
             ],
@@ -270,14 +270,14 @@ BODY = {
                 "created_time_stamp": "string",
                 "description": "string",
                 "detection_severity": "informational",
-                "enable_printer_egress": true,
-                "enable_usb_devices": true,
-                "enable_web_locations": true,
+                "enable_printer_egress": True,
+                "enable_usb_devices": True,
+                "enable_web_locations": True,
                 "id": "string",
                 "modified_time_stamp": "string",
-                "notify_end_user": true,
+                "notify_end_user": True,
                 "response_action": "allow",
-                "trigger_detection": true,
+                "trigger_detection": True,
                 "user_scope": "all",
                 "web_locations": [
                 "string"
@@ -435,7 +435,7 @@ BODY = {
             "content_patterns": [
             "string"
             ],
-            "evidence_duplication_enabled": true,
+            "evidence_duplication_enabled": True,
             "file_types": [
             "string"
             ],
@@ -451,14 +451,14 @@ BODY = {
                 "created_time_stamp": "string",
                 "description": "string",
                 "detection_severity": "informational",
-                "enable_printer_egress": true,
-                "enable_usb_devices": true,
-                "enable_web_locations": true,
+                "enable_printer_egress": True,
+                "enable_usb_devices": True,
+                "enable_web_locations": True,
                 "id": "string",
                 "modified_time_stamp": "string",
-                "notify_end_user": true,
+                "notify_end_user": True,
                 "response_action": "allow",
-                "trigger_detection": true,
+                "trigger_detection": True,
                 "user_scope": "all",
                 "web_locations": [
                 "string"
@@ -3274,4 +3274,4 @@ response = falcon.command("queries_web_location_get_v2",
 print(response)
 ```
 
-Back to [Table of Contents](#table-of-contents)
+> Back to [Table of Contents](#table-of-contents)
