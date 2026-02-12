@@ -21,7 +21,7 @@
 | <table><tr><td colspan='2'>__[GetIntegrationsV3](#getintegrationsv3)__</td></tr><tr><td>PEP 8</td><td>[get_integrations](#getintegrationsv3)</td></tr></table> | Get integrations. |
 | <table><tr><td colspan='2'>__[GetMetricsV3](#getmetricsv3)__</td></tr><tr><td>PEP 8</td><td>[get_metrics](#getmetricsv3)</td></tr></table> | Get metrics. |
 | <table><tr><td colspan='2'>__[GetSecurityCheckAffectedV3](#getsecuritycheckaffectedv3)__</td></tr><tr><td>PEP 8</td><td>[get_security_check](#getsecuritycheckaffectedv3)</td></tr></table> | Get affected resources for security checks. |
-| <table><tr><td colspan='2'>__[GetSecurityCheckComplianceV3](#getsecuritycheckcomplianceV3)__</td></tr><tr><td>PEP 8</td><td>[get_security_check_compliance](#getsecuritycheckcomplianceV3)</td></tr></table> | Get security check compliance. |
+| <table><tr><td colspan='2'>__[GetSecurityCheckComplianceV3](#getsecuritycheckcompliancev3)__</td></tr><tr><td>PEP 8</td><td>[get_security_check_compliance](#getsecuritycheckcompliancev3)</td></tr></table> | Get security check compliance. |
 | <table><tr><td colspan='2'>__[GetSecurityChecksV3](#getsecuritychecksv3)__</td></tr><tr><td>PEP 8</td><td>[get_security_checks](#getsecuritychecksv3)</td></tr></table> | Get security checks. |
 | <table><tr><td colspan='2'>__[GetSupportedSaasV3](#getsupportedsaasv3)__</td></tr><tr><td>PEP 8</td><td>[get_supported_saas](#getsupportedsaasv3)</td></tr></table> | Get supported SaaS applications. |
 | <table><tr><td colspan='2'>__[GetSystemLogsV3](#getsystemlogsv3)__</td></tr><tr><td>PEP 8</td><td>[get_system_logs](#getsystemlogsv3)</td></tr></table> | Get system logs. |
