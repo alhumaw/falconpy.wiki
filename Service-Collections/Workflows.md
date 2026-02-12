@@ -25,7 +25,7 @@
 | <table><tr><td colspan='2'>__[WorkflowExecutionsCombined](#workflowexecutionscombined)__</td></tr><tr><td>PEP8</td><td>[search_executions](#workflowexecutionscombined)</td></tr></table> | Search workflow executions based on the provided filter |
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsExport](#workflowdefinitionsexport)__</td></tr><tr><td>PEP8</td><td>[export_definition](#workflowdefinitionsexport)</td></tr></table> | Exports a workflow definition for the given definition ID |
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsImport](#workflowdefinitionsimport)__</td></tr><tr><td>PEP8</td><td>[import_definition](#workflowdefinitionsimport)</td></tr></table> | Imports a workflow definition based on the provided model |
-| <table><tr><td colspan='2'>__[WorkflowDefinitionsStatus](#workflowdefinitionsaction)__</td></tr><tr><td>PEP8</td><td>[workflow_definition_action](#workflowdefinitionsaction)</td></tr></table> | Enable or disable a workflow definition, or stop all executions for a definition. |
+| <table><tr><td colspan='2'>__[WorkflowDefinitionsAction](#workflowdefinitionsaction)__</td></tr><tr><td>PEP8</td><td>[workflow_definition_action](#workflowdefinitionsaction)</td></tr></table> | Enable or disable a workflow definition, or stop all executions for a definition. |
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsUpdate](#workflowdefinitionsupdate)__</td></tr><tr><td>PEP8</td><td>[update_definition](#workflowdefinitionsupdate)</td></tr></table> | Updates a workflow definition based on the provided model. |
 | <table><tr><td colspan='2'>__[WorkflowGetHumanInputV1](#workflowgethumaninputv1)__</td></tr><tr><td>PEP8</td><td>[get_human_input](#workflowgethumaninputv1)</td></tr></table> | Gets one or more specific human inputs by their IDs. |
 | <table><tr><td colspan='2'>__[WorkflowUpdateHumanInputV1](#workflowupdatehumaninputv1)__</td></tr><tr><td>PEP8</td><td>[update_human_input](#workflowupdatehumaninputv1)</td></tr></table> | Provides an input in response to a human input action. Depending on action configuration, one or more of Approve, Decline, and/or Escalate are permitted. |
@@ -492,7 +492,7 @@ from falconpy import APIHarnessV2
 falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
 body_payload = {
-    "definition" {
+    "definition": {
         Workflow schema
     },
     "mocks": "string",
