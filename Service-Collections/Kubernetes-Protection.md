@@ -4831,7 +4831,6 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 
 response = falcon.search_kubernetes_ioms(filter="string",
                                          limit=100,
-                                         offset=0,
                                          sort="string"
                                          )
 
@@ -4850,7 +4849,6 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 
 response = falcon.PostSearchKubernetesIOMEntities(filter="string",
                                                   limit=100,
-                                                  offset=0,
                                                   sort="string"
                                                   )
 
@@ -4878,7 +4876,6 @@ response = falcon.command("PostSearchKubernetesIOMEntities",
                           body=body_payload,
                           filter="string",
                           limit=100,
-                          offset=0,
                           sort="string"
                           )
 
