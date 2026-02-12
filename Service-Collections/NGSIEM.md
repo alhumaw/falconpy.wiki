@@ -81,6 +81,7 @@ Upload a lookup file to NGSIEM.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __lookup_file__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _string_ | Location of the file object to be uploaded. |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -155,7 +156,7 @@ Download lookup file from NGSIEM.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filename__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the lookup file. |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
-| __stream__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)| ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Enable streaming download of the returned file. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -170,7 +171,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 )
 
 with open("some_file.ext", "wb") as save_file:
-    save_file.write(falcon.get_file(repository="string", filename="string", stream=boolean))
+    save_file.write(falcon.get_file(repository="string", filename="string"))
 ```
 
 ##### Service class example (Operation ID syntax)
@@ -184,7 +185,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 )
 
 with open("some_file.ext", "wb") as save_file:
-    save_file.write(falcon.GetLookupV1(repository="string", filename="string", stream=boolean))
+    save_file.write(falcon.GetLookupV1(repository="string", filename="string"))
 ```
 
 ##### Uber class example
@@ -198,7 +199,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 with open("some_file.ext", "wb") as save_file:
-    save_file.write(falcon.command("GetLookupV1", repository="string", filename="string", stream=boolean))
+    save_file.write(falcon.command("GetLookupV1", repository="string", filename="string"))
 ```
 
 ### GetLookupFromPackageWithNamespaceV1
@@ -226,6 +227,8 @@ Download lookup file in namespaced package from NGSIEM.
 | __package__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the package. |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
 | __stream__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)| ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Enable streaming download of the returned file. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
 
 #### Usage
 
@@ -314,6 +317,8 @@ Download lookup file in package from NGSIEM.
 | __package__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the package. |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
 | __stream__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)| ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Enable streaming download of the returned file. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
 
 #### Usage
 
@@ -496,6 +501,8 @@ Get status of a NGSIEM search.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
 | __search_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | ID of the query. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
 
 #### Usage
 
@@ -565,7 +572,9 @@ Stop a NGSIEM search.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
-| __search_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | ID of the query. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | ID of the query. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
 
 #### Usage
 
@@ -579,7 +588,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.stop_search(repository="string", search_id="string")
+response = falcon.stop_search(repository="string", id="string")
 
 print(response)
 ```
@@ -594,7 +603,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
 
-response = falcon.StopSearchV1(repository="string", search_id="string")
+response = falcon.StopSearchV1(repository="string", id="string")
 
 print(response)
 ```
@@ -609,7 +618,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("StopSearchV1", repository="string", search_id="string")
+response = falcon.command("StopSearchV1", repository="string", id="string")
 
 print(response)
 ```
