@@ -205,8 +205,9 @@ falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 )
 
 response = falcon.create_registration(tenant_id="string", 
-                                     account_type="string", 
-                                     subscription_ids=["string1", "string2"])
+                                      account_type="string", 
+                                      subscription_ids=["string1", "string2"]
+                                      )
 
 print(response)
 ```
@@ -221,8 +222,9 @@ falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 )
 
 response = falcon.cloud_registration_azure_create_registration(tenant_id="string", 
-                                                             account_type="string", 
-                                                             subscription_ids=["string1", "string2"])
+                                                               account_type="string", 
+                                                               subscription_ids=["string1", "string2"]
+                                                               )
 
 print(response)
 ```
@@ -771,3 +773,6 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetAzureInstallationToken", tenant_id="string")
 print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
