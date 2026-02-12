@@ -48,6 +48,7 @@ Retrieve existing AWS accounts by account IDs.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | AWS account IDs to filter. |
+| __organization_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | AWS organization IDs to filter. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -63,7 +64,9 @@ falcon = CloudAWSRegistration(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_accounts(ids=id_list)
+organization_id_list = 'ORG_ID1,ORG_ID2,ORG_ID3'  # Can also pass a list here: ['ORG_ID1', 'ORG_ID2', 'ORG_ID3']
+
+response = falcon.get_accounts(ids=id_list, organization_ids=organization_id_list)
 
 print(response)
 ```
@@ -79,7 +82,9 @@ falcon = CloudAWSRegistration(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.cloud_registration_aws_get_accounts(ids=id_list)
+organization_id_list = 'ORG_ID1,ORG_ID2,ORG_ID3'  # Can also pass a list here: ['ORG_ID1', 'ORG_ID2', 'ORG_ID3']
+
+response = falcon.cloud_registration_aws_get_accounts(ids=id_list, organization_ids=organization_id_list)
 
 print(response)
 ```
@@ -95,7 +100,9 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("cloud_registration_aws_get_accounts", ids=id_list)
+organization_id_list = 'ORG_ID1,ORG_ID2,ORG_ID3'  # Can also pass a list here: ['ORG_ID1', 'ORG_ID2', 'ORG_ID3']
+
+response = falcon.command("cloud_registration_aws_get_accounts", ids=id_list, organization_ids=organization_id_list)
 
 print(response)
 ```
