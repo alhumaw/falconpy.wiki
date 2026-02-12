@@ -57,7 +57,7 @@ falcon = CloudSecurityDetections(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_iom_entities(ids=id_list)
+response = falcon.iom_entities(ids=id_list)
 
 print(response)
 ```
@@ -132,7 +132,7 @@ falcon = CloudSecurityDetections(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
 
-response = falcon.query_iom_entities(filter="string",
+response = falcon.iom_queries(filter="string",
                                      sort="string",
                                      limit=integer,
                                      offset=integer,
