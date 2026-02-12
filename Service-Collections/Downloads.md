@@ -12,8 +12,8 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[DownloadFile](#downloadfile)__</td></tr><tr><td>PEP8</td><td>[download](#downloadfile)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Gets pre-signed URL for the file. |
 | <table><tr><td colspan='2'>__[EnumerateFile](#enumeratefile)__</td></tr><tr><td>PEP8</td><td>[enumerate](#enumeratefile)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Enumerates a list of files available for CID. |
-| <table><tr><td colspan='2'>__[FetchFilesDownloadInfo](#fetchfilesdownloadinfo)__</td></tr><tr><td>PEP8</td><td>[fetch_files_download_info](#fetchfilesdownloadinfo)</td></tr></table> | Get files info and pre-signed download URLs |
-| <table><tr><td colspan='2'>__[FetchFilesDownloadInfoV2](#fetchfilesdownloadinfov2)__</td></tr><tr><td>PEP8</td><td>[fetch_files_download_info_v2](#fetchfilesdownloadinfov2)</td></tr></table> | Get cloud security tools info and pre-signed download URLs |
+| <table><tr><td colspan='2'>__[FetchFilesDownloadInfo](#fetchfilesdownloadinfo)__</td></tr><tr><td>PEP8</td><td>[fetch_download_info](#fetchfilesdownloadinfo)</td></tr></table> | Get files info and pre-signed download URLs |
+| <table><tr><td colspan='2'>__[FetchFilesDownloadInfoV2](#fetchfilesdownloadinfov2)__</td></tr><tr><td>PEP8</td><td>[fetch_download_info_v2](#fetchfilesdownloadinfov2)</td></tr></table> | Get cloud security tools info and pre-signed download URLs |
 
 #### Passing credentials
 > **WARNING**
