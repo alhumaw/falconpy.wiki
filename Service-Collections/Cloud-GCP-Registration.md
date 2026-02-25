@@ -54,9 +54,9 @@ Trigger health check scan for GCP registrations
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -70,9 +70,9 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -127,9 +127,9 @@ Retrieve a Google Cloud Registration.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -141,9 +141,9 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -209,9 +209,9 @@ Creates/Updates a Google Cloud Registration.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -249,9 +249,9 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -384,9 +384,9 @@ Create a Google Cloud Registration.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -424,9 +424,9 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -560,9 +560,9 @@ Update a Google Cloud Registration.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -601,9 +601,9 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -725,9 +725,9 @@ Deletes a Google Cloud Registration and returns the deleted registration in the 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
@@ -739,9 +739,9 @@ print(response)
 ##### Service class example (Operation ID syntax)
 
 ```python
-from falconpy import CloudGCPRegistration
+from falconpy import CloudGoogleCloudRegistration
 
-falcon = CloudGCPRegistration(client_id=CLIENT_ID,
+falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
 
