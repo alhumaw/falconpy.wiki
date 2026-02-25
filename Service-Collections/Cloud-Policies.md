@@ -16,6 +16,8 @@
 | <table><tr><td colspan='2'>__[CreateComplianceControl](#createcompliancecontrol)__</td></tr><tr><td>PEP8</td><td>[create_compliance_control](#createcompliancecontrol)</td></tr></table> | Create a new custom compliance control. |
 | <table><tr><td colspan='2'>__[UpdateComplianceControl](#updatecompliancecontrol)__</td></tr><tr><td>PEP8</td><td>[update_compliance_control](#updatecompliancecontrol)</td></tr></table> | Update a custom compliance control. |
 | <table><tr><td colspan='2'>__[DeleteComplianceControl](#deletecompliancecontrol)__</td></tr><tr><td>PEP8</td><td>[delete_compliance_control](#deletecompliancecontrol)</td></tr></table> | Delete custom compliance controls. |
+| <table><tr><td colspan='2'>__[QueryComplianceControls](#querycompliancecontrols)__</td></tr><tr><td>PEP8</td><td>[query_compliance_controls](#querycompliancecontrols)</td></tr></table> | Query for compliance controls by various parameters. |
+| <table><tr><td colspan='2'>__[GetRule](#getrule)__</td></tr><tr><td>PEP8</td><td>[get_rule](#getrule)</td></tr></table> | Get a rule by id. |
 | <table><tr><td colspan='2'>__[RenameSectionComplianceFramework](#renamesectioncomplianceframework)__</td></tr><tr><td>PEP8</td><td>[rename_section_compliance_framework](#renamesectioncomplianceframework)</td></tr></table> | Rename a section in a custom compliance framework. |
 | <table><tr><td colspan='2'>__[GetComplianceFrameworks](#getcomplianceframeworks)__</td></tr><tr><td>PEP8</td><td>[get_compliance_frameworks](#getcomplianceframeworks)</td></tr></table> | Get compliance frameworks by ID. |
 | <table><tr><td colspan='2'>__[CreateComplianceFramework](#createcomplianceframework)__</td></tr><tr><td>PEP8</td><td>[create_compliance_framework](#createcomplianceframework)</td></tr></table> | Create a new custom compliance framework. |
@@ -27,11 +29,9 @@
 | <table><tr><td colspan='2'>__[CreateRuleOverride](#createruleoverride)__</td></tr><tr><td>PEP8</td><td>[create_rule_override](#createruleoverride)</td></tr></table> | Create a new rule override. |
 | <table><tr><td colspan='2'>__[UpdateRuleOverride](#updateruleoverride)__</td></tr><tr><td>PEP8</td><td>[update_rule_override](#updateruleoverride)</td></tr></table> | Update a rule override. |
 | <table><tr><td colspan='2'>__[DeleteRuleOverride](#deleteruleoverride)__</td></tr><tr><td>PEP8</td><td>[delete_rule_override](#deleteruleoverride)</td></tr></table> | Delete a rule override. |
-| <table><tr><td colspan='2'>__[GetRule](#getrule)__</td></tr><tr><td>PEP8</td><td>[get_rule](#getrule)</td></tr></table> | Get a rule by id. |
 | <table><tr><td colspan='2'>__[CreateRuleMixin0](#createrulemixin0)__</td></tr><tr><td>PEP8</td><td>[create_rule](#createrulemixin0)</td></tr></table> | Create a new rule. |
 | <table><tr><td colspan='2'>__[UpdateRule](#updaterule)__</td></tr><tr><td>PEP8</td><td>[update_rule](#updaterule)</td></tr></table> | Update a rule. |
 | <table><tr><td colspan='2'>__[DeleteRuleMixin0](#deleterulemixin0)__</td></tr><tr><td>PEP8</td><td>[delete_rule](#deleterulemixin0)</td></tr></table> | Delete a rule. |
-| <table><tr><td colspan='2'>__[QueryComplianceControls](#querycompliancecontrols)__</td></tr><tr><td>PEP8</td><td>[query_compliance_controls](#querycompliancecontrols)</td></tr></table> | Query for compliance controls by various parameters. |
 | <table><tr><td colspan='2'>__[QueryComplianceFrameworks](#querycomplianceframeworks)__</td></tr><tr><td>PEP8</td><td>[query_compliance_frameworks](#querycomplianceframeworks)</td></tr></table> | Query for compliance frameworks by various parameters. |
 | <table><tr><td colspan='2'>__[QueryRule](#queryrule)__</td></tr><tr><td>PEP8</td><td>[query_rule](#queryrule)</td></tr></table> | Query for rules by various parameters. |
 | <table><tr><td colspan='2'>__[GetSuppressionRules](#getsuppressionrules)__</td></tr><tr><td>PEP8</td><td>[get_suppression_rules](#getsuppressionrules)</td></tr></table> | Get Suppression Rules by ID. |
@@ -2041,10 +2041,10 @@ Query for rules by various parameters.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter. Extensive list of allowed filter fields available including rule_origin, rule_name, rule_description, rule_domain, rule_status, rule_severity, rule_resource_type, rule_provider, and many others. |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter, allowed props: `rule_origin`, `rule_parent_uuid`, `rule_name`, `rule_cloneable`, `rule_description`, `rule_domain`, `rule_status`, `rule_severity`, `rule_short_code`, `rule_service`, `rule_resource_type`, `rule_resource_type_name`, `rule_provider`, `rule_subdomain`, `rule_auto_remediable`, `rule_control_requirement`, `rule_control_section`, `rule_compliance_benchmark`, `rule_compliance_framework`, `rule_mitre_tactic`, `rule_mitre_technique`, `rule_created_at`, `rule_updated_at`, `rule_updated_by`, `rule_risk_factor`. |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum number of resources to return. The maximum allowed is 500. Default: 100. |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: 0. |
-| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to sort on. Extensive list of sortable fields including rule_origin, rule_name, rule_description, and others. Use the \|asc or \|desc suffix to specify sort direction. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to sort on. Sortable fields: `rule_origin`, `rule_parent_uuid`, `rule_name`, `rule_cloneable`, `rule_description`, `rule_domain`, `rule_status`, `rule_severity`, `rule_short_code`, `rule_service`, `rule_resource_type`, `rule_resource_type_name`, `rule_provider`, `rule_subdomain`, `rule_auto_remediable`, `rule_control_requirement`, `rule_control_section`, `rule_compliance_benchmark`, `rule_compliance_framework`, `rule_mitre_tactic`, `rule_mitre_technique`, `rule_created_at`, `rule_updated_at`, `rule_updated_by`, `rule_risk_factor`. Use the \|asc or \|desc suffix to specify sort direction. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -2691,4 +2691,4 @@ print(response)
 
 ---
 
-Back to [Table of Contents](#table-of-contents)
+> Back to [Table of Contents](#table-of-contents)
