@@ -15,7 +15,7 @@
 | <table><tr><td colspan='2'>__[cloud_registration_azure_delete_registration](#cloud_registration_azure_delete_registration)__</td></tr><tr><td>PEP8</td><td>[delete_registration](#cloud_registration_azure_delete_registration)</td></tr></table> | Deletes existing Azure registrations. |
 | <table><tr><td colspan='2'>__[cloud_registration_azure_download_script](#cloud_registration_azure_download_script)__</td></tr><tr><td>PEP8</td><td>[download_script](#cloud_registration_azure_download_script)</td></tr></table> | Retrieve script to create resources |
 | <table><tr><td colspan='2'>__[cloud_registration_azure_get_registration](#cloud_registration_azure_get_registration)__</td></tr><tr><td>PEP8</td><td>[get_registration](#cloud_registration_azure_get_registration)</td></tr></table> | Retrieve existing Azure registration for a tenant. |
-| <table><tr><td colspan='2'>__[cloud_registration_azure_trigger_health_check](#cloud_registration_azure_trigger_health_check)__</td></tr><tr><td>PEP8</td><td>[trigger_health_check](#cloud_registration_azure_trigger_health_check)</td></tr></table> | Trigger health check scan for Azure registrations |
+| <table><tr><td colspan='2'>__[cloud_registration_azure_trigger_health_check](#cloud_registration_azure_trigger_health_check)__</td></tr><tr><td>PEP8</td><td>[health_check](#cloud_registration_azure_trigger_health_check)</td></tr></table> | Trigger health check scan for Azure registrations |
 | <table><tr><td colspan='2'>__[cloud_registration_azure_update_registration](#cloud_registration_azure_update_registration)__</td></tr><tr><td>PEP8</td><td>[update_registration](#cloud_registration_azure_update_registration)</td></tr></table> | Update an existing Azure registration for a tenant. |
 | <table><tr><td colspan='2'>__[cloud_registration_azure_validate_registration](#cloud_registration_azure_validate_registration)__</td></tr><tr><td>PEP8</td><td>[validate_registration](#cloud_registration_azure_validate_registration)</td></tr></table> | Validate an Azure registration by checking service principal, role assignments and deployment stack |
 | <table><tr><td colspan='2'>__[download_azure_script](#download_azure_script)__</td></tr><tr><td>PEP8</td><td>[deployment_script](#download_azure_script)</td></tr></table> | Download Azure deployment script (Terraform or Bicep) |
@@ -98,7 +98,7 @@ print(response)
 Trigger health check scan for Azure registrations
 
 #### PEP8 method name
-*trigger_health_check*
+*health_check*
 
 #### Endpoint
 | Method | Route |
@@ -129,7 +129,7 @@ falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
 
-response = falcon.trigger_health_check(tenant_ids=["string1", "string2"])
+response = falcon.health_check(tenant_ids=["string1", "string2"])
 
 print(response)
 ```
@@ -988,7 +988,7 @@ Retrieve script to create resources
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
-| __tenantId__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Azure tenant ID. |
+| __tenant_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Azure tenant ID. |
 
 #### Usage
 
@@ -1001,7 +1001,7 @@ falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
 
-response = falcon.download_script(tenantId="string")
+response = falcon.download_script(tenant_id="string")
 
 print(response)
 ```
@@ -1015,7 +1015,7 @@ falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
 
-response = falcon.cloud_registration_azure_download_script(tenantId="string")
+response = falcon.cloud_registration_azure_download_script(tenant_id="string")
 
 print(response)
 ```
