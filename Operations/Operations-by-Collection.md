@@ -35,9 +35,8 @@
 | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) | [Response Policies](#response-policies) |
 | [SaaS Security](#saas-security) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) | [Sensor Download](#sensor-download) |
 | [Sensor Update Policies](#sensor-update-policies) | [Sensor Usage](#sensor-usage) | [Sensor Visibility Exclusions](#sensor-visibility-exclusions) | [Serverless Vulnerabilities](#serverless-vulnerabilities) |
-| [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Spotlight Vulnerability Metadata](#spotlight-vulnerability-metadata) | [Tailored Intelligence](#tailored-intelligence) |
-| [ThreatGraph](#threatgraph) | [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) | [Workflows](#workflows) |
-| [Zero Trust Assessment](#zero-trust-assessment) | &nbsp; | &nbsp; | &nbsp; |
+| [Spotlight Evaluation Logic](#spotlight-evaluation-logic) | [Spotlight Vulnerabilities](#spotlight-vulnerabilities) | [Tailored Intelligence](#tailored-intelligence) | [ThreatGraph](#threatgraph) |
+| [Unidentified Containers](#unidentified-containers) | [User Management](#user-management) | [Workflows](#workflows) | [Zero Trust Assessment](#zero-trust-assessment) |
 
 
 ## Alerts
@@ -234,13 +233,13 @@
 ## Cloud OCI Registration
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_get_account' title='cloud_security_registration_oci_get_account'>cloud_security_registration_oci_get_account</a> | Retrieve a list of OCI tenancies with support for FQL filtering, sorting, and pagination. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_rotate_key' title='cloud_security_registration_oci_rotate_key'>cloud_security_registration_oci_rotate_key</a> | Refresh key for the OCI Tenancy. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_validate_tenancy' title='cloud_security_registration_oci_validate_tenancy'>cloud_security_registration_oci_validate_tenancy</a> | Validate the OCI account in CSPM for a provided CID. For internal clients only. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_create_account' title='cloud_security_registration_oci_create_account'>cloud_security_registration_oci_create_account</a> | Create OCI tenancy account in CSPM. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_delete_account' title='cloud_security_registration_oci_delete_account'>cloud_security_registration_oci_delete_account</a> | Delete an existing OCI tenancy in CSPM. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_update_account' title='cloud_security_registration_oci_update_account'>cloud_security_registration_oci_update_account</a> | Update an existing OCI account. |
-| <a href='Cloud-Security-OCI-Registration#cloud_security_registration_oci_download_script' title='cloud_security_registration_oci_download_script'>cloud_security_registration_oci_download_script</a> | Retrieve script to create resources in tenancy OCID. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_get_account' title='cloud_security_registration_oci_get_account'>cloud_security_registration_oci_get_account</a> | Retrieve a list of OCI tenancies with support for FQL filtering, sorting, and pagination. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_rotate_key' title='cloud_security_registration_oci_rotate_key'>cloud_security_registration_oci_rotate_key</a> | Refresh key for the OCI Tenancy. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_validate_tenancy' title='cloud_security_registration_oci_validate_tenancy'>cloud_security_registration_oci_validate_tenancy</a> | Validate the OCI account in CSPM for a provided CID. For internal clients only. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_create_account' title='cloud_security_registration_oci_create_account'>cloud_security_registration_oci_create_account</a> | Create OCI tenancy account in CSPM. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_delete_account' title='cloud_security_registration_oci_delete_account'>cloud_security_registration_oci_delete_account</a> | Delete an existing OCI tenancy in CSPM. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_update_account' title='cloud_security_registration_oci_update_account'>cloud_security_registration_oci_update_account</a> | Update an existing OCI account. |
+| <a href='Cloud-OCI-Registration#cloud_security_registration_oci_download_script' title='cloud_security_registration_oci_download_script'>cloud_security_registration_oci_download_script</a> | Retrieve script to create resources in tenancy OCID. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -915,7 +914,7 @@
 | <a href='FileVantage#updaterulegroupprecedence' title='updateRuleGroupPrecedence'>updateRuleGroupPrecedence</a> | Updates the rule precedence for all ruels in the identified rule group. |
 | <a href='FileVantage#getrules' title='getRules'>getRules</a> | Retrieves the configuration for one or more rules. |
 | <a href='FileVantage#createrules' title='createRules'>createRules</a> | Creates a new rule configuration within the specified rule group. |
-| <a href='FileVantage#deleterules' title='deleteRules'>deleteRules</a>| Deletes one or more rules from the specified rule group. |
+| <a href='FileVantage#deleterules' title='deleteRules'>deleteRules</a> | Deletes one or more rules from the specified rule group. |
 | <a href='FileVantage#updaterules' title='updateRules'>updateRules</a> | Updates the provided rule configuration within the specified rule group. |
 | <a href='FileVantage#getrulegroups' title='getRuleGroups'>getRuleGroups</a> | Retrieves the rule group details for one or more rule groups. |
 | <a href='FileVantage#createrulegroups' title='createRuleGroups'>createRuleGroups</a> | Creates a new rule group of the specified type. |
@@ -1390,11 +1389,11 @@
 ## ML Exclusions
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='ML-Exclusions#getmlexclusionsv1' title='getMLExclusionsV1'>getMLExclusionsV1</a> | Get a set of ML Exclusions by specifying their IDs |
-| <a href='ML-Exclusions#createmlexclusionsv1' title='createMLExclusionsV1'>createMLExclusionsV1</a> | Create the ML exclusions |
-| <a href='ML-Exclusions#deletemlexclusionsv1' title='deleteMLExclusionsV1'>deleteMLExclusionsV1</a> | Delete the ML exclusions by id |
-| <a href='ML-Exclusions#updatemlexclusionsv1' title='updateMLExclusionsV1'>updateMLExclusionsV1</a> | Update the ML exclusions |
-| <a href='ML-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | Search for ML exclusions. |
+| <a href='Ml-Exclusions#getmlexclusionsv1' title='getMLExclusionsV1'>getMLExclusionsV1</a> | Get a set of ML Exclusions by specifying their IDs |
+| <a href='Ml-Exclusions#createmlexclusionsv1' title='createMLExclusionsV1'>createMLExclusionsV1</a> | Create the ML exclusions |
+| <a href='Ml-Exclusions#deletemlexclusionsv1' title='deleteMLExclusionsV1'>deleteMLExclusionsV1</a> | Delete the ML exclusions by id |
+| <a href='Ml-Exclusions#updatemlexclusionsv1' title='updateMLExclusionsV1'>updateMLExclusionsV1</a> | Update the ML exclusions |
+| <a href='Ml-Exclusions#querymlexclusionsv1' title='queryMLExclusionsV1'>queryMLExclusionsV1</a> | Search for ML exclusions. |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1521,16 +1520,16 @@
 ## Prevention Policies
 | Operation ID | Description |
 | :--- | :--- |
-| <a href='Prevention-Policies#querycombinedpreventionpolicymembers' title='queryCombinedPreventionPolicyMembers'>queryCombinedPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
-| <a href='Prevention-Policies#querycombinedpreventionpolicies' title='queryCombinedPreventionPolicies'>queryCombinedPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria |
-| <a href='Prevention-Policies#performpreventionpoliciesaction' title='performPreventionPoliciesAction'>performPreventionPoliciesAction</a> | Perform the specified action on the Prevention Policies specified in the request |
-| <a href='Prevention-Policies#setpreventionpoliciesprecedence' title='setPreventionPoliciesPrecedence'>setPreventionPoliciesPrecedence</a> | Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
-| <a href='Prevention-Policies#getpreventionpolicies' title='getPreventionPolicies'>getPreventionPolicies</a> | Retrieve a set of Prevention Policies by specifying their IDs |
-| <a href='Prevention-Policies#createpreventionpolicies' title='createPreventionPolicies'>createPreventionPolicies</a> | Create Prevention Policies by specifying details about the policy to create |
-| <a href='Prevention-Policies#deletepreventionpolicies' title='deletePreventionPolicies'>deletePreventionPolicies</a> | Delete a set of Prevention Policies by specifying their IDs |
-| <a href='Prevention-Policies#updatepreventionpolicies' title='updatePreventionPolicies'>updatePreventionPolicies</a> | Update Prevention Policies by specifying the ID of the policy and details to update |
-| <a href='Prevention-Policies#querypreventionpolicymembers' title='queryPreventionPolicyMembers'>queryPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
-| <a href='Prevention-Policies#querypreventionpolicies' title='queryPreventionPolicies'>queryPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
+| <a href='Prevention-Policy#querycombinedpreventionpolicymembers' title='queryCombinedPreventionPolicyMembers'>queryCombinedPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria |
+| <a href='Prevention-Policy#querycombinedpreventionpolicies' title='queryCombinedPreventionPolicies'>queryCombinedPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policies which match the filter criteria |
+| <a href='Prevention-Policy#performpreventionpoliciesaction' title='performPreventionPoliciesAction'>performPreventionPoliciesAction</a> | Perform the specified action on the Prevention Policies specified in the request |
+| <a href='Prevention-Policy#setpreventionpoliciesprecedence' title='setPreventionPoliciesPrecedence'>setPreventionPoliciesPrecedence</a> | Sets the precedence of Prevention Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence |
+| <a href='Prevention-Policy#getpreventionpolicies' title='getPreventionPolicies'>getPreventionPolicies</a> | Retrieve a set of Prevention Policies by specifying their IDs |
+| <a href='Prevention-Policy#createpreventionpolicies' title='createPreventionPolicies'>createPreventionPolicies</a> | Create Prevention Policies by specifying details about the policy to create |
+| <a href='Prevention-Policy#deletepreventionpolicies' title='deletePreventionPolicies'>deletePreventionPolicies</a> | Delete a set of Prevention Policies by specifying their IDs |
+| <a href='Prevention-Policy#updatepreventionpolicies' title='updatePreventionPolicies'>updatePreventionPolicies</a> | Update Prevention Policies by specifying the ID of the policy and details to update |
+| <a href='Prevention-Policy#querypreventionpolicymembers' title='queryPreventionPolicyMembers'>queryPreventionPolicyMembers</a> | Search for members of a Prevention Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria |
+| <a href='Prevention-Policy#querypreventionpolicies' title='queryPreventionPolicies'>queryPreventionPolicies</a> | Search for Prevention Policies in your environment by providing a FQL filter and paging details. Returns a set of Prevention Policy IDs which match the filter criteria |
 
 > Back to [Table of Contents](#table-of-contents)
 
@@ -1823,13 +1822,6 @@
 | <a href='Spotlight-Vulnerabilities#getremediationsv2' title='getRemediationsV2'>getRemediationsV2</a> | Get details on remediation by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#getvulnerabilities' title='getVulnerabilities'>getVulnerabilities</a> | Get details on vulnerabilities by providing one or more IDs |
 | <a href='Spotlight-Vulnerabilities#queryvulnerabilities' title='queryVulnerabilities'>queryVulnerabilities</a> | Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria |
-
-> Back to [Table of Contents](#table-of-contents)
-
-## Spotlight Vulnerability Metadata
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Spotlight-Vulnerability-Metadata#combinevulnmetadataext' title='combineVulnMetadataExt'>combineVulnMetadataExt</a> | Get vulnerability metadata with extended information. |
 
 > Back to [Table of Contents](#table-of-contents)
 
