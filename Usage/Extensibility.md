@@ -31,7 +31,7 @@ FalconPy leverages several class types to provide developer functionality.
 | Type | Purpose |
 | :-- | :-- |
 | Data Class | A generic class abstraction layer used to represent a discrete type or segment of data. |
-| Interface Class | A generic class abstraction layer used to provide base functionality to all derivative clases that leverage it. |
+| Interface Class | A generic class abstraction layer used to provide base functionality to all derivative classes that leverage it. |
 | Derivative Class | A stand-alone class that extends the functionality provided by an interface class to deliver a solution for directly interacting with CrowdStrike APIs. |
 
 
@@ -45,13 +45,13 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 #### Methods
 | Name | Purpose |
 | :-- | :-- |
-| `authenticate`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler for triggering a authentication request and state update. This method is __deprecated__, developers should move to using the updated `login` method to access updated functionality. |
+| `authenticate`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy method handler for triggering a authentication request and state update. This method is __deprecated__, developers should move to using the updated `login` method to access updated functionality. |
 | `command` | The generic method handler for processing any API operation available within the CrowdStrike API. More details about the `command` method can be found in the [Uber Class usage documentation](Basic-Uber-Class-usage#the-command-method). |
-| `deauthenticate`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler for revoking the current API bearer token and performing a state update. This method is __deprecated__, developers should move to using the updated `logout` method to access updated functionality. |
-| `headers`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler that returns the current authentication headers. This method is __deprecated__, developers should move to using the new `auth_headers` property to access this dictionary. |
+| `deauthenticate`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy method handler for revoking the current API bearer token and performing a state update. This method is __deprecated__, developers should move to using the updated `logout` method to access updated functionality. |
+| `headers`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy method handler that returns the current authentication headers. This method is __deprecated__, developers should move to using the new `auth_headers` property to access this dictionary. |
 | `login` | Performs a request for a bearer token and updates the object's current state. |
 | `logout` | Performs a request to revoke the current API bearer token and updates the object's current state. |
-| `valid_cred_format`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | Legacy method handler that returns a boolean indicating if the current credential dictionary is formatted properly. This method is __deprecated__, developers should move to using the new `cred_format_valid` property to access this flag. |
+| `valid_cred_format`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Legacy method handler that returns a boolean indicating if the current credential dictionary is formatted properly. This method is __deprecated__, developers should move to using the new `cred_format_valid` property to access this flag. |
 
 #### Properties
 | Name | Purpose | Mutable? |
@@ -78,7 +78,7 @@ A derivative class and an interface class combined, the _Uber Class_ provides an
 | `token_expired` | A boolean flag indicating if the current bearer token is expired. | ![No](https://img.shields.io/badge/-No-red) |
 | `token_expiration` | The remaining time, in seconds, the current bearer token is considered valid. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_fail_reason` | API authentication failure reason. | ![No](https://img.shields.io/badge/-No-red) |
-| `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | This property recreates the functionality of a legacy attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | This property recreates the functionality of a legacy attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_time` | The timestamp when the current bearer token was generated. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `token_value` | The bearer token value as a string. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `user_agent` | The `User-Agent` string that is sent as part of the headers for all API requests performed. | ![Yes](https://img.shields.io/badge/-Yes-green) |
@@ -98,7 +98,7 @@ These properties are defined as immutable.
 | Name | Purpose |
 | :-- | :-- |
 | `log_error` | Leverages the attached `LogFacility` to log errors generated as part of a request. |
-| `log_warning` | Leverages the attached `LogFacility` to log errors generated as part of a request. |
+| `log_warning` | Leverages the attached `LogFacility` to log warnings generated as part of a request. |
 
 #### Properties
 | Name | Purpose | Mutable? |
@@ -302,7 +302,7 @@ The following custom warnings types are currently defined within the FalconPy SD
 | Warning | Cause |
 | :-- | :-- |
 | `NoAuthenticationMechanism` | A mechanism for performing authentication to the CrowdStrike API was not specified when creating an instance of this class. |
-| `NoContentWarning` | The API response indicates the request was successfully performed, but no content was receieved. |
+| `NoContentWarning` | The API response indicates the request was successfully performed, but no content was received. |
 | `SSLDisabledWarning` | SSL verification has been disabled for requests made to the CrowdStrike API using this class. |
 
 [Back to top](#extensibility)
@@ -320,7 +320,7 @@ All FalconPy Service Classes, excluding [OAuth2](/Service-Collections/OAuth2), e
 | Name | Purpose | Data type |
 | :-- | :-- | :-- |
 | `auth_object` | The attached [`FalconInterface`](#falconinterface) object used for authentication and maintaining state. | `FalconInterface` or derivative |
-| `validate_payloads` | Flag indicating if payloa1d contents sent to the API should be validated before being sent. | Boolean |
+| `validate_payloads` | Flag indicating if payload contents sent to the API should be validated before being sent. | Boolean |
 
 #### Methods
 | Name | Purpose |
@@ -346,10 +346,10 @@ All FalconPy Service Classes, excluding [OAuth2](/Service-Collections/OAuth2), e
 | `debug` | Boolean flag indicating if the current object has debug mode enabled. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute.| ![No](https://img.shields.io/badge/-No-red) |
 | `proxy` | Proxy dictionary that is leveraged to perform API requests from this object. This property can be set to a unique value per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `renew_window` | The amount of time in seconds before the token expires and the token is automatically refreshed. This property is returned from the [`auth_object`](#falconinterface) attribute. Changing this value will impact all classes that leverage this same authentication object. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/_DEPRECATED-red) | This property recreates the functionality of a legacy attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `timeout` | Amount of time before considering a connection as __timed out__. When specififying a float for this value, the timeout is used for the entire request. When specified as a tuple this is used for `read` and `connect`. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `token_renew_window`<BR /><BR />![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | This property recreates the functionality of a legacy attribute and is deprecated. Developers should make use of the `renew_window` property to make changes to the token renewal window. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `timeout` | Amount of time before considering a connection as __timed out__. When specifying a float for this value, the timeout is used for the entire request. When specified as a tuple this is used for `read` and `connect`. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `user_agent` | The `User-Agent` string that is sent as part of the headers for all API requests performed. This property can be set to a unique value per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
-| `debug_record_count` | The maximum number of records per API call performed to be logged in debug logs. This property can be set to a unique value per Service Class regardless of the setting speficied in the attached `auth_object`. When not specificially set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
+| `debug_record_count` | The maximum number of records per API call performed to be logged in debug logs. This property can be set to a unique value per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically set, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `sanitize_log` | Boolean flag indicating if `client_id`, `client_secret`, `member_cid` and bearer token values should be sanitized from debug logs. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![Yes](https://img.shields.io/badge/-Yes-green) |
 | `pythonic` | Boolean flag indicating if results returned from the API should be provided as a JSON dictionary or a pythonic object. This property can be enabled or disabled per Service Class regardless of the setting specified in the attached `auth_object`. When not specifically enabled or disabled, this property is returned from the [`auth_object`](#falconinterface) attribute. | ![No](https://img.shields.io/badge/-No-red) |
 
@@ -362,7 +362,7 @@ Derivative classes that represent individual CrowdStrike API service collections
 
 Service Classes extend the `ServiceClass` class by using it as a base class and inheriting it's attributes, methods and properties.
 
-Service Classes can also be inherited, allowing developers to implement additional methods for extending core Servicee Class functionality.
+Service Classes can also be inherited, allowing developers to implement additional methods for extending core Service Class functionality.
 
 Each Service Class will contain a [PEP8](Terminology#pep-8) compliant method name, as well as an alias for the Operation ID (if this ID does not match [PEP8](Terminology#pep-8) formatting requirements), for [every operation within the service collection](Operations-by-Collection) it represents. More details regarding these methods and their usage can be found in the service collection documentation for the specific API in question or the [Operations by Collection](Operations-by-Collection) page.
 
