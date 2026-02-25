@@ -10,6 +10,8 @@
 
 > This service collection has [code examples](https://github.com/CrowdStrike/falconpy/tree/main/samples/detects) posted to the repository.
 
+> **DEPRECATED**: This entire service collection is deprecated. Developers should leverage operations from the [Alerts](Alerts) service collection instead. These endpoints will be decommissioned on September 30, 2025.
+
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
@@ -189,7 +191,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -223,10 +225,10 @@ Modify the state, assignee, and visibility of detections. You can update one or 
 | __assigned_to_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | A user UID (_Ex: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx_) to assign the detection to. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="260"> | body | _dictionary_ | Full body payload in JSON format. |
 | __comment__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Optional comment to add to the detection. Comments are displayed with the detection in Falcon and are usually used to provide context or notes for other Falcon users. A detection can have multiple comments over time. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | ID(s) of the detection to update, which you can find with the[`QueryDetects`](#querydetects) operation, the Falcon console, or the Streaming API. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | ID(s) of the detection to update, which you can find with the [`QueryDetects`](#querydetects) operation, the Falcon console, or the Streaming API. |
 | __new_behaviors_processed__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | New behaviors processed. |
 | __show_in_ui__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Boolean determining if this detection is displayed in the Falcon console. <ul><li>`true`: This detection is displayed in Falcon</li><li>`false`: This detection is not displayed in Falcon. Most commonly used together with the `status` key's `false_positive` value.</li></ul> |
-| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Current status of the detection. <BR/><BR/>Allowed values:<ul><li>ignored</li><li>new</li><li>in_progress</li><li>true_positive</li><li>false_positive |
+| __status__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Current status of the detection. <BR/><BR/>Allowed values:<ul><li>ignored</li><li>new</li><li>in_progress</li><li>true_positive</li><li>false_positive</ul> |
 
 #### Usage
 
@@ -444,7 +446,7 @@ _Example: behaviors.ioc_type_
 | behavior_id | objective | tactic |
 | cmdline | parent_details.parent_cmdline | technique |
 | confidence | parent_details.parent_md5 | timestamp |
-| contral_graph_id | parent_details.parent_process_id | triggering_process_id |
+| control_graph_id | parent_details.parent_process_id | triggering_process_id |
 | device_id | parent_details.parent_process_graph_id | triggering_process_graph_id |
 | filename | parent_details.parent_sha256 | user_id |
 | ioc_source | pattern_disposition | user_name |
