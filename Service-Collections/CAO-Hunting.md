@@ -1,7 +1,7 @@
 ![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
 [![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
 
-# Using the Cao Hunting service collection
+# Using the CAO Hunting service collection
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
@@ -50,7 +50,7 @@ Aggregate intelligence queries.
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
 | __date_ranges__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Applies to date_range aggregations. <BR/><BR/>Example:<BR/>[<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-05-28T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-05-30T09:00:31Z"<BR/>&nbsp;&nbsp;},<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-06-01T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-06-10T09:00:31Z"<BR/>&nbsp;&nbsp;}<BR/>]|
 | __exclude__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Elements to exclude. |
-| __extended_bounds__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Extended aggregate boundaries. Contains `max` and `min` values as strings.<BR/></BR>Example: <BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"max": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"min": "string"<br/>&nbsp;&nbsp;}<BR/> |
+| __extended_bounds__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Extended aggregate boundaries. Contains `max` and `min` values as strings.<BR/><BR/>Example: <BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"max": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"min": "string"<br/>&nbsp;&nbsp;}<BR/> |
 | __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The field on which to compute the aggregation. |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | [FQL syntax](Falcon-Query-Language) formatted string to use to filter the results. |
 | __from__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Starting position. |
@@ -179,7 +179,7 @@ body_payload = [
         "extended_bounds": {
             "max": "string",
             "min": "string"
-        }
+        },
         "field": "string",
         "filter": "string",
         "from": integer,
@@ -480,10 +480,10 @@ Aggregate Hunting Guides
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Full body payload as a list of dictionaries. Not required when using other keywords. |
 | __date_ranges__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Applies to date_range aggregations. <BR/><BR/>Example:<BR/>[<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-05-28T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-05-30T09:00:31Z"<BR/>&nbsp;&nbsp;},<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-06-01T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-06-10T09:00:31Z"<BR/>&nbsp;&nbsp;}<BR/>]|
 | __exclude__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Elements to exclude. |
-| __extended_bounds__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Extended aggregate boundaries. Contains `max` and `min` values as strings.<BR/></BR>Example: <BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"max": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"min": "string"<br/>&nbsp;&nbsp;}<BR/> |
+| __extended_bounds__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Extended aggregate boundaries. Contains `max` and `min` values as strings.<BR/><BR/>Example: <BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"max": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"min": "string"<br/>&nbsp;&nbsp;}<BR/> |
 | __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The field on which to compute the aggregation. |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | [FQL syntax](Falcon-Query-Language) formatted string to use to filter the results. |
-| __filters_spec__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Filters specification containing filters, other_bucket, and other_bucket_key.<BR/></BR>Example: <BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"filters": {<BR/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"additionalProp1": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"additionalProp2": "string"<BR/>&nbsp;&nbsp;&nbsp;&nbsp;},<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"other_bucket": boolean,<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"other_bucket_key": "string"<br/>&nbsp;&nbsp;}<BR/> |
+| __filters_spec__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Filters specification containing filters, other_bucket, and other_bucket_key.<BR/><BR/>Example: <BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"filters": {<BR/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"additionalProp1": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"additionalProp2": "string"<BR/>&nbsp;&nbsp;&nbsp;&nbsp;},<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"other_bucket": boolean,<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"other_bucket_key": "string"<br/>&nbsp;&nbsp;}<BR/> |
 | __from__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Starting position. |
 | __include__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Elements to include. |
 | __interval__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Time interval for date histogram aggregations. Valid values include:<ul><li>`year`</li><li>`month`</li><li>`week`</li><li>`day`</li><li>`hour`</li><li>`minute`</li></ul> |
