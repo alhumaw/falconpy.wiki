@@ -95,12 +95,12 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+scan_file = "file_to_scan.ext"
+
 form_payload = {
     "file_name": scan_file,
     "scan": boolean
 }
-
-scan_file = "file_to_scan.ext"
 
 with open(scan_file, "rb") as file_upload:
     response = falcon.command("UploadFileQuickScanPro",
