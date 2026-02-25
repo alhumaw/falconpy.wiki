@@ -237,7 +237,7 @@ from falconpy import Hosts
 falcon = Hosts(client_id=CLIENT_ID, client_secret=CLIENT_SECRET, timeout=30)
 
 # You can use PEP8 or Operation ID syntax for this call
-result = falcon.query_aws_accounts()
+result = falcon.query_devices_by_filter_scroll()
 print(result)
 ```
 
@@ -356,14 +356,14 @@ print(result)
 ### Extended Headers
 You can provided additional headers that will be included in all requests made to the API by providing the `ext_headers` keyword. Values should be provided to the Service Class constructor as a dictionary.
 
-> This keyword is not supported in the Uber Class as the Uber Class already supports providing custom headers using the `headers` keyword within the [`command`](Basic-Uber-Class-usage.html#the-command-method) method.
+> This keyword is not supported in the Uber Class as the Uber Class already supports providing custom headers using the `headers` keyword within the [`command`](Basic-Uber-Class-usage#the-command-method) method.
 
 ```python
 from falconpy import Hosts
 
 falcon = Hosts(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET,
-               ext_headers={"X-SOME-HEADER", "Value"}
+               ext_headers={"X-SOME-HEADER": "Value"}
                )
 
 result = falcon.query_devices_by_filter_scroll()
@@ -405,7 +405,7 @@ print(result)
 ### Enabling debugging
 Debug logging can be enabled using the `debug` keyword.
 
-> Debug logs are __not__ generate if this keyword is not set to __`True`__.
+> Debug logs are __not__ generated if this keyword is not set to __`True`__.
 
 #### Service Class example
 ```python
