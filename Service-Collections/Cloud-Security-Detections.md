@@ -10,8 +10,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[cspm_evaluations_iom_entities](#cspm_evaluations_iom_entities)__</td></tr><tr><td>PEP8</td><td>[iom_entities](#cspm_evaluations_iom_entities)</td></tr></table> | Gets IOMs based on the provided IDs |
-| <table><tr><td colspan='2'>__[cspm_evaluations_iom_queries](#cspm_evaluations_iom_queries)__</td></tr><tr><td>PEP8</td><td>[iom_queries](#cspm_evaluations_iom_queries)</td></tr></table> | Gets a list of IOM IDs for the given parameters, filters and sort criteria. |
+| <table><tr><td colspan='2'>__[cspm_evaluations_iom_entities](#cspm_evaluations_iom_entities)__</td></tr><tr><td>PEP8</td><td>[get_iom_entities](#cspm_evaluations_iom_entities)</td></tr></table> | Gets IOMs based on the provided IDs |
+| <table><tr><td colspan='2'>__[cspm_evaluations_iom_queries](#cspm_evaluations_iom_queries)__</td></tr><tr><td>PEP8</td><td>[query_iom_entities](#cspm_evaluations_iom_queries)</td></tr></table> | Gets a list of IOM IDs for the given parameters, filters and sort criteria. |
 
 #### Passing credentials
 > **WARNING**
@@ -25,7 +25,7 @@
 Gets IOMs based on the provided IDs
 
 #### PEP8 method name
-*iom_entities*
+*get_iom_entities*
 
 #### Endpoint
 | Method | Route |
@@ -57,7 +57,7 @@ falcon = CloudSecurityDetections(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.iom_entities(ids=id_list)
+response = falcon.get_iom_entities(ids=id_list)
 
 print(response)
 ```
@@ -98,7 +98,7 @@ print(response)
 Gets a list of IOM IDs for the given parameters, filters and sort criteria.
 
 #### PEP8 method name
-*iom_queries*
+*query_iom_entities*
 
 #### Endpoint
 | Method | Route |
@@ -132,7 +132,7 @@ falcon = CloudSecurityDetections(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
 
-response = falcon.iom_queries(filter="string",
+response = falcon.query_iom_entities(filter="string",
                                      sort="string",
                                      limit=integer,
                                      offset=integer,
