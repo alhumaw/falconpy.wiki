@@ -196,7 +196,7 @@ body_payload = [
         "extended_bounds": {
             "max": "string",
             "min": "string"
-        }
+        },
         "field": "string",
         "filter": "string",
         "from": integer,
@@ -599,11 +599,11 @@ List user IDs for all users in your customer account.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | The filter expression that should be used to limit the results. [FQL syntax](Usage/Falcon-Query-Language).<BR/>Available values: `assigned_cids`, `cid`, `direct_assigned_cid`, `first_name`, `has_temporary_roles`, `last_name`, `name`, `status`, `temporarily_assigned_cids`, `uid`, `uuid`. |
-| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _integer_ | The maximum number of records to return.<BR/>Default: __0__<BR/>Maximum: __500__ |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | The filter expression that should be used to limit the results. [FQL syntax](Usage/Falcon-Query-Language).<BR/>Available values: `assigned_cids`, `cid`, `direct_assigned_cids`, `factors`, `first_name`, `has_temporary_roles`, `last_name`, `name`, `status`, `temporarily_assigned_cids`, `uid`, `uuid`. |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _integer_ | The maximum number of records to return.<BR/>Default: __100__<BR/>Maximum: __500__ |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _integer_ | The integer offset to start retrieving records from.<BR/>Default: __0__ |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
-| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | The property to sort by. [FQL syntax](Usage/Falcon-Query-Language).<BR/>Available sort values: `first_name`, `has_temporary_roles`, `last_name`, `name`, `uid`. |
+| __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | The property to sort by. [FQL syntax](Usage/Falcon-Query-Language).<BR/>Available sort values: `cid_name`, `created_at`, `first_name`, `has_temporary_roles`, `last_login_at`, `last_name`, `name`, `status`, `temporarily_assigned_cids`, `uid`. |
 
 #### Usage
 
