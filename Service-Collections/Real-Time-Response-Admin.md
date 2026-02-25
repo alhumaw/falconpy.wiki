@@ -16,7 +16,7 @@
 | <table><tr><td colspan='2'>__[BatchAdminCmd](#batchadmincmd)__</td></tr><tr><td>PEP 8</td><td>[batch_admin_command](#batchadmincmd)</td></tr></table> | Batch executes a RTR administrator command across the hosts mapped to the given batch ID. |
 | <table><tr><td colspan='2'>__[RTR_CheckAdminCommandStatus](#rtr_checkadmincommandstatus)__</td></tr><tr><td>PEP 8</td><td>[check_admin_command_status](#rtr_checkadmincommandstatus)</td></tr></table> | Get status of an executed RTR administrator command on a single host. |
 | <table><tr><td colspan='2'>__[RTR_ExecuteAdminCommand](#rtr_executeadmincommand)__</td></tr><tr><td>PEP 8</td><td>[execute_admin_command](#rtr_executeadmincommand)</td></tr></table> | Execute a RTR administrator command on a single host. |
-| <table><tr><td colspan='2'>__[RTR_GetFalconScripts](#rtr_getfalconscripts)__</td></tr><tr><td>PEP8</td><td>[get_falcon_scripts](#rtr_getfalconscripts)</td></tr></table> | Get Falcon scripts with metadata and content of script |
+| <table><tr><td colspan='2'>__[RTR_GetFalconScripts](#rtr_getfalconscripts)__</td></tr><tr><td>PEP 8</td><td>[get_falcon_scripts](#rtr_getfalconscripts)</td></tr></table> | Get Falcon scripts with metadata and content of script |
 | <table><tr><td colspan='2'>__[RTR_GetPut_Files](#rtr_getput_files)__</td></tr><tr><td>PEP 8</td><td>[get_put_files](#rtr_getput_files)</td></tr></table> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <table><tr><td colspan='2'>__[RTR_GetPut_FilesV2](#rtr_getput_filesv2)__</td></tr><tr><td>PEP 8</td><td>[get_put_files_v2](#rtr_getput_filesv2)</td></tr></table> | Get put-files based on the ID's given. These are used for the RTR `put` command. |
 | <table><tr><td colspan='2'>__[RTR_GetPutFileContents](#rtr_getputfilecontents)__</td></tr><tr><td>PEP 8</td><td>[get_put_file_contents](#rtr_getputfilecontents)</td></tr></table> | Get the contents of a put-file based on the ID given. |
@@ -25,7 +25,7 @@
 | <table><tr><td colspan='2'>__[RTR_DeletePut_Files](#rtr_deleteput_files)__</td></tr><tr><td>PEP 8</td><td>[delete_put_files](#rtr_deleteput_files)</td></tr></table> | Delete a put-file based on the ID given.  Can only delete one file at a time. |
 | <table><tr><td colspan='2'>__[RTR_GetScripts](#rtr_getscripts)__</td></tr><tr><td>PEP 8</td><td>[get_scripts](#rtr_getscripts)</td></tr></table> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
 | <table><tr><td colspan='2'>__[RTR_GetScriptsV2](#rtr_getscriptsv2)__</td></tr><tr><td>PEP 8</td><td>[get_scripts_v2](#rtr_getscriptsv2)</td></tr></table> | Get custom-scripts based on the ID's given. These are used for the RTR `runscript` command. |
-| <table><tr><td colspan='2'>__[RTR_ListFalconScripts](#rtr_listfalconscripts)__</td></tr><tr><td>PEP8</td><td>[list_falcon_scripts](#rtr_listfalconscripts)</td></tr></table> | Get a list of Falcon script IDs available to the user to run |
+| <table><tr><td colspan='2'>__[RTR_ListFalconScripts](#rtr_listfalconscripts)__</td></tr><tr><td>PEP 8</td><td>[list_falcon_scripts](#rtr_listfalconscripts)</td></tr></table> | Get a list of Falcon script IDs available to the user to run |
 | <table><tr><td colspan='2'>__[RTR_CreateScripts](#rtr_createscripts)__</td></tr><tr><td>PEP 8</td><td>[create_scripts](#rtr_createscripts)</td></tr></table> | Upload a new custom-script to use for the RTR `runscript` command. |
 | <table><tr><td colspan='2'>__[RTR_CreateScriptsV2](#rtr_createscriptsv2)__</td></tr><tr><td>PEP 8</td><td>[create_scripts_v2](#rtr_createscriptsv2)</td></tr></table> | Upload a new custom-script to use for the RTR `runscript` command. |
 | <table><tr><td colspan='2'>__[RTR_DeleteScripts](#rtr_deletescripts)__</td></tr><tr><td>PEP 8</td><td>[delete_scripts](#rtr_deletescripts)</td></tr></table> | Delete a custom-script based on the ID given.  Can only delete one script at a time. |
@@ -299,6 +299,8 @@ Execute a RTR administrator command on a single host.
 | __base_command__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Active Responder base command to perform. For example: `get` or `cp`. Refer to this [list](#available-base-commands-1) for a complete listing of available commands. |
 | __session_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | RTR Session ID to execute the command against. Received from `init_session`. |
 | __command_string__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Full command line of the command to execute. Example: `get some_file.txt`. |
+| __device_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | ID of the device to execute the command on. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _integer_ | Command sequence. |
 | __persist__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _boolean_ | Flag indicating if this command should be executed when the host returns to service. |
 
 ##### Available base commands
@@ -431,13 +433,14 @@ Get Falcon scripts with metadata and content of script
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | IDs of the Falcon scripts you want to retrieve |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response_admin import RealTimeResponseAdmin
+from falconpy import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
@@ -1391,13 +1394,14 @@ Get a list of Falcon script IDs available to the user to run
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Number of ids to return. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Sort by spec. Ex: 'created_at|asc'. |
+| __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.real_time_response_admin import RealTimeResponseAdmin
+from falconpy import RealTimeResponseAdmin
 
 falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
@@ -1644,7 +1648,7 @@ Upload a new put-file to use for the RTR `put` command.
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | data | _dictionary_ | Full body payload in JSON format. |
-| __files__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _string_ | File to be uploaded. List of tuples.  Ex: ('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))|
+| __files__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _list of tuples_ | File to be uploaded. List of tuples.  Ex: [('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))]|
 | __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | File description |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | File name (if different than actual file name) |
 | __comments_for_audit_log__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _string_ | The audit log comment |
@@ -1662,7 +1666,7 @@ falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-response = falcon.create_put_files_v2(files=('file.ext', open('file.ext','rb').read(), 'application/script'),
+response = falcon.create_put_files_v2(files=[('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))],
                                       description="string",
                                       name="string",
                                       comments_for_audit_log="string"
@@ -1680,7 +1684,7 @@ falcon = RealTimeResponseAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
 
-response = falcon.RTR_CreatePut_FilesV2(files=('file.ext', open('file.ext','rb').read(), 'application/script'),
+response = falcon.RTR_CreatePut_FilesV2(files=[('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))],
                                         description="string",
                                         name="string",
                                         comments_for_audit_log="string"
@@ -1701,7 +1705,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 with open("some_file.ext", "rb") as upload_file:
     file_extended = {"file": upload_file}
     response = falcon.command("RTR_CreatePut_FilesV2",
-                              files=('file.ext', open('file.ext','rb').read(), 'application/script'),
+                              files=[('file', ('file.ext', open('file.ext','rb').read(), 'application/script'))],
                               description="string",
                               name="string",
                               comments_for_audit_log="string"
