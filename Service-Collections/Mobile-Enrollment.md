@@ -10,8 +10,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV3](#requestdeviceenrollmentv3)__</td></tr><tr><td>PEP 8</td><td>[device_enroll](#requestdeviceenrollmentv3)</td></tr></table> | Gets the registry credentials |
-| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV4](#requestdeviceenrollmentv4)__</td></tr><tr><td>PEP 8</td><td>[device_enroll_v4](#requestdeviceenrollmentv4)</td></tr></table> | Gets the registry credentials |
+| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV3](#requestdeviceenrollmentv3)__</td></tr><tr><td>PEP 8</td><td>[device_enroll](#requestdeviceenrollmentv3)</td></tr></table> | Trigger on-boarding process for a mobile device |
+| <table><tr><td colspan='2'>__[RequestDeviceEnrollmentV4](#requestdeviceenrollmentv4)__</td></tr><tr><td>PEP 8</td><td>[device_enroll_v4](#requestdeviceenrollmentv4)</td></tr></table> | Trigger on-boarding process for a mobile device |
 
 #### Passing credentials
 > **WARNING**
