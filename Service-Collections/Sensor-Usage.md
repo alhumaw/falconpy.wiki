@@ -63,7 +63,7 @@ falcon = SensorUsage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
 
-response = falcon.GetSensorUsageHourly(filter="string")
+response = falcon.get_hourly_usage(filter="string")
 print(response)
 ```
 
@@ -83,15 +83,17 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("GetSensorUsageHourly", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSensorUsageWeekly
 Fetches weekly average. Each data point represents the average of how many unique AIDs were seen per week for the previous 28 days.
@@ -135,7 +137,7 @@ falcon = SensorUsage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
 
-response = falcon.GetSensorUsageWeekly(filter="string")
+response = falcon.get_weekly_usage(filter="string")
 print(response)
 ```
 
@@ -155,11 +157,11 @@ print(response)
 ##### Uber class example
 
 ```python
-from falconpy import APIHarness
+from falconpy import APIHarnessV2
 
-falcon = APIHarness(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
-                    )
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
 
 response = falcon.command("GetSensorUsageWeekly", filter="string")
 
