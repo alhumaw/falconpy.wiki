@@ -43,7 +43,7 @@ There are currently 104 Service Classes defined that provide an interface to ind
 | Cloud GCP Registration | [CloudGCPRegistration](Cloud-GCP-Registration) | CrowdStrike Falcon Cloud GCP Registration |
 | Cloud OCI Registration | [CloudOCIRegistration](Cloud-OCI-Registration) | CrowdStrike Falcon Cloud OCI Registration |
 | Cloud Policies | [CloudPolicies](Cloud-Policies) | CrowdStrike Falcon Cloud Policies |
-| Cloud Connect AWS <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [CloudConnectAWS](Cloud-Connect-Aws) <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Discover for Cloud and Containers (AWS) |
+| Cloud Connect AWS <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [CloudConnectAWS](Cloud-Connect-AWS) <BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | CrowdStrike Falcon Discover for Cloud and Containers (AWS) |
 | Cloud Security Assets | [CloudSecurityAssets](Cloud-Security-Assets) | CrowdStrike Falcon Cloud Security Assets |
 | Cloud Security | [CloudSecurity](Cloud-Security) | CrowdStrike Falcon Cloud Security |
 | Cloud Security Compliance | [CloudSecurityCompliance](Cloud-Security-Compliance) | CrowdStrike Falcon Cloud Security Compliance |
@@ -70,7 +70,7 @@ There are currently 104 Service Classes defined that provide an interface to ind
 | Deployments | [Deployments](Deployments) | CrowdStrike Falcon Deployments |
 | Detects | [Detects](Detects) | CrowdStrike Falcon Detections |
 | Device Content | [DeviceContent](Device-Content) | CrowdStrike Falcon Device Content |
-| Device Control Policies | [DeviceControlPolicies](device-control-policies) | CrowdStrike Falcon Device Control |
+| Device Control Policies | [DeviceControlPolicies](Device-Control-Policies) | CrowdStrike Falcon Device Control |
 | Discover | [Discover](Discover) | CrowdStrike Falcon Discover |
 | Downloads | [Downloads](Downloads) | CrowdStrike Falcon Downloads |
 | Drift Indicators | [DriftIndicators](Drift-Indicators) | CrowdStrike Falcon Drift Indicators |
@@ -84,7 +84,7 @@ There are currently 104 Service Classes defined that provide an interface to ind
 | FileVantage | [FileVantage](FileVantage) | CrowdStrike Falcon FileVantage |
 | Firewall Management | [FirewallManagement](Firewall-Management) | CrowdStrike Falcon Firewall Management |
 | Firewall Policies | [FirewallPolicies](Firewall-Policies) | CrowdStrike Falcon Firewall Policy Management |
-| Flight Control | [FlightControl](FlightControl) | CrowdStrike Falcon Flight Control |
+| Flight Control | [MSSP (Flight Control)](MSSP) | CrowdStrike Falcon Flight Control |
 | Foundry LogScale | [FoundryLogScale](Foundry-LogScale) | CrowdStrike Falcon Foundry LogScale |
 | Host Group | [HostGroup](Host-Group) | CrowdStrike Falcon Host Groups |
 | Host Migration| [HostMigration](Host-Migration) | CrowdStrike Falcon Host Migration |
@@ -130,7 +130,6 @@ There are currently 104 Service Classes defined that provide an interface to ind
 | Serverless Vulnerabilities | [ServerlessVulnerabilities](Serverless-Vulnerabilities) | CrowdStrike Falcon Serverless Vulnerabilities |
 | Spotlight Evaluation Logic | [SpotlightEvaluationLogic](Spotlight-Evaluation-Logic) | CrowdStrike Falcon Spotlight Evaluation Logic |
 | Spotlight Vulnerabilities | [SpotlightVulnerabilities](Spotlight-Vulnerabilities) | CrowdStrike Falcon Spotlight |
-| Spotlight Vulnerability Metadata | [SpotlightVulnerabilityMetadata](Spotlight-Vulnerability-Metadata) | CrowdStrike Falcon Spotlight Vulnerability Metadata |
 | Tailored Intelligence | [TailoredIntelligence](Tailored-Intelligence) | CrowdStrike Falcon Tailored Intelligence |
 | ThreatGraph | [ThreatGraph](ThreatGraph) | CrowdStrike Falcon ThreatGraph |
 | Unidentified Containers | [UnidentifiedContainers](Unidentified-Containers) | CrowdStrike Falcon Unidentified Containers |
@@ -156,7 +155,7 @@ If you still have questions, please reach out to us on the [discussion board](ht
 
 + [Basic Service Class usage](Basic-Service-Class-usage)
 + [Basic Uber Class usage](Basic-Uber-Class-usage)
-- [Samples Collection](https://github.com/CrowdStrike/falconpy/tree/main/samples)
++ [Samples Collection](https://github.com/CrowdStrike/falconpy/tree/main/samples)
 
 ## Configuration
 FalconPy supports multiple [configuration options](Environment-Configuration) to customize functionality to meet your specific requirements.
