@@ -68,7 +68,7 @@ Starting in [version 0.8.3](https://github.com/CrowdStrike/falconpy/releases/tag
 from falconpy import Hosts
 
 falcon = Hosts(client_id=CLIENT_ID,
-               client_secret=CLIENT_SECRET
+               client_secret=CLIENT_SECRET,
                member_cid=CHILD_CID
                )
 
@@ -83,7 +83,7 @@ print(response)
 from falconpy import APIHarnessV2
 
 falcon = APIHarnessV2(client_id=CLIENT_ID,
-                    client_secret=CLIENT_SECRET
+                    client_secret=CLIENT_SECRET,
                     member_cid=CHILD_CID
                     )
 
@@ -99,7 +99,7 @@ print(response)
 + This method is supported in Service Classes and the Uber Class.
 + You do not need to call the `authenticate()` method before making your first request.
 + Your token and your authentication status will not be valid / True until the first request is made.
-+ Credential Authentication __has precedence__ and will override authentication values provided when you use [Direct Authentication](#direct-authentication). This means that if you provide a `creds` dictionary the `client_id`, `client_secret` and `member_cid` keyword value s will be overridden by the contents of this dictionary.
++ Credential Authentication __has precedence__ and will override authentication values provided when you use [Direct Authentication](#direct-authentication). This means that if you provide a `creds` dictionary the `client_id`, `client_secret` and `member_cid` keyword values will be overridden by the contents of this dictionary.
 
 > <small>The Uber class only supports `Credential Authentication` and `Direct Authentication`.</small>
 
@@ -142,7 +142,7 @@ from falconpy import CloudConnectAWS
 
 falcon = CloudConnectAWS(creds={
      "client_id": CLIENT_ID,
-     "client_secret": CLIENT_SECRET
+     "client_secret": CLIENT_SECRET,
      "member_cid": CHILD_CID
 })
 
@@ -158,7 +158,7 @@ from falconpy import APIHarnessV2
 
 falcon = APIHarnessV2(creds={
       "client_id": CLIENT_ID,
-      "client_secret": CLIENT_SECRET
+      "client_secret": CLIENT_SECRET,
       "member_cid": CHILD_CID
    }
 )
@@ -265,9 +265,9 @@ print(hosts.query_devices_by_filter_scroll())
 ---
 
 ## Context Authentication
-Context Authentication is a variation of [Token Authentication](#token-legacy-authentication) that leverages a predefined object stored as a Python [Context Variable](https://docs.python.org/3/library/contextvars.html) to provide the bearer token and CrowdStrike [cloud region](Usage/Environment-Configuration.html#base-url) used for authorization. This object must exist within the current running context prior to instantiating an instance of a FalconPy class via the constructor. Constructor keyword arguments are supported but not required when constructing an instance of a FalconPy class while using Context Authentication.
+Context Authentication is a variation of [Token Authentication](#token-legacy-authentication) that leverages a predefined object stored as a Python [Context Variable](https://docs.python.org/3/library/contextvars.html) to provide the bearer token and CrowdStrike [cloud region](Environment-Configuration#base-url) used for authorization. This object must exist within the current running context prior to instantiating an instance of a FalconPy class via the constructor. Constructor keyword arguments are supported but not required when constructing an instance of a FalconPy class while using Context Authentication.
 
-The Context Variable object must contain an attribute or property named `access_token` in order for Context Authentication to be successful. CrowdStrike cloud region may be specified by including an attribute or property named `cs_cloud`. When the `cs_cloud` attribute / property is not present, the value of the `base_url` constructor keyword argument is used (or the default). [Cloud Region autodiscovery](Environment-Configuration.html#cloud-region-autodiscovery) is not supported when using Context Authentication.
+The Context Variable object must contain an attribute or property named `access_token` in order for Context Authentication to be successful. CrowdStrike cloud region may be specified by including an attribute or property named `cs_cloud`. When the `cs_cloud` attribute / property is not present, the value of the `base_url` constructor keyword argument is used (or the default). [Cloud Region autodiscovery](Environment-Configuration#cloud-region-autodiscovery) is not supported when using Context Authentication.
 
 ### Example (Hosts Service class)
 The following example demonstrates basic Context Authentication using the Hosts Service Class.
@@ -294,7 +294,7 @@ hosts = Hosts()
 # Clear the context for example purposes
 request_context.reset(context_token)
 # Confirm authentication was successful
-assert bool(hosts.query_devices_by_filter_scroll["status_code"] == 200)
+assert bool(hosts.query_devices_by_filter_scroll()["status_code"] == 200)
 ```
 
 ### Example (Uber Class)
@@ -419,7 +419,7 @@ print(uber.command("QueryDevicesByFilterScroll"))
 
 ## Token (Legacy) Authentication
 Prior to [version 0.4.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.4.0), FalconPy Service Classes authenticated using `Legacy Authentication`.
-This method authenticates by providing the token directly to the Service Class and requires the developer to handle authentication using the [OAuth2](oauth2) Service Class.
+This method authenticates by providing the token directly to the Service Class and requires the developer to handle authentication using the [OAuth2](OAuth2) Service Class.
 
 + Legacy Authentication is only supported in __Service Classes__ and the latest version of the __Uber Class__ (_APIHarnessV2_).
 + This method of authentication **does not** support automatic token refresh.
