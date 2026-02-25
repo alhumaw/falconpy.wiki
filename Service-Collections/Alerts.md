@@ -12,7 +12,7 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[PostAggregatesAlertsV1](#postaggregatesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts_v1](#postaggregatesalertsv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieve aggregates for alerts across all CIDs. |
 | <table><tr><td colspan='2'>__[PostAggregatesAlertsV2](#postaggregatesalertsv2)__</td></tr><tr><td>PEP 8</td><td>[get_aggregate_alerts_v2](#postaggregatesalertsv2)</td></tr></table> | Retrieve aggregates for alerts across all CIDs. |
-| <table><tr><td colspan='2'>__[PostCombinedAlertsV1](#postcombinedalertsv1)__</td></tr><tr><td>PEP8</td><td>[get_alerts_combined](#postcombinedalertsv1)</td></tr></table> | Retrieves all Alerts that match a particular FQL filter. This API is intended for retrieval of large amounts of Alerts(>10k) using a pagination based on a `after` token. |
+| <table><tr><td colspan='2'>__[PostCombinedAlertsV1](#postcombinedalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_alerts_combined](#postcombinedalertsv1)</td></tr></table> | Retrieves all Alerts that match a particular FQL filter. This API is intended for retrieval of large amounts of Alerts(>10k) using a pagination based on a `after` token. |
 | <table><tr><td colspan='2'>__[PatchEntitiesAlertsV2](#patchentitiesalertsv2)__</td></tr><tr><td>PEP 8</td><td>[update_alerts_v2](#patchentitiesalertsv2)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Perform actions on alerts identified by alert ID(s) in request. |
 | <table><tr><td colspan='2'>__[PatchEntitiesAlertsV3](#patchentitiesalertsv3)__</td></tr><tr><td>PEP 8</td><td>[update_alerts_v3](#patchentitiesalertsv3)</td></tr></table> | Perform actions on alerts identified by alert ID(s) in request. |
 | <table><tr><td colspan='2'>__[PostEntitiesAlertsV1](#postentitiesalertsv1)__</td></tr><tr><td>PEP 8</td><td>[get_alerts_v1](#postentitiesalertsv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieve all alerts given their IDs. |
@@ -192,7 +192,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -366,7 +366,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -491,7 +491,7 @@ This operation has been superseded by the [PatchEntitiesAlertsV3](#patchentities
 | __assign_to_user_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Assign 1 or more alert(s) to a user identified by user id (eg: user1@example.com). |
 | __assign_to_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | A user ID (_Ex: user@somewhere.com_) to assign the alert to. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="260"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | ID(s) of the alerts to update, which you can find with the[`GetQueriesAlertsV1`](#getqueriesalertsv1) operation. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | ID(s) of the alerts to update, which you can find with the [`GetQueriesAlertsV1`](#getqueriesalertsv1) operation. |
 | __new_behavior_processed__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Adds a newly processed behavior to 1 or more alert(s). | 
 | __remove_tag__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Remove a tag from 1 or more alert(s). | 
 | __remove_tag_by_prefix__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Remove tags with given prefix from 1 or more alert(s). | 
@@ -614,7 +614,7 @@ Perform actions on alerts identified by alert ID(s) in request.
 | __assign_to_user_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Assign 1 or more alert(s) to a user identified by user id (eg: user1@example.com). |
 | __assign_to_uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | A user ID (_Ex: user@somewhere.com_) to assign the alert to. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="260"> | body | _dictionary_ | Full body payload in JSON format. |
-| __composite_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Composite ID(s) of the alerts to update, which you can find with the[`GetQueriesAlertsV1`](#getqueriesalertsv1) operation. |
+| __composite_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Composite ID(s) of the alerts to update, which you can find with the [`GetQueriesAlertsV1`](#getqueriesalertsv1) operation. |
 | __include_hidden__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Allows previously hidden alerts to be retrieved. |
 | __new_behavior_processed__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Adds a newly processed behavior to 1 or more alert(s). | 
 | __remove_tag__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body<br/>_action_parameters_ | _string_ | Remove a tag from 1 or more alert(s). | 
