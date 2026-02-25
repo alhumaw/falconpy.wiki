@@ -38,7 +38,7 @@
 | <table><tr><td colspan='2'>__[createUserGroups](#createusergroups)__</td></tr><tr><td>PEP 8</td><td>[create_user_groups](#createusergroups)</td></tr></table> | Create new User Group(s). Maximum 500 User Group(s) allowed per customer. |
 | <table><tr><td colspan='2'>__[deleteUserGroups](#deleteusergroups)__</td></tr><tr><td>PEP 8</td><td>[delete_user_groups](#deleteusergroups)</td></tr></table> | Delete User Group(s) by ID(s). |
 | <table><tr><td colspan='2'>__[updateUserGroups](#updateusergroups)__</td></tr><tr><td>PEP 8</td><td>[update_user_groups](#updateusergroups)</td></tr></table> | Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected. |
-| <table><tr><td colspan='2'>__[getUserGroupsByID](#getusergroupsbyid)__</td></tr><tr><td>PEP8</td><td>[get_user_groups_by_id](#getusergroupsbyid)</td></tr></table> | Get user groups by ID. |
+| <table><tr><td colspan='2'>__[getUserGroupsByIDV2](#getusergroupsbyid)__</td></tr><tr><td>PEP8</td><td>[get_user_groups_by_id_v2](#getusergroupsbyid)</td></tr></table> | Get user groups by ID. |
 | <table><tr><td colspan='2'>__[queryChildren](#querychildren)__</td></tr><tr><td>PEP 8</td><td>[query_children](#querychildren)</td></tr></table> | Query for customers linked as children |
 | <table><tr><td colspan='2'>__[queryCIDGroupMembers](#querycidgroupmembers)__</td></tr><tr><td>PEP 8</td><td>[query_cid_group_members](#querycidgroupmembers)</td></tr></table> | Query a CID Groups members by associated CID. |
 | <table><tr><td colspan='2'>__[queryCIDGroups](#querycidgroups)__</td></tr><tr><td>PEP 8</td><td>[query_cid_groups](#querycidgroups)</td></tr></table> | Query CID Groups. |
