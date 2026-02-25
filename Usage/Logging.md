@@ -19,7 +19,7 @@ To assist with development and troubleshooting, FalconPy supports debug logging 
 - [Log sanitization](#log-sanitization)
 - [Usage examples](#basic-usage-examples)
 
-This feature must be explicitely turned on using the `debug` keyword when creating an instance of a Service Class or the Uber Class.
+This feature must be explicitly turned on using the `debug` keyword when creating an instance of a Service Class or the Uber Class.
 
 By default, debug logging is `disabled`, meaning debug log entries are __*not*__ generated regardless of the current application debug level.
 
