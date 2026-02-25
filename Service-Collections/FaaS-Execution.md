@@ -58,11 +58,11 @@ falcon = FaaSExecution(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-response = falcon.ReadRequestBody(id="string",
-                                  fn="string",
-                                  filename="string",
-                                  sha256="string"
-                                  )
+response = falcon.read_request_body(id="string",
+                                    fn="string",
+                                    filename="string",
+                                    sha256="string"
+                                    )
 print(response)
 ```
 
