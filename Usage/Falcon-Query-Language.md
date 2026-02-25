@@ -234,7 +234,7 @@ These sort expressions use the following syntax:
 <property_name>.<direction>
 ```
 
-Where direciton is either `asc` (ascending) or `desc` (descending).
+Where direction is either `asc` (ascending) or `desc` (descending).
 
 > Some APIs also accept the pipe (`|`) character to separate property_name and direction.
 
