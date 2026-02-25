@@ -18,14 +18,14 @@
 | <table><tr><td colspan='2'>__[AggregateEscalations](#aggregateescalations)__</td></tr><tr><td>PEP 8</td><td>[aggregate_escalations](#aggregateescalations)</td></tr></table> | Retrieve aggregate escalation ticket values based on the matched filter |
 | <table><tr><td colspan='2'>__[AggregateFCIncidents](#aggregatefcincidents)__</td></tr><tr><td>PEP 8</td><td>[aggregate_fc_incidents](#aggregatefcincidents)</td></tr></table> | Retrieve aggregate incident values based on the matched filter |
 | <table><tr><td colspan='2'>__[AggregateRemediations](#aggregateremediations)__</td></tr><tr><td>PEP 8</td><td>[aggregate_remediations](#aggregateremediations)</td></tr></table> | Retrieve aggregate remediation ticket values based on the matched filter |
-| <table><tr><td colspan='2'>__[AggregatePreventionPolicy](#aggregatepreventionopolicy)__</td></tr><tr><td>PEP 8</td><td>[aggregate_prevention_policy](#aggregatepreventionpolicy)</td></tr></table> | Retrieve aggregate prevention policy values based on the matched filter |
+| <table><tr><td colspan='2'>__[AggregatePreventionPolicy](#aggregatepreventionpolicy)__</td></tr><tr><td>PEP 8</td><td>[aggregate_prevention_policy](#aggregatepreventionpolicy)</td></tr></table> | Retrieve aggregate prevention policy values based on the matched filter |
 | <table><tr><td colspan='2'>__[AggregateSensorUpdatePolicy](#aggregatesensorupdatepolicy)__</td></tr><tr><td>PEP 8</td><td>[aggregate_sensor_update_policy](#aggregatesensorupdatepolicy)</td></tr></table> | Retrieve aggregate sensor update policy values based on the matched filter |
 | <table><tr><td colspan='2'>__[AggregateSupportIssues](#aggregatesupportissues)__</td></tr><tr><td>PEP 8</td><td>[aggregate_support_issues](#aggregatesupportissues)</td></tr></table> | Retrieve aggregate support issue values based on the matched filter |
 | <table><tr><td colspan='2'>__[AggregateTotalDeviceCounts](#aggregatetotaldevicecounts)__</td></tr><tr><td>PEP 8</td><td>[aggregate_total_device_counts](#aggregatetotaldevicecounts)</td></tr></table> | Retrieve aggregate total host/devices based on the matched filter |
 | <table><tr><td colspan='2'>__[QueryAlertIdsByFilter](#queryalertidsbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_alert_ids_by_filter_v1](#queryalertidsbyfilter)</td></tr></table> | Retrieve Alert IDs that match the provided FQL filter criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[QueryAlertIdsByFilterV2](#queryalertidsbyfilterv2)__</td></tr><tr><td>PEP 8</td><td>[query_alert_ids_by_filter](#queryalertidsbyfilterv2)</td></tr></table> | Retrieve Alert IDs that match the provided FQL filter criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[QueryAllowListFilter](#queryallowlistfilter)__</td></tr><tr><td>PEP 8</td><td>[query_allow_list_filter](#queryallowlistfilter)</td></tr></table> | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
-| <table><tr><td colspan='2'>__[QueryBlockListFilter](#queryblocklistfilter)__</td></tr><tr><td>PEP 8</td><td>[query_block_list_filter](#queryblocklistfilter)</td></tr></table> | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
+| <table><tr><td colspan='2'>__[QueryBlockListFilter](#queryblocklistfilter)__</td></tr><tr><td>PEP 8</td><td>[query_block_list_filter](#queryblocklistfilter)</td></tr></table> | Retrieve block list tickets that match the provided filter criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[QueryDetectionIdsByFilter](#querydetectionidsbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_detection_ids_by_filter](#querydetectionidsbyfilter)</td></tr></table> | Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[GetDeviceCountCollectionQueriesByFilter](#getdevicecountcollectionqueriesbyfilter)__</td></tr><tr><td>PEP 8</td><td>[get_device_count_collection_queries_by_filter](#getdevicecountcollectionqueriesbyfilter)</td></tr></table> | Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[QueryEscalationsFilter](#queryescalationsfilter)__</td></tr><tr><td>PEP 8</td><td>[query_escalations_filter](#queryescalationsfilter)</td></tr></table> | Retrieve escalation tickets that match the provided filter criteria with scrolling enabled |
@@ -2539,7 +2539,7 @@ print(response)
 ```
 
 ### QueryBlockListFilter
-Retrieve block listtickets that match the provided filter criteria with scrolling enabled
+Retrieve block list tickets that match the provided filter criteria with scrolling enabled
 
 #### PEP8 method name
 *query_block_list_filter*
