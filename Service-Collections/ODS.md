@@ -17,7 +17,7 @@
 | <table><tr><td colspan='2'>__[cancel_scans](#cancel_scans)__</td></tr><tr><td>PEP8</td><td>[cancel_scans](#cancel_scans)</td></tr></table> | Cancel ODS scans for the given scan ids. |
 | <table><tr><td colspan='2'>__[get_scan_host_metadata_by_ids](#get_scan_host_metadata_by_ids)__</td></tr><tr><td>PEP8</td><td>[get_scan_hosts](#get_scan_host_metadata_by_ids)</td></tr></table> | Get scan hosts by ids. |
 | <table><tr><td colspan='2'>__[get_scans_by_scan_ids_v1](#get_scans_by_scan_ids_v1)__</td></tr><tr><td>PEP8</td><td>[get_scans_by_scan_ids_v1](#get_scans_by_scan_ids_v1)</td></tr></table> | Get Scans by IDs. |
-| <table><tr><td colspan='2'>__[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v1)__</td></tr><tr><td>PEP8</td><td>[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v2)</td></tr></table> | Get Scans by IDs. |
+| <table><tr><td colspan='2'>__[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v2)__</td></tr><tr><td>PEP8</td><td>[get_scans_by_scan_ids_v2](#get_scans_by_scan_ids_v2)</td></tr></table> | Get Scans by IDs. |
 | <table><tr><td colspan='2'>__[create_scan](#create_scan)__</td></tr><tr><td>PEP8</td><td>[create_scan](#create_scan)</td></tr></table> | Create ODS scan and start or schedule scan for the given scan request. |
 | <table><tr><td colspan='2'>__[get_scheduled_scans_by_scan_ids](#get_scheduled_scans_by_scan_ids)__</td></tr><tr><td>PEP8</td><td>[get_scheduled_scans](#get_scheduled_scans_by_scan_ids)</td></tr></table> | Get ScheduledScans by IDs. |
 | <table><tr><td colspan='2'>__[schedule_scan](#schedule_scan)__</td></tr><tr><td>PEP8</td><td>[schedule_scan](#schedule_scan)</td></tr></table> | Create ODS scan and start or schedule scan for the given scan request. |
@@ -211,7 +211,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -353,7 +353,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
@@ -494,7 +494,7 @@ BODY = [{
     "sort": "string",
     "sub_aggregates": [
         null
-    ]
+    ],
     "time_zone": "string",
     "type": "string"
 }]
