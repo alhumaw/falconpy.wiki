@@ -81,6 +81,7 @@ FalconPy supports the following CrowdStrike Base URLs:
 | US2 | api.us-2.crowdstrike.com |
 | EU1 | api.eu-1.crowdstrike.com | 
 | USGOV1 | api.laggar.gcw.crowdstrike.com |
+| USGOV2 | https://api.us-gov-2.crowdstrike.mil |
 
 You may specify the short name or the base URL (with or without `https://`) when using the `base_url` keyword.
 
@@ -297,7 +298,7 @@ More detail regarding Operations can be found [here](Operations-Overview).
 ### Operation ID 
 Unique string used to identify an [operation](#operation) from among all available operations within all CrowdStrike API service collections. Operation IDs are __*case sensitive*__.
 
-More detail regarding Operation IDs can be found [here](Operations#Operation-Ids).
+More detail regarding Operation IDs can be found [here](Operations-Overview#operation-ids).
 
 [Back to top](#glossary-of-terms)
 
