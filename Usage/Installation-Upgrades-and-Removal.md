@@ -298,13 +298,13 @@ As before, uninstalling the development package is also a simple process.
 #### Uninstalling from a virtual environment using Poetry
 
 ```shell
-poetry remove crowdstrike-falconpy
+poetry remove crowdstrike-falconpy-dev
 ```
 
 #### Uninstalling from a virtual environment using Pipenv
 
 ```shell
-pipenv uninstall crowdstrike-falconpy
+pipenv uninstall crowdstrike-falconpy-dev
 ```
 
 #### Uninstalling locally
