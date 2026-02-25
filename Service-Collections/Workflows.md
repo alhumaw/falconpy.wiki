@@ -29,7 +29,7 @@
 | <table><tr><td colspan='2'>__[WorkflowDefinitionsUpdate](#workflowdefinitionsupdate)__</td></tr><tr><td>PEP8</td><td>[update_definition](#workflowdefinitionsupdate)</td></tr></table> | Updates a workflow definition based on the provided model. |
 | <table><tr><td colspan='2'>__[WorkflowGetHumanInputV1](#workflowgethumaninputv1)__</td></tr><tr><td>PEP8</td><td>[get_human_input](#workflowgethumaninputv1)</td></tr></table> | Gets one or more specific human inputs by their IDs. |
 | <table><tr><td colspan='2'>__[WorkflowUpdateHumanInputV1](#workflowupdatehumaninputv1)__</td></tr><tr><td>PEP8</td><td>[update_human_input](#workflowupdatehumaninputv1)</td></tr></table> | Provides an input in response to a human input action. Depending on action configuration, one or more of Approve, Decline, and/or Escalate are permitted. |
-| <table><tr><td colspan='2'>__[WorkflowExecuteSingleNodeV1](#workflowexecutesinglenodeV1)__</td></tr><tr><td>PEP8</td><td>[execute_single_activity_node](#workflowexecutesinglenodeV1)</td></tr></table> | Executes a single activity node. |
+| <table><tr><td colspan='2'>__[WorkflowExecuteSingleNodeV1](#workflowexecutesinglenodev1)__</td></tr><tr><td>PEP8</td><td>[execute_single_activity_node](#workflowexecutesinglenodev1)</td></tr></table> | Executes a single activity node. |
 | <table><tr><td colspan='2'>__[v1_child_executions_query](#v1_child_executions_query)__</td></tr><tr><td>PEP8</td><td>[query_child_executions](#v1_child_executions_query)</td></tr></table> | Search for child executions by providing a FQL filter and paging details. |
 
 #### Passing credentials
@@ -456,6 +456,8 @@ response = falcon.mock_execute(definition_id=["string", "string"],
                                key="string",
                                depth=integer,
                                source_event_url="string",
+                               skip_validation=boolean,
+                               ignore_activity_mock_references=boolean,
                                validate_only=boolean
                                )
 
@@ -478,6 +480,8 @@ response = falcon.WorkflowMockExecute(definition_id=["string", "string"],
                                       key="string",
                                       depth=integer,
                                       source_event_url="string",
+                                      skip_validation=boolean,
+                                      ignore_activity_mock_references=boolean,
                                       validate_only=boolean
                                       )
 print(response)
