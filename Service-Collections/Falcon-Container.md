@@ -10,20 +10,20 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[DownloadExportFile](#downloadexportfile)__</td></tr><tr><td>PEP8</td><td>[download_export_file](#downloadexportfile)</td></tr></table> | Download an export file |
-| <table><tr><td colspan='2'>__[ReadExportJobs](#readexportjobs)__</td></tr><tr><td>PEP8</td><td>[read_export_jobs](#readexportjobs)</td></tr></table> | Read export jobs entities |
-| <table><tr><td colspan='2'>__[LaunchExportJob](#launchexportjob)__</td></tr><tr><td>PEP8</td><td>[launch_export_job](#launchexportjob)</td></tr></table> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource |
-| <table><tr><td colspan='2'>__[QueryExportJobs](#queryexportjobs)__</td></tr><tr><td>PEP8</td><td>[query_export_jobs](#queryexportjobs)</td></tr></table> | Query export jobs entities |
-| <table><tr><td colspan='2'>__[PolicyChecks](#policychecks)__</td></tr><tr><td>PEP8</td><td>[check_prevention_policies](#policychecks)</td></tr></table> | Perform policy checks against container configurations |
-| <table><tr><td colspan='2'>__[GetReportByReference](#getreportbyreference)__</td></tr><tr><td>PEP8</td><td>[get_report_by_reference](#getreportbyreference)</td></tr></table> | Retrieve a report by its reference |
-| <table><tr><td colspan='2'>__[GetReportByScanID](#getreportbyscanid)__</td></tr><tr><td>PEP8</td><td>[get_report_by_id](#getreportbyscanid)</td></tr></table> | Retrieve a report by scan ID |
+| <table><tr><td colspan='2'>__[DownloadExportFile](#downloadexportfile)__</td></tr><tr><td>PEP 8</td><td>[download_export_file](#downloadexportfile)</td></tr></table> | Download an export file |
+| <table><tr><td colspan='2'>__[ReadExportJobs](#readexportjobs)__</td></tr><tr><td>PEP 8</td><td>[read_export_jobs](#readexportjobs)</td></tr></table> | Read export jobs entities |
+| <table><tr><td colspan='2'>__[LaunchExportJob](#launchexportjob)__</td></tr><tr><td>PEP 8</td><td>[launch_export_job](#launchexportjob)</td></tr></table> | Launch an export job of a Container Security resource. Maximum of 1 job in progress per resource |
+| <table><tr><td colspan='2'>__[QueryExportJobs](#queryexportjobs)__</td></tr><tr><td>PEP 8</td><td>[query_export_jobs](#queryexportjobs)</td></tr></table> | Query export jobs entities |
+| <table><tr><td colspan='2'>__[PolicyChecks](#policychecks)__</td></tr><tr><td>PEP 8</td><td>[check_prevention_policies](#policychecks)</td></tr></table> | Perform policy checks against container configurations |
+| <table><tr><td colspan='2'>__[GetReportByReference](#getreportbyreference)__</td></tr><tr><td>PEP 8</td><td>[get_report_by_reference](#getreportbyreference)</td></tr></table> | Retrieve a report by its reference |
+| <table><tr><td colspan='2'>__[GetReportByScanID](#getreportbyscanid)__</td></tr><tr><td>PEP 8</td><td>[get_report_by_id](#getreportbyscanid)</td></tr></table> | Retrieve a report by scan ID |
 | <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Retrieve registry entities identified by the customer ID. |
 | <table><tr><td colspan='2'>__[GetCredentials](#getcredentials)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentials)</td></tr></table> | Gets the registry credentials. |
 | <table><tr><td colspan='2'>__[GetImageAssessmentReport](#getimageassessmentreport)__</td></tr><tr><td>PEP 8</td><td>[get_assessment](#getimageassessmentreport)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
-| <table><tr><td colspan='2'>__[HeadImageScanInventory](#headimagescaninventory)__</td></tr><tr><td>PEP8</td><td>[get_scan_headers](#headimagescaninventory)</td></tr></table> | Get headers for POST request for image scan inventory |
+| <table><tr><td colspan='2'>__[HeadImageScanInventory](#headimagescaninventory)__</td></tr><tr><td>PEP 8</td><td>[get_scan_headers](#headimagescaninventory)</td></tr></table> | Get headers for POST request for image scan inventory |
 | <table><tr><td colspan='2'>__[DeleteImageDetails](#deleteimagedetails)__</td></tr><tr><td>PEP 8</td><td>[delete_image_details](#deleteimagedetails)</td></tr></table> | Delete image details from the CrowdStrike registry. |
 | <table><tr><td colspan='2'>__[ImageMatchesPolicy](#imagematchespolicy)__</td></tr><tr><td>PEP 8</td><td>[image_matches_policy](#imagematchespolicy)</td></tr></table> | Check if an image matches a policy by specifying repository and tag. |
-| <table><tr><td colspan='2'>__[PostImageScanInventory](#postimagescaninventory)__</td></tr><tr><td>PEP8</td><td>[scan_inventory](#postimagescaninventory)</td></tr></table> | Post image scan inventory |
+| <table><tr><td colspan='2'>__[PostImageScanInventory](#postimagescaninventory)__</td></tr><tr><td>PEP 8</td><td>[scan_inventory](#postimagescaninventory)</td></tr></table> | Post image scan inventory |
 | <table><tr><td colspan='2'>__[ReadImageVulnerabilities](#readimagevulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[read_image_vulnerabilities](#readimagevulnerabilities)</td></tr></table> | Retrieve an assessment report for an image by specifying repository and tag. |
 | <table><tr><td colspan='2'>__[ReadRegistryEntities](#readregistryentities)__</td></tr><tr><td>PEP 8</td><td>[read_registry_entities](#readregistryentities)</td></tr></table> | Retrieve registry entities associated with the client ID. |
 | <table><tr><td colspan='2'>__[ReadRegistryEntitiesByUUID](#readregistryentitiesbyuuid)__</td></tr><tr><td>PEP 8</td><td>[read_registry_entities_by_uuid](#readregistryentitiesbyuuid)</td></tr></table> | Retrieve registry entities associated with a specific UUID. |
@@ -72,7 +72,7 @@ falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.DownloadExportFile(id="string")
+response = falcon.download_export_file(id="string")
 
 print(response)
 ```
@@ -357,9 +357,9 @@ Get image assessment results by providing an FQL filter and paging details.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset to start retrieving records from |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-200] |
+| __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum records to return. [1-100] |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by (e.g. status.desc or hostname.asc) |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL).<BR/><BR/>Supported filters:<ul><li>`container_running_status`</li><li>`cve_id`</li><li>`first_seen`</li><li>`image_digest`</li><li>`image_id`</li><li>`registry`</li><li>`repository`</li><li>`tag`</li><li>`vulnerability_severity`</li></ul> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL).<BR/><BR/>Supported filters:<ul><li>`container_running_status`</li><li>`cve_id`</li><li>`first_seen`</li><li>`registry`</li><li>`repository`</li><li>`tag`</li><li>`vulnerability_severity`</li></ul> |
 
 #### Usage
 
@@ -417,6 +417,8 @@ response = falcon.command("GetCombinedImages",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetCredentials
 Gets the registry credentials
@@ -647,7 +649,7 @@ Delete image details from the CrowdStrike registry.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __image_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | ID of the image to delete details for. |
+| __image_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | path | _string_ | ID of the image to delete details for. |
 
 #### Usage
 
@@ -951,7 +953,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 ### ReadImageVulnerabilities
-Check if an image matches a policy by specifying repository and tag.
+Retrieve known vulnerabilities by specifying repository and tag.
 
 #### PEP8 method name
 *read_image_vulnerabilities*
@@ -1103,7 +1105,7 @@ BODY = {
         ],
         "type": "string"
         }
-    ]
+    ],
     "osversion": "string",
     "packages": [
         {
@@ -1839,11 +1841,6 @@ from falconpy import APIHarnessV2
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
-
-body_payload = {
-    "policy_type": "string",
-    "resource": "string"
-}
 
 response = falcon.command("PolicyChecks", repository="my-repo", tag="latest", registry="my-registry")
 
