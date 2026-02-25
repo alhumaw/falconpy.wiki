@@ -101,7 +101,7 @@ response = falcon.query_exclusions(limit=100)
 print(response)
 ```
 
-Available starting in [`v0.8.0`](../releases/tag/v0.8.0).
+Available starting in [`v0.8.0`](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.0).
 
 ```python
 # Uber class example
@@ -115,7 +115,7 @@ response = falcon.command("querySensorVisibilityExclusionsV1", limit=100)
 print(response)
 ```
 
-> **NOTE!** Prior to [version 0.8.0](../releases/tag/v0.8.0), the Uber Class did not support Parameter Abstraction. Developers using versions below _v0.8.0_ will need to provide query string payloads to the Uber Class using the `parameters` keyword.
+> **NOTE!** Prior to [version 0.8.0](https://github.com/CrowdStrike/falconpy/releases/tag/v0.8.0), the Uber Class did not support Parameter Abstraction. Developers using versions below _v0.8.0_ will need to provide query string payloads to the Uber Class using the `parameters` keyword.
 
 #### Example
 ```python
@@ -181,7 +181,7 @@ PAYLOAD = open(FILENAME, 'rb').read()
 response = falcon.upload_sample(file_data=PAYLOAD,
                                 file_name="string",
                                 comment='string',
-                                is_confidential=boolean
+                                is_confidential=True
                                 )
 print(response)
 
