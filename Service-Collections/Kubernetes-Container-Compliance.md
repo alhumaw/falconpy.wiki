@@ -10,16 +10,16 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[AggregateAssessmentsGroupedByClustersV2](#aggregateassessmentsgroupedbyclustersv2)__</td></tr><tr><td>PEP8</td><td>[aggregate_assessments_by_cluster](#aggregateassessmentsgroupedbyclustersv2)</td></tr></table> | Returns cluster details along with aggregated assessment results organized by cluster, including pass/fail assessment counts for various asset types. |
-| <table><tr><td colspan='2'>__[AggregateComplianceByAssetType](#aggregatecompliancebyassettype)__</td></tr><tr><td>PEP8</td><td>[aggregate_compliance_by_asset_type](#aggregatecompliancebyassettype)</td></tr></table> | Provides aggregated compliance assessment metrics and rule status information, organized by asset type. |
-| <table><tr><td colspan='2'>__[AggregateComplianceByClusterType](#aggregatecompliancebyclustertype)__</td></tr><tr><td>PEP8</td><td>[aggregate_compliance_by_cluster_type](#aggregatecompliancebyclustertype)</td></tr></table> | Provides aggregated compliance assessment metrics and rule status information, organized by Kubernetes cluster type. |
-| <table><tr><td colspan='2'>__[AggregateComplianceByFramework](#aggregatecompliancebyframework)__</td></tr><tr><td>PEP8</td><td>[aggregate_compliance_by_framework](#aggregatecompliancebyframework)</td></tr></table> | Provides aggregated compliance assessment metrics and rule status information, organized by compliance framework. |
-| <table><tr><td colspan='2'>__[AggregateFailedRulesByClustersV3](#aggregatefailedrulesbyclustersv3)__</td></tr><tr><td>PEP8</td><td>[aggregate_failed_rules_by_clusters](#aggregatefailedrulesbyclustersv3)</td></tr></table> | Retrieves the most non-compliant clusters, ranked in descending order based on the number of failed compliance rules across severity levels (critical, high, medium, and low). |
-| <table><tr><td colspan='2'>__[AggregateAssessmentsGroupedByRulesV2](#aggregateassessmentsgroupedbyrulesv2)__</td></tr><tr><td>PEP8</td><td>[aggregate_assessments_by_rules](#aggregateassessmentsgroupedbyrulesv2)</td></tr></table> | Returns rule details along with aggregated assessment results organized by compliance rule, including pass/fail assessment counts. |
-| <table><tr><td colspan='2'>__[AggregateTopFailedImages](#aggregatetopfailedimages)__</td></tr><tr><td>PEP8</td><td>[aggregate_top_failed_images](#aggregatetopfailedimages)</td></tr></table> | Retrieves the most non-compliant container images, ranked in descending order based on the number of failed assessments across severity levels (critical, high, medium, and low). |
-| <table><tr><td colspan='2'>__[CombinedImagesFindings](#combinedimagesfindings)__</td></tr><tr><td>PEP8</td><td>[image_findings](#combinedimagesfindings)</td></tr></table> | Returns detailed compliance assessment results for container images, providing the information needed to identify compliance violations. |
-| <table><tr><td colspan='2'>__[CombinedNodesFindings](#combinednodesfindings)__</td></tr><tr><td>PEP8</td><td>[node_findings](#combinednodesfindings)</td></tr></table> | Returns detailed compliance assessment results for kubernetes nodes, providing the information needed to identify compliance violations. |
-| <table><tr><td colspan='2'>__[getRulesMetadataByID](#getrulesmetadatabyid)__</td></tr><tr><td>PEP8</td><td>[get_rules_metadata](#getrulesmetadatabyid)</td></tr></table> | Retrieve detailed compliance rule information by ID. Includes descriptions, remediation steps, and audit procedures by specifying rule identifiers. |
+| <table><tr><td colspan='2'>__[AggregateAssessmentsGroupedByClustersV2](#aggregateassessmentsgroupedbyclustersv2)__</td></tr><tr><td>PEP 8</td><td>[aggregate_assessments_by_cluster](#aggregateassessmentsgroupedbyclustersv2)</td></tr></table> | Returns cluster details along with aggregated assessment results organized by cluster, including pass/fail assessment counts for various asset types. |
+| <table><tr><td colspan='2'>__[AggregateComplianceByAssetType](#aggregatecompliancebyassettype)__</td></tr><tr><td>PEP 8</td><td>[aggregate_compliance_by_asset_type](#aggregatecompliancebyassettype)</td></tr></table> | Provides aggregated compliance assessment metrics and rule status information, organized by asset type. |
+| <table><tr><td colspan='2'>__[AggregateComplianceByClusterType](#aggregatecompliancebyclustertype)__</td></tr><tr><td>PEP 8</td><td>[aggregate_compliance_by_cluster_type](#aggregatecompliancebyclustertype)</td></tr></table> | Provides aggregated compliance assessment metrics and rule status information, organized by Kubernetes cluster type. |
+| <table><tr><td colspan='2'>__[AggregateComplianceByFramework](#aggregatecompliancebyframework)__</td></tr><tr><td>PEP 8</td><td>[aggregate_compliance_by_framework](#aggregatecompliancebyframework)</td></tr></table> | Provides aggregated compliance assessment metrics and rule status information, organized by compliance framework. |
+| <table><tr><td colspan='2'>__[AggregateFailedRulesByClustersV3](#aggregatefailedrulesbyclustersv3)__</td></tr><tr><td>PEP 8</td><td>[aggregate_failed_rules_by_clusters](#aggregatefailedrulesbyclustersv3)</td></tr></table> | Retrieves the most non-compliant clusters, ranked in descending order based on the number of failed compliance rules across severity levels (critical, high, medium, and low). |
+| <table><tr><td colspan='2'>__[AggregateAssessmentsGroupedByRulesV2](#aggregateassessmentsgroupedbyrulesv2)__</td></tr><tr><td>PEP 8</td><td>[aggregate_assessments_by_rules](#aggregateassessmentsgroupedbyrulesv2)</td></tr></table> | Returns rule details along with aggregated assessment results organized by compliance rule, including pass/fail assessment counts. |
+| <table><tr><td colspan='2'>__[AggregateTopFailedImages](#aggregatetopfailedimages)__</td></tr><tr><td>PEP 8</td><td>[aggregate_top_failed_images](#aggregatetopfailedimages)</td></tr></table> | Retrieves the most non-compliant container images, ranked in descending order based on the number of failed assessments across severity levels (critical, high, medium, and low). |
+| <table><tr><td colspan='2'>__[CombinedImagesFindings](#combinedimagesfindings)__</td></tr><tr><td>PEP 8</td><td>[image_findings](#combinedimagesfindings)</td></tr></table> | Returns detailed compliance assessment results for container images, providing the information needed to identify compliance violations. |
+| <table><tr><td colspan='2'>__[CombinedNodesFindings](#combinednodesfindings)__</td></tr><tr><td>PEP 8</td><td>[node_findings](#combinednodesfindings)</td></tr></table> | Returns detailed compliance assessment results for kubernetes nodes, providing the information needed to identify compliance violations. |
+| <table><tr><td colspan='2'>__[getRulesMetadataByID](#getrulesmetadatabyid)__</td></tr><tr><td>PEP 8</td><td>[get_rules_metadata](#getrulesmetadatabyid)</td></tr></table> | Retrieve detailed compliance rule information by ID. Includes descriptions, remediation steps, and audit procedures by specifying rule identifiers. |
 
 #### Passing credentials
 > **WARNING**
@@ -61,6 +61,7 @@ Returns cluster details along with aggregated assessment results organized by cl
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -77,6 +78,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -93,6 +95,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -104,6 +107,8 @@ response = falcon.command("AggregateAssessmentsGroupedByClustersV2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateComplianceByAssetType
 Provides aggregated compliance assessment metrics and rule status information, organized by asset type.
@@ -135,6 +140,7 @@ Provides aggregated compliance assessment metrics and rule status information, o
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -148,6 +154,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -161,6 +168,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -168,6 +176,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("AggregateComplianceByAssetType", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateComplianceByClusterType
 Provides aggregated compliance assessment metrics and rule status information, organized by Kubernetes cluster type.
@@ -199,6 +209,7 @@ Provides aggregated compliance assessment metrics and rule status information, o
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -212,6 +223,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -225,6 +237,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -232,6 +245,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("AggregateComplianceByClusterType", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateComplianceByFramework
 Provides aggregated compliance assessment metrics and rule status information, organized by compliance framework.
@@ -263,6 +278,7 @@ Provides aggregated compliance assessment metrics and rule status information, o
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -276,6 +292,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -289,6 +306,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -296,6 +314,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("AggregateComplianceByFramework", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateFailedRulesByClustersV3
 Retrieves the most non-compliant clusters, ranked in descending order based on the number of failed compliance rules across severity levels (critical, high, medium, and low).
@@ -328,6 +348,7 @@ Retrieves the most non-compliant clusters, ranked in descending order based on t
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -341,6 +362,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -354,6 +376,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -361,6 +384,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("AggregateFailedRulesByClustersV3", filter="string", limit=integer)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateAssessmentsGroupedByRulesV2
 Returns rule details along with aggregated assessment results organized by compliance rule, including pass/fail assessment counts.
@@ -394,6 +419,7 @@ Returns rule details along with aggregated assessment results organized by compl
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -410,6 +436,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -426,6 +453,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -437,6 +465,8 @@ response = falcon.command("AggregateAssessmentsGroupedByRulesV2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateTopFailedImages
 Retrieves the most non-compliant container images, ranked in descending order based on the number of failed assessments across severity levels (critical, high, medium, and low).
@@ -469,6 +499,7 @@ Retrieves the most non-compliant container images, ranked in descending order ba
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -482,6 +513,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -495,6 +527,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -502,6 +535,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("AggregateTopFailedImages", filter="string", limit=integer)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CombinedImagesFindings
 Returns detailed compliance assessment results for container images, providing the information needed to identify compliance violations.
@@ -535,6 +570,7 @@ Returns detailed compliance assessment results for container images, providing t
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -551,6 +587,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -567,6 +604,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -578,6 +616,8 @@ response = falcon.command("CombinedImagesFindings",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CombinedNodesFindings
 Returns detailed compliance assessment results for kubernetes nodes, providing the information needed to identify compliance violations.
@@ -611,6 +651,7 @@ Returns detailed compliance assessment results for kubernetes nodes, providing t
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -627,6 +668,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -643,6 +685,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -654,6 +697,8 @@ response = falcon.command("CombinedNodesFindings",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### getRulesMetadataByID
 Retrieve detailed compliance rule information by ID.
@@ -687,6 +732,7 @@ Includes descriptions, remediation steps, and audit procedures by specifying rul
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -702,6 +748,7 @@ print(response)
 ```python
 from falconpy import KubernetesContainerCompliance
 
+# Do not hardcode API credentials!
 falcon = KubernetesContainerCompliance(client_id=CLIENT_ID,
                                        client_secret=CLIENT_SECRET
                                        )
@@ -717,6 +764,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
