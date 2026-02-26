@@ -10,13 +10,13 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[cloud_registration_aws_create_account](#cloud_registration_aws_create_account)__</td></tr><tr><td>PEP8</td><td>[create_account](#cloud_registration_aws_create_account)</td></tr></table> | Creates a new account in our system for a customer. |
-| <table><tr><td colspan='2'>__[cloud_registration_aws_delete_account](#cloud_registration_aws_delete_account)__</td></tr><tr><td>PEP8</td><td>[delete_account](#cloud_registration_aws_delete_account)</td></tr></table> | Deletes an existing AWS account or organization in our system. |
-| <table><tr><td colspan='2'>__[cloud_registration_aws_get_accounts](#cloud_registration_aws_get_accounts)__</td></tr><tr><td>PEP8</td><td>[get_accounts](#cloud_registration_aws_get_accounts)</td></tr></table> | Retrieve existing AWS accounts by account IDs. |
-| <table><tr><td colspan='2'>__[cloud_registration_aws_query_accounts](#cloud_registration_aws_query_accounts)__</td></tr><tr><td>PEP8</td><td>[query_accounts](#cloud_registration_aws_query_accounts)</td></tr></table> | Retrieve existing AWS accounts by account IDs. |
-| <table><tr><td colspan='2'>__[cloud_registration_aws_trigger_health_check](#cloud_registration_aws_trigger_health_check)__</td></tr><tr><td>PEP8</td><td>[trigger_health_check](#cloud_registration_aws_trigger_health_check)</td></tr></table> | Trigger health check scan for AWS accounts. |
-| <table><tr><td colspan='2'>__[cloud_registration_aws_update_account](#cloud_registration_aws_update_account)__</td></tr><tr><td>PEP8</td><td>[update_account](#cloud_registration_aws_update_account)</td></tr></table> | Patches a existing account in our system for a customer. |
-| <table><tr><td colspan='2'>__[cloud_registration_aws_validate_accounts](#cloud_registration_aws_validate_accounts)__</td></tr><tr><td>PEP8</td><td>[validate_accounts](#cloud_registration_aws_validate_accounts)</td></tr></table> | Validates the AWS account registration status, and discover organization child accounts if organization is specified. |
+| <table><tr><td colspan='2'>__[cloud_registration_aws_create_account](#cloud_registration_aws_create_account)__</td></tr><tr><td>PEP 8</td><td>[create_account](#cloud_registration_aws_create_account)</td></tr></table> | Creates a new account in our system for a customer. |
+| <table><tr><td colspan='2'>__[cloud_registration_aws_delete_account](#cloud_registration_aws_delete_account)__</td></tr><tr><td>PEP 8</td><td>[delete_account](#cloud_registration_aws_delete_account)</td></tr></table> | Deletes an existing AWS account or organization in our system. |
+| <table><tr><td colspan='2'>__[cloud_registration_aws_get_accounts](#cloud_registration_aws_get_accounts)__</td></tr><tr><td>PEP 8</td><td>[get_accounts](#cloud_registration_aws_get_accounts)</td></tr></table> | Retrieve existing AWS accounts by account IDs. |
+| <table><tr><td colspan='2'>__[cloud_registration_aws_query_accounts](#cloud_registration_aws_query_accounts)__</td></tr><tr><td>PEP 8</td><td>[query_accounts](#cloud_registration_aws_query_accounts)</td></tr></table> | Retrieve existing AWS accounts by account IDs. |
+| <table><tr><td colspan='2'>__[cloud_registration_aws_trigger_health_check](#cloud_registration_aws_trigger_health_check)__</td></tr><tr><td>PEP 8</td><td>[trigger_health_check](#cloud_registration_aws_trigger_health_check)</td></tr></table> | Trigger health check scan for AWS accounts. |
+| <table><tr><td colspan='2'>__[cloud_registration_aws_update_account](#cloud_registration_aws_update_account)__</td></tr><tr><td>PEP 8</td><td>[update_account](#cloud_registration_aws_update_account)</td></tr></table> | Patches a existing account in our system for a customer. |
+| <table><tr><td colspan='2'>__[cloud_registration_aws_validate_accounts](#cloud_registration_aws_validate_accounts)__</td></tr><tr><td>PEP 8</td><td>[validate_accounts](#cloud_registration_aws_validate_accounts)</td></tr></table> | Validates the AWS account registration status, and discover organization child accounts if organization is specified. |
 
 #### Passing credentials
 > **WARNING**
@@ -58,6 +58,7 @@ Retrieve existing AWS accounts by account IDs.
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -76,6 +77,7 @@ print(response)
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -94,6 +96,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -106,6 +109,8 @@ response = falcon.command("cloud_registration_aws_get_accounts", ids=id_list, or
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_aws_create_account
 Creates a new account in our system for a customer.
@@ -143,6 +148,7 @@ Creates a new account in our system for a customer.
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -172,6 +178,7 @@ print(response)
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -200,6 +207,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -228,6 +236,8 @@ response = falcon.command("cloud_registration_aws_create_account", body=body_pay
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_aws_delete_account
 Deletes an existing AWS account or organization in our system.
@@ -261,6 +271,7 @@ Deletes an existing AWS account or organization in our system.
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -279,6 +290,7 @@ print(response)
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -297,6 +309,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -309,6 +322,8 @@ response = falcon.command("cloud_registration_aws_delete_account", organization_
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_aws_trigger_health_check
 Trigger health check scan for AWS accounts.
@@ -342,6 +357,7 @@ Trigger health check scan for AWS accounts.
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -362,6 +378,7 @@ print(response)
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -382,6 +399,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -397,6 +415,8 @@ response = falcon.command("cloud_registration_aws_trigger_health_check",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_aws_update_account
 Patches a existing account in our system for a customer.
@@ -434,6 +454,7 @@ Patches a existing account in our system for a customer.
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -461,6 +482,7 @@ print(response)
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -489,6 +511,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -517,6 +540,8 @@ response = falcon.command("cloud_registration_aws_update_account", body=body_pay
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_aws_validate_accounts
 Validates the AWS account registration status, and discover organization child accounts if organization is specified.
@@ -551,6 +576,7 @@ Validates the AWS account registration status, and discover organization child a
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -567,6 +593,7 @@ print(response)
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -583,6 +610,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -594,6 +622,8 @@ response = falcon.command("cloud_registration_aws_validate_accounts",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_aws_query_accounts
 Retrieve existing AWS accounts by account IDs
@@ -632,6 +662,7 @@ Retrieve existing AWS accounts by account IDs
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -652,6 +683,7 @@ print(response)
 ```python
 from falconpy import CloudAWSRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAWSRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -672,6 +704,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
