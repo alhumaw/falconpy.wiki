@@ -10,37 +10,37 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[getActionsMixin0](#getactionsmixin0)__</td></tr><tr><td>PEP8</td><td>[get_actions](#getactionsmixin0)</td></tr></table> | Retrieves the processing results for one or more actions. |
-| <table><tr><td colspan='2'>__[startActions](#startactions)__</td></tr><tr><td>PEP8</td><td>[start_actions](#startactions)</td></tr></table> | Initiates the specified action on the provided change IDs. |
-| <table><tr><td colspan='2'>__[getContents](#getcontents)__</td></tr><tr><td>PEP8</td><td>[get_contents](#getcontents)</td></tr></table> | Retrieves the content captured for the provided change ID. |
-| <table><tr><td colspan='2'>__[getChanges](#getchanges)__</td></tr><tr><td>PEP8</td><td>[get_changes](#getchanges)</td></tr></table> | Retrieve information on changes |
-| <table><tr><td colspan='2'>__[updatePolicyHostGroups](#updatepolicyhostgroups)__</td></tr><tr><td>PEP8</td><td>[update_policy_host_groups](#updatepolicyhostgroups)</td></tr></table> | Manage host groups assigned to a policy. |
-| <table><tr><td colspan='2'>__[updatePolicyPrecedence](#updatepolicyprecedence)__</td></tr><tr><td>PEP8</td><td>[update_policy_precedence](#updatepolicyprecedence)</td></tr></table> | Updates the policy precedence for all policies of a specific type. |
-| <table><tr><td colspan='2'>__[updatePolicyRuleGroups](#updatepolicyrulegroups)__</td></tr><tr><td>PEP8</td><td>[update_policy_rule_groups](#updatepolicyrulegroups)</td></tr></table> | Manage the rule groups assigned to the policy or set the rule group precedence for all rule groups within the policy. |
-| <table><tr><td colspan='2'>__[getPolicies](#getpolicies)__</td></tr><tr><td>PEP8</td><td>[get_policies](#getpolicies)</td></tr></table> | Retrieves the configuration for 1 or more policies. |
-| <table><tr><td colspan='2'>__[createPolicies](#createpolicies)__</td></tr><tr><td>PEP8</td><td>[create_policy](#createpolicies)</td></tr></table> | Creates a new policy of the specified type. New policies are always added at the end of the precedence list for the provided policy type. |
-| <table><tr><td colspan='2'>__[deletePolicies](#deletepolicies)__</td></tr><tr><td>PEP8</td><td>[delete_policies](#deletepolicies)</td></tr></table> | Deletes 1 or more policies. |
-| <table><tr><td colspan='2'>__[updatePolicies](#updatepolicies)__</td></tr><tr><td>PEP8</td><td>[update_policies](#updatepolicies)</td></tr></table> | Updates the general information of the provided policy. |
-| <table><tr><td colspan='2'>__[getScheduledExclusions](#getscheduledexclusions)__</td></tr><tr><td>PEP8</td><td>[get_scheduled_exclusions](#getscheduledexclusions)</td></tr></table> | Retrieves the configuration of 1 or more scheduled exclusions from the provided policy id. |
-| <table><tr><td colspan='2'>__[createScheduledExclusions](#createscheduledexclusions)__</td></tr><tr><td>PEP8</td><td>[create_scheduled_exclusions](#createscheduledexclusions)</td></tr></table> | Creates a new scheduled exclusion configuration for the provided policy id. |
-| <table><tr><td colspan='2'>__[deleteScheduledExclusions](#deletescheduledexclusions)__</td></tr><tr><td>PEP8</td><td>[delete_scheduled_exclusions](#deletescheduledexclusions)</td></tr></table> | Deletes 1 or more scheduled exclusions from the provided policy id. |
-| <table><tr><td colspan='2'>__[updateScheduledExclusions](#updatescheduledexclusions)__</td></tr><tr><td>PEP8</td><td>[update_scheduled_exclusions](#updatescheduledexclusions)</td></tr></table> | Updates the provided scheduled exclusion configuration within the provided policy. |
-| <table><tr><td colspan='2'>__[updateRuleGroupPrecedence](#updaterulegroupprecedence)__</td></tr><tr><td>PEP8</td><td>[update_rule_group_precedence](#updaterulegroupprecedence)</td></tr></table> | Updates the rule precedence for all rules in the identified rule group. |
-| <table><tr><td colspan='2'>__[getRules](#getrules)__</td></tr><tr><td>PEP8</td><td>[get_rules](#getrules)</td></tr></table> | Retrieves the configuration for 1 or more rules. |
-| <table><tr><td colspan='2'>__[createRules](#createrules)__</td></tr><tr><td>PEP8</td><td>[create_rule](#createrules)</td></tr></table> | Creates a new rule configuration within the specified rule group. |
-| <table><tr><td colspan='2'>__[deleteRules](#deleterules)__</td></tr><tr><td>PEP8</td><td>[delete_rules](#deleterules)</td></tr></table> | Deletes 1 or more rules from the specified rule group. |
-| <table><tr><td colspan='2'>__[updateRules](#updaterules)__</td></tr><tr><td>PEP8</td><td>[update_rule](#updaterules)</td></tr></table> | Updates the provided rule configuration within the specified rule group. |
-| <table><tr><td colspan='2'>__[getRuleGroups](#getrulegroups)__</td></tr><tr><td>PEP8</td><td>[get_rule_groups](#getrulegroups)</td></tr></table> | Retrieves the rule group details for 1 or more rule groups. |
-| <table><tr><td colspan='2'>__[createRuleGroups](#createrulegroups)__</td></tr><tr><td>PEP8</td><td>[create_rule_group](#createrulegroups)</td></tr></table> | Creates a new rule group of the specified type. |
-| <table><tr><td colspan='2'>__[deleteRuleGroups](#deleterulegroups)__</td></tr><tr><td>PEP8</td><td>[delete_rule_groups](#deleterulegroups)</td></tr></table> | Deletes 1 or more rule groups  |
-| <table><tr><td colspan='2'>__[updateRuleGroups](#updaterulegroups)__</td></tr><tr><td>PEP8</td><td>[update_rule_group](#updaterulegroups)</td></tr></table> | Updates the provided rule group. |
-| <table><tr><td colspan='2'>__[signalChangesExternal](#signalchangesexternal)__</td></tr><tr><td>PEP8</td><td>[signal_changes](#signalchangesexternal)</td></tr></table> | Initiates a workflow for the provided change IDs. |
-| <table><tr><td colspan='2'>__[queryActionsMixin0](#queryactionsmixin0)__</td></tr><tr><td>PEP8</td><td>[query_actions](#queryactionsmixin0)</td></tr></table> | Returns 1 or more action ids |
-| <table><tr><td colspan='2'>__[queryChanges](#querychanges)__</td></tr><tr><td>PEP8</td><td>[query_changes](#querychanges)</td></tr></table> | Returns 1 or more change ids |
-| <table><tr><td colspan='2'>__[highVolumeQueryChanges](#highvolumequerychanges)__</td></tr><tr><td>PEP8</td><td>[query_changes_scroll](#highvolumequerychanges)</td></tr></table> | Returns 1 or more change ids |
-| <table><tr><td colspan='2'>__[queryPolicies](#querypolicies)__</td></tr><tr><td>PEP8</td><td>[query_policies](#querypolicies)</td></tr></table> | Retrieve the ids of all policies that are assigned the provided policy type. |
-| <table><tr><td colspan='2'>__[queryScheduledExclusions](#queryscheduledexclusions)__</td></tr><tr><td>PEP8</td><td>[query_scheduled_exclusions](#queryscheduledexclusions)</td></tr></table> | Retrieve the ids of all scheduled exclusions contained within the provided policy id. |
-| <table><tr><td colspan='2'>__[queryRuleGroups](#queryrulegroups)__</td></tr><tr><td>PEP8</td><td>[query_rule_groups](#queryrulegroups)</td></tr></table> | Retrieve the ids of all rule groups that are of the provided rule group type. |
+| <table><tr><td colspan='2'>__[getActionsMixin0](#getactionsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_actions](#getactionsmixin0)</td></tr></table> | Retrieves the processing results for one or more actions. |
+| <table><tr><td colspan='2'>__[startActions](#startactions)__</td></tr><tr><td>PEP 8</td><td>[start_actions](#startactions)</td></tr></table> | Initiates the specified action on the provided change IDs. |
+| <table><tr><td colspan='2'>__[getContents](#getcontents)__</td></tr><tr><td>PEP 8</td><td>[get_contents](#getcontents)</td></tr></table> | Retrieves the content captured for the provided change ID. |
+| <table><tr><td colspan='2'>__[getChanges](#getchanges)__</td></tr><tr><td>PEP 8</td><td>[get_changes](#getchanges)</td></tr></table> | Retrieve information on changes |
+| <table><tr><td colspan='2'>__[updatePolicyHostGroups](#updatepolicyhostgroups)__</td></tr><tr><td>PEP 8</td><td>[update_policy_host_groups](#updatepolicyhostgroups)</td></tr></table> | Manage host groups assigned to a policy. |
+| <table><tr><td colspan='2'>__[updatePolicyPrecedence](#updatepolicyprecedence)__</td></tr><tr><td>PEP 8</td><td>[update_policy_precedence](#updatepolicyprecedence)</td></tr></table> | Updates the policy precedence for all policies of a specific type. |
+| <table><tr><td colspan='2'>__[updatePolicyRuleGroups](#updatepolicyrulegroups)__</td></tr><tr><td>PEP 8</td><td>[update_policy_rule_groups](#updatepolicyrulegroups)</td></tr></table> | Manage the rule groups assigned to the policy or set the rule group precedence for all rule groups within the policy. |
+| <table><tr><td colspan='2'>__[getPolicies](#getpolicies)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#getpolicies)</td></tr></table> | Retrieves the configuration for 1 or more policies. |
+| <table><tr><td colspan='2'>__[createPolicies](#createpolicies)__</td></tr><tr><td>PEP 8</td><td>[create_policy](#createpolicies)</td></tr></table> | Creates a new policy of the specified type. New policies are always added at the end of the precedence list for the provided policy type. |
+| <table><tr><td colspan='2'>__[deletePolicies](#deletepolicies)__</td></tr><tr><td>PEP 8</td><td>[delete_policies](#deletepolicies)</td></tr></table> | Deletes 1 or more policies. |
+| <table><tr><td colspan='2'>__[updatePolicies](#updatepolicies)__</td></tr><tr><td>PEP 8</td><td>[update_policies](#updatepolicies)</td></tr></table> | Updates the general information of the provided policy. |
+| <table><tr><td colspan='2'>__[getScheduledExclusions](#getscheduledexclusions)__</td></tr><tr><td>PEP 8</td><td>[get_scheduled_exclusions](#getscheduledexclusions)</td></tr></table> | Retrieves the configuration of 1 or more scheduled exclusions from the provided policy id. |
+| <table><tr><td colspan='2'>__[createScheduledExclusions](#createscheduledexclusions)__</td></tr><tr><td>PEP 8</td><td>[create_scheduled_exclusions](#createscheduledexclusions)</td></tr></table> | Creates a new scheduled exclusion configuration for the provided policy id. |
+| <table><tr><td colspan='2'>__[deleteScheduledExclusions](#deletescheduledexclusions)__</td></tr><tr><td>PEP 8</td><td>[delete_scheduled_exclusions](#deletescheduledexclusions)</td></tr></table> | Deletes 1 or more scheduled exclusions from the provided policy id. |
+| <table><tr><td colspan='2'>__[updateScheduledExclusions](#updatescheduledexclusions)__</td></tr><tr><td>PEP 8</td><td>[update_scheduled_exclusions](#updatescheduledexclusions)</td></tr></table> | Updates the provided scheduled exclusion configuration within the provided policy. |
+| <table><tr><td colspan='2'>__[updateRuleGroupPrecedence](#updaterulegroupprecedence)__</td></tr><tr><td>PEP 8</td><td>[update_rule_group_precedence](#updaterulegroupprecedence)</td></tr></table> | Updates the rule precedence for all rules in the identified rule group. |
+| <table><tr><td colspan='2'>__[getRules](#getrules)__</td></tr><tr><td>PEP 8</td><td>[get_rules](#getrules)</td></tr></table> | Retrieves the configuration for 1 or more rules. |
+| <table><tr><td colspan='2'>__[createRules](#createrules)__</td></tr><tr><td>PEP 8</td><td>[create_rule](#createrules)</td></tr></table> | Creates a new rule configuration within the specified rule group. |
+| <table><tr><td colspan='2'>__[deleteRules](#deleterules)__</td></tr><tr><td>PEP 8</td><td>[delete_rules](#deleterules)</td></tr></table> | Deletes 1 or more rules from the specified rule group. |
+| <table><tr><td colspan='2'>__[updateRules](#updaterules)__</td></tr><tr><td>PEP 8</td><td>[update_rule](#updaterules)</td></tr></table> | Updates the provided rule configuration within the specified rule group. |
+| <table><tr><td colspan='2'>__[getRuleGroups](#getrulegroups)__</td></tr><tr><td>PEP 8</td><td>[get_rule_groups](#getrulegroups)</td></tr></table> | Retrieves the rule group details for 1 or more rule groups. |
+| <table><tr><td colspan='2'>__[createRuleGroups](#createrulegroups)__</td></tr><tr><td>PEP 8</td><td>[create_rule_group](#createrulegroups)</td></tr></table> | Creates a new rule group of the specified type. |
+| <table><tr><td colspan='2'>__[deleteRuleGroups](#deleterulegroups)__</td></tr><tr><td>PEP 8</td><td>[delete_rule_groups](#deleterulegroups)</td></tr></table> | Deletes 1 or more rule groups  |
+| <table><tr><td colspan='2'>__[updateRuleGroups](#updaterulegroups)__</td></tr><tr><td>PEP 8</td><td>[update_rule_group](#updaterulegroups)</td></tr></table> | Updates the provided rule group. |
+| <table><tr><td colspan='2'>__[signalChangesExternal](#signalchangesexternal)__</td></tr><tr><td>PEP 8</td><td>[signal_changes](#signalchangesexternal)</td></tr></table> | Initiates a workflow for the provided change IDs. |
+| <table><tr><td colspan='2'>__[queryActionsMixin0](#queryactionsmixin0)__</td></tr><tr><td>PEP 8</td><td>[query_actions](#queryactionsmixin0)</td></tr></table> | Returns 1 or more action ids |
+| <table><tr><td colspan='2'>__[queryChanges](#querychanges)__</td></tr><tr><td>PEP 8</td><td>[query_changes](#querychanges)</td></tr></table> | Returns 1 or more change ids |
+| <table><tr><td colspan='2'>__[highVolumeQueryChanges](#highvolumequerychanges)__</td></tr><tr><td>PEP 8</td><td>[query_changes_scroll](#highvolumequerychanges)</td></tr></table> | Returns 1 or more change ids |
+| <table><tr><td colspan='2'>__[queryPolicies](#querypolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#querypolicies)</td></tr></table> | Retrieve the ids of all policies that are assigned the provided policy type. |
+| <table><tr><td colspan='2'>__[queryScheduledExclusions](#queryscheduledexclusions)__</td></tr><tr><td>PEP 8</td><td>[query_scheduled_exclusions](#queryscheduledexclusions)</td></tr></table> | Retrieve the ids of all scheduled exclusions contained within the provided policy id. |
+| <table><tr><td colspan='2'>__[queryRuleGroups](#queryrulegroups)__</td></tr><tr><td>PEP 8</td><td>[query_rule_groups](#queryrulegroups)</td></tr></table> | Retrieve the ids of all rule groups that are of the provided rule group type. |
 
 #### Passing credentials
 > **WARNING**
@@ -122,6 +122,8 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("getActionsMixin0", ids=id_list)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### startActions
 Initiates the specified action on the provided change IDs.
@@ -212,6 +214,8 @@ response = falcon.command("startActions", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getContents
 Retrieves the content captured for the provided change ID.
 
@@ -283,6 +287,8 @@ response = falcon.command("getActionsMixin0", compress=boolean, ids="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### getChanges
 Retrieve information on changes
@@ -360,6 +366,8 @@ response = falcon.command("getChanges", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updatePolicyHostGroups
 Manage host groups assigned to a policy.
@@ -443,6 +451,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### updatePolicyPrecedence
 Updates the policy precedence for all policies of a specific type.
 
@@ -519,6 +529,8 @@ response = falcon.command("updatePolicyPrecedence", type="string", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updatePolicyRuleGroups
 Manage the rule groups assigned to the policy or set the rule group precedence for all rule groups within the policy.
@@ -602,6 +614,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getPolicies
 Retrieves the configuration for 1 or more policies.
 
@@ -678,6 +692,8 @@ response = falcon.command("getPolicies", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createPolicies
 Creates a new policy of the specified type. New policies are always added at the end of the precedence list for the provided policy type.
@@ -762,6 +778,8 @@ response = falcon.command("createPolicies", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deletePolicies
 Deletes 1 or more policies.
 
@@ -837,6 +855,8 @@ response = falcon.command("deletePolicies", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updatePolicies
 Updates the general information of the provided policy.
@@ -925,6 +945,8 @@ response = falcon.command("updatePolicies", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getScheduledExclusions
 Retrieves the configuration of 1 or more scheduled exclusions from the provided policy id.
 
@@ -1002,6 +1024,8 @@ response = falcon.command("getScheduledExclusions", policy_id="string", ids=id_l
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createScheduledExclusions
 Creates a new scheduled exclusion configuration for the provided policy id.
@@ -1101,6 +1125,8 @@ response = falcon.command("createScheduledExclusions", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteScheduledExclusions
 Deletes 1 or more scheduled exclusions from the provided policy id.
 
@@ -1178,6 +1204,8 @@ response = falcon.command("deleteScheduledExclusions", policy_id="string", ids=i
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateScheduledExclusions
 Updates the provided scheduled exclusion configuration within the provided policy.
@@ -1283,6 +1311,8 @@ response = falcon.command("updateScheduledExclusions", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### updateRuleGroupPrecedence
 Updates the rule precedence for all rules in the identified rule group.
 
@@ -1357,6 +1387,8 @@ response = falcon.command("updateRuleGroupPrecedence", rule_group_id="string", i
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getRules
 Retrieves the configuration for 1 or more rules.
 
@@ -1430,6 +1462,8 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("getRules", rule_group_id="string", ids=id_list)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createRules
 Creates a new rule configuration within the specified rule group.
@@ -1632,6 +1666,8 @@ response = falcon.command("createRules", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteRules
 Deletes 1 or more rules from the specified rule group.
 
@@ -1712,6 +1748,8 @@ response = falcon.command("deleteRules", parameters=PARAMS, ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateRules
 Updates the provided rule configuration within the specified rule group.
@@ -1916,6 +1954,8 @@ response = falcon.command("updateRules", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getRuleGroups
 Retrieves the rule group details for 1 or more rule groups.
 
@@ -1988,6 +2028,8 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("getRuleGroups", ids=id_list)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createRuleGroups
 Creates a new rule group of the specified type.
@@ -2072,6 +2114,8 @@ response = falcon.command("createRuleGroups", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteRuleGroups
 Deletes 1 or more rule groups 
 
@@ -2147,6 +2191,8 @@ response = falcon.command("deleteRuleGroups", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateRuleGroups
 Updates the provided rule group.
@@ -2234,6 +2280,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### signalChangesExternal
 Initiates workflows for the provided change IDs.
 
@@ -2254,8 +2302,8 @@ Initiates workflows for the provided change IDs.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | Change IDs to initiate the workflows, limited to __100__ IDs per request. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Change IDs to initiate the workflows, limited to __100__ IDs per request. |
 
 #### Usage
 
@@ -2309,6 +2357,8 @@ response = falcon.command("signalChangesExternal", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryActionsMixin0
 Returns one or more action IDs.
@@ -2394,6 +2444,8 @@ response = falcon.command("queryActionsMixin0",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryChanges
 Returns 1 or more change ids
 
@@ -2477,6 +2529,8 @@ response = falcon.command("queryChanges",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### highVolumeQueryChanges
 Returns 1 or more change ids
@@ -2564,6 +2618,8 @@ response = falcon.command("highVolumeQueryChanges",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryPolicies
 Retrieve the ids of all policies that are assigned the provided policy type.
 
@@ -2649,6 +2705,8 @@ response = falcon.command("queryPolicies",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryScheduledExclusions
 Retrieve the ids of all scheduled exclusions contained within the provided policy id.
 
@@ -2718,6 +2776,8 @@ response = falcon.command("queryScheduledExclusions", policy_id="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryRuleGroups
 Retrieve the ids of all rule groups that are of the provided rule group type.
