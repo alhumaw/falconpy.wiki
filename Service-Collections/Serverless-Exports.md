@@ -32,7 +32,7 @@ Read export jobs entities.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/lambdas/entities/exports/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/lambdas/entities/exports/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -104,7 +104,7 @@ Query export jobs entities.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/lambdas/queries/exports/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/lambdas/queries/exports/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -170,7 +170,7 @@ Download an export file.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/lambdas/entities/exports/files/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/lambdas/entities/exports/files/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -236,7 +236,7 @@ Launch an export job of a Lambda Security resource. Maximum of 1 job in progress
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-green) | `/lambdas/entities/exports/v1` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/lambdas/entities/exports/v1` |
 
 #### Content-Type
 - Produces: _application/json_
