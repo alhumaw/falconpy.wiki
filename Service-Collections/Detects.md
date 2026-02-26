@@ -201,6 +201,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateDetectsByIdsV2
 Modify the state, assignee, and visibility of detections. You can update one or more attributes of one or more detections with a single request.
 
@@ -310,6 +312,8 @@ response = falcon.command("UpdateDetectsByIdsV2", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetDetectSummaries
 View information about detections
 
@@ -391,6 +395,8 @@ response = falcon.command("GetDetectSummaries", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryDetects
 Search for detection IDs that match a given query
