@@ -68,6 +68,7 @@ Download an export file
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -82,6 +83,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -96,6 +98,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -137,6 +140,7 @@ Read export jobs entities.
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -153,6 +157,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -169,6 +174,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -217,6 +223,7 @@ Launch an export job of a Container Security resource. Maximum of 1 job in progr
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -234,6 +241,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -248,6 +256,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -296,6 +305,7 @@ Query export jobs entities
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -310,6 +320,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -324,6 +335,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -593,6 +605,7 @@ This operation does not accept any parameters.
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -606,6 +619,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -619,6 +633,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -750,6 +765,7 @@ Post image scan inventory
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -796,6 +812,7 @@ print(response)
 ```python
 from falconpy import FalconContainer
 
+# Do not hardcode API credentials!
 falcon = FalconContainer(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -842,6 +859,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -973,7 +991,7 @@ Retrieve known vulnerabilities by specifying repository and tag.
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __applicationPackages__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of application packages for the image. |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
 | __osversion__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Operating system version for the image to be read. |
 | __packages__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of packages to review. |
 
@@ -1388,7 +1406,7 @@ Create registry entities using the provided detail.
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __aws_iam_role__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry username (AWS ECR). |
 | __aws_external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry password (AWS ECR). |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
 | __compartment_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _list of strings_ | Compartment IDs (OCR (Oracle)). |
 | __credential_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Credential type (GitHub, GitLab). |
 | __domain_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Domain URL (GitHub, GitLab). |
@@ -1575,7 +1593,7 @@ Update the registry entity, as identified by the entity UUID, using the provided
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PATCH](https://img.shields.io/badge/-PATCH-orange) | `/container-security/entities/registries/v1` |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/container-security/entities/registries/v1` |
 
 #### Required Scope
 ![falcon-container-image:write](https://img.shields.io/badge/Falcon_Container_Image-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -1588,7 +1606,7 @@ Update the registry entity, as identified by the entity UUID, using the provided
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
 | __aws_iam_role__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry username (AWS ECR). |
 | __aws_external_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Container registry password (AWS ECR). |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
 | __compartment_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _list of strings_ | Compartment IDs (OCR (Oracle)). |
 | __credential_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Credential type (GitHub, GitLab). |
 | __domain_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (_credential_) | _string_ | Domain URL (GitHub, GitLab). |
