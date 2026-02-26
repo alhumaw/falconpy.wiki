@@ -61,7 +61,7 @@ Dismiss affected entity for a security check.
 #### Parameters
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. Not required if using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. Not required if using other keywords. |
 | __entities__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Entities. |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Security Check ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full parameters payload in JSON format. |
@@ -125,6 +125,8 @@ response = falcon.command("DismissAffectedEntityV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DismissSecurityCheckV3
 Dismiss security check by ID.
 
@@ -146,7 +148,7 @@ Dismiss security check by ID.
 #### Parameters
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. Not required if using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. Not required if using other keywords. |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Security Check ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full parameters payload in JSON format. |
 | __reason__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Reason for dismissal. |
@@ -205,6 +207,8 @@ response = falcon.command("DismissSecurityCheckV3",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetActivityMonitorV3
 Get activity monitor data for SaaS security monitoring.
@@ -305,6 +309,7 @@ response = falcon.command("GetActivityMonitorV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetAlertsV3
 Get alerts for SaaS security monitoring.
@@ -409,6 +414,7 @@ response = falcon.command("GetAlertsV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetAppInventory
 Get application inventory data.
@@ -517,6 +523,7 @@ response = falcon.command("GetAppInventory",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetAppInventoryUsers
 Get application inventory users for a specific application.
@@ -586,6 +593,7 @@ response = falcon.command("GetAppInventoryUsers",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetAssetInventoryV3
 Get data inventory from SaaS security monitoring.
@@ -702,6 +710,8 @@ response = falcon.command("GetAssetInventoryV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetDeviceInventoryV3
 Get device inventory from SaaS security monitoring.
 
@@ -793,6 +803,7 @@ response = falcon.command("GetDeviceInventoryV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetIntegrationsV3
 Get integrations configured for SaaS security monitoring.
@@ -863,6 +874,7 @@ response = falcon.command("GetIntegrationsV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetMetricsV3
 Get metrics for SaaS security checks and exposures.
@@ -959,6 +971,7 @@ response = falcon.command("GetMetricsV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSecurityCheckAffectedV3
 Get affected resources for security checks.
@@ -1039,6 +1052,7 @@ response = falcon.command("GetSecurityCheckAffectedV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSecurityCheckComplianceV3
 Get security check compliance information.
@@ -1109,6 +1123,7 @@ response = falcon.command("GetSecurityCheckComplianceV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSecurityChecksV3
 Get security checks from SaaS security monitoring.
@@ -1213,6 +1228,7 @@ response = falcon.command("GetSecurityChecksV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSupportedSaasV3
 Get supported SaaS applications for security monitoring.
@@ -1280,6 +1296,7 @@ response = falcon.command("GetSupportedSaasV3")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSystemLogsV3
 Get system logs from SaaS security monitoring.
@@ -1369,6 +1386,7 @@ response = falcon.command("GetSystemLogsV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSystemUsersV3
 Get system users from SaaS security monitoring.
@@ -1436,6 +1454,7 @@ response = falcon.command("GetSystemUsersV3")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetUserInventoryV3
 Get user inventory from SaaS security monitoring.
@@ -1524,6 +1543,7 @@ response = falcon.command("GetUserInventoryV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### IntegrationBuilderEndTransactionV3
 End data upload transaction for custom integration.
@@ -1594,6 +1614,7 @@ response = falcon.command("IntegrationBuilderEndTransactionV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### IntegrationBuilderGetStatusV3
 Get status of custom integration builder.
@@ -1664,6 +1685,7 @@ response = falcon.command("IntegrationBuilderGetStatusV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### IntegrationBuilderResetV3
 Reset custom integration builder.
@@ -1734,6 +1756,7 @@ response = falcon.command("IntegrationBuilderResetV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### IntegrationBuilderUploadV3
 Upload data for custom integration builder.
