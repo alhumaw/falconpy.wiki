@@ -109,6 +109,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### createIOAExclusionsV1
 Create the IOA exclusions
 
@@ -221,6 +223,8 @@ response = falcon.command("createIOAExclusionsV1", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteIOAExclusionsV1
 Delete the IOA exclusions by id
 
@@ -297,6 +301,8 @@ response = falcon.command("deleteIOAExclusionsV1", comment="string", ids=id_list
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateIOAExclusionsV1
 Update the IOA exclusions
@@ -413,6 +419,8 @@ response = falcon.command("updateIOAExclusionsV1", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryIOAExclusionsV1
 Search for IOA exclusions.
 
@@ -504,6 +512,8 @@ response = falcon.command("queryIOAExclusionsV1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ss_ioa_exclusions_aggregates_v2
 Get Self Service IOA Exclusion aggregates as specified via json in the request body.
@@ -640,6 +650,8 @@ response = falcon.command("ss_ioa_exclusions_aggregates_v2",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ss_ioa_exclusions_get_reports_v2
 Create a report of Self Service IOA Exclusions scoped by the given filters.
 
@@ -730,6 +742,8 @@ response = falcon.command("ss_ioa_exclusions_get_reports_v2", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ss_ioa_exclusions_get_v2
 Get the Self Service IOA Exclusions rules by id.
 
@@ -802,6 +816,8 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("ss_ioa_exclusions_get_v2", ids=id_list)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ss_ioa_exclusions_create_v2
 Create new Self Service IOA Exclusions.
@@ -925,6 +941,8 @@ BODY = {
 response = falcon.command("ss_ioa_exclusions_create_v2", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ss_ioa_exclusions_update_v2
 Update the Self Service IOA Exclusions rule by id.
@@ -1052,6 +1070,8 @@ response = falcon.command("ss_ioa_exclusions_update_v2", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ss_ioa_exclusions_delete_v2
 Delete the Self Service IOA Exclusions rule by id.
 
@@ -1125,6 +1145,8 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("ss_ioa_exclusions_delete_v2", comment="string", ids=id_list)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ss_ioa_exclusions_matched_rule_v2
 Get Self Service IOA Exclusions rules for matched IFN/CLI for child, parent and grandparent.
@@ -1227,6 +1249,8 @@ response = falcon.command("ss_ioa_exclusions_matched_rule_v2", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ss_ioa_exclusions_new_rules_v2
 Get defaults for Self Service IOA Exclusions based on provided IFN/CLI for child, parent and grandparent.
 
@@ -1323,6 +1347,8 @@ BODY = {
 response = falcon.command("ss_ioa_exclusions_new_rules_v2", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ss_ioa_exclusions_search_v2
 Search for Self Service IOA Exclusions.
