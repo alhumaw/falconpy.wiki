@@ -1,0 +1,90 @@
+![CrowdStrike Falcon](https://raw.githubusercontent.com/CrowdStrike/falconpy/main/docs/asset/cs-logo.png)
+[![CrowdStrike Subreddit](https://img.shields.io/badge/-r%2Fcrowdstrike-white?logo=reddit&labelColor=gray&link=https%3A%2F%2Freddit.com%2Fr%2Fcrowdstrike)](https://reddit.com/r/crowdstrike)
+
+# Using the Maintenance Token service collection
+![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
+![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.5-19F?logo=gitbook&logoColor=white)
+
+## Table of Contents
+| Operation ID | Description |
+| :--- | :--- |
+| <table><tr><td colspan='2'>__[incrementUninstallToken](#incrementuninstalltoken)__</td></tr><tr><td>PEP 8</td><td>[increment_uninstall_token](#incrementuninstalltoken)</td></tr></table> | Increment a bulk maintenance token. |
+
+#### Passing credentials
+> **WARNING**
+>
+> `client_id` and `client_secret` are keyword arguments that contain your CrowdStrike API credentials. Please note that all examples below do not hard code these values. (These values are ingested as strings.)
+>
+> CrowdStrike does **_not_** recommend hard coding API credentials or customer identifiers within source code.
+
+
+### incrementUninstallToken
+Increment a bulk maintenance token.
+
+#### PEP8 method name
+*increment_uninstall_token*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-green) | `/policy/combined/increment-uninstall-token/v1` |
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service | Uber | Type | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __audit_message__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The audit message for the token increment operation. |
+| __body__ | ![No Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload as a JSON formatted dictionary. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import MaintenanceToken
+
+# Do not hardcode API credentials!
+falcon = MaintenanceToken(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.increment_uninstall_token(audit_message="string")
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import MaintenanceToken
+
+# Do not hardcode API credentials!
+falcon = MaintenanceToken(client_id=CLIENT_ID,
+                          client_secret=CLIENT_SECRET
+                          )
+
+response = falcon.incrementUninstallToken(audit_message="string")
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("incrementUninstallToken",
+                          body={
+                              "audit_message": "string"
+                          })
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
