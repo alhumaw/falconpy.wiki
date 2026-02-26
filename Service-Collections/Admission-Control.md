@@ -43,7 +43,7 @@ Get admission control policies.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/admission-control-policies/entities/policies/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/admission-control-policies/entities/policies/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -115,7 +115,7 @@ Create an admission control policy.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-green) | `/admission-control-policies/entities/policies/v1` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/admission-control-policies/entities/policies/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -343,7 +343,7 @@ Add one or more host groups to an admission control policy.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-green) | `/admission-control-policies/entities/policy-host-groups/v1` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/admission-control-policies/entities/policy-host-groups/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -569,7 +569,7 @@ Add one or more custom Rego rules to a rule group in an admission control policy
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-green) | `/admission-control-policies/entities/policy-rule-group-custom-rules/v1` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/admission-control-policies/entities/policy-rule-group-custom-rules/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -967,7 +967,7 @@ Create one or more rule groups and add them to an existing admission control pol
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-green) | `/admission-control-policies/entities/policy-rule-groups/v1` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/admission-control-policies/entities/policy-rule-groups/v1` |
 
 #### Content-Type
 - Produces: _application/json_
@@ -1287,7 +1287,7 @@ Search admission control policies.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/admission-control-policies/queries/policies/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/admission-control-policies/queries/policies/v1` |
 
 #### Content-Type
 - Produces: _application/json_
