@@ -202,6 +202,8 @@ response = falcon.command("PostAggregatesAlertsV1", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### PostAggregatesAlertsV2
 Get alert aggregates as specified via json in request body.
 
@@ -376,6 +378,8 @@ response = falcon.command("PostAggregatesAlertsV2", body=BODY, include_hidden=bo
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### PostCombinedAlertsV1
 Retrieves all Alerts that match a particular FQL filter. This API is intended for retrieval of large amounts of Alerts(>10k) using a pagination based on a `after` token.
 
@@ -408,8 +412,9 @@ Retrieves all Alerts that match a particular FQL filter. This API is intended fo
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.alerts import Alerts
+from falconpy import Alerts
 
+# Do not hardcode API credentials!
 falcon = Alerts(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -427,6 +432,7 @@ print(response)
 ```python
 from falconpy import Alerts
 
+# Do not hardcode API credentials!
 falcon = Alerts(client_id=CLIENT_ID,
                 client_secret=CLIENT_SECRET
                 )
@@ -444,6 +450,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -459,6 +466,8 @@ response = falcon.command("PostCombinedAlertsV1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### PatchEntitiesAlertsV2
 Perform actions on alerts identified by alert ID(s) in request.
@@ -586,6 +595,8 @@ response = falcon.command("PatchEntitiesAlertsV2", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### PatchEntitiesAlertsV3
 Perform actions on alerts identified by alert ID(s) in request.
 
@@ -712,6 +723,8 @@ response = falcon.command("PatchEntitiesAlertsV3", body=BODY, include_hidden=boo
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### PostEntitiesAlertsV1
 Retrieve all Alerts given their IDs.
 
@@ -792,6 +805,8 @@ response = falcon.command("PostEntitiesAlertsV1", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### PostEntitiesAlertsV2
 Retrieve all Alerts given their composite IDs.
@@ -874,6 +889,8 @@ response = falcon.command("PostEntitiesAlertsV2", body=body_payload, include_hid
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetQueriesAlertsV1
 Search for alert IDs that match a given query.
@@ -964,6 +981,8 @@ response = falcon.command("GetQueriesAlertsV1",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetQueriesAlertsV2
 Search for alert IDs that match a given query.
