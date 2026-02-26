@@ -17,7 +17,7 @@
 | <table><tr><td colspan='2'>__[QueryIntelIndicatorEntities](#queryintelindicatorentities)__</td></tr><tr><td>PEP 8</td><td>[query_indicator_entities](#queryintelindicatorentities)</td></tr></table> | Get info about indicators that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryMalwareEntities](#querymalwareentities)__</td></tr><tr><td>PEP 8</td><td>[query_malware_entities](#querymalwareentities)</td></tr></table> | Get malware entities that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelReportEntities](#queryintelreportentities)__</td></tr><tr><td>PEP 8</td><td>[query_report_entities](#queryintelreportentities)</td></tr></table> | Get info about reports that match provided FQL filters. |
-| <table><tr><td colspan='2'>__[GetMalwareMitreReport](#getmalwaremitrereport)__</td></tr><tr><td>PEP8</td><td>[get_malware_report](#getmalwaremitrereport)</td></tr></table> | Export Mitre ATT&CK information for a given malware family. |
+| <table><tr><td colspan='2'>__[GetMalwareMitreReport](#getmalwaremitrereport)__</td></tr><tr><td>PEP 8</td><td>[get_malware_report](#getmalwaremitrereport)</td></tr></table> | Export Mitre ATT&CK information for a given malware family. |
 | <table><tr><td colspan='2'>__[GetIntelActorEntities](#getintelactorentities)__</td></tr><tr><td>PEP 8</td><td>[get_actor_entities](#getintelactorentities)</td></tr></table> | Retrieve specific actors using their actor IDs. |
 | <table><tr><td colspan='2'>__[GetIntelIndicatorEntities](#getintelindicatorentities)__</td></tr><tr><td>PEP 8</td><td>[get_indicator_entities](#getintelindicatorentities)</td></tr></table> | Retrieve specific indicators using their indicator IDs. |
 | <table><tr><td colspan='2'>__[GetMalwareEntities](#getmalwareentities)__</td></tr><tr><td>PEP 8</td><td>[get_malware_entities](#getmalwareentities)</td></tr></table> | Get malware entities for specified IDs. |
@@ -28,7 +28,7 @@
 | <table><tr><td colspan='2'>__[GetIntelRuleFile](#getintelrulefile)__</td></tr><tr><td>PEP 8</td><td>[get_rule_file](#getintelrulefile)</td></tr></table> | Download earlier rule sets. |
 | <table><tr><td colspan='2'>__[GetLatestIntelRuleFile](#getlatestintelrulefile)__</td></tr><tr><td>PEP 8</td><td>[get_latest_rule_file](#getlatestintelrulefile)</td></tr></table> | Download the latest rule set. |
 | <table><tr><td colspan='2'>__[GetIntelRuleEntities](#getintelruleentities)__</td></tr><tr><td>PEP 8</td><td>[get_rule_entities](#getintelruleentities)</td></tr></table> | Retrieve details for rule sets for the specified ids. |
-| <table><tr><td colspan='2'>__[GetVulnerabilities](#getvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[get_vulnerabilities](#getvulnerabilities)</td></tr></table> | Get vulnerabilities |
+| <table><tr><td colspan='2'>__[GetVulnerabilities](#getvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[get_vulnerabilities](#getvulnerabilities)</td></tr></table> | Get vulnerabilities |
 | <table><tr><td colspan='2'>__[QueryIntelActorIds](#queryintelactorids)__</td></tr><tr><td>PEP 8</td><td>[query_actor_ids](#queryintelactorids)</td></tr></table> | Get actor IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelIndicatorIds](#queryintelindicatorids)__</td></tr><tr><td>PEP 8</td><td>[query_indicator_ids](#queryintelindicatorids)</td></tr></table> | Get indicators IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryMalware](#querymalware)__</td></tr><tr><td>PEP 8</td><td>[query_malware](#querymalware)</td></tr></table> | Get malware family names that match provided FQL filters. |
@@ -36,7 +36,7 @@
 | <table><tr><td colspan='2'>__[QueryMitreAttacks](#querymitreattacks)__</td></tr><tr><td>PEP 8</td><td>[query_mitre_attacks](#querymitreattacks)</td></tr></table> | Gets MITRE tactics and techniques for the given actor. |
 | <table><tr><td colspan='2'>__[QueryIntelReportIds](#queryintelreportids)__</td></tr><tr><td>PEP 8</td><td>[query_report_ids](#queryintelreportids)</td></tr></table> | Get report IDs that match provided FQL filters. |
 | <table><tr><td colspan='2'>__[QueryIntelRuleIds](#queryintelruleids)__</td></tr><tr><td>PEP 8</td><td>[query_rule_ids](#queryintelruleids)</td></tr></table> | Search for rule IDs that match provided filter criteria. |
-| <table><tr><td colspan='2'>__[QueryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Get vulnerabilities IDs |
+| <table><tr><td colspan='2'>__[QueryVulnerabilities](#queryvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[query_vulnerabilities](#queryvulnerabilities)</td></tr></table> | Get vulnerabilities IDs |
 
 #### Passing credentials
 > **WARNING**
@@ -459,6 +459,7 @@ Export Mitre ATT&CK information for a given malware family.
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -473,6 +474,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -487,6 +489,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -692,6 +695,7 @@ Get malware entities for specified IDs.
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -709,6 +713,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -726,6 +731,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -834,8 +840,8 @@ Retrieves report and observable IDs associated with the given actor and attacks.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The actor / attack IDs to retrieve. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | The actor / attack IDs to retrieve. |
 
 #### Usage
 
@@ -1298,16 +1304,17 @@ Get vulnerabilities by ID(s).
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | Vulnerability IDs to retrieve. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Vulnerability IDs to retrieve. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1324,6 +1331,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1340,6 +1348,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1577,6 +1586,7 @@ Get malware family names that match provided FQL filters.
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1595,6 +1605,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1613,6 +1624,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1659,6 +1671,7 @@ Gets MITRE tactics and techniques for the given malware.
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1676,6 +1689,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1693,6 +1707,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2016,8 +2031,9 @@ Query for vulnerabilities IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.intel import Intel
+from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -2037,6 +2053,7 @@ print(response)
 ```python
 from falconpy import Intel
 
+# Do not hardcode API credentials!
 falcon = Intel(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -2056,6 +2073,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
