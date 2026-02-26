@@ -10,13 +10,13 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[AggregateHuntingGuides](#aggregatehuntingguides)__</td></tr><tr><td>PEP8</td><td>[aggregate_guides](#aggregatehuntingguides)</td></tr></table> | Aggregate Hunting Guides |
-| <table><tr><td colspan='2'>__[AggregateIntelligenceQueries](#aggregateintelligencequeries)__</td></tr><tr><td>PEP8</td><td>[aggregate_queries](#aggregateintelligencequeries)</td></tr></table> | Aggregate intelligence queries. |
-| <table><tr><td colspan='2'>__[GetArchiveExport](#getarchiveexport)__</td></tr><tr><td>PEP8</td><td>[create_export_archive](#getarchiveexport)</td></tr></table> | Creates an Archive Export. |
-| <table><tr><td colspan='2'>__[GetHuntingGuides](#gethuntingguides)__</td></tr><tr><td>PEP8</td><td>[get_guides](#gethuntingguides)</td></tr></table> | Retrieves a list of Hunting Guides |
-| <table><tr><td colspan='2'>__[GetIntelligenceQueries](#getintelligencequeries)__</td></tr><tr><td>PEP8</td><td>[get_queries](#getintelligencequeries)</td></tr></table> | Retrieves a list of Intelligence queries. |
-| <table><tr><td colspan='2'>__[SearchHuntingGuides](#searchhuntingguides)__</td></tr><tr><td>PEP8</td><td>[search_guides](#searchhuntingguides)</td></tr></table> | Search for Hunting Guides that match the provided conditions |
-| <table><tr><td colspan='2'>__[SearchIntelligenceQueries](#searchintelligencequeries)__</td></tr><tr><td>PEP8</td><td>[search_queries](#searchintelligencequeries)</td></tr></table> | Search intelligence queries that match the provided conditions. |
+| <table><tr><td colspan='2'>__[AggregateHuntingGuides](#aggregatehuntingguides)__</td></tr><tr><td>PEP 8</td><td>[aggregate_guides](#aggregatehuntingguides)</td></tr></table> | Aggregate Hunting Guides |
+| <table><tr><td colspan='2'>__[AggregateIntelligenceQueries](#aggregateintelligencequeries)__</td></tr><tr><td>PEP 8</td><td>[aggregate_queries](#aggregateintelligencequeries)</td></tr></table> | Aggregate intelligence queries. |
+| <table><tr><td colspan='2'>__[GetArchiveExport](#getarchiveexport)__</td></tr><tr><td>PEP 8</td><td>[create_export_archive](#getarchiveexport)</td></tr></table> | Creates an Archive Export. |
+| <table><tr><td colspan='2'>__[GetHuntingGuides](#gethuntingguides)__</td></tr><tr><td>PEP 8</td><td>[get_guides](#gethuntingguides)</td></tr></table> | Retrieves a list of Hunting Guides |
+| <table><tr><td colspan='2'>__[GetIntelligenceQueries](#getintelligencequeries)__</td></tr><tr><td>PEP 8</td><td>[get_queries](#getintelligencequeries)</td></tr></table> | Retrieves a list of Intelligence queries. |
+| <table><tr><td colspan='2'>__[SearchHuntingGuides](#searchhuntingguides)__</td></tr><tr><td>PEP 8</td><td>[search_guides](#searchhuntingguides)</td></tr></table> | Search for Hunting Guides that match the provided conditions |
+| <table><tr><td colspan='2'>__[SearchIntelligenceQueries](#searchintelligencequeries)__</td></tr><tr><td>PEP 8</td><td>[search_queries](#searchintelligencequeries)</td></tr></table> | Search intelligence queries that match the provided conditions. |
 
 #### Passing credentials
 > **WARNING**
@@ -75,6 +75,7 @@ Aggregate intelligence queries.
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -119,6 +120,7 @@ print(response)
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -163,6 +165,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -211,6 +214,8 @@ response = falcon.command("AggregateIntelligenceQueries", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetArchiveExport
 Creates an Archive Export.
 
@@ -244,6 +249,7 @@ Creates an Archive Export.
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -261,6 +267,7 @@ with open(save_file, "wb") as file_output:
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -278,6 +285,7 @@ with open(save_file, "wb") as file_output:
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -290,6 +298,8 @@ with open(save_file, "wb") as file_output:
                                       archive_type="string"
                                       ))
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetIntelligenceQueries
 Retrieves a list of Intelligence queries.
@@ -322,6 +332,7 @@ Retrieves a list of Intelligence queries.
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -340,6 +351,7 @@ print(response)
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -358,6 +370,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -371,6 +384,8 @@ response = falcon.command("GetIntelligenceQueries",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### SearchIntelligenceQueries
 Search intelligence queries that match the provided conditions.
@@ -406,6 +421,7 @@ Search intelligence queries that match the provided conditions.
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -424,6 +440,7 @@ print(response)
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -442,6 +459,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -455,6 +473,8 @@ response = falcon.command("SearchIntelligenceQueries",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateHuntingGuides
 Aggregate Hunting Guides
@@ -477,7 +497,7 @@ Aggregate Hunting Guides
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | Full body payload as a list of dictionaries. Not required when using other keywords. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _list of dictionaries_ | Full body payload as a list of dictionaries. Not required when using other keywords. |
 | __date_ranges__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Applies to date_range aggregations. <BR/><BR/>Example:<BR/>[<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-05-28T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-05-30T09:00:31Z"<BR/>&nbsp;&nbsp;},<BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"from": "2016-06-01T09:00:31Z",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"to": "2016-06-10T09:00:31Z"<BR/>&nbsp;&nbsp;}<BR/>]|
 | __exclude__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Elements to exclude. |
 | __extended_bounds__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Extended aggregate boundaries. Contains `max` and `min` values as strings.<BR/><BR/>Example: <BR/>&nbsp;&nbsp;{<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"max": "string",<BR/>&nbsp;&nbsp;&nbsp;&nbsp;"min": "string"<br/>&nbsp;&nbsp;}<BR/> |
@@ -507,6 +527,7 @@ Aggregate Hunting Guides
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -561,6 +582,7 @@ print(response)
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -615,6 +637,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -676,6 +699,8 @@ response = falcon.command("AggregateHuntingGuides", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetHuntingGuides
 Retrieves a list of Hunting Guides
 
@@ -706,6 +731,7 @@ Retrieves a list of Hunting Guides
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -722,6 +748,7 @@ print(response)
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -738,6 +765,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -748,6 +776,8 @@ response = falcon.command("GetHuntingGuides", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### SearchHuntingGuides
 Search for Hunting Guides that match the provided conditions
@@ -783,6 +813,7 @@ Search for Hunting Guides that match the provided conditions
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -802,6 +833,7 @@ print(response)
 ```python
 from falconpy import CAOHunting
 
+# Do not hardcode API credentials!
 falcon = CAOHunting(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -821,6 +853,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
