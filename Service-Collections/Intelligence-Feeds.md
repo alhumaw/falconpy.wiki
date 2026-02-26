@@ -93,6 +93,8 @@ response = falcon.command("DownloadFeedArchive", feed_item_id="string", stream=b
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ListFeedTypes
 List the accessible feeds for a given customer.
 
@@ -159,6 +161,8 @@ response = falcon.command("ListFeedTypes")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryFeedArchives
 Query the accessible feeds for a customer.
