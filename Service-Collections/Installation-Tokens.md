@@ -12,7 +12,7 @@
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[audit_events_read](#audit_events_read)__</td></tr><tr><td>PEP 8</td><td>[audit_events_read](#audit_events_read)</td></tr></table> | Gets the details of one or more audit events by id. |
 | <table><tr><td colspan='2'>__[customer_settings_read](#customer_settings_read)__</td></tr><tr><td>PEP 8</td><td>[customer_settings_read](#customer_settings_read)</td></tr></table> | Check current installation token settings. |
-| <table><tr><td colspan='2'>__[customer_settings_update](#customer_settings_update)__</td></tr><tr><td>PEP8</td><td>[customer_settings_update](#customer_settings_update)</td></tr></table> | Update installation token settings. |
+| <table><tr><td colspan='2'>__[customer_settings_update](#customer_settings_update)__</td></tr><tr><td>PEP 8</td><td>[customer_settings_update](#customer_settings_update)</td></tr></table> | Update installation token settings. |
 | <table><tr><td colspan='2'>__[tokens_read](#tokens_read)__</td></tr><tr><td>PEP 8</td><td>[tokens_read](#tokens_read)</td></tr></table> | Gets the details of one or more tokens by id. |
 | <table><tr><td colspan='2'>__[tokens_create](#tokens_create)__</td></tr><tr><td>PEP 8</td><td>[tokens_create](#tokens_create)</td></tr></table> | Creates a token. |
 | <table><tr><td colspan='2'>__[tokens_delete](#tokens_delete)__</td></tr><tr><td>PEP 8</td><td>[tokens_delete](#tokens_delete)</td></tr></table> | Deletes a token immediately. To revoke a token, use [tokens_update](#tokens_update) instead. |
@@ -194,6 +194,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
