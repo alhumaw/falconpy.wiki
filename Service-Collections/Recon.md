@@ -10,20 +10,20 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[AggregateNotificationsExposedDataRecordsV1](#aggregatenotificationsexposeddatarecordsv1)__</td></tr><tr><td>PEP8</td><td>[aggregate_notifications_exposed_data_records](#aggregatenotificationsexposeddatarecordsv1)</td></tr></table> | Get notification exposed data record aggregates as specified via JSON in request body. |
+| <table><tr><td colspan='2'>__[AggregateNotificationsExposedDataRecordsV1](#aggregatenotificationsexposeddatarecordsv1)__</td></tr><tr><td>PEP 8</td><td>[aggregate_notifications_exposed_data_records](#aggregatenotificationsexposeddatarecordsv1)</td></tr></table> | Get notification exposed data record aggregates as specified via JSON in request body. |
 | <table><tr><td colspan='2'>__[AggregateNotificationsV1](#aggregatenotificationsv1)__</td></tr><tr><td>PEP 8</td><td>[aggregate_notifications](#aggregatenotificationsv1)</td></tr></table> | Get notification aggregates as specified via JSON in request body. |
 | <table><tr><td colspan='2'>__[PreviewRuleV1](#previewrulev1)__</td></tr><tr><td>PEP 8</td><td>[preview_rule](#previewrulev1)</td></tr></table> | Preview rules notification count and distribution. This will return aggregations on: channel, count, site. |
 | <table><tr><td colspan='2'>__[GetActionsV1](#getactionsv1)__</td></tr><tr><td>PEP 8</td><td>[get_actions](#getactionsv1)</td></tr></table> | Get actions based on their IDs. IDs can be retrieved using the [QueryActionsV1](#queryactionsv1) operation. |
 | <table><tr><td colspan='2'>__[CreateActionsV1](#createactionsv1)__</td></tr><tr><td>PEP 8</td><td>[create_actions](#createactionsv1)</td></tr></table> | Create actions for a monitoring rule. Accepts a list of actions that will be attached to the monitoring rule. |
 | <table><tr><td colspan='2'>__[DeleteActionV1](#deleteactionv1)__</td></tr><tr><td>PEP 8</td><td>[delete_action](#deleteactionv1)</td></tr></table> | Delete an action from a monitoring rule based on the action ID. |
 | <table><tr><td colspan='2'>__[UpdateActionV1](#updateactionv1)__</td></tr><tr><td>PEP 8</td><td>[update_action](#updateactionv1)</td></tr></table> | Update an action for a monitoring rule. |
-| <table><tr><td colspan='2'>__[GetFileContentForExportJobsV1](#getfilecontentforexportjobsv1)__</td></tr><tr><td>PEP8</td><td>[get_export_job_file_contents](#getfilecontentforexportjobsv1)</td></tr></table> | Download the file associated with a job ID. |
-| <table><tr><td colspan='2'>__[GetExportJobsV1](#getexportjobsv1)__</td></tr><tr><td>PEP8</td><td>[get_export_jobs](#getexportjobsv1)</td></tr></table> | Get the status of export jobs based on their IDs. Export jobs can be launched by calling POST /entities/exports/v1. When a job is complete, use the job ID to download the file(s) associated with it using GET entities/export-files/v1. |
-| <table><tr><td colspan='2'>__[CreateExportJobsV1](#createexportjobsv1)__</td></tr><tr><td>PEP8</td><td>[create_export_jobs](#createexportjobsv1)</td></tr></table> | Launch asynchronous export job. Use the job ID to poll the status of the job using GET /entities/exports/v1. |
-| <table><tr><td colspan='2'>__[DeleteExportJobsV1](#deleteexportjobsv1)__</td></tr><tr><td>PEP8</td><td>[delete_export_jobs](#deleteexportjobsv1)</td></tr></table> | Delete export jobs (and their associated file(s)) based on their IDs. |
+| <table><tr><td colspan='2'>__[GetFileContentForExportJobsV1](#getfilecontentforexportjobsv1)__</td></tr><tr><td>PEP 8</td><td>[get_export_job_file_contents](#getfilecontentforexportjobsv1)</td></tr></table> | Download the file associated with a job ID. |
+| <table><tr><td colspan='2'>__[GetExportJobsV1](#getexportjobsv1)__</td></tr><tr><td>PEP 8</td><td>[get_export_jobs](#getexportjobsv1)</td></tr></table> | Get the status of export jobs based on their IDs. Export jobs can be launched by calling POST /entities/exports/v1. When a job is complete, use the job ID to download the file(s) associated with it using GET entities/export-files/v1. |
+| <table><tr><td colspan='2'>__[CreateExportJobsV1](#createexportjobsv1)__</td></tr><tr><td>PEP 8</td><td>[create_export_jobs](#createexportjobsv1)</td></tr></table> | Launch asynchronous export job. Use the job ID to poll the status of the job using GET /entities/exports/v1. |
+| <table><tr><td colspan='2'>__[DeleteExportJobsV1](#deleteexportjobsv1)__</td></tr><tr><td>PEP 8</td><td>[delete_export_jobs](#deleteexportjobsv1)</td></tr></table> | Delete export jobs (and their associated file(s)) based on their IDs. |
 | <table><tr><td colspan='2'>__[GetNotificationsDetailedTranslatedV1](#getnotificationsdetailedtranslatedv1)__</td></tr><tr><td>PEP 8</td><td>[get_notifications_detailed_translated](#getnotificationsdetailedtranslatedv1)</td></tr></table> | Get detailed notifications based on their IDs. These include the raw intelligence content that generated the match.This endpoint will return translated notification content. The only target language available is English. A single notification can be translated per request |
 | <table><tr><td colspan='2'>__[GetNotificationsDetailedV1](#getnotificationsdetailedv1)__</td></tr><tr><td>PEP 8</td><td>[get_notifications_detailed](#getnotificationsdetailedv1)</td></tr></table> | Get detailed notifications based on their IDs. These include the raw intelligence content that generated the match. |
-| <table><tr><td colspan='2'>__[GetNotificationsExposedDataRecordsV1](#getnotificationsexposeddatarecordsv1)__</td></tr><tr><td>PEP8</td><td>[get_notifications_exposed_data_records](#getnotificationsexposeddatarecordsv1)</td></tr></table> | Get notifications exposed data records based on their IDs. IDs can be retrieved using the [QueryNotificationsExposedDataRecordsV1](#querynotificationsexposeddatarecordsv1) operation. The associate notification can be fetched using the notifications operations. |
+| <table><tr><td colspan='2'>__[GetNotificationsExposedDataRecordsV1](#getnotificationsexposeddatarecordsv1)__</td></tr><tr><td>PEP 8</td><td>[get_notifications_exposed_data_records](#getnotificationsexposeddatarecordsv1)</td></tr></table> | Get notifications exposed data records based on their IDs. IDs can be retrieved using the [QueryNotificationsExposedDataRecordsV1](#querynotificationsexposeddatarecordsv1) operation. The associate notification can be fetched using the notifications operations. |
 | <table><tr><td colspan='2'>__[GetNotificationsTranslatedV1](#getnotificationstranslatedv1)__</td></tr><tr><td>PEP 8</td><td>[get_notifications_translated](#getnotificationstranslatedv1)</td></tr></table> | Get notifications based on their IDs. IDs can be retrieved using the [QueryNotificationsV1](#querynotificationsv1) operation. This endpoint will return translated notification content. The only target language available is English. |
 | <table><tr><td colspan='2'>__[GetNotificationsV1](#getnotificationsv1)__</td></tr><tr><td>PEP 8</td><td>[get_notifications](#getnotificationsv1)</td></tr></table> | Get notifications based on their IDs. IDs can be retrieved using the [QueryNotificationsV1](#querynotificationsv1) operation. |
 | <table><tr><td colspan='2'>__[DeleteNotificationsV1](#deletenotificationsv1)__</td></tr><tr><td>PEP 8</td><td>[delete_notifications](#deletenotificationsv1)</td></tr></table> | Delete notifications based on IDs. Notifications cannot be recovered after they are deleted. |
@@ -33,7 +33,7 @@
 | <table><tr><td colspan='2'>__[DeleteRulesV1](#deleterulesv1)__</td></tr><tr><td>PEP 8</td><td>[delete_rules](#deleterulesv1)</td></tr></table> | Delete monitoring rules. |
 | <table><tr><td colspan='2'>__[UpdateRulesV1](#updaterulesv1)__</td></tr><tr><td>PEP 8</td><td>[update_rules](#updaterulesv1)</td></tr></table> | Update monitoring rules. |
 | <table><tr><td colspan='2'>__[QueryActionsV1](#queryactionsv1)__</td></tr><tr><td>PEP 8</td><td>[query_actions](#queryactionsv1)</td></tr></table> | Query actions based on provided criteria. Use the IDs from this response to get the action entities on [GetActionsV1](#getactionsv1). |
-| <table><tr><td colspan='2'>__[QueryNotificationsExposedDataRecordsV1](#querynotificationsexposeddatarecordsv1)__</td></tr><tr><td>PEP8</td><td>[query_notifications_exposed_data_records](#querynotificationsexposeddatarecordsv1)</td></tr></table> | Query notifications exposed data records based on provided criteria. Use the IDs from this response to get the notification +entities on [GetNotificationsExposedDataRecordsV1](#getnotificationsexposeddatarecordsv1). |
+| <table><tr><td colspan='2'>__[QueryNotificationsExposedDataRecordsV1](#querynotificationsexposeddatarecordsv1)__</td></tr><tr><td>PEP 8</td><td>[query_notifications_exposed_data_records](#querynotificationsexposeddatarecordsv1)</td></tr></table> | Query notifications exposed data records based on provided criteria. Use the IDs from this response to get the notification +entities on [GetNotificationsExposedDataRecordsV1](#getnotificationsexposeddatarecordsv1). |
 | <table><tr><td colspan='2'>__[QueryNotificationsV1](#querynotificationsv1)__</td></tr><tr><td>PEP 8</td><td>[query_notifications](#querynotificationsv1)</td></tr></table> | Query notifications based on provided criteria. Use the IDs from this response to get the notification entities on [GetNotificationsV1](#getnotificationsv1) or [GetNotificationsDetailedV1](#getnotificationsdetailedv1). |
 | <table><tr><td colspan='2'>__[QueryRulesV1](#queryrulesv1)__</td></tr><tr><td>PEP 8</td><td>[query_rules](#queryrulesv1)</td></tr></table> | Query monitoring rules based on provided criteria. Use the IDs from this response to fetch the rules on [GetRulesV1](#getrulesv1). |
 
@@ -91,7 +91,7 @@ Get notification exposed data record aggregates as specified via JSON in request
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.recon import Recon
+from falconpy import Recon
 
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
@@ -891,7 +891,7 @@ Download the file associated with a job ID.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.recon import Recon
+from falconpy import Recon
 
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
@@ -963,7 +963,7 @@ Get the status of export jobs based on their IDs. Export jobs can be launched by
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.recon import Recon
+from falconpy import Recon
 
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
@@ -1043,7 +1043,7 @@ Launch asynchronous export job. Use the job ID to poll the status of the job usi
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.recon import Recon
+from falconpy import Recon
 
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
@@ -1130,7 +1130,7 @@ Delete export jobs (and their associated file(s)) based on their IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.recon import Recon
+from falconpy import Recon
 
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
@@ -1361,7 +1361,7 @@ Get notifications exposed data records based on their IDs. IDs can be retrieved 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.recon import Recon
+from falconpy import Recon
 
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
@@ -2212,7 +2212,7 @@ Query notifications exposed data records based on provided criteria. Use the IDs
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. Available filters:<ul><li>id</li><li>cid</li><li>user_uuid</li><li>created_date</li><li>exposure_date</li><li>rule.id</li><li>rule.name</li><li>rule.topic</li><li>notification_id</li><li>source_category</li><li>site</li><li>site_id</li><li>author</li><li>author_id</li><li>user_id</li><li>user_name</li><li>credentials_url</li><li>credentials_domain</li><li>credentials_ip</li><li>email</li><li>domain</li><li>hash_type</li><li>display_name</li><li>full_name</li><li>user_ip</li><li>phone_number</li><li>company</li><li>job_position</li><li>file.name</li><li>file.complete_data_set</li><li>file.download_urls</li><li>location.postal_code</li><li>location.city</li><li>location.state</li><li>location.federal_district</li><li>location.federal_admin_region</li><li>location.country_code</li><li>social.twitter_id</li><li>social.facebook_id</li><li>social.vk_id</li><li>social.vk_token</li><li>social.aim_id</li><li>social.icq_id</li><li>social.msn_id</li><li>social.instagram_id</li><li>social.skype_id</li><li>financial.credit_card</li><li>financial.bank_account</li><li>financial.crypto_currency_addresses</li><li>login_id</li><li>credential_status</li><li>_all</li><li>bot.operating_system.hardware_id</li><li>bot.bot_id</li></ul> |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
-| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Starting index of overall result set from which to return ids. |
+| __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
 | __sort__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | The property to sort by. Either `created_date` or `updated_date`. (Example: `updated_date|desc`) |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="60"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
@@ -2223,7 +2223,7 @@ Query notifications exposed data records based on provided criteria. Use the IDs
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.recon import Recon
+from falconpy import Recon
 
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
