@@ -99,6 +99,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 <a name="getComplianceV1"><!-- Legacy OpID Redirect -->
 <a name="getcompliancev1"><!-- Legacy OpID Redirect -->
 
@@ -177,6 +179,8 @@ response = falcon.command("getAuditV1")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### getAssessmentsByScoreV1
 Get Zero Trust Assessment data for one or more hosts by providing a customer ID (CID) and a range of scores.
