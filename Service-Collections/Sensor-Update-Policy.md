@@ -122,6 +122,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryCombinedSensorUpdateBuilds
 Retrieve available builds for use with Sensor Update Policies
 
@@ -199,6 +201,7 @@ response = falcon.command("queryCombinedSensorUpdateBuilds", platform="string", 
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryCombinedSensorUpdateKernels
 Retrieve kernel compatibility info for Sensor Update Builds
@@ -281,6 +284,8 @@ response = falcon.command("queryCombinedSensorUpdateKernels",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryCombinedSensorUpdatePolicyMembers
 Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of host details which match the filter criteria
@@ -388,6 +393,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryCombinedSensorUpdatePolicies
 Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
@@ -490,6 +497,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryCombinedSensorUpdatePoliciesV2
 Search for Sensor Update Policies with additional support for uninstall protection in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policies which match the filter criteria
 
@@ -591,6 +600,8 @@ response = falcon.command("queryCombinedSensorUpdatePoliciesV2",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### performSensorUpdatePoliciesAction
 Perform the specified action on the Sensor Update Policies specified in the request
@@ -697,6 +708,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### setSensorUpdatePoliciesPrecedence
 Sets the precedence of Sensor Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
@@ -779,6 +792,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getSensorUpdatePolicies
 Retrieve a set of Sensor Update Policies by specifying their IDs
 
@@ -854,6 +869,8 @@ response = falcon.command("getSensorUpdatePolicies", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createSensorUpdatePolicies
 Create Sensor Update Policies by specifying details about the policy to create
@@ -950,6 +967,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteSensorUpdatePolicies
 Delete a set of Sensor Update Policies by specifying their IDs
 
@@ -1025,6 +1044,8 @@ response = falcon.command("deleteSensorUpdatePolicies", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateSensorUpdatePolicies
 Update Sensor Update Policies by specifying the ID of the policy and details to update
@@ -1121,6 +1142,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getSensorUpdatePoliciesV2
 Retrieve a set of Sensor Update Policies with additional support for uninstall protection by specifying their IDs
 
@@ -1196,6 +1219,8 @@ response = falcon.command("getSensorUpdatePoliciesV2", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createSensorUpdatePoliciesV2
 Create Sensor Update Policies by specifying details about the policy to create with additional support for uninstall protection
@@ -1419,6 +1444,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### updateSensorUpdatePoliciesV2
 Update Sensor Update Policies by specifying the ID of the policy and details to update with additional support for uninstall protection
 
@@ -1641,6 +1668,7 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### querySensorUpdateKernelsDistinct
 Retrieve kernel compatibility info for Sensor Update Builds
@@ -1727,6 +1755,8 @@ response = falcon.command("querySensorUpdateKernelsDistinct",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### querySensorUpdatePolicyMembers
 Search for members of a Sensor Update Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
@@ -1833,6 +1863,8 @@ response = falcon.command("querySensorUpdatePolicyMembers",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### querySensorUpdatePolicies
 Search for Sensor Update Policies in your environment by providing a FQL filter and paging details. Returns a set of Sensor Update Policy IDs which match the filter criteria
