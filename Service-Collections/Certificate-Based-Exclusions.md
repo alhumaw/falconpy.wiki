@@ -10,12 +10,12 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[cb_exclusions_get_v1](#cb_exclusions_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_exclusions](#cb_exclusions_get_v1)</td></tr></table> | Find all exclusion IDs matching the query with filter |
-| <table><tr><td colspan='2'>__[cb_exclusions_create_v1](#cb_exclusions_create_v1)__</td></tr><tr><td>PEP8</td><td>[create_exclusions](#cb_exclusions_create_v1)</td></tr></table> | Create new Certificate Based Exclusions. |
-| <table><tr><td colspan='2'>__[cb_exclusions_delete_v1](#cb_exclusions_delete_v1)__</td></tr><tr><td>PEP8</td><td>[delete_exclusions](#cb_exclusions_delete_v1)</td></tr></table> | Delete the exclusions by id |
-| <table><tr><td colspan='2'>__[cb_exclusions_update_v1](#cb_exclusions_update_v1)__</td></tr><tr><td>PEP8</td><td>[update_exclusions](#cb_exclusions_update_v1)</td></tr></table> | Updates existing Certificate Based Exclusions |
-| <table><tr><td colspan='2'>__[certificates_get_v1](#certificates_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_certificates](#certificates_get_v1)</td></tr></table> | Retrieves certificate signing information for a file |
-| <table><tr><td colspan='2'>__[cb_exclusions_query_v1](#cb_exclusions_query_v1)__</td></tr><tr><td>PEP8</td><td>[query_certificates](#cb_exclusions_query_v1)</td></tr></table> | Search for cert-based exclusions. |
+| <table><tr><td colspan='2'>__[cb_exclusions_get_v1](#cb_exclusions_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_exclusions](#cb_exclusions_get_v1)</td></tr></table> | Find all exclusion IDs matching the query with filter |
+| <table><tr><td colspan='2'>__[cb_exclusions_create_v1](#cb_exclusions_create_v1)__</td></tr><tr><td>PEP 8</td><td>[create_exclusions](#cb_exclusions_create_v1)</td></tr></table> | Create new Certificate Based Exclusions. |
+| <table><tr><td colspan='2'>__[cb_exclusions_delete_v1](#cb_exclusions_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_exclusions](#cb_exclusions_delete_v1)</td></tr></table> | Delete the exclusions by id |
+| <table><tr><td colspan='2'>__[cb_exclusions_update_v1](#cb_exclusions_update_v1)__</td></tr><tr><td>PEP 8</td><td>[update_exclusions](#cb_exclusions_update_v1)</td></tr></table> | Updates existing Certificate Based Exclusions |
+| <table><tr><td colspan='2'>__[certificates_get_v1](#certificates_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_certificates](#certificates_get_v1)</td></tr></table> | Retrieves certificate signing information for a file |
+| <table><tr><td colspan='2'>__[cb_exclusions_query_v1](#cb_exclusions_query_v1)__</td></tr><tr><td>PEP 8</td><td>[query_certificates](#cb_exclusions_query_v1)</td></tr></table> | Search for cert-based exclusions. |
 
 #### Passing credentials
 > **WARNING**
@@ -56,6 +56,7 @@ Find all exclusion IDs matching the query with filter.
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -71,6 +72,7 @@ print(response)
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -86,6 +88,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -147,6 +150,7 @@ Create new Certificate Based Exclusions.
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -180,6 +184,7 @@ print(response)
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -213,6 +218,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -289,6 +295,7 @@ Delete the exclusions by ID.
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -304,6 +311,7 @@ print(response)
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -319,6 +327,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -384,6 +393,7 @@ Updates existing Certificate Based Exclusions.
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -417,6 +427,7 @@ print(response)
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -450,6 +461,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -521,6 +533,7 @@ Retrieves certificate signing information for a file
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -536,6 +549,7 @@ print(response)
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -551,6 +565,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -598,6 +613,7 @@ Search for cert-based exclusions.
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -615,6 +631,7 @@ print(response)
 ```python
 from falconpy import CertificateBasedExclusions
 
+# Do not hardcode API credentials!
 falcon = CertificateBasedExclusions(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -632,6 +649,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
