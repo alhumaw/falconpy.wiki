@@ -10,8 +10,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[entities_states_v1](#entities_states_v1)__</td></tr><tr><td>PEP8</td><td>[get_states](#entities_states_v1)</td></tr></table> | Retrieve the host content state for a number of ids between 1 and 100. |
-| <table><tr><td colspan='2'>__[queries_states_v1](#queries_states_v1)__</td></tr><tr><td>PEP8</td><td>[query_states](#queries_states_v1)</td></tr></table> | Query for the content state of the host. |
+| <table><tr><td colspan='2'>__[entities_states_v1](#entities_states_v1)__</td></tr><tr><td>PEP 8</td><td>[get_states](#entities_states_v1)</td></tr></table> | Retrieve the host content state for a number of ids between 1 and 100. |
+| <table><tr><td colspan='2'>__[queries_states_v1](#queries_states_v1)__</td></tr><tr><td>PEP 8</td><td>[query_states](#queries_states_v1)</td></tr></table> | Query for the content state of the host. |
 
 #### Passing credentials
 > **WARNING**
@@ -52,6 +52,7 @@ Retrieve the host content state for a number of IDs between 1 and 100.
 ```python
 from falconpy import DeviceContent
 
+# Do not hardcode API credentials!
 falcon = DeviceContent(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -68,6 +69,7 @@ print(response)
 ```python
 from falconpy import DeviceContent
 
+# Do not hardcode API credentials!
 falcon = DeviceContent(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -84,6 +86,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -94,6 +97,8 @@ response = falcon.command("entities_states_v1", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_states_v1
 Query for the content state of the host.
@@ -129,6 +134,7 @@ Query for the content state of the host.
 ```python
 from falconpy import DeviceContent
 
+# Do not hardcode API credentials!
 falcon = DeviceContent(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -146,6 +152,7 @@ print(response)
 ```python
 from falconpy import DeviceContent
 
+# Do not hardcode API credentials!
 falcon = DeviceContent(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -163,6 +170,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
