@@ -13,14 +13,14 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ArchiveListV1](#archivelistv1)__</td></tr><tr><td>PEP8</td><td>[list_archive](#archivelistv1)</td></tr></table> | Retrieves the archives files in chunks. |
-| <table><tr><td colspan='2'>__[ArchiveGetV1](#archivegetv1)__</td></tr><tr><td>PEP8</td><td>[get_archive](#archivegetv1)</td></tr></table> | Retrieves the archives upload operation statuses. Status `done` means that archive was processed successfully. Status `error` means that archive was not processed successfully. |
-| <table><tr><td colspan='2'>__[ArchiveUploadV1](#archiveuploadv1)__</td></tr><tr><td>PEP8</td><td>[upload_archive_v1](#archiveuploadv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Uploads an archive and extracts files list from it. Operation is asynchronous use [`ArchiveGet`](#archivegetv1) to check the status. After uploading, use [`ExtractionCreateV1`](#extractioncreatev1) to copy the file to internal storage making it available for content analysis. |
-| <table><tr><td colspan='2'>__[ArchiveDeleteV1](#archivedeletev1)__</td></tr><tr><td>PEP8</td><td>[delete_archive](#archivedeletev1)</td></tr></table> | Delete an archive that was uploaded previously |
-| <table><tr><td colspan='2'>__[ArchiveUploadV2](#archiveuploadv2)__</td></tr><tr><td>PEP8</td><td>[upload_archive](#archiveuploadv2)</td></tr></table> | Uploads an archive and extracts files list from it. Operation is asynchronous use [`ArchiveGet`](#archivegetv1) to check the status. After uploading, use [`ExtractionCreateV1`](#extractioncreatev1) to copy the file to internal storage making it available for content analysis. |
-| <table><tr><td colspan='2'>__[ExtractionListV1](#extractionlistv1)__</td></tr><tr><td>PEP8</td><td>[list_extraction](#extractionlistv1)</td></tr></table> | Retrieves the files extractions in chunks. Status `done` means that all files were processed successfully. Status `error` means that at least one of the file could not be processed. |
-| <table><tr><td colspan='2'>__[ExtractionGetV1](#extractiongetv1)__</td></tr><tr><td>PEP8</td><td>[get_extraction](#extractiongetv1)</td></tr></table> | Retrieves the files extraction operation statuses. Status `done` means that all files were processed successfully. Status `error` means that at least one of the file could not be processed. |
-| <table><tr><td colspan='2'>__[ExtractionCreateV1](#extractioncreatev1)__</td></tr><tr><td>PEP8</td><td>[create_extraction](#extractioncreatev1)</td></tr></table> | Extracts files from an uploaded archive and copies them to internal storage making it available for content analysis. |
+| <table><tr><td colspan='2'>__[ArchiveListV1](#archivelistv1)__</td></tr><tr><td>PEP 8</td><td>[list_archive](#archivelistv1)</td></tr></table> | Retrieves the archives files in chunks. |
+| <table><tr><td colspan='2'>__[ArchiveGetV1](#archivegetv1)__</td></tr><tr><td>PEP 8</td><td>[get_archive](#archivegetv1)</td></tr></table> | Retrieves the archives upload operation statuses. Status `done` means that archive was processed successfully. Status `error` means that archive was not processed successfully. |
+| <table><tr><td colspan='2'>__[ArchiveUploadV1](#archiveuploadv1)__</td></tr><tr><td>PEP 8</td><td>[upload_archive_v1](#archiveuploadv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Uploads an archive and extracts files list from it. Operation is asynchronous use [`ArchiveGet`](#archivegetv1) to check the status. After uploading, use [`ExtractionCreateV1`](#extractioncreatev1) to copy the file to internal storage making it available for content analysis. |
+| <table><tr><td colspan='2'>__[ArchiveDeleteV1](#archivedeletev1)__</td></tr><tr><td>PEP 8</td><td>[delete_archive](#archivedeletev1)</td></tr></table> | Delete an archive that was uploaded previously |
+| <table><tr><td colspan='2'>__[ArchiveUploadV2](#archiveuploadv2)__</td></tr><tr><td>PEP 8</td><td>[upload_archive](#archiveuploadv2)</td></tr></table> | Uploads an archive and extracts files list from it. Operation is asynchronous use [`ArchiveGet`](#archivegetv1) to check the status. After uploading, use [`ExtractionCreateV1`](#extractioncreatev1) to copy the file to internal storage making it available for content analysis. |
+| <table><tr><td colspan='2'>__[ExtractionListV1](#extractionlistv1)__</td></tr><tr><td>PEP 8</td><td>[list_extraction](#extractionlistv1)</td></tr></table> | Retrieves the files extractions in chunks. Status `done` means that all files were processed successfully. Status `error` means that at least one of the file could not be processed. |
+| <table><tr><td colspan='2'>__[ExtractionGetV1](#extractiongetv1)__</td></tr><tr><td>PEP 8</td><td>[get_extraction](#extractiongetv1)</td></tr></table> | Retrieves the files extraction operation statuses. Status `done` means that all files were processed successfully. Status `error` means that at least one of the file could not be processed. |
+| <table><tr><td colspan='2'>__[ExtractionCreateV1](#extractioncreatev1)__</td></tr><tr><td>PEP 8</td><td>[create_extraction](#extractioncreatev1)</td></tr></table> | Extracts files from an uploaded archive and copies them to internal storage making it available for content analysis. |
 | <table><tr><td colspan='2'>__[GetSampleV3](#getsamplev3)__</td></tr><tr><td>PEP 8</td><td>[get_sample](#getsamplev3)</td></tr></table> | Retrieves the file associated with the given ID (SHA256). |
 | <table><tr><td colspan='2'>__[UploadSampleV3](#uploadsamplev3)__</td></tr><tr><td>PEP 8</td><td>[upload_sample](#uploadsamplev3)</td></tr></table> | Upload a file for further cloud analysis. After uploading, call the specific analysis API endpoint. |
 | <table><tr><td colspan='2'>__[DeleteSampleV3](#deletesamplev3)__</td></tr><tr><td>PEP 8</td><td>[delete_sample](#deletesamplev3)</td></tr></table> | Removes a sample, including file, meta and submissions from the collection. |
@@ -63,8 +63,9 @@ Retrieves the archives files in chunks.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sample_uploads import SampleUploads
+from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -82,6 +83,7 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -99,6 +101,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -144,8 +147,9 @@ Retrieves the archives upload operation statuses. Status `done` means that archi
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sample_uploads import SampleUploads
+from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -160,6 +164,7 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -174,6 +179,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -220,8 +226,9 @@ Uploads an archive and extracts files list from it. Operation is asynchronous us
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sample_uploads import SampleUploads
+from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -229,12 +236,12 @@ falcon = SampleUploads(client_id=CLIENT_ID,
 FILENAME = 'test_file.ext'
 PAYLOAD = open(FILENAME, 'rb').read()
 
-response = falcon.ArchiveUploadV1(name="string",
-                                  password="string",
-                                  is_confidential=boolean,
-                                  comment="string",
-                                  file_data=PAYLOAD
-                                  )
+response = falcon.upload_archive_v1(name="string",
+                                    password="string",
+                                    is_confidential=boolean,
+                                    comment="string",
+                                    file_data=PAYLOAD
+                                    )
 
 print(response)
 ```
@@ -244,6 +251,7 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -266,6 +274,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -314,8 +323,9 @@ Delete an archive that was uploaded previously
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sample_uploads import SampleUploads
+from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -330,6 +340,7 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -344,6 +355,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -390,8 +402,9 @@ Uploads an archive and extracts files list from it. Operation is asynchronous us
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sample_uploads import SampleUploads
+from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -416,6 +429,7 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -440,6 +454,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -492,8 +507,9 @@ Retrieves the files extractions in chunks. Status `done` means that all files we
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sample_uploads import SampleUploads
+from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -511,6 +527,7 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -528,6 +545,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -573,8 +591,9 @@ Retrieves the files extraction operation statuses. Status `done` means that all 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sample_uploads import SampleUploads
+from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -589,6 +608,7 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -603,6 +623,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -646,8 +667,9 @@ Extracts files from an uploaded archive and copies them to internal storage maki
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.sample_uploads import SampleUploads
+from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -671,6 +693,7 @@ print(response)
 ```python
 from falconpy import SampleUploads
 
+# Do not hardcode API credentials!
 falcon = SampleUploads(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -694,6 +717,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
