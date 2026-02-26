@@ -62,6 +62,7 @@ Retrieve a list of OCI tenancies with support for FQL filtering, sorting, and pa
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -80,6 +81,7 @@ print(response)
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -98,6 +100,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -111,6 +114,8 @@ response = falcon.command("cloud_security_registration_oci_get_account",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_security_registration_oci_rotate_key
 Refresh key for the OCI tenancy.
@@ -142,6 +147,7 @@ Refresh key for the OCI tenancy.
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -156,6 +162,7 @@ print(response)
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -170,6 +177,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -186,6 +194,8 @@ response = falcon.command("cloud_security_registration_oci_rotate_key", body=bod
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_security_registration_oci_validate_tenancy
 Validate the OCI account in CSPM for a provided CID. For internal clients only.
@@ -219,6 +229,7 @@ Validate the OCI account in CSPM for a provided CID. For internal clients only.
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -242,6 +253,7 @@ print(response)
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -265,6 +277,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -289,6 +302,8 @@ response = falcon.command("cloud_security_registration_oci_validate_tenancy", bo
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_security_registration_oci_create_account
 Create OCI tenancy account in CSPM
@@ -327,6 +342,7 @@ Create OCI tenancy account in CSPM
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -356,6 +372,7 @@ print(response)
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -385,6 +402,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -421,6 +439,8 @@ response = falcon.command("cloud_security_registration_oci_create_account", body
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### cloud_security_registration_oci_delete_account
 Delete an existing OCI tenancy in CSPM.
 
@@ -452,6 +472,7 @@ Delete an existing OCI tenancy in CSPM.
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -468,6 +489,7 @@ print(response)
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -484,6 +506,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -494,6 +517,8 @@ response = falcon.command("cloud_security_registration_oci_delete_account", ids=
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_security_registration_oci_update_account
 Update an existing OCI account.
@@ -534,6 +559,7 @@ Update an existing OCI account.
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -565,6 +591,7 @@ print(response)
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -596,6 +623,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -634,6 +662,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### cloud_security_registration_oci_download_script
 Retrieve script to create resources in tenancy OCID.
 
@@ -667,6 +697,7 @@ Retrieve script to create resources in tenancy OCID.
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -683,6 +714,7 @@ print(response)
 ```python
 from falconpy import CloudOCIRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudOCIRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -699,6 +731,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
