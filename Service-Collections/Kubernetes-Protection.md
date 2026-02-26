@@ -10,53 +10,53 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadClustersByDateRangeCount](#readclustersbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_clusters_by_date_range](#readclustersbydaterangecount)</td></tr></table> | Retrieve clusters by date range counts |
-| <table><tr><td colspan='2'>__[ReadClustersByKubernetesVersionCount](#readclustersbykubernetesversioncount)__</td></tr><tr><td>PEP8</td><td>[read_clusters_by_version](#readclustersbykubernetesversioncount)</td></tr></table> | Bucket clusters by kubernetes version |
-| <table><tr><td colspan='2'>__[ReadClustersByStatusCount](#readclustersbystatuscount)__</td></tr><tr><td>PEP8</td><td>[read_clusters_by_status](#readclustersbystatuscount)</td></tr></table> | Bucket clusters by status |
-| <table><tr><td colspan='2'>__[ReadClusterCount](#readclustercount)__</td></tr><tr><td>PEP8</td><td>[read_cluster_count](#readclustercount)</td></tr></table> | Retrieve cluster counts |
-| <table><tr><td colspan='2'>__[ReadContainersByDateRangeCount](#readcontainersbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_containers_by_date_range](#readcontainersbydaterangecount)</td></tr></table> | Retrieve containers by date range counts |
-| <table><tr><td colspan='2'>__[ReadContainerCountByRegistry](#readcontainercountbyregistry)__</td></tr><tr><td>PEP8</td><td>[read_containers_by_registry](#readcontainercountbyregistry)</td></tr></table> | Retrieve top container image registries |
-| <table><tr><td colspan='2'>__[FindContainersCountAffectedByZeroDayVulnerabilities](#findcontainerscountaffectedbyzerodayvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[read_zero_day_affected_counts](#findcontainerscountaffectedbyzerodayvulnerabilities)</td></tr></table> | Retrieve containers count affected by zero day vulnerabilities |
-| <table><tr><td colspan='2'>__[ReadVulnerableContainerImageCount](#readvulnerablecontainerimagecount)__</td></tr><tr><td>PEP8</td><td>[read_vulnerable_container_count](#readvulnerablecontainerimagecount)</td></tr></table> | Retrieve count of vulnerable images running on containers |
-| <table><tr><td colspan='2'>__[ReadContainerCount](#readcontainercount)__</td></tr><tr><td>PEP8</td><td>[read_container_counts](#readcontainercount)</td></tr></table> | Retrieve container counts |
-| <table><tr><td colspan='2'>__[FindContainersByContainerRunTimeVersion](#findcontainersbycontainerruntimeversion)__</td></tr><tr><td>PEP8</td><td>[find_containers_by_runtime_version](#findcontainersbycontainerruntimeversion)</td></tr></table> | Retrieve containers by container_runtime_version |
-| <table><tr><td colspan='2'>__[GroupContainersByManaged](#groupcontainersbymanaged)__</td></tr><tr><td>PEP8</td><td>[group_managed_containers](#groupcontainersbymanaged)</td></tr></table> | Group the containers by Managed |
-| <table><tr><td colspan='2'>__[ReadContainerImageDetectionsCountByDate](#readcontainerimagedetectionscountbydate)__</td></tr><tr><td>PEP8</td><td>[read_detections_count_by_date](#readcontainerimagedetectionscountbydate)</td></tr></table> | Retrieve count of image assessment detections on running containers over a period of time |
-| <table><tr><td colspan='2'>__[ReadContainerImagesByState](#readcontainerimagesbystate)__</td></tr><tr><td>PEP8</td><td>[read_images_by_state](#readcontainerimagesbystate)</td></tr></table> | Retrieve count of image states running on containers |
-| <table><tr><td colspan='2'>__[ReadContainersSensorCoverage](#readcontainerssensorcoverage)__</td></tr><tr><td>PEP8</td><td>[read_sensor_coverage](#readcontainerssensorcoverage)</td></tr></table> | Bucket containers by agent type and calculate sensor coverage |
-| <table><tr><td colspan='2'>__[ReadContainerVulnerabilitiesBySeverityCount](#readcontainervulnerabilitiesbyseveritycount)__</td></tr><tr><td>PEP8</td><td>[read_vulnerability_counts_by_severity](#readcontainervulnerabilitiesbyseveritycount)</td></tr></table> | Retrieve container vulnerabilities by severity counts |
-| <table><tr><td colspan='2'>__[ReadDeploymentsByDateRangeCount](#readdeploymentsbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_deployment_counts_by_date_range](#readdeploymentsbydaterangecount)</td></tr></table> | Retrieve deployments by date range counts |
-| <table><tr><td colspan='2'>__[ReadDeploymentCount](#readdeploymentcount)__</td></tr><tr><td>PEP8</td><td>[read_deployment_count](#readdeploymentcount)</td></tr></table> | Retrieve deployment counts |
-| <table><tr><td colspan='2'>__[ReadClusterEnrichment](#readclusterenrichment)__</td></tr><tr><td>PEP8</td><td>[read_cluster_enrichment](#readclusterenrichment)</td></tr></table> | Retrieve cluster enrichment data |
-| <table><tr><td colspan='2'>__[ReadContainerEnrichment](#readcontainerenrichment)__</td></tr><tr><td>PEP8</td><td>[read_container_enrichment](#readcontainerenrichment)</td></tr></table> | Retrieve container enrichment data |
-| <table><tr><td colspan='2'>__[ReadPodEnrichment](#readpodenrichment)__</td></tr><tr><td>PEP8</td><td>[read_pod_enrichment](#readpodenrichment)</td></tr></table> | Retrieve pod enrichment data |
-| <table><tr><td colspan='2'>__[ReadDeploymentEnrichment](#readdeploymentenrichment)__</td></tr><tr><td>PEP8</td><td>[read_deployment_enrichment](#readdeploymentenrichment)</td></tr></table> | Retrieve deployment enrichment data |
-| <table><tr><td colspan='2'>__[ReadNodeEnrichment](#readnodeenrichment)__</td></tr><tr><td>PEP8</td><td>[read_node_enrichment](#readnodeenrichment)</td></tr></table> | Retrieve node enrichment data |
-| <table><tr><td colspan='2'>__[ReadDistinctContainerImageCount](#readdistinctcontainerimagecount)__</td></tr><tr><td>PEP8</td><td>[read_distinct_image_count](#readdistinctcontainerimagecount)</td></tr></table> | Retrieve count of distinct images running on containers |
-| <table><tr><td colspan='2'>__[ReadContainerImagesByMostUsed](#readcontainerimagesbymostused)__</td></tr><tr><td>PEP8</td><td>[read_images_by_most_used](#readcontainerimagesbymostused)</td></tr></table> | Bucket container by image-digest |
-| <table><tr><td colspan='2'>__[ReadKubernetesIomByDateRange](#readkubernetesiombydaterange)__</td></tr><tr><td>PEP8</td><td>[read_iom_count_by_date_range](#readkubernetesiombydaterange)</td></tr></table> | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
-| <table><tr><td colspan='2'>__[ReadKubernetesIomCount](#readkubernetesiomcount)__</td></tr><tr><td>PEP8</td><td>[read_iom_count](#readkubernetesiomcount)</td></tr></table> | Returns the total count of Kubernetes IOMs over the past seven days |
-| <table><tr><td colspan='2'>__[ReadNamespacesByDateRangeCount](#readnamespacesbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_namespaces_by_date_range_count](#readnamespacesbydaterangecount)</td></tr></table> | Retrieve namespaces by date range counts |
-| <table><tr><td colspan='2'>__[ReadNamespaceCount](#readnamespacecount)__</td></tr><tr><td>PEP8</td><td>[read_namespace_count](#readnamespacecount)</td></tr></table> | Retrieve namespace counts |
-| <table><tr><td colspan='2'>__[ReadNodesByCloudCount](#readnodesbycloudcount)__</td></tr><tr><td>PEP8</td><td>[read_node_counts_by_cloud](#readnodesbycloudcount)</td></tr></table> | Bucket nodes by cloud providers |
-| <table><tr><td colspan='2'>__[ReadNodesByContainerEngineVersionCount](#readnodesbycontainerengineversioncount)__</td></tr><tr><td>PEP8</td><td>[read_nodes_by_container_engine_version](#readnodesbycontainerengineversioncount)</td></tr></table> | Bucket nodes by their container engine version |
-| <table><tr><td colspan='2'>__[ReadNodesByDateRangeCount](#readnodesbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_node_counts_by_date_range](#readnodesbydaterangecount)</td></tr></table> | Retrieve nodes by date range counts |
-| <table><tr><td colspan='2'>__[ReadNodeCount](#readnodecount)__</td></tr><tr><td>PEP8</td><td>[read_node_count](#readnodecount) or [read_node_counts](#readnodecount)</td></tr></table> | Retrieve node counts |
-| <table><tr><td colspan='2'>__[ReadPodsByDateRangeCount](#readpodsbydaterangecount)__</td></tr><tr><td>PEP8</td><td>[read_pod_counts_by_date_range](#readpodsbydaterangecount)</td></tr></table> | Retrieve pods by date range counts |
-| <table><tr><td colspan='2'>__[ReadPodCount](#readpodcount)__</td></tr><tr><td>PEP8</td><td>[read_pod_counts](#readpodcount)</td></tr></table> | Retrieve pod counts |
-| <table><tr><td colspan='2'>__[ReadClusterCombined](#readclustercombined)__</td></tr><tr><td>PEP8</td><td>[read_clusters_combined](#readclustercombined)</td></tr></table> | Retrieve kubernetes clusters identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadClusterCombinedV2](#readclustercombinedv2)__</td></tr><tr><td>PEP8</td><td>[read_clusters_combined_v2](#readclustercombinedv2)</td></tr></table> | Retrieve kubernetes clusters identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadRunningContainerImages](#readrunningcontainerimages)__</td></tr><tr><td>PEP8</td><td>[read_running_images](#readrunningcontainerimages)</td></tr></table> | Retrieve images on running containers |
-| <table><tr><td colspan='2'>__[ReadContainerCombined](#readcontainercombined)__</td></tr><tr><td>PEP8</td><td>[read_containers_combined](#readcontainercombined)</td></tr></table> | Retrieve containers identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadDeploymentCombined](#readdeploymentcombined)__</td></tr><tr><td>PEP8</td><td>[read_deployments_combined](#readdeploymentcombined)</td></tr></table> | Retrieve kubernetes deployments identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[SearchAndReadKubernetesIomEntities](#searchandreadkubernetesiomentities)__</td></tr><tr><td>PEP8</td><td>[search_and_read_ioms](#searchandreadkubernetesiomentities)</td></tr></table> | Search Kubernetes IOM by the provided search criteria |
-| <table><tr><td colspan='2'>__[ReadNodeCombined](#readnodecombined)__</td></tr><tr><td>PEP8</td><td>[read_nodes_combined](#readnodecombined)</td></tr></table> | Retrieve kubernetes nodes identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadPodCombined](#readpodcombined)__</td></tr><tr><td>PEP8</td><td>[read_pods_combined](#readpodcombined)</td></tr></table> | Retrieve kubernetes pods identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadKubernetesIomEntities](#readkubernetesiomentities)__</td></tr><tr><td>PEP8</td><td>[read_iom_entities](#readkubernetesiomentities)</td></tr></table> | Retrieve Kubernetes IOM entities identified by the provided IDs |
-| <table><tr><td colspan='2'>__[SearchKubernetesIoms](#searchkubernetesioms)__</td></tr><tr><td>PEP8</td><td>[search_ioms](#searchkubernetesioms)</td></tr></table> | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
-| <table><tr><td colspan='2'>__[GetAWSAccountsMixin0](#getawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccountsmixin0)</td></tr></table> | Provides a list of AWS accounts. |
+| <table><tr><td colspan='2'>__[ReadClustersByDateRangeCount](#readclustersbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_by_date_range](#readclustersbydaterangecount)</td></tr></table> | Retrieve clusters by date range counts |
+| <table><tr><td colspan='2'>__[ReadClustersByKubernetesVersionCount](#readclustersbykubernetesversioncount)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_by_version](#readclustersbykubernetesversioncount)</td></tr></table> | Bucket clusters by kubernetes version |
+| <table><tr><td colspan='2'>__[ReadClustersByStatusCount](#readclustersbystatuscount)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_by_status](#readclustersbystatuscount)</td></tr></table> | Bucket clusters by status |
+| <table><tr><td colspan='2'>__[ReadClusterCount](#readclustercount)__</td></tr><tr><td>PEP 8</td><td>[read_cluster_count](#readclustercount)</td></tr></table> | Retrieve cluster counts |
+| <table><tr><td colspan='2'>__[ReadContainersByDateRangeCount](#readcontainersbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_containers_by_date_range](#readcontainersbydaterangecount)</td></tr></table> | Retrieve containers by date range counts |
+| <table><tr><td colspan='2'>__[ReadContainerCountByRegistry](#readcontainercountbyregistry)__</td></tr><tr><td>PEP 8</td><td>[read_containers_by_registry](#readcontainercountbyregistry)</td></tr></table> | Retrieve top container image registries |
+| <table><tr><td colspan='2'>__[FindContainersCountAffectedByZeroDayVulnerabilities](#findcontainerscountaffectedbyzerodayvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[read_zero_day_affected_counts](#findcontainerscountaffectedbyzerodayvulnerabilities)</td></tr></table> | Retrieve containers count affected by zero day vulnerabilities |
+| <table><tr><td colspan='2'>__[ReadVulnerableContainerImageCount](#readvulnerablecontainerimagecount)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerable_container_count](#readvulnerablecontainerimagecount)</td></tr></table> | Retrieve count of vulnerable images running on containers |
+| <table><tr><td colspan='2'>__[ReadContainerCount](#readcontainercount)__</td></tr><tr><td>PEP 8</td><td>[read_container_counts](#readcontainercount)</td></tr></table> | Retrieve container counts |
+| <table><tr><td colspan='2'>__[FindContainersByContainerRunTimeVersion](#findcontainersbycontainerruntimeversion)__</td></tr><tr><td>PEP 8</td><td>[find_containers_by_runtime_version](#findcontainersbycontainerruntimeversion)</td></tr></table> | Retrieve containers by container_runtime_version |
+| <table><tr><td colspan='2'>__[GroupContainersByManaged](#groupcontainersbymanaged)__</td></tr><tr><td>PEP 8</td><td>[group_managed_containers](#groupcontainersbymanaged)</td></tr></table> | Group the containers by Managed |
+| <table><tr><td colspan='2'>__[ReadContainerImageDetectionsCountByDate](#readcontainerimagedetectionscountbydate)__</td></tr><tr><td>PEP 8</td><td>[read_detections_count_by_date](#readcontainerimagedetectionscountbydate)</td></tr></table> | Retrieve count of image assessment detections on running containers over a period of time |
+| <table><tr><td colspan='2'>__[ReadContainerImagesByState](#readcontainerimagesbystate)__</td></tr><tr><td>PEP 8</td><td>[read_images_by_state](#readcontainerimagesbystate)</td></tr></table> | Retrieve count of image states running on containers |
+| <table><tr><td colspan='2'>__[ReadContainersSensorCoverage](#readcontainerssensorcoverage)__</td></tr><tr><td>PEP 8</td><td>[read_sensor_coverage](#readcontainerssensorcoverage)</td></tr></table> | Bucket containers by agent type and calculate sensor coverage |
+| <table><tr><td colspan='2'>__[ReadContainerVulnerabilitiesBySeverityCount](#readcontainervulnerabilitiesbyseveritycount)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerability_counts_by_severity](#readcontainervulnerabilitiesbyseveritycount)</td></tr></table> | Retrieve container vulnerabilities by severity counts |
+| <table><tr><td colspan='2'>__[ReadDeploymentsByDateRangeCount](#readdeploymentsbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_deployment_counts_by_date_range](#readdeploymentsbydaterangecount)</td></tr></table> | Retrieve deployments by date range counts |
+| <table><tr><td colspan='2'>__[ReadDeploymentCount](#readdeploymentcount)__</td></tr><tr><td>PEP 8</td><td>[read_deployment_count](#readdeploymentcount)</td></tr></table> | Retrieve deployment counts |
+| <table><tr><td colspan='2'>__[ReadClusterEnrichment](#readclusterenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_cluster_enrichment](#readclusterenrichment)</td></tr></table> | Retrieve cluster enrichment data |
+| <table><tr><td colspan='2'>__[ReadContainerEnrichment](#readcontainerenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_container_enrichment](#readcontainerenrichment)</td></tr></table> | Retrieve container enrichment data |
+| <table><tr><td colspan='2'>__[ReadPodEnrichment](#readpodenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_pod_enrichment](#readpodenrichment)</td></tr></table> | Retrieve pod enrichment data |
+| <table><tr><td colspan='2'>__[ReadDeploymentEnrichment](#readdeploymentenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_deployment_enrichment](#readdeploymentenrichment)</td></tr></table> | Retrieve deployment enrichment data |
+| <table><tr><td colspan='2'>__[ReadNodeEnrichment](#readnodeenrichment)__</td></tr><tr><td>PEP 8</td><td>[read_node_enrichment](#readnodeenrichment)</td></tr></table> | Retrieve node enrichment data |
+| <table><tr><td colspan='2'>__[ReadDistinctContainerImageCount](#readdistinctcontainerimagecount)__</td></tr><tr><td>PEP 8</td><td>[read_distinct_image_count](#readdistinctcontainerimagecount)</td></tr></table> | Retrieve count of distinct images running on containers |
+| <table><tr><td colspan='2'>__[ReadContainerImagesByMostUsed](#readcontainerimagesbymostused)__</td></tr><tr><td>PEP 8</td><td>[read_images_by_most_used](#readcontainerimagesbymostused)</td></tr></table> | Bucket container by image-digest |
+| <table><tr><td colspan='2'>__[ReadKubernetesIomByDateRange](#readkubernetesiombydaterange)__</td></tr><tr><td>PEP 8</td><td>[read_iom_count_by_date_range](#readkubernetesiombydaterange)</td></tr></table> | Returns the count of Kubernetes IOMs by the date. by default it's for 7 days. |
+| <table><tr><td colspan='2'>__[ReadKubernetesIomCount](#readkubernetesiomcount)__</td></tr><tr><td>PEP 8</td><td>[read_iom_count](#readkubernetesiomcount)</td></tr></table> | Returns the total count of Kubernetes IOMs over the past seven days |
+| <table><tr><td colspan='2'>__[ReadNamespacesByDateRangeCount](#readnamespacesbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_namespaces_by_date_range_count](#readnamespacesbydaterangecount)</td></tr></table> | Retrieve namespaces by date range counts |
+| <table><tr><td colspan='2'>__[ReadNamespaceCount](#readnamespacecount)__</td></tr><tr><td>PEP 8</td><td>[read_namespace_count](#readnamespacecount)</td></tr></table> | Retrieve namespace counts |
+| <table><tr><td colspan='2'>__[ReadNodesByCloudCount](#readnodesbycloudcount)__</td></tr><tr><td>PEP 8</td><td>[read_node_counts_by_cloud](#readnodesbycloudcount)</td></tr></table> | Bucket nodes by cloud providers |
+| <table><tr><td colspan='2'>__[ReadNodesByContainerEngineVersionCount](#readnodesbycontainerengineversioncount)__</td></tr><tr><td>PEP 8</td><td>[read_nodes_by_container_engine_version](#readnodesbycontainerengineversioncount)</td></tr></table> | Bucket nodes by their container engine version |
+| <table><tr><td colspan='2'>__[ReadNodesByDateRangeCount](#readnodesbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_node_counts_by_date_range](#readnodesbydaterangecount)</td></tr></table> | Retrieve nodes by date range counts |
+| <table><tr><td colspan='2'>__[ReadNodeCount](#readnodecount)__</td></tr><tr><td>PEP 8</td><td>[read_node_count](#readnodecount) or [read_node_counts](#readnodecount)</td></tr></table> | Retrieve node counts |
+| <table><tr><td colspan='2'>__[ReadPodsByDateRangeCount](#readpodsbydaterangecount)__</td></tr><tr><td>PEP 8</td><td>[read_pod_counts_by_date_range](#readpodsbydaterangecount)</td></tr></table> | Retrieve pods by date range counts |
+| <table><tr><td colspan='2'>__[ReadPodCount](#readpodcount)__</td></tr><tr><td>PEP 8</td><td>[read_pod_counts](#readpodcount)</td></tr></table> | Retrieve pod counts |
+| <table><tr><td colspan='2'>__[ReadClusterCombined](#readclustercombined)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_combined](#readclustercombined)</td></tr></table> | Retrieve kubernetes clusters identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadClusterCombinedV2](#readclustercombinedv2)__</td></tr><tr><td>PEP 8</td><td>[read_clusters_combined_v2](#readclustercombinedv2)</td></tr></table> | Retrieve kubernetes clusters identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadRunningContainerImages](#readrunningcontainerimages)__</td></tr><tr><td>PEP 8</td><td>[read_running_images](#readrunningcontainerimages)</td></tr></table> | Retrieve images on running containers |
+| <table><tr><td colspan='2'>__[ReadContainerCombined](#readcontainercombined)__</td></tr><tr><td>PEP 8</td><td>[read_containers_combined](#readcontainercombined)</td></tr></table> | Retrieve containers identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadDeploymentCombined](#readdeploymentcombined)__</td></tr><tr><td>PEP 8</td><td>[read_deployments_combined](#readdeploymentcombined)</td></tr></table> | Retrieve kubernetes deployments identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[SearchAndReadKubernetesIomEntities](#searchandreadkubernetesiomentities)__</td></tr><tr><td>PEP 8</td><td>[search_and_read_ioms](#searchandreadkubernetesiomentities)</td></tr></table> | Search Kubernetes IOM by the provided search criteria |
+| <table><tr><td colspan='2'>__[ReadNodeCombined](#readnodecombined)__</td></tr><tr><td>PEP 8</td><td>[read_nodes_combined](#readnodecombined)</td></tr></table> | Retrieve kubernetes nodes identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadPodCombined](#readpodcombined)__</td></tr><tr><td>PEP 8</td><td>[read_pods_combined](#readpodcombined)</td></tr></table> | Retrieve kubernetes pods identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadKubernetesIomEntities](#readkubernetesiomentities)__</td></tr><tr><td>PEP 8</td><td>[read_iom_entities](#readkubernetesiomentities)</td></tr></table> | Retrieve Kubernetes IOM entities identified by the provided IDs |
+| <table><tr><td colspan='2'>__[SearchKubernetesIoms](#searchkubernetesioms)__</td></tr><tr><td>PEP 8</td><td>[search_ioms](#searchkubernetesioms)</td></tr></table> | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
+| <table><tr><td colspan='2'>__[GetAWSAccounts](#getawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccounts)</td></tr></table> | Provides a list of AWS accounts. |
 | <table><tr><td colspan='2'>__[CreateAWSAccount](#createawsaccount)__</td></tr><tr><td>PEP 8</td><td>[create_aws_account](#createawsaccount)</td></tr></table> | Creates a new AWS account in our system for a customer and generates the installation script. |
-| <table><tr><td colspan='2'>__[DeleteAWSAccountsMixin0](#deleteawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccountsmixin0)</td></tr></table> | Delete AWS accounts. |
+| <table><tr><td colspan='2'>__[DeleteAWSAccounts](#deleteawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccounts)</td></tr></table> | Delete AWS accounts. |
 | <table><tr><td colspan='2'>__[UpdateAWSAccount](#updateawsaccount)__</td></tr><tr><td>PEP 8</td><td>[update_aws_account](#updateawsaccount)</td></tr></table> | Updates the AWS account per the query parameters provided. |
 | <table><tr><td colspan='2'>__[ListAzureAccounts](#listazureaccounts)__</td></tr><tr><td>PEP 8</td><td>[list_azure_accounts](#listazureaccounts)</td></tr></table> | Provides the azure subscriptions registered to Kubernetes Protection. |
 | <table><tr><td colspan='2'>__[CreateAzureSubscription](#createazuresubscription)__</td></tr><tr><td>PEP 8</td><td>[create_azure_subscription](#createazuresubscription)</td></tr></table> | Create Azure Subscriptions. |
@@ -3316,7 +3316,7 @@ response = falcon.command("SearchKubernetesIoms",
 print(response)
 ```
 
-### GetAWSAccountsMixin0
+### GetAWSAccounts
 Provides a list of AWS accounts.
 
 #### PEP8 method name
@@ -3381,7 +3381,7 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetAWSAccountsMixin0(status="string",
+response = falcon.GetAWSAccounts(status="string",
                                        limit=integer,
                                        offset=integer,
                                        ids=id_list,
@@ -3403,7 +3403,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetAWSAccountsMixin0",
+response = falcon.command("GetAWSAccounts",
                           status="string",
                           limit=integer,
                           offset=integer,
@@ -3502,7 +3502,7 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### DeleteAWSAccountsMixin0
+### DeleteAWSAccounts
 Delete AWS accounts.
 
 #### PEP8 method name
@@ -3558,7 +3558,7 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.DeleteAWSAccountsMixin0(ids=id_list)
+response = falcon.DeleteAWSAccounts(ids=id_list)
 
 print(response)
 ```
@@ -3575,7 +3575,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("DeleteAWSAccountsMixin0", ids=id_list)
+response = falcon.command("DeleteAWSAccounts", ids=id_list)
 
 print(response)
 ```
