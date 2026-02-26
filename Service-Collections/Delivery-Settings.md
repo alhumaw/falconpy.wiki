@@ -10,8 +10,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetDeliverySettings](#getdeliverysettings)__</td></tr><tr><td>PEP8</td><td>[get_delivery_settings](#getdeliverysettings)</td></tr></table> | Get Delivery Settings. |
-| <table><tr><td colspan='2'>__[PostDeliverySettings](#postdeliverysettings)__</td></tr><tr><td>PEP8</td><td>[create_delivery_settings](#postdeliverysettings)</td></tr></table> | Create Delivery Settings. |
+| <table><tr><td colspan='2'>__[GetDeliverySettings](#getdeliverysettings)__</td></tr><tr><td>PEP 8</td><td>[get_delivery_settings](#getdeliverysettings)</td></tr></table> | Get Delivery Settings. |
+| <table><tr><td colspan='2'>__[PostDeliverySettings](#postdeliverysettings)__</td></tr><tr><td>PEP 8</td><td>[create_delivery_settings](#postdeliverysettings)</td></tr></table> | Create Delivery Settings. |
 
 #### Passing credentials
 > **WARNING**
@@ -48,6 +48,7 @@ No keywords or arguments accepted.
 ```python
 from falconpy import DeliverySettings
 
+# Do not hardcode API credentials!
 falcon = DeliverySettings(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -61,6 +62,7 @@ print(response)
 ```python
 from falconpy import DeliverySettings
 
+# Do not hardcode API credentials!
 falcon = DeliverySettings(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -74,6 +76,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -81,6 +84,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("GetDeliverySettings")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### PostDeliverySettings
 Create Delivery Settings
@@ -113,6 +118,7 @@ Create Delivery Settings
 ```python
 from falconpy import DeliverySettings
 
+# Do not hardcode API credentials!
 falcon = DeliverySettings(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -126,6 +132,7 @@ print(response)
 ```python
 from falconpy import DeliverySettings
 
+# Do not hardcode API credentials!
 falcon = DeliverySettings(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -139,6 +146,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
