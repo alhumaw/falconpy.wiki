@@ -10,9 +10,9 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[combinedQueryEvaluationLogic](#combinedqueryevaluationlogic)__</td></tr><tr><td>PEP8</td><td>[query_evaluation_logic_combined](#combinedqueryevaluationlogic)</td></tr></table> | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic entities which match the filter criteria. |
-| <table><tr><td colspan='2'>__[getEvaluationLogic](#getevaluationlogic)__</td></tr><tr><td>PEP8</td><td>[get_evaluation_logic](#getevaluationlogic)</td></tr></table> | Get details on evaluation logic items by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[queryEvaluationLogic](#queryevaluationlogic)__</td></tr><tr><td>PEP8</td><td>[query_evaluation_logic](#queryevaluationlogic)</td></tr></table> | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[combinedQueryEvaluationLogic](#combinedqueryevaluationlogic)__</td></tr><tr><td>PEP 8</td><td>[query_evaluation_logic_combined](#combinedqueryevaluationlogic)</td></tr></table> | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic entities which match the filter criteria. |
+| <table><tr><td colspan='2'>__[getEvaluationLogic](#getevaluationlogic)__</td></tr><tr><td>PEP 8</td><td>[get_evaluation_logic](#getevaluationlogic)</td></tr></table> | Get details on evaluation logic items by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[queryEvaluationLogic](#queryevaluationlogic)__</td></tr><tr><td>PEP 8</td><td>[query_evaluation_logic](#queryevaluationlogic)</td></tr></table> | Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic IDs which match the filter criteria. |
 
 #### Passing credentials
 > **WARNING**
@@ -53,7 +53,7 @@ Search for evaluation logic in your environment by providing a FQL filter and pa
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.spotlight_evaluation_logic import SpotlightEvaluationLogic
+from falconpy import SpotlightEvaluationLogic
 
 # Do not hardcode API credentials!
 falcon = SpotlightEvaluationLogic(client_id=CLIENT_ID,
@@ -105,6 +105,8 @@ response = falcon.command("combinedQueryEvaluationLogic",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getEvaluationLogic
 Get details on evaluation logic items by providing one or more IDs.
 
@@ -133,7 +135,7 @@ Get details on evaluation logic items by providing one or more IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.spotlight_evaluation_logic import SpotlightEvaluationLogic
+from falconpy import SpotlightEvaluationLogic
 
 # Do not hardcode API credentials!
 falcon = SpotlightEvaluationLogic(client_id=CLIENT_ID,
@@ -178,6 +180,8 @@ response = falcon.command("getEvaluationLogic", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryEvaluationLogic
 Search for evaluation logic in your environment by providing a FQL filter and paging details. Returns a set of evaluation logic IDs which match the filter criteria.
 
@@ -209,7 +213,7 @@ Search for evaluation logic in your environment by providing a FQL filter and pa
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.spotlight_evaluation_logic import SpotlightEvaluationLogic
+from falconpy import SpotlightEvaluationLogic
 
 # Do not hardcode API credentials!
 falcon = SpotlightEvaluationLogic(client_id=CLIENT_ID,
