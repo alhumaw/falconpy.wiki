@@ -161,6 +161,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getRemediationsV2
 Get details on remediation by providing one or more IDs
 
@@ -237,6 +239,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getVulnerabilities
 Get details on vulnerabilities by providing one or more IDs
 
@@ -312,6 +316,8 @@ response = falcon.command("getVulnerabilities", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryVulnerabilities
 Search for Vulnerabilities in your environment by providing a FQL filter and paging details. Returns a set of Vulnerability IDs which match the filter criteria
