@@ -29,7 +29,7 @@ Increment a bulk maintenance token.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-green) | `/policy/combined/increment-uninstall-token/v1` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/policy/combined/increment-uninstall-token/v1` |
 
 #### Content-Type
 - Produces: _application/json_
