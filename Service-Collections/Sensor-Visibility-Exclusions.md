@@ -100,6 +100,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### createSVExclusionsV1
 Create the sensor visibility exclusions
 
@@ -191,6 +193,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteSensorVisibilityExclusionsV1
 Delete the sensor visibility exclusions by id
 
@@ -271,6 +275,8 @@ response = falcon.command("deleteSensorVisibilityExclusionsV1", parameters=PARAM
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateSensorVisibilityExclusionsV1
 Update the sensor visibility exclusions
@@ -366,6 +372,8 @@ BODY = {
 response = falcon.command("updateSensorVisibilityExclusionsV1", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### querySensorVisibilityExclusionsV1
 Search for sensor visibility exclusions.
