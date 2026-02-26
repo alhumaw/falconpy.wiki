@@ -141,6 +141,8 @@ with open(lookup_file, "rb") as upload_file:
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetLookupV1
 Download lookup file from NGSIEM.
 
@@ -208,6 +210,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 with open("some_file.ext", "wb") as save_file:
     save_file.write(falcon.command("GetLookupV1", repository="string", filename="string"))
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetLookupFromPackageWithNamespaceV1
 Download lookup file in namespaced package from NGSIEM.
@@ -300,6 +304,8 @@ with open("some_file.ext", "wb") as save_file:
     save_file.write(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetLookupFromPackageV1
 Download lookup file in package from NGSIEM.
 
@@ -386,6 +392,8 @@ with open("some_file.ext", "wb") as save_file:
                               )
     save_file.write(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### StartSearchV1
 Initiate a NGSIEM search.
@@ -485,6 +493,8 @@ response = falcon.command("StartSearchV1", repository="string", body=search_quer
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetSearchStatusV1
 Get status of a NGSIEM search.
 
@@ -558,6 +568,8 @@ response = falcon.command("GetSearchStatusV1", repository="string", search_id="s
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### StopSearchV1
 Stop a NGSIEM search.
 
@@ -630,6 +642,8 @@ response = falcon.command("StopSearchV1", repository="string", id="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetDashboardTemplate
 Get dashboard template by ID.
 
@@ -700,6 +714,8 @@ response = falcon.command("GetDashboardTemplate", ids="string", search_domain="s
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateDashboardFromTemplate
 Create Dashboard from LogScale YAML Template in NGSIEM.
@@ -808,6 +824,8 @@ response = falcon.command("CreateDashboardFromTemplate",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateDashboardFromTemplate
 Update Dashboard from LogScale YAML Template in NGSIEM. Please note a successful update will result in a new ID value being returned.
 
@@ -891,6 +909,8 @@ response = falcon.command("UpdateDashboardFromTemplate",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteDashboard
 Delete Dashboard in NGSIEM.
 
@@ -969,6 +989,8 @@ response = falcon.command("DeleteDashboard",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetLookupFile
 Retrieve Lookup File in NGSIEM.
 
@@ -1046,6 +1068,8 @@ response = falcon.command("GetLookupFile",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateLookupFile
 Create Lookup File in NGSIEM.
@@ -1139,6 +1163,8 @@ response = falcon.command("CreateLookupFile",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateLookupFile
 Update Lookup File in NGSIEM.
 
@@ -1224,6 +1250,8 @@ response = falcon.command("UpdateLookupFile", data=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteLookupFile
 Delete Lookup File in NGSIEM.
 
@@ -1302,6 +1330,8 @@ response = falcon.command("DeleteLookupFile",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetParserTemplate
 Retrieve Parser in NGSIEM as LogScale YAML Template.
 
@@ -1379,6 +1409,8 @@ response = falcon.command("GetParserTemplate",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateParserFromTemplate
 Create Parser from LogScale YAML Template in NGSIEM.
@@ -1465,6 +1497,8 @@ response = falcon.command("CreateParserFromTemplate", data=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetParser
 Retrieve Parser in NGSIEM.
 
@@ -1542,6 +1576,8 @@ response = falcon.command("GetParser",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateParser
 Create Parser in NGSIEM.
@@ -1634,6 +1670,8 @@ response = falcon.command("CreateParser", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateParser
 Update Parser in NGSIEM. Please note that name changes are not supported, but rather should be created as a new parser.
 
@@ -1724,6 +1762,8 @@ response = falcon.command("UpdateParser", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteParser
 Delete Parser in NGSIEM.
 
@@ -1801,6 +1841,8 @@ response = falcon.command("DeleteParser",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateParserAutoUpdatePolicy
 Update a parser auto update policy.
@@ -1885,6 +1927,8 @@ response = falcon.command("UpdateParserAutoUpdatePolicy", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### InstallParser
 Install a CrowdStrike-managed out-of-the-box (OOTB) parser.
 
@@ -1967,6 +2011,8 @@ response = falcon.command("InstallParser", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### BulkInstallParsers
 Install multiple CrowdStrike-managed out-of-the-box (OOTB) parsers.
@@ -2060,6 +2106,8 @@ response = falcon.command("BulkInstallParsers", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetSavedQueryTemplate
 Retrieve Saved Query in NGSIEM as LogScale YAML Template by ID.
 
@@ -2138,6 +2186,8 @@ response = falcon.command("GetSavedQueryTemplate",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateSavedQuery
 Create Saved Query from LogScale YAML Template in NGSIEM.
@@ -2218,6 +2268,8 @@ response = falcon.command("CreateSavedQuery",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateSavedQueryFromTemplate
 Update Saved Query from LogScale YAML Template in NGSIEM.
@@ -2303,6 +2355,8 @@ response = falcon.command("UpdateSavedQueryFromTemplate",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteSavedQuery
 Delete Saved Query in NGSIEM.
 
@@ -2380,6 +2434,8 @@ response = falcon.command("DeleteSavedQuery",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ListDashboards
 List dashboards.
@@ -2467,6 +2523,8 @@ response = falcon.command("ListDashboards",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ListLookupFiles
 List lookup files.
 
@@ -2552,6 +2610,8 @@ response = falcon.command("ListLookupFiles",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ListParsers
 List parsers.
@@ -2647,6 +2707,8 @@ response = falcon.command("ListParsers",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ListSavedQueries
 List saved queries.
 
@@ -2732,6 +2794,8 @@ response = falcon.command("ListSavedQueries",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateLookupFileEntries
 Update entries in an existing Lookup File in NGSIEM.
@@ -2830,6 +2894,8 @@ response = falcon.command("UpdateLookupFileEntries", data=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ExternalListDataConnections
 List and search data connections.
 
@@ -2915,6 +2981,8 @@ response = falcon.command("ExternalListDataConnections",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ExternalListDataConnectors
 List available data connectors.
@@ -3002,6 +3070,8 @@ response = falcon.command("ExternalListDataConnectors",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ExternalGetDataConnectionStatus
 Get data connection provisioning status.
 
@@ -3071,6 +3141,8 @@ response = falcon.command("ExternalGetDataConnectionStatus", ids="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ExternalUpdateDataConnectionStatus
 Update data connection status.
@@ -3156,6 +3228,8 @@ response = falcon.command("ExternalUpdateDataConnectionStatus",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ExternalGetDataConnectionToken
 Get Ingest token for data connection.
 
@@ -3225,6 +3299,8 @@ response = falcon.command("ExternalGetDataConnectionToken", ids="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ExternalRegenerateDataConnectionToken
 Regenerate Ingest token for data connection.
@@ -3296,6 +3372,8 @@ response = falcon.command("ExternalRegenerateDataConnectionToken", ids="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ExternalGetDataConnectionByID
 Get data connection by ID.
 
@@ -3365,6 +3443,8 @@ response = falcon.command("ExternalGetDataConnectionByID", ids="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ExternalCreateDataConnection
 Create a new data connection.
@@ -3499,6 +3579,8 @@ response = falcon.command("ExternalCreateDataConnection", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ExternalUpdateDataConnection
 Update a data connection.
 
@@ -3623,6 +3705,8 @@ response = falcon.command("ExternalUpdateDataConnection",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ExternalDeleteDataConnection
 Delete a data connection.
 
@@ -3693,6 +3777,8 @@ response = falcon.command("ExternalDeleteDataConnection", ids="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ExternalListConnectorConfigs
 List configurations for a data connector.
 
@@ -3762,6 +3848,8 @@ response = falcon.command("ExternalListConnectorConfigs", ids="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ExternalCreateConnectorConfig
 Create a new configuration for a data connector.
@@ -3859,6 +3947,8 @@ response = falcon.command("ExternalCreateConnectorConfig", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ExternalPatchConnectorConfig
 Patch configurations for a data connector.
@@ -3963,6 +4053,8 @@ response = falcon.command("ExternalPatchConnectorConfig",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ExternalDeleteConnectorConfigs
 Delete data connection config.
