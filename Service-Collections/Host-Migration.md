@@ -539,8 +539,8 @@ Get host migration details.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. Not required when using other keywords. |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | Migration IDs to retrieve. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. Not required when using other keywords. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Migration IDs to retrieve. |
 
 #### Usage
 
@@ -858,6 +858,8 @@ response = falcon.command("GetMigrationsV1", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateMigrationV1
 Create a device migration job.
 
@@ -882,7 +884,7 @@ Create a device migration job.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload as a JSON formatted dictionary. Not required if using other keyword arguments. |
-| __device_ids__ | | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Device ID for the migration. |
+| __device_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Device ID for the migration. |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | FQL formatted filter to identify devices for the migration. |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name of the migration job. |
 | __target_cid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | CID the migration job targets. |
@@ -981,7 +983,7 @@ Query host migration IDs.
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. [1-10000] |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. Available fields: `source_cid`, `id`, `created_time`, `static_host_group`, `hostname`, `status`, `target_cid`, `groups`, `hostgroups`, `migration_id`, and `host_migration_id` |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. Available fields: `source_cid`, `id`, `created_time`, `static_host_groups`, `hostname`, `status`, `target_cid`, `groups`, `hostgroups`, `migration_id`, and `host_migration_id` |
 
 
 #### Usage
