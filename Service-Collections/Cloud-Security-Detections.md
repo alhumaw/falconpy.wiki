@@ -108,6 +108,8 @@ response = falcon.command("cspm_evaluations_combined_iom_by_rule",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### cspm_evaluations_iom_entities
 Gets IOMs based on the provided IDs
 
@@ -138,6 +140,7 @@ Gets IOMs based on the provided IDs
 ```python
 from falconpy import CloudSecurityDetections
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityDetections(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -154,6 +157,7 @@ print(response)
 ```python
 from falconpy import CloudSecurityDetections
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityDetections(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -170,6 +174,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -180,6 +185,8 @@ response = falcon.command("cspm_evaluations_iom_entities", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cspm_evaluations_iom_queries
 Gets a list of IOM IDs for the given parameters, filters and sort criteria.
@@ -215,6 +222,7 @@ Gets a list of IOM IDs for the given parameters, filters and sort criteria.
 ```python
 from falconpy import CloudSecurityDetections
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityDetections(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -234,6 +242,7 @@ print(response)
 ```python
 from falconpy import CloudSecurityDetections
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityDetections(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -253,6 +262,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
