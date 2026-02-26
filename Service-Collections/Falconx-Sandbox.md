@@ -116,6 +116,8 @@ response = falcon.command("GetArtifacts",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetMemoryDumpExtractedStrings
 Get extracted strings from a memory dump.
 
@@ -194,6 +196,8 @@ response = falcon.command("GetMemoryDumpExtractedStrings",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetMemoryDumpHexDump
 Get the hex view of a memory dump.
@@ -274,6 +278,8 @@ response = falcon.command("GetMemoryDumpHexDump",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetMemoryDump
 Get memory dump content, as a binary.
 
@@ -353,6 +359,7 @@ response = falcon.command("GetMemoryDump",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSummaryReports
 Get a short summary version of a sandbox report.
@@ -430,6 +437,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetReports
 Get a full sandbox report.
 
@@ -505,6 +514,8 @@ response = falcon.command("GetReports", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### DeleteReport
 Delete report based on the report ID. Operation can be checked for success by polling for the report ID on the report-summaries endpoint.
@@ -582,6 +593,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetSubmissions
 Check the status of a sandbox analysis. Time required for analysis varies but is usually less than 15 minutes.
 
@@ -602,7 +615,7 @@ Check the status of a sandbox analysis. Time required for analysis varies but is
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a submitted malware sample. Find a submission ID from the response when submitting a malware sample or search with [`query_submissions`](#querysubmissions). |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20">| <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | ID of a submitted malware sample. Find a submission ID from the response when submitting a malware sample or search with [`query_submissions`](#querysubmissionsmixin0). |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -657,6 +670,8 @@ response = falcon.command("GetSubmissions", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### Submit
 Submit an uploaded file or a URL for sandbox analysis. Time required for analysis varies but is usually less than 15 minutes.
@@ -716,11 +731,11 @@ response = falcon.submit(action_script="string",
                          enable_tor=boolean,
                          environment_id=integer,
                          network_settings="string",
-                         send_email_notifications=boolean,
+                         send_email_notification=boolean,
                          sha256="string",
                          submit_name="string",
-                         submit_date="string",
-                         submit_time="string",
+                         system_date="string",
+                         system_time="string",
                          url="string",
                          user_tags=tags
                          )
@@ -747,11 +762,11 @@ response = falcon.Submit(action_script="string",
                          enable_tor=boolean,
                          environment_id=integer,
                          network_settings="string",
-                         send_email_notifications=boolean,
+                         send_email_notification=boolean,
                          sha256="string",
                          submit_name="string",
-                         submit_date="string",
-                         submit_time="string",
+                         system_date="string",
+                         system_time="string",
                          url="string",
                          user_tags=tags
                          )
@@ -795,6 +810,8 @@ response = falcon.command("Submit", aid="string", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryReports
 Find sandbox reports by providing a FQL filter and paging details. Returns a set of report IDs that match your criteria.
@@ -882,6 +899,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QuerySubmissionsMixin0
 Find submission IDs for uploaded files by providing a FQL filter and paging details. Returns a set of submission IDs that match your criteria.
 
@@ -968,6 +987,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetSampleV2
 Retrieves the file associated with the given ID (SHA256)
 
@@ -1051,6 +1072,8 @@ response = falcon.command("GetSampleV2", password_protected=boolean, ids=file_sh
 with open(save_file, 'wb') as file_download:
     file_download.write(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UploadSampleV2
 Upload a file for sandbox analysis. After uploading, use `/falconx/entities/submissions/v1` to start analyzing the file.
@@ -1150,6 +1173,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteSampleV2
 Removes a sample, including file, meta and submissions from the collection
 
@@ -1225,6 +1250,8 @@ response = falcon.command("DeleteSampleV2", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QuerySampleV1
 Retrieves a list with sha256 of samples that exist and customer has rights to access them, maximum number of accepted items is 200
