@@ -12,10 +12,10 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[get_image_registry_credentials](#get_image_registry_credentials)__</td></tr><tr><td>PEP8</td><td>[get_image_registry_credentials](#get_image_registry_credentials)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieves image registry credentials. |
-| <table><tr><td colspan='2'>__[get_data_scanner_tasks](#get_data_scanner_tasks)__</td></tr><tr><td>PEP8</td><td>[get_data_scanner_tasks](#get_data_scanner_tasks)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieve pending tasks. |
-| <table><tr><td colspan='2'>__[update_data_scanner_tasks](#update_data_scanner_tasks)__</td></tr><tr><td>PEP8</td><td>[update_data_scanner_tasks](#update_data_scanner_tasks)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Reports back on task status. |
-| <table><tr><td colspan='2'>__[handle](#handle)__</td></tr><tr><td>PEP8</td><td>[handle](#handle)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Produces the input message into the corresponding Kafka topic. |
+| <table><tr><td colspan='2'>__[get_image_registry_credentials](#get_image_registry_credentials)__</td></tr><tr><td>PEP 8</td><td>[get_image_registry_credentials](#get_image_registry_credentials)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieves image registry credentials. |
+| <table><tr><td colspan='2'>__[get_data_scanner_tasks](#get_data_scanner_tasks)__</td></tr><tr><td>PEP 8</td><td>[get_data_scanner_tasks](#get_data_scanner_tasks)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Retrieve pending tasks. |
+| <table><tr><td colspan='2'>__[update_data_scanner_tasks](#update_data_scanner_tasks)__</td></tr><tr><td>PEP 8</td><td>[update_data_scanner_tasks](#update_data_scanner_tasks)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Reports back on task status. |
+| <table><tr><td colspan='2'>__[handle](#handle)__</td></tr><tr><td>PEP 8</td><td>[handle](#handle)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Produces the input message into the corresponding Kafka topic. |
 
 #### Passing credentials
 > **WARNING**
@@ -56,6 +56,7 @@ No keywords or arguments accepted.
 ```python
 from falconpy import DataScanner
 
+# Do not hardcode API credentials!
 falcon = DataScanner(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -69,6 +70,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -76,6 +78,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("get_image_registry_credentials")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_data_scanner_tasks
 Retrieve pending tasks.
@@ -111,6 +115,7 @@ This operation has been deprecated and will be removed from the SDK when this en
 ```python
 from falconpy import DataScanner
 
+# Do not hardcode API credentials!
 falcon = DataScanner(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -125,6 +130,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -132,6 +138,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("get_data_scanner_tasks", scanner_id="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### update_data_scanner_tasks
 Reports back on task status.
@@ -168,6 +176,7 @@ This operation has been deprecated and will be removed from the SDK when this en
 ```python
 from falconpy import DataScanner
 
+# Do not hardcode API credentials!
 falcon = DataScanner(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -181,6 +190,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                     client_secret=CLIENT_SECRET
                     )
@@ -188,6 +198,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("update_data_scanner_tasks", scanner_id="string", machine_id="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### handle
 Produces the input message into the corresponding Kafka topic.
@@ -220,6 +232,7 @@ No keywords or arguments accepted.
 ```python
 from falconpy import DataScanner
 
+# Do not hardcode API credentials!
 falcon = DataScanner(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -233,6 +246,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
