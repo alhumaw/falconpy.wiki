@@ -102,6 +102,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetIOC
 ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 
@@ -130,6 +132,8 @@ Keywords and arguments are ignored in deprecated methods.
 #### Usage
 This method and the corresponding endpoint are deprecated.
 
+
+> Back to [Table of Contents](#table-of-contents)
 ### CreateIOC
 ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 
@@ -158,6 +162,8 @@ Keywords and arguments are ignored in deprecated methods.
 #### Usage
 This method and the corresponding endpoint are deprecated.
 
+
+> Back to [Table of Contents](#table-of-contents)
 ### DeleteIOC
 ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 
@@ -186,6 +192,8 @@ Keywords and arguments are ignored in deprecated methods.
 #### Usage
 This method and the corresponding endpoint are deprecated.
 
+
+> Back to [Table of Contents](#table-of-contents)
 ### UpdateIOC
 ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 
@@ -214,6 +222,8 @@ Keywords and arguments are ignored in deprecated methods.
 #### Usage
 This method and the corresponding endpoint are deprecated.
 
+
+> Back to [Table of Contents](#table-of-contents)
 ### DevicesRanOn
 Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1
 
@@ -301,6 +311,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryIOCs
 ![Deprecated](https://img.shields.io/badge/-deprecated-red)
 
@@ -329,6 +341,8 @@ Keywords and arguments are ignored in deprecated methods.
 #### Usage
 This method and the corresponding endpoint are deprecated.
 
+
+> Back to [Table of Contents](#table-of-contents)
 ### ProcessesRanOn
 Search for processes associated with a custom IOC
 
@@ -419,6 +433,8 @@ response = falcon.command("ProcessesRanOn",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_processes
 For the provided ProcessID retrieve the process details
