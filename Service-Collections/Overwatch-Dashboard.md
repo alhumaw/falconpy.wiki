@@ -99,6 +99,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregatesEventsCollections
 Get OverWatch detection event collection info by providing an aggregate query
 
@@ -285,6 +287,8 @@ response = falcon.command("AggregatesEventsCollections", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregatesEvents
 Get aggregate OverWatch detection event info by providing an aggregate query
@@ -473,6 +477,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregatesIncidentsGlobalCounts
 Get the total number of incidents pushed across all customers
 
@@ -543,6 +549,8 @@ response = falcon.command("AggregatesIncidentsGlobalCounts", filter="string")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregatesOWEventsGlobalCounts
 Get the total number of OverWatch events across all customers
