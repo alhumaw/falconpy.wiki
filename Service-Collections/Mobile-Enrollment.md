@@ -42,7 +42,7 @@ Trigger on-boarding process for a mobile device.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Action to perform.<BR/>Allowed values: `enroll`, `re-enroll`. |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | body | _dictionary_ | Full body payload as a dictionary, not required when using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload as a dictionary, not required when using other keywords. |
 | __email_addresses__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ or _list of strings_ | User IDs to apply actions to. Supports comma-delimited strings. Must be provided as a keyword or as part of the `body` payload. |
 | __expires_at__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | Expiration date for the enrollment. UTC date format. |
 | __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | [FQL formatted](Usage/Falcon-Query-Language) filter. |
@@ -115,6 +115,8 @@ response = falcon.command("RequestDeviceEnrollmentV3",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RequestDeviceEnrollmentV4
 Trigger on-boarding process for a mobile device.
 
@@ -136,7 +138,7 @@ Trigger on-boarding process for a mobile device.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Action to perform.<BR/>Allowed values: `enroll`, `re-enroll`. |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | body | _dictionary_ | Full body payload as a dictionary, not required when using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload as a dictionary, not required when using other keywords. |
 | __email_addresses__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ or _list of strings_ | User IDs to apply actions to. Supports comma-delimited strings. Must be provided as a keyword or as part of the `body` payload. |
 | __enrollment_type__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | Type of mobile enrollment. |
 | __expires_at__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | Expiration date for the enrollment. UTC date format. |
