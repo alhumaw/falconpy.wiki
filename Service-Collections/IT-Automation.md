@@ -10,48 +10,48 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ITAutomationGetAssociatedTasks](#itautomationgetassociatedtasks)__</td></tr><tr><td>PEP8</td><td>[get_associated_tasks](#itautomationgetassociatedtasks)</td></tr></table> | Retrieve tasks associated with the provided file ID |
-| <table><tr><td colspan='2'>__[ITAutomationCombinedScheduledTasks](#itautomationcombinedscheduledtasks)__</td></tr><tr><td>PEP8</td><td>[scheduled_task_details](#itautomationcombinedscheduledtasks)</td></tr></table> | Returns full details of scheduled tasks matching the filter query parameter |
-| <table><tr><td colspan='2'>__[ITAutomationRunLiveQuery](#itautomationrunlivequery)__</td></tr><tr><td>PEP8</td><td>[run_live_query](#itautomationrunlivequery)</td></tr></table> | Run a live query |
-| <table><tr><td colspan='2'>__[ITAutomationGetPolicies](#itautomationgetpolicies)__</td></tr><tr><td>PEP8</td><td>[get_policies](#itautomationgetpolicies)</td></tr></table> | Retrieve policies |
-| <table><tr><td colspan='2'>__[ITAutomationCreatePolicy](#itautomationcreatepolicy)__</td></tr><tr><td>PEP8</td><td>[create_policy](#itautomationcreatepolicy)</td></tr></table> | Create a policy |
-| <table><tr><td colspan='2'>__[ITAutomationUpdatePolicies](#itautomationupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[update_policy](#itautomationupdatepolicies)</td></tr></table> | Update policies |
-| <table><tr><td colspan='2'>__[ITAutomationDeletePolicy](#itautomationdeletepolicy)__</td></tr><tr><td>PEP8</td><td>[delete_policy](#itautomationdeletepolicy)</td></tr></table> | Delete a policy |
-| <table><tr><td colspan='2'>__[ITAutomationGetScheduledTasks](#itautomationgetscheduledtasks)__</td></tr><tr><td>PEP8</td><td>[get_scheduled_task](#itautomationgetscheduledtasks)</td></tr></table> | Retrieve scheduled tasks |
-| <table><tr><td colspan='2'>__[ITAutomationCreateScheduledTask](#itautomationcreatescheduledtask)__</td></tr><tr><td>PEP8</td><td>[create_scheduled_task](#itautomationcreatescheduledtask)</td></tr></table> | Create a scheduled task |
-| <table><tr><td colspan='2'>__[ITAutomationUpdateScheduledTask](#itautomationupdatescheduledtask)__</td></tr><tr><td>PEP8</td><td>[update_scheduled_task](#itautomationupdatescheduledtask)</td></tr></table> | Update a scheduled task |
-| <table><tr><td colspan='2'>__[ITAutomationDeleteScheduledTasks](#itautomationdeletescheduledtasks)__</td></tr><tr><td>PEP8</td><td>[delete_scheduled_task](#itautomationdeletescheduledtasks)</td></tr></table> | Delete scheduled tasks |
-| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecution](#itautomationgettaskexecution)__</td></tr><tr><td>PEP8</td><td>[get_execution](#itautomationgettaskexecution)</td></tr></table> | Retrieve a task execution |
-| <table><tr><td colspan='2'>__[ITAutomationStartTaskExecution](#itautomationstarttaskexecution)__</td></tr><tr><td>PEP8</td><td>[start_execution](#itautomationstarttaskexecution)</td></tr></table> | Start a task execution |
-| <table><tr><td colspan='2'>__[ITAutomationCancelTaskExecution](#itautomationcanceltaskexecution)__</td></tr><tr><td>PEP8</td><td>[cancel_execution](#itautomationcanceltaskexecution)</td></tr></table> | Cancel a task execution |
-| <table><tr><td colspan='2'>__[ITAutomationRerunTaskExecution](#itautomationreruntaskexecution)__</td></tr><tr><td>PEP8</td><td>[rerun_execution](#itautomationreruntaskexecution)</td></tr></table> | Rerun a task execution |
-| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecutionHostStatus](#itautomationgettaskexecutionhoststatus)__</td></tr><tr><td>PEP8</td><td>[get_execution_host_status](#itautomationgettaskexecutionhoststatus)</td></tr></table> | Retrieve task execution host status |
-| <table><tr><td colspan='2'>__[ITAutomationGetExecutionResultsSearchStatus](#itautomationgetexecutionresultssearchstatus)__</td></tr><tr><td>PEP8</td><td>[get_execution_results_search_status](#itautomationgetexecutionresultssearchstatus)</td></tr></table> | Retrieve execution results search status |
-| <table><tr><td colspan='2'>__[ITAutomationStartExecutionResultsSearch](#itautomationstartexecutionresultssearch)__</td></tr><tr><td>PEP8</td><td>[execution_results_search](#itautomationstartexecutionresultssearch)</td></tr></table> | Start an execution results search |
-| <table><tr><td colspan='2'>__[ITAutomationGetExecutionResults](#itautomationgetexecutionresults)__</td></tr><tr><td>PEP8</td><td>[get_execution_results](#itautomationgetexecutionresults)</td></tr></table> | Retrieve execution results |
-| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecutionsByQuery](#itautomationgettaskexecutionsbyquery)__</td></tr><tr><td>PEP8</td><td>[get_executions_by_query](#itautomationgettaskexecutionsbyquery)</td></tr></table> | Retrieve task executions by query |
-| <table><tr><td colspan='2'>__[ITAutomationGetTaskGroupsByQuery](#itautomationgettaskgroupsbyquery)__</td></tr><tr><td>PEP8</td><td>[get_task_groups_by_query](#itautomationgettaskgroupsbyquery)</td></tr></table> | Retrieve task groups by query |
-| <table><tr><td colspan='2'>__[ITAutomationGetTasksByQuery](#itautomationgettasksbyquery)__</td></tr><tr><td>PEP8</td><td>[get_tasks_by_query](#itautomationgettasksbyquery)</td></tr></table> | Retrieve tasks by query |
-| <table><tr><td colspan='2'>__[ITAutomationUpdatePolicyHostGroups](#itautomationupdatepolicyhostgroups)__</td></tr><tr><td>PEP8</td><td>[update_policy_host_groups](#itautomationupdatepolicyhostgroups)</td></tr></table> | Update policy host groups |
-| <table><tr><td colspan='2'>__[ITAutomationUpdatePoliciesPrecedence](#itautomationupdatepoliciesprecedence)__</td></tr><tr><td>PEP8</td><td>[update_policies_precedence](#itautomationupdatepoliciesprecedence)</td></tr></table> | Update policies precedence |
-| <table><tr><td colspan='2'>__[ITAutomationGetTaskGroups](#itautomationgettaskgroups)__</td></tr><tr><td>PEP8</td><td>[get_task_group](#itautomationgettaskgroups)</td></tr></table> | Retrieve task groups |
-| <table><tr><td colspan='2'>__[ITAutomationCreateTaskGroup](#itautomationcreatetaskgroup)__</td></tr><tr><td>PEP8</td><td>[create_task_group](#itautomationcreatetaskgroup)</td></tr></table> | Create a task group |
-| <table><tr><td colspan='2'>__[ITAutomationUpdateTaskGroup](#itautomationupdatetaskgroup)__</td></tr><tr><td>PEP8</td><td>[update_task_group](#itautomationupdatetaskgroup)</td></tr></table> | Update a task group |
-| <table><tr><td colspan='2'>__[ITAutomationDeleteTaskGroups](#itautomationdeletetaskgroups)__</td></tr><tr><td>PEP8</td><td>[delete_task_groups](#itautomationdeletetaskgroups)</td></tr></table> | Delete task groups |
-| <table><tr><td colspan='2'>__[ITAutomationGetTasks](#itautomationgettasks)__</td></tr><tr><td>PEP8</td><td>[get_tasks](#itautomationgettasks)</td></tr></table> | Retrieve tasks |
-| <table><tr><td colspan='2'>__[ITAutomationGetUserGroup](#itautomationgetusergroup)__</td></tr><tr><td>PEP8</td><td>[get_user_group](#itautomationgetusergroup)</td></tr></table> | Returns user groups for each provided id |
-| <table><tr><td colspan='2'>__[ITAutomationCreateTask](#itautomationcreatetask)__</td></tr><tr><td>PEP8</td><td>[create_task](#itautomationcreatetask)</td></tr></table> | Create a task |
-| <table><tr><td colspan='2'>__[ITAutomationCreateUserGroup](#itautomationcreateusergroup)__</td></tr><tr><td>PEP8</td><td>[create_user_group](#itautomationcreateusergroup)</td></tr></table> | Creates a user group from the given request |
-| <table><tr><td colspan='2'>__[ITAutomationUpdateTask](#itautomationupdatetask)__</td></tr><tr><td>PEP8</td><td>[update_task](#itautomationupdatetask)</td></tr></table> | Update a task |
-| <table><tr><td colspan='2'>__[ITAutomationUpdateUserGroup](#itautomationupdateusergroup)__</td></tr><tr><td>PEP8</td><td>[update_user_group](#itautomationupdateusergroup)</td></tr></table> | Update a user group for a given id |
-| <table><tr><td colspan='2'>__[ITAutomationDeleteTask](#itautomationdeletetask)__</td></tr><tr><td>PEP8</td><td>[delete_task](#itautomationdeletetask)</td></tr></table> | Delete a task |
-| <table><tr><td colspan='2'>__[ITAutomationDeleteUserGroup](#itautomationdeleteusergroup)__</td></tr><tr><td>PEP8</td><td>[delete_user_groups](#itautomationdeleteusergroup)</td></tr></table> | Deletes user groups for each provided ids |
-| <table><tr><td colspan='2'>__[ITAutomationQueryPolicies](#itautomationquerypolicies)__</td></tr><tr><td>PEP8</td><td>[query_policies](#itautomationquerypolicies)</td></tr></table> | Query policies |
-| <table><tr><td colspan='2'>__[ITAutomationSearchScheduledTasks](#itautomationsearchscheduledtasks)__</td></tr><tr><td>PEP8</td><td>[search_scheduled_tasks](#itautomationsearchscheduledtasks)</td></tr></table> | Search scheduled tasks |
-| <table><tr><td colspan='2'>__[ITAutomationSearchTaskExecutions](#itautomationsearchtaskexecutions)__</td></tr><tr><td>PEP8</td><td>[search_task_executions](#itautomationsearchtaskexecutions)</td></tr></table> | Search task executions |
-| <table><tr><td colspan='2'>__[ITAutomationSearchTaskGroups](#itautomationsearchtaskgroups)__</td></tr><tr><td>PEP8</td><td>[search_task_groups](#itautomationsearchtaskgroups)</td></tr></table> | Search task groups |
-| <table><tr><td colspan='2'>__[ITAutomationSearchTasks](#itautomationsearchtasks)__</td></tr><tr><td>PEP8</td><td>[search_tasks](#itautomationsearchtasks)</td></tr></table> | Search tasks |
-| <table><tr><td colspan='2'>__[ITAutomationSearchUserGroup](#itautomationsearchusergroup)__</td></tr><tr><td>PEP8</td><td>[search_user_groups](#itautomationsearchusergroup)</td></tr></table> | Returns the list of user group ids matching the filter query parameter. It can be used together with the entities endpoint to retrieve full information on user groups |
+| <table><tr><td colspan='2'>__[ITAutomationGetAssociatedTasks](#itautomationgetassociatedtasks)__</td></tr><tr><td>PEP 8</td><td>[get_associated_tasks](#itautomationgetassociatedtasks)</td></tr></table> | Retrieve tasks associated with the provided file ID |
+| <table><tr><td colspan='2'>__[ITAutomationCombinedScheduledTasks](#itautomationcombinedscheduledtasks)__</td></tr><tr><td>PEP 8</td><td>[scheduled_task_details](#itautomationcombinedscheduledtasks)</td></tr></table> | Returns full details of scheduled tasks matching the filter query parameter |
+| <table><tr><td colspan='2'>__[ITAutomationRunLiveQuery](#itautomationrunlivequery)__</td></tr><tr><td>PEP 8</td><td>[run_live_query](#itautomationrunlivequery)</td></tr></table> | Run a live query |
+| <table><tr><td colspan='2'>__[ITAutomationGetPolicies](#itautomationgetpolicies)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#itautomationgetpolicies)</td></tr></table> | Retrieve policies |
+| <table><tr><td colspan='2'>__[ITAutomationCreatePolicy](#itautomationcreatepolicy)__</td></tr><tr><td>PEP 8</td><td>[create_policy](#itautomationcreatepolicy)</td></tr></table> | Create a policy |
+| <table><tr><td colspan='2'>__[ITAutomationUpdatePolicies](#itautomationupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[update_policy](#itautomationupdatepolicies)</td></tr></table> | Update policies |
+| <table><tr><td colspan='2'>__[ITAutomationDeletePolicy](#itautomationdeletepolicy)__</td></tr><tr><td>PEP 8</td><td>[delete_policy](#itautomationdeletepolicy)</td></tr></table> | Delete a policy |
+| <table><tr><td colspan='2'>__[ITAutomationGetScheduledTasks](#itautomationgetscheduledtasks)__</td></tr><tr><td>PEP 8</td><td>[get_scheduled_task](#itautomationgetscheduledtasks)</td></tr></table> | Retrieve scheduled tasks |
+| <table><tr><td colspan='2'>__[ITAutomationCreateScheduledTask](#itautomationcreatescheduledtask)__</td></tr><tr><td>PEP 8</td><td>[create_scheduled_task](#itautomationcreatescheduledtask)</td></tr></table> | Create a scheduled task |
+| <table><tr><td colspan='2'>__[ITAutomationUpdateScheduledTask](#itautomationupdatescheduledtask)__</td></tr><tr><td>PEP 8</td><td>[update_scheduled_task](#itautomationupdatescheduledtask)</td></tr></table> | Update a scheduled task |
+| <table><tr><td colspan='2'>__[ITAutomationDeleteScheduledTasks](#itautomationdeletescheduledtasks)__</td></tr><tr><td>PEP 8</td><td>[delete_scheduled_task](#itautomationdeletescheduledtasks)</td></tr></table> | Delete scheduled tasks |
+| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecution](#itautomationgettaskexecution)__</td></tr><tr><td>PEP 8</td><td>[get_execution](#itautomationgettaskexecution)</td></tr></table> | Retrieve a task execution |
+| <table><tr><td colspan='2'>__[ITAutomationStartTaskExecution](#itautomationstarttaskexecution)__</td></tr><tr><td>PEP 8</td><td>[start_execution](#itautomationstarttaskexecution)</td></tr></table> | Start a task execution |
+| <table><tr><td colspan='2'>__[ITAutomationCancelTaskExecution](#itautomationcanceltaskexecution)__</td></tr><tr><td>PEP 8</td><td>[cancel_execution](#itautomationcanceltaskexecution)</td></tr></table> | Cancel a task execution |
+| <table><tr><td colspan='2'>__[ITAutomationRerunTaskExecution](#itautomationreruntaskexecution)__</td></tr><tr><td>PEP 8</td><td>[rerun_execution](#itautomationreruntaskexecution)</td></tr></table> | Rerun a task execution |
+| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecutionHostStatus](#itautomationgettaskexecutionhoststatus)__</td></tr><tr><td>PEP 8</td><td>[get_execution_host_status](#itautomationgettaskexecutionhoststatus)</td></tr></table> | Retrieve task execution host status |
+| <table><tr><td colspan='2'>__[ITAutomationGetExecutionResultsSearchStatus](#itautomationgetexecutionresultssearchstatus)__</td></tr><tr><td>PEP 8</td><td>[get_execution_results_search_status](#itautomationgetexecutionresultssearchstatus)</td></tr></table> | Retrieve execution results search status |
+| <table><tr><td colspan='2'>__[ITAutomationStartExecutionResultsSearch](#itautomationstartexecutionresultssearch)__</td></tr><tr><td>PEP 8</td><td>[execution_results_search](#itautomationstartexecutionresultssearch)</td></tr></table> | Start an execution results search |
+| <table><tr><td colspan='2'>__[ITAutomationGetExecutionResults](#itautomationgetexecutionresults)__</td></tr><tr><td>PEP 8</td><td>[get_execution_results](#itautomationgetexecutionresults)</td></tr></table> | Retrieve execution results |
+| <table><tr><td colspan='2'>__[ITAutomationGetTaskExecutionsByQuery](#itautomationgettaskexecutionsbyquery)__</td></tr><tr><td>PEP 8</td><td>[get_executions_by_query](#itautomationgettaskexecutionsbyquery)</td></tr></table> | Retrieve task executions by query |
+| <table><tr><td colspan='2'>__[ITAutomationGetTaskGroupsByQuery](#itautomationgettaskgroupsbyquery)__</td></tr><tr><td>PEP 8</td><td>[get_task_groups_by_query](#itautomationgettaskgroupsbyquery)</td></tr></table> | Retrieve task groups by query |
+| <table><tr><td colspan='2'>__[ITAutomationGetTasksByQuery](#itautomationgettasksbyquery)__</td></tr><tr><td>PEP 8</td><td>[get_tasks_by_query](#itautomationgettasksbyquery)</td></tr></table> | Retrieve tasks by query |
+| <table><tr><td colspan='2'>__[ITAutomationUpdatePolicyHostGroups](#itautomationupdatepolicyhostgroups)__</td></tr><tr><td>PEP 8</td><td>[update_policy_host_groups](#itautomationupdatepolicyhostgroups)</td></tr></table> | Update policy host groups |
+| <table><tr><td colspan='2'>__[ITAutomationUpdatePoliciesPrecedence](#itautomationupdatepoliciesprecedence)__</td></tr><tr><td>PEP 8</td><td>[update_policies_precedence](#itautomationupdatepoliciesprecedence)</td></tr></table> | Update policies precedence |
+| <table><tr><td colspan='2'>__[ITAutomationGetTaskGroups](#itautomationgettaskgroups)__</td></tr><tr><td>PEP 8</td><td>[get_task_group](#itautomationgettaskgroups)</td></tr></table> | Retrieve task groups |
+| <table><tr><td colspan='2'>__[ITAutomationCreateTaskGroup](#itautomationcreatetaskgroup)__</td></tr><tr><td>PEP 8</td><td>[create_task_group](#itautomationcreatetaskgroup)</td></tr></table> | Create a task group |
+| <table><tr><td colspan='2'>__[ITAutomationUpdateTaskGroup](#itautomationupdatetaskgroup)__</td></tr><tr><td>PEP 8</td><td>[update_task_group](#itautomationupdatetaskgroup)</td></tr></table> | Update a task group |
+| <table><tr><td colspan='2'>__[ITAutomationDeleteTaskGroups](#itautomationdeletetaskgroups)__</td></tr><tr><td>PEP 8</td><td>[delete_task_groups](#itautomationdeletetaskgroups)</td></tr></table> | Delete task groups |
+| <table><tr><td colspan='2'>__[ITAutomationGetTasks](#itautomationgettasks)__</td></tr><tr><td>PEP 8</td><td>[get_tasks](#itautomationgettasks)</td></tr></table> | Retrieve tasks |
+| <table><tr><td colspan='2'>__[ITAutomationGetUserGroup](#itautomationgetusergroup)__</td></tr><tr><td>PEP 8</td><td>[get_user_group](#itautomationgetusergroup)</td></tr></table> | Returns user groups for each provided id |
+| <table><tr><td colspan='2'>__[ITAutomationCreateTask](#itautomationcreatetask)__</td></tr><tr><td>PEP 8</td><td>[create_task](#itautomationcreatetask)</td></tr></table> | Create a task |
+| <table><tr><td colspan='2'>__[ITAutomationCreateUserGroup](#itautomationcreateusergroup)__</td></tr><tr><td>PEP 8</td><td>[create_user_group](#itautomationcreateusergroup)</td></tr></table> | Creates a user group from the given request |
+| <table><tr><td colspan='2'>__[ITAutomationUpdateTask](#itautomationupdatetask)__</td></tr><tr><td>PEP 8</td><td>[update_task](#itautomationupdatetask)</td></tr></table> | Update a task |
+| <table><tr><td colspan='2'>__[ITAutomationUpdateUserGroup](#itautomationupdateusergroup)__</td></tr><tr><td>PEP 8</td><td>[update_user_group](#itautomationupdateusergroup)</td></tr></table> | Update a user group for a given id |
+| <table><tr><td colspan='2'>__[ITAutomationDeleteTask](#itautomationdeletetask)__</td></tr><tr><td>PEP 8</td><td>[delete_task](#itautomationdeletetask)</td></tr></table> | Delete a task |
+| <table><tr><td colspan='2'>__[ITAutomationDeleteUserGroup](#itautomationdeleteusergroup)__</td></tr><tr><td>PEP 8</td><td>[delete_user_groups](#itautomationdeleteusergroup)</td></tr></table> | Deletes user groups for each provided ids |
+| <table><tr><td colspan='2'>__[ITAutomationQueryPolicies](#itautomationquerypolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#itautomationquerypolicies)</td></tr></table> | Query policies |
+| <table><tr><td colspan='2'>__[ITAutomationSearchScheduledTasks](#itautomationsearchscheduledtasks)__</td></tr><tr><td>PEP 8</td><td>[search_scheduled_tasks](#itautomationsearchscheduledtasks)</td></tr></table> | Search scheduled tasks |
+| <table><tr><td colspan='2'>__[ITAutomationSearchTaskExecutions](#itautomationsearchtaskexecutions)__</td></tr><tr><td>PEP 8</td><td>[search_task_executions](#itautomationsearchtaskexecutions)</td></tr></table> | Search task executions |
+| <table><tr><td colspan='2'>__[ITAutomationSearchTaskGroups](#itautomationsearchtaskgroups)__</td></tr><tr><td>PEP 8</td><td>[search_task_groups](#itautomationsearchtaskgroups)</td></tr></table> | Search task groups |
+| <table><tr><td colspan='2'>__[ITAutomationSearchTasks](#itautomationsearchtasks)__</td></tr><tr><td>PEP 8</td><td>[search_tasks](#itautomationsearchtasks)</td></tr></table> | Search tasks |
+| <table><tr><td colspan='2'>__[ITAutomationSearchUserGroup](#itautomationsearchusergroup)__</td></tr><tr><td>PEP 8</td><td>[search_user_groups](#itautomationsearchusergroup)</td></tr></table> | Returns the list of user group ids matching the filter query parameter. It can be used together with the entities endpoint to retrieve full information on user groups |
 
 #### Passing credentials
 > **WARNING**
@@ -95,6 +95,7 @@ Retrieve tasks associated with the provided file ID
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -113,6 +114,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -131,6 +133,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -144,6 +147,8 @@ response = falcon.command("ITAutomationGetAssociatedTasks",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationCombinedScheduledTasks
 Returns full details of scheduled tasks matching the filter query parameter
@@ -179,6 +184,7 @@ Returns full details of scheduled tasks matching the filter query parameter
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -196,6 +202,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -213,6 +220,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -225,6 +233,8 @@ response = falcon.command("ITAutomationCombinedScheduledTasks",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationRunLiveQuery
 Start a new task execution from the provided query data in the request and return the initiated task executions
@@ -266,6 +276,7 @@ Start a new task execution from the provided query data in the request and retur
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -325,6 +336,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -385,6 +397,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -440,6 +453,8 @@ response = falcon.command("ITAutomationRunLiveQuery", body=body)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationGetTaskExecutionsByQuery
 Retrieve task executions by query
 
@@ -474,6 +489,7 @@ Retrieve task executions by query
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -491,6 +507,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -508,6 +525,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -520,6 +538,8 @@ response = falcon.command("ITAutomationGetTaskExecutionsByQuery",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetTaskGroupsByQuery
 Retrieve task groups by query
@@ -555,6 +575,7 @@ Retrieve task groups by query
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -572,6 +593,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -589,6 +611,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -601,6 +624,8 @@ response = falcon.command("ITAutomationGetTaskGroupsByQuery",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetTasksByQuery
 Retrieve tasks by query
@@ -636,6 +661,7 @@ Retrieve tasks by query
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -653,6 +679,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -670,6 +697,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -682,6 +710,8 @@ response = falcon.command("ITAutomationGetTasksByQuery",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetPolicies
 Retrieve policies
@@ -714,6 +744,7 @@ Retrieve policies
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -727,6 +758,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -740,6 +772,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -747,6 +780,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationGetPolicies", ids="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationCreatePolicy
 Create a new policy of the specified type
@@ -798,6 +833,7 @@ New policies are always added at the end of the precedence list for the provided
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -827,6 +863,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -857,6 +894,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -891,6 +929,8 @@ body = {
 response = falcon.command("ITAutomationCreatePolicy", body=body)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationUpdatePolicies
 Update a new policy of the specified type
@@ -940,6 +980,7 @@ Update a new policy of the specified type
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -970,6 +1011,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1000,6 +1042,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1036,6 +1079,8 @@ response = falcon.command("ITAutomationUpdatePolicies", body=body)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationDeletePolicy
 Delete a policy
 
@@ -1067,6 +1112,7 @@ Delete a policy
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1080,6 +1126,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1093,6 +1140,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1100,6 +1148,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationDeletePolicy", ids="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationUpdatePolicyHostGroups
 Update policy host groups
@@ -1135,6 +1185,7 @@ Update policy host groups
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1151,6 +1202,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1168,6 +1220,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1183,6 +1236,8 @@ body =  {
 response = falcon.command("ITAutomationUpdatePolicyHostGroups", body=body)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationUpdatePoliciesPrecedence
 Update policies precedence
@@ -1217,6 +1272,7 @@ Update policies precedence
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1233,6 +1289,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1249,6 +1306,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1261,6 +1319,8 @@ body = {
 response = falcon.command("ITAutomationUpdatePoliciesPrecedence", body=body)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetScheduledTasks
 Retrieve scheduled tasks
@@ -1293,6 +1353,7 @@ Retrieve scheduled tasks
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1306,6 +1367,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1319,6 +1381,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1326,6 +1389,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationGetScheduledTasks", ids="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationCreateScheduledTask
 Create a scheduled task from the given request
@@ -1370,6 +1435,7 @@ Create a scheduled task from the given request
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1428,6 +1494,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1487,6 +1554,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1538,6 +1606,8 @@ response = falcon.command("ITAutomationCreateScheduledTask", body=body)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationUpdateScheduledTask
 Update an existing scheduled task with the supplied info
 
@@ -1581,6 +1651,7 @@ Update an existing scheduled task with the supplied info
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1641,6 +1712,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1701,6 +1773,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1753,6 +1826,8 @@ response = falcon.command("ITAutomationUpdateScheduledTask", body=body)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationDeleteScheduledTasks
 Delete scheduled tasks
 
@@ -1784,6 +1859,7 @@ Delete scheduled tasks
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1797,6 +1873,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1810,6 +1887,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1817,6 +1895,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationDeleteScheduledTasks", ids="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationCancelTaskExecution
 Cancel a task execution
@@ -1849,6 +1929,7 @@ Cancel a task execution
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1862,6 +1943,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1875,6 +1957,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1886,6 +1969,8 @@ body = {
 response = falcon.command("ITAutomationCancelTaskExecution", body=body)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetTaskExecutionHostStatus
 Retrieve task execution host status
@@ -1922,6 +2007,7 @@ Retrieve task execution host status
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1940,6 +2026,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1958,6 +2045,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1971,6 +2059,8 @@ response = falcon.command("ITAutomationGetTaskExecutionHostStatus",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationRerunTaskExecution
 Rerun the task execution specified in the request
@@ -2005,6 +2095,7 @@ Rerun the task execution specified in the request
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2021,6 +2112,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2037,6 +2129,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2049,6 +2142,8 @@ body = {
 response = falcon.command("ITAutomationRerunTaskExecution", body=body)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetExecutionResultsSearchStatus
 Retrieve execution results search status
@@ -2081,6 +2176,7 @@ Retrieve execution results search status
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2094,6 +2190,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2107,6 +2204,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2114,6 +2212,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationGetExecutionResultsSearchStatus", id="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationStartExecutionResultsSearch
 Start an asynchronous task execution results search
@@ -2153,6 +2253,7 @@ Poll `ITAutomationGetExecutionResultsSearchStatus` to determine when the search 
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2175,6 +2276,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2196,6 +2298,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2215,6 +2318,8 @@ body = {
 response = falcon.command("ITAutomationStartExecutionResultsSearch", body=body)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetExecutionResults
 Retrieve execution results
@@ -2250,6 +2355,7 @@ Retrieve execution results
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2267,6 +2373,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2284,6 +2391,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2296,6 +2404,8 @@ response = falcon.command("ITAutomationGetExecutionResults",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetTaskExecution
 Retrieve a task execution
@@ -2328,6 +2438,7 @@ Retrieve a task execution
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2341,6 +2452,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2354,6 +2466,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2361,6 +2474,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationGetTaskExecution", id="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationStartTaskExecution
 Start a new task execution from an existing task provided in the request and returns the initiated task executions
@@ -2402,6 +2517,7 @@ Start a new task execution from an existing task provided in the request and ret
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2460,6 +2576,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2518,6 +2635,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2560,6 +2678,8 @@ response = falcon.command("ITAutomationStartTaskExecution", body=body)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationGetTaskGroups
 Retrieve task groups
 
@@ -2591,6 +2711,7 @@ Retrieve task groups
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2604,6 +2725,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2617,6 +2739,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2624,6 +2747,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationGetTaskGroups", ids="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationCreateTaskGroup
 Create a task group
@@ -2661,6 +2786,7 @@ Create a task group
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2680,6 +2806,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2701,6 +2828,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2723,6 +2851,8 @@ body = {
 response = falcon.command("ITAutomationCreateTaskGroup", body=body)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationUpdateTaskGroup
 Update a task group for a given ID
@@ -2765,6 +2895,7 @@ Update a task group for a given ID
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2795,6 +2926,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2825,6 +2957,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2858,6 +2991,8 @@ response = falcon.command("ITAutomationUpdateTaskGroup", body=body)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationDeleteTaskGroups
 Delete task groups
 
@@ -2889,6 +3024,7 @@ Delete task groups
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2902,6 +3038,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2915,6 +3052,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2922,6 +3060,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationDeleteTaskGroups", ids="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetTasks
 Retrieve tasks
@@ -2954,6 +3094,7 @@ Retrieve tasks
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2967,6 +3108,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2980,6 +3122,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2987,6 +3130,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationGetTasks", ids="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationCreateTask
 Create a task with details from the given request
@@ -3036,6 +3181,7 @@ Create a task with details from the given request
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3123,6 +3269,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3210,6 +3357,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3331,6 +3479,8 @@ response = falcon.command("ITAutomationCreateTask", body=body)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationUpdateTask
 Update a task with details from the given request
 
@@ -3380,6 +3530,7 @@ Update a task with details from the given request
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3523,6 +3674,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3666,6 +3818,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3820,6 +3973,8 @@ response = falcon.command("ITAutomationUpdateTask", body=body)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationDeleteTask
 Delete a task
 
@@ -3851,6 +4006,7 @@ Delete a task
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3864,6 +4020,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3877,6 +4034,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3884,6 +4042,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ITAutomationDeleteTask", ids="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationQueryPolicies
 Query policies
@@ -3919,6 +4079,7 @@ Query policies
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3936,6 +4097,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3953,6 +4115,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3965,6 +4128,8 @@ response = falcon.command("ITAutomationQueryPolicies",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationSearchScheduledTasks
 Search scheduled tasks
@@ -4000,6 +4165,7 @@ Search scheduled tasks
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4017,6 +4183,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4034,6 +4201,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4046,6 +4214,8 @@ response = falcon.command("ITAutomationSearchScheduledTasks",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationSearchTaskExecutions
 Search task executions
@@ -4081,6 +4251,7 @@ Search task executions
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4098,6 +4269,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4115,6 +4287,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4127,6 +4300,8 @@ response = falcon.command("ITAutomationSearchTaskExecutions",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationSearchTaskGroups
 Search task groups
@@ -4162,6 +4337,7 @@ Search task groups
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4179,6 +4355,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4196,6 +4373,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4208,6 +4386,8 @@ response = falcon.command("ITAutomationSearchTaskGroups",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationSearchTasks
 Search tasks
@@ -4243,6 +4423,7 @@ Search tasks
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4260,6 +4441,7 @@ print(response)
 ```python
 from falconpy import ITAutomation
 
+# Do not hardcode API credentials!
 falcon = ITAutomation(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4277,6 +4459,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4289,6 +4472,8 @@ response = falcon.command("ITAutomationSearchTasks",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationGetUserGroup
 Returns user groups for each provided id
@@ -4359,6 +4544,8 @@ response = falcon.command("ITAutomationGetUserGroup",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationCreateUserGroup
 Creates a user group from the given request
 
@@ -4380,7 +4567,7 @@ Creates a user group from the given request
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | **Required parameter**.<BR/><BR/>Full body payload in JSON format |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | **Required parameter**.<BR/><BR/>Full body payload in JSON format |
 | __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Description of the user group. |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ |  Name of the user group. |
 
@@ -4439,6 +4626,8 @@ response = falcon.command("ITAutomationCreateUserGroup",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationUpdateUserGroup
 Update a user group for a given id
 
@@ -4448,7 +4637,7 @@ Update a user group for a given id
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PATCH](https://img.shields.io/badge/-PATCH-purple) | `/it-automation/entities/it-user-groups/v1` |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/it-automation/entities/it-user-groups/v1` |
 
 #### Required Scope
 ![it_automation](https://img.shields.io/badge/IT_Automation-WRITE-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -4533,6 +4722,8 @@ response = falcon.command("ITAutomationUpdateUserGroup",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ITAutomationDeleteUserGroup
 Deletes user groups for each provided ids
 
@@ -4601,6 +4792,8 @@ response = falcon.command("ITAutomationDeleteUserGroup",
                            )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ITAutomationSearchUserGroup
 Returns the list of user group ids matching the filter query parameter. It can be used together with the entities endpoint to retrieve full information on user groups
