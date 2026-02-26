@@ -10,53 +10,59 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[aggregates_file_details_post_v1](#aggregates_file_details_post_v1)__</td></tr><tr><td>PEP8</td><td>[aggregates_file_details_post_v1](#aggregates_file_details_post_v1)</td></tr></table> | Get file details aggregates as specified via json in the request body. |
-| <table><tr><td colspan='2'>__[combined_file_details_get_v1](#combined_file_details_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_file_details](#combined_file_details_get_v1)</td></tr></table> | Query file details |
-| <table><tr><td colspan='2'>__[entities_file_details_get_v1](#entities_file_details_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_file_details](#entities_file_details_get_v1)</td></tr></table> | Get file details by id |
-| <table><tr><td colspan='2'>__[entities_file_details_patch_v1](#entities_file_details_patch_v1)__</td></tr><tr><td>PEP8</td><td>[update_file_details](#entities_file_details_patch_v1)</td></tr></table> | Update file details |
-| <table><tr><td colspan='2'>__[entities_files_bulk_download_post_v1](#entities_files_bulk_download_post_v1)__</td></tr><tr><td>PEP8</td><td>[bulk_download_files](#entities_files_bulk_download_post_v1)</td></tr></table> | Download multiple existing file from case as a ZIP |
-| <table><tr><td colspan='2'>__[entities_files_download_get_v1](#entities_files_download_get_v1)__</td></tr><tr><td>PEP8</td><td>[download_existing_files](#entities_files_download_get_v1)</td></tr></table> | Download existing file from case |
-| <table><tr><td colspan='2'>__[entities_files_upload_post_v1](#entities_files_upload_post_v1)__</td></tr><tr><td>PEP8</td><td>[upload_file](#entities_files_upload_post_v1)</td></tr></table> | Upload file for case |
-| <table><tr><td colspan='2'>__[entities_files_delete_v1](#entities_files_delete_v1)__</td></tr><tr><td>PEP8</td><td>[delete_file_details](#entities_files_delete_v1)</td></tr></table> | Delete file details by id |
-| <table><tr><td colspan='2'>__[queries_file_details_get_v1](#queries_file_details_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_file_detail_ids](#queries_file_details_get_v1)</td></tr></table> | Query for ids of file details |
-| <table><tr><td colspan='2'>__[aggregates_notification_groups_post_v1](#aggregates_notification_groups_post_v1)__</td></tr><tr><td>PEP8</td><td>[get_notification_groups_aggregation](#aggregates_notification_groups_post_v1)</td></tr></table> | Get notification groups aggregations |
-| <table><tr><td colspan='2'>__[aggregates_notification_groups_post_v2](#aggregates_notification_groups_post_v2)__</td></tr><tr><td>PEP8</td><td>[get_notification_groups_aggregation_v2](#aggregates_notification_groups_post_v2)</td></tr></table> | Get notification groups aggregations |
-| <table><tr><td colspan='2'>__[aggregates_slas_post_v1](#aggregates_slas_post_v1)__</td></tr><tr><td>PEP8</td><td>[get_sla_aggregations](#aggregates_slas_post_v1)</td></tr></table> | Get SLA aggregations |
-| <table><tr><td colspan='2'>__[aggregates_templates_post_v1](#aggregates_templates_post_v1)__</td></tr><tr><td>PEP8</td><td>[get_template_aggregations](#aggregates_templates_post_v1)</td></tr></table> | Get templates aggregations |
-| <table><tr><td colspan='2'>__[entities_fields_get_v1](#entities_fields_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_fields](#entities_fields_get_v1)</td></tr></table> | Get fields by ID |
-| <table><tr><td colspan='2'>__[entities_notification_groups_get_v1](#entities_notification_groups_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_notification_groups](#entities_notification_groups_get_v1)</td></tr></table> | Get notification groups by ID |
-| <table><tr><td colspan='2'>__[entities_notification_groups_post_v1](#entities_notification_groups_post_v1)__</td></tr><tr><td>PEP8</td><td>[create_notification_group](#entities_notification_groups_post_v1)</td></tr></table> | Create notification group |
-| <table><tr><td colspan='2'>__[entities_notification_groups_patch_v1](#entities_notification_groups_patch_v1)__</td></tr><tr><td>PEP8</td><td>[update_notification_group](#entities_notification_groups_patch_v1)</td></tr></table> | Update notification group |
-| <table><tr><td colspan='2'>__[entities_notification_groups_delete_v1](#entities_notification_groups_delete_v1)__</td></tr><tr><td>PEP8</td><td>[delete_notification_group](#entities_notification_groups_delete_v1)</td></tr></table> | Delete notification groups by ID |
-| <table><tr><td colspan='2'>__[entities_notification_groups_get_v2](#entities_notification_groups_get_v2)__</td></tr><tr><td>PEP8</td><td>[get_notification_groups_v2](#entities_notification_groups_get_v2)</td></tr></table> | Get notification groups by ID |
-| <table><tr><td colspan='2'>__[entities_notification_groups_post_v2](#entities_notification_groups_post_v2)__</td></tr><tr><td>PEP8</td><td>[create_notification_group_v2](#entities_notification_groups_post_v2)</td></tr></table> | Create notification group |
-| <table><tr><td colspan='2'>__[entities_notification_groups_patch_v2](#entities_notification_groups_patch_v2)__</td></tr><tr><td>PEP8</td><td>[update_notification_group_v2](#entities_notification_groups_patch_v2)</td></tr></table> | Update notification group |
-| <table><tr><td colspan='2'>__[entities_notification_groups_delete_v2](#entities_notification_groups_delete_v2)__</td></tr><tr><td>PEP8</td><td>[delete_notification_group_v2](#entities_notification_groups_delete_v2)</td></tr></table> | Delete notification groups by ID |
-| <table><tr><td colspan='2'>__[entities_slas_get_v1](#entities_slas_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_slas](#entities_slas_get_v1)</td></tr></table> | Get SLAs by ID |
-| <table><tr><td colspan='2'>__[entities_slas_post_v1](#entities_slas_post_v1)__</td></tr><tr><td>PEP8</td><td>[create_sla](#entities_slas_post_v1)</td></tr></table> | Create SLA |
-| <table><tr><td colspan='2'>__[entities_slas_patch_v1](#entities_slas_patch_v1)__</td></tr><tr><td>PEP8</td><td>[update_sla](#entities_slas_patch_v1)</td></tr></table> | Update SLA |
-| <table><tr><td colspan='2'>__[entities_slas_delete_v1](#entities_slas_delete_v1)__</td></tr><tr><td>PEP8</td><td>[delete_sla](#entities_slas_delete_v1)</td></tr></table> | Delete SLAs |
-| <table><tr><td colspan='2'>__[entities_template_snapshots_get_v1](#entities_template_snapshots_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_template_snapshots](#entities_template_snapshots_get_v1)</td></tr></table> | Get template snapshots |
-| <table><tr><td colspan='2'>__[entities_templates_export_get_v1](#entities_templates_export_get_v1)__</td></tr><tr><td>PEP8</td><td>[export_templates](#entities_templates_export_get_v1)</td></tr></table> | Export templates to files in a zip archive |
-| <table><tr><td colspan='2'>__[entities_templates_import_post_v1](#entities_templates_import_post_v1)__</td></tr><tr><td>PEP8</td><td>[import_template](#entities_templates_import_post_v1)</td></tr></table> | Import a template from a file |
-| <table><tr><td colspan='2'>__[entities_templates_get_v1](#entities_templates_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_templates](#entities_templates_get_v1)</td></tr></table> | Get templates by ID |
-| <table><tr><td colspan='2'>__[entities_templates_post_v1](#entities_templates_post_v1)__</td></tr><tr><td>PEP8</td><td>[create_template](#entities_templates_post_v1)</td></tr></table> | Create template |
-| <table><tr><td colspan='2'>__[entities_templates_patch_v1](#entities_templates_patch_v1)__</td></tr><tr><td>PEP8</td><td>[update_template](#entities_templates_patch_v1)</td></tr></table> | Update template |
-| <table><tr><td colspan='2'>__[entities_templates_delete_v1](#entities_templates_delete_v1)__</td></tr><tr><td>PEP8</td><td>[delete_templates](#entities_templates_delete_v1)</td></tr></table> | Delete templates |
-| <table><tr><td colspan='2'>__[queries_fields_get_v1](#queries_fields_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_fields](#queries_fields_get_v1)</td></tr></table> | Query fields |
-| <table><tr><td colspan='2'>__[queries_notification_groups_get_v1](#queries_notification_groups_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_notification_groups](#queries_notification_groups_get_v1)</td></tr></table> | Query notification groups |
-| <table><tr><td colspan='2'>__[queries_notification_groups_get_v2](#queries_notification_groups_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_notification_groups_v2](#queries_notification_groups_get_v2)</td></tr></table> | Query notification groups |
-| <table><tr><td colspan='2'>__[queries_slas_get_v1](#queries_slas_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_slas](#queries_slas_get_v1)</td></tr></table> | Query SLAs |
-| <table><tr><td colspan='2'>__[queries_template_snapshots_get_v1](#queries_template_snapshots_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_template_snapshots](#queries_template_snapshots_get_v1)</td></tr></table> | Query template snapshots |
-| <table><tr><td colspan='2'>__[queries_templates_get_v1](#queries_templates_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_templates](#queries_templates_get_v1)</td></tr></table> | Query templates |
-| <table><tr><td colspan='2'>__[entities_alert_evidence_post_v1](#entities_alert_evidence_post_v1)__</td></tr><tr><td>PEP8</td><td>[add_case_alert_evidence](#entities_alert_evidence_post_v1)</td></tr></table> | Adds the given list of alert evidence to the specified case |
-| <table><tr><td colspan='2'>__[entities_case_tags_post_v1](#entities_case_tags_post_v1)__</td></tr><tr><td>PEP8</td><td>[add_case_tags](#entities_case_tags_post_v1)</td></tr></table> | Adds the given list of tags to the specified case |
-| <table><tr><td colspan='2'>__[entities_case_tags_delete_v1](#entities_case_tags_delete_v1)__</td></tr><tr><td>PEP8</td><td>[delete_case_tags](#entities_case_tags_delete_v1)</td></tr></table> | Removes the specified tags from the specified case |
-| <table><tr><td colspan='2'>__[entities_cases_put_v2](#entities_cases_put_v2)__</td></tr><tr><td>PEP8</td><td>[create_case](#entities_cases_put_v2)</td></tr></table> | Creates the given Case |
-| <table><tr><td colspan='2'>__[entities_cases_post_v2](#entities_cases_post_v2)__</td></tr><tr><td>PEP8</td><td>[get_cases](#entities_cases_post_v2)</td></tr></table> | Retrieves all Cases given their IDs |
-| <table><tr><td colspan='2'>__[entities_cases_patch_v2](#entities_cases_patch_v2)__</td></tr><tr><td>PEP8</td><td>[update_case_fields](#entities_cases_patch_v2)</td></tr></table> | Updates given fields on the specified case |
-| <table><tr><td colspan='2'>__[entities_event_evidence_post_v1](#entities_event_evidence_post_v1)__</td></tr><tr><td>PEP8</td><td>[add_case_event_evidence](#entities_event_evidence_post_v1)</td></tr></table> | Adds the given list of event evidence to the specified case |
-| <table><tr><td colspan='2'>__[queries_cases_get_v1](#queries_cases_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_case_ids](#queries_cases_get_v1)</td></tr></table> | Retrieves all Cases IDs that match a given query |
+| <table><tr><td colspan='2'>__[aggregates_file_details_post_v1](#aggregates_file_details_post_v1)__</td></tr><tr><td>PEP 8</td><td>[aggregates_file_details_post_v1](#aggregates_file_details_post_v1)</td></tr></table> | Get file details aggregates as specified via json in the request body. |
+| <table><tr><td colspan='2'>__[combined_file_details_get_v1](#combined_file_details_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_file_details](#combined_file_details_get_v1)</td></tr></table> | Query file details |
+| <table><tr><td colspan='2'>__[entities_file_details_get_v1](#entities_file_details_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_file_details](#entities_file_details_get_v1)</td></tr></table> | Get file details by id |
+| <table><tr><td colspan='2'>__[entities_file_details_patch_v1](#entities_file_details_patch_v1)__</td></tr><tr><td>PEP 8</td><td>[update_file_details](#entities_file_details_patch_v1)</td></tr></table> | Update file details |
+| <table><tr><td colspan='2'>__[entities_files_bulk_download_post_v1](#entities_files_bulk_download_post_v1)__</td></tr><tr><td>PEP 8</td><td>[bulk_download_files](#entities_files_bulk_download_post_v1)</td></tr></table> | Download multiple existing file from case as a ZIP |
+| <table><tr><td colspan='2'>__[entities_files_download_get_v1](#entities_files_download_get_v1)__</td></tr><tr><td>PEP 8</td><td>[download_existing_files](#entities_files_download_get_v1)</td></tr></table> | Download existing file from case |
+| <table><tr><td colspan='2'>__[entities_files_download_post_v1](#entities_files_download_post_v1)__</td></tr><tr><td>PEP 8</td><td>[entities_files_download_post_v1](#entities_files_download_post_v1)</td></tr></table> | Download existing files from case |
+| <table><tr><td colspan='2'>__[entities_files_upload_post_v1](#entities_files_upload_post_v1)__</td></tr><tr><td>PEP 8</td><td>[upload_file](#entities_files_upload_post_v1)</td></tr></table> | Upload file for case |
+| <table><tr><td colspan='2'>__[entities_files_delete_v1](#entities_files_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_file_details](#entities_files_delete_v1)</td></tr></table> | Delete file details by id |
+| <table><tr><td colspan='2'>__[queries_file_details_get_v1](#queries_file_details_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_file_detail_ids](#queries_file_details_get_v1)</td></tr></table> | Query for ids of file details |
+| <table><tr><td colspan='2'>__[entities_get_rtr_file_metadata_post_v1](#entities_get_rtr_file_metadata_post_v1)__</td></tr><tr><td>PEP 8</td><td>[get_rtr_file_metadata](#entities_get_rtr_file_metadata_post_v1)</td></tr></table> | Get metadata for a file via RTR without retrieving it |
+| <table><tr><td colspan='2'>__[entities_retrieve_rtr_recent_file_post_v1](#entities_retrieve_rtr_recent_file_post_v1)__</td></tr><tr><td>PEP 8</td><td>[retrieve_rtr_recent_file](#entities_retrieve_rtr_recent_file_post_v1)</td></tr></table> | Retrieve a recently fetched RTR file and add it to a case |
+| <table><tr><td colspan='2'>__[aggregates_notification_groups_post_v1](#aggregates_notification_groups_post_v1)__</td></tr><tr><td>PEP 8</td><td>[get_notification_groups_aggregation](#aggregates_notification_groups_post_v1)</td></tr></table> | Get notification groups aggregations |
+| <table><tr><td colspan='2'>__[aggregates_notification_groups_post_v2](#aggregates_notification_groups_post_v2)__</td></tr><tr><td>PEP 8</td><td>[get_notification_groups_aggregation_v2](#aggregates_notification_groups_post_v2)</td></tr></table> | Get notification groups aggregations |
+| <table><tr><td colspan='2'>__[aggregates_slas_post_v1](#aggregates_slas_post_v1)__</td></tr><tr><td>PEP 8</td><td>[get_sla_aggregations](#aggregates_slas_post_v1)</td></tr></table> | Get SLA aggregations |
+| <table><tr><td colspan='2'>__[aggregates_templates_post_v1](#aggregates_templates_post_v1)__</td></tr><tr><td>PEP 8</td><td>[get_template_aggregations](#aggregates_templates_post_v1)</td></tr></table> | Get templates aggregations |
+| <table><tr><td colspan='2'>__[aggregates_access_tags_post_v1](#aggregates_access_tags_post_v1)__</td></tr><tr><td>PEP 8</td><td>[get_access_tag_aggregations](#aggregates_access_tags_post_v1)</td></tr></table> | Get access tag aggregates |
+| <table><tr><td colspan='2'>__[entities_access_tags_get_v1](#entities_access_tags_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_access_tags](#entities_access_tags_get_v1)</td></tr></table> | Get access tags |
+| <table><tr><td colspan='2'>__[entities_fields_get_v1](#entities_fields_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_fields](#entities_fields_get_v1)</td></tr></table> | Get fields by ID |
+| <table><tr><td colspan='2'>__[entities_notification_groups_get_v1](#entities_notification_groups_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_notification_groups](#entities_notification_groups_get_v1)</td></tr></table> | Get notification groups by ID |
+| <table><tr><td colspan='2'>__[entities_notification_groups_post_v1](#entities_notification_groups_post_v1)__</td></tr><tr><td>PEP 8</td><td>[create_notification_group](#entities_notification_groups_post_v1)</td></tr></table> | Create notification group |
+| <table><tr><td colspan='2'>__[entities_notification_groups_patch_v1](#entities_notification_groups_patch_v1)__</td></tr><tr><td>PEP 8</td><td>[update_notification_group](#entities_notification_groups_patch_v1)</td></tr></table> | Update notification group |
+| <table><tr><td colspan='2'>__[entities_notification_groups_delete_v1](#entities_notification_groups_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_notification_group](#entities_notification_groups_delete_v1)</td></tr></table> | Delete notification groups by ID |
+| <table><tr><td colspan='2'>__[entities_notification_groups_get_v2](#entities_notification_groups_get_v2)__</td></tr><tr><td>PEP 8</td><td>[get_notification_groups_v2](#entities_notification_groups_get_v2)</td></tr></table> | Get notification groups by ID |
+| <table><tr><td colspan='2'>__[entities_notification_groups_post_v2](#entities_notification_groups_post_v2)__</td></tr><tr><td>PEP 8</td><td>[create_notification_group_v2](#entities_notification_groups_post_v2)</td></tr></table> | Create notification group |
+| <table><tr><td colspan='2'>__[entities_notification_groups_patch_v2](#entities_notification_groups_patch_v2)__</td></tr><tr><td>PEP 8</td><td>[update_notification_group_v2](#entities_notification_groups_patch_v2)</td></tr></table> | Update notification group |
+| <table><tr><td colspan='2'>__[entities_notification_groups_delete_v2](#entities_notification_groups_delete_v2)__</td></tr><tr><td>PEP 8</td><td>[delete_notification_group_v2](#entities_notification_groups_delete_v2)</td></tr></table> | Delete notification groups by ID |
+| <table><tr><td colspan='2'>__[entities_slas_get_v1](#entities_slas_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_slas](#entities_slas_get_v1)</td></tr></table> | Get SLAs by ID |
+| <table><tr><td colspan='2'>__[entities_slas_post_v1](#entities_slas_post_v1)__</td></tr><tr><td>PEP 8</td><td>[create_sla](#entities_slas_post_v1)</td></tr></table> | Create SLA |
+| <table><tr><td colspan='2'>__[entities_slas_patch_v1](#entities_slas_patch_v1)__</td></tr><tr><td>PEP 8</td><td>[update_sla](#entities_slas_patch_v1)</td></tr></table> | Update SLA |
+| <table><tr><td colspan='2'>__[entities_slas_delete_v1](#entities_slas_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_sla](#entities_slas_delete_v1)</td></tr></table> | Delete SLAs |
+| <table><tr><td colspan='2'>__[entities_template_snapshots_get_v1](#entities_template_snapshots_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_template_snapshots](#entities_template_snapshots_get_v1)</td></tr></table> | Get template snapshots |
+| <table><tr><td colspan='2'>__[entities_templates_export_get_v1](#entities_templates_export_get_v1)__</td></tr><tr><td>PEP 8</td><td>[export_templates](#entities_templates_export_get_v1)</td></tr></table> | Export templates to files in a zip archive |
+| <table><tr><td colspan='2'>__[entities_templates_import_post_v1](#entities_templates_import_post_v1)__</td></tr><tr><td>PEP 8</td><td>[import_template](#entities_templates_import_post_v1)</td></tr></table> | Import a template from a file |
+| <table><tr><td colspan='2'>__[entities_templates_get_v1](#entities_templates_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_templates](#entities_templates_get_v1)</td></tr></table> | Get templates by ID |
+| <table><tr><td colspan='2'>__[entities_templates_post_v1](#entities_templates_post_v1)__</td></tr><tr><td>PEP 8</td><td>[create_template](#entities_templates_post_v1)</td></tr></table> | Create template |
+| <table><tr><td colspan='2'>__[entities_templates_patch_v1](#entities_templates_patch_v1)__</td></tr><tr><td>PEP 8</td><td>[update_template](#entities_templates_patch_v1)</td></tr></table> | Update template |
+| <table><tr><td colspan='2'>__[entities_templates_delete_v1](#entities_templates_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_templates](#entities_templates_delete_v1)</td></tr></table> | Delete templates |
+| <table><tr><td colspan='2'>__[queries_access_tags_get_v1](#queries_access_tags_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_access_tags](#queries_access_tags_get_v1)</td></tr></table> | Query access tags |
+| <table><tr><td colspan='2'>__[queries_fields_get_v1](#queries_fields_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_fields](#queries_fields_get_v1)</td></tr></table> | Query fields |
+| <table><tr><td colspan='2'>__[queries_notification_groups_get_v1](#queries_notification_groups_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_notification_groups](#queries_notification_groups_get_v1)</td></tr></table> | Query notification groups |
+| <table><tr><td colspan='2'>__[queries_notification_groups_get_v2](#queries_notification_groups_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_notification_groups_v2](#queries_notification_groups_get_v2)</td></tr></table> | Query notification groups |
+| <table><tr><td colspan='2'>__[queries_slas_get_v1](#queries_slas_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_slas](#queries_slas_get_v1)</td></tr></table> | Query SLAs |
+| <table><tr><td colspan='2'>__[queries_template_snapshots_get_v1](#queries_template_snapshots_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_template_snapshots](#queries_template_snapshots_get_v1)</td></tr></table> | Query template snapshots |
+| <table><tr><td colspan='2'>__[queries_templates_get_v1](#queries_templates_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_templates](#queries_templates_get_v1)</td></tr></table> | Query templates |
+| <table><tr><td colspan='2'>__[entities_alert_evidence_post_v1](#entities_alert_evidence_post_v1)__</td></tr><tr><td>PEP 8</td><td>[add_case_alert_evidence](#entities_alert_evidence_post_v1)</td></tr></table> | Adds the given list of alert evidence to the specified case |
+| <table><tr><td colspan='2'>__[entities_case_tags_post_v1](#entities_case_tags_post_v1)__</td></tr><tr><td>PEP 8</td><td>[add_case_tags](#entities_case_tags_post_v1)</td></tr></table> | Adds the given list of tags to the specified case |
+| <table><tr><td colspan='2'>__[entities_case_tags_delete_v1](#entities_case_tags_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_case_tags](#entities_case_tags_delete_v1)</td></tr></table> | Removes the specified tags from the specified case |
+| <table><tr><td colspan='2'>__[entities_cases_put_v2](#entities_cases_put_v2)__</td></tr><tr><td>PEP 8</td><td>[create_case](#entities_cases_put_v2)</td></tr></table> | Creates the given Case |
+| <table><tr><td colspan='2'>__[entities_cases_post_v2](#entities_cases_post_v2)__</td></tr><tr><td>PEP 8</td><td>[get_cases](#entities_cases_post_v2)</td></tr></table> | Retrieves all Cases given their IDs |
+| <table><tr><td colspan='2'>__[entities_cases_patch_v2](#entities_cases_patch_v2)__</td></tr><tr><td>PEP 8</td><td>[update_case_fields](#entities_cases_patch_v2)</td></tr></table> | Updates given fields on the specified case |
+| <table><tr><td colspan='2'>__[entities_event_evidence_post_v1](#entities_event_evidence_post_v1)__</td></tr><tr><td>PEP 8</td><td>[add_case_event_evidence](#entities_event_evidence_post_v1)</td></tr></table> | Adds the given list of event evidence to the specified case |
+| <table><tr><td colspan='2'>__[queries_cases_get_v1](#queries_cases_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_case_ids](#queries_cases_get_v1)</td></tr></table> | Retrieves all Cases IDs that match a given query |
 
 #### Passing credentials
 > **WARNING**
@@ -584,6 +590,45 @@ response = falcon.command("entities_files_download_get_v1",
 print(response)
 ```
 
+### entities_files_download_post_v1
+Download existing files from case.
+
+#### PEP8 method name
+*entities_files_download_post_v1*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-green) | `/case-files/entities/files/download/v1`|
+
+#### Required Scope
+![case-templates:read](https://img.shields.io/badge/Case_Templates-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/octet-stream_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![No Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+
+#### Usage
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("entities_files_download_post_v1", body={})
+
+print(response)
+```
+
 ### entities_files_delete_v1
 Delete file details by id
 
@@ -728,6 +773,170 @@ response = falcon.command("queries_file_details_get_v1",
                           limit=10,
                           offset=0
                           )
+
+print(response)
+```
+
+### entities_get_rtr_file_metadata_post_v1
+Get metadata for a file via RTR without retrieving it.
+
+#### PEP8 method name
+*get_rtr_file_metadata*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-green) | `/case-files/entities/get-rtr-file-metadata/v1`|
+
+#### Required Scope
+![case-templates:read](https://img.shields.io/badge/Case_Templates-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __aid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The agent ID of the host to retrieve file metadata from. |
+| __file_path__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The path to the file on the host. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.get_rtr_file_metadata(aid="AGENT_ID",
+                                        file_path="/path/to/file"
+                                        )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.entities_get_rtr_file_metadata_post_v1(aid="AGENT_ID",
+                                                          file_path="/path/to/file"
+                                                          )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "aid": "AGENT_ID",
+    "file_path": "/path/to/file"
+}
+
+response = falcon.command("entities_get_rtr_file_metadata_post_v1", body=body_payload)
+
+print(response)
+```
+
+### entities_retrieve_rtr_recent_file_post_v1
+Retrieve a recently fetched RTR file and add it to a case.
+
+#### PEP8 method name
+*retrieve_rtr_recent_file*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-green) | `/case-files/entities/retrieve-rtr-recent-file/v1`|
+
+#### Required Scope
+![case-templates:write](https://img.shields.io/badge/Case_Templates-WRITE-blue?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __aid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The agent ID of the host. |
+| __case_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The ID of the case to add the file to. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | A description of the file being retrieved. |
+| __session_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The RTR session ID for the file retrieval. |
+| __sha256__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The SHA256 hash of the file to retrieve. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.retrieve_rtr_recent_file(aid="AGENT_ID",
+                                           case_id="CASE_ID",
+                                           description="File description",
+                                           session_id="SESSION_ID",
+                                           sha256="SHA256_HASH"
+                                           )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.entities_retrieve_rtr_recent_file_post_v1(aid="AGENT_ID",
+                                                             case_id="CASE_ID",
+                                                             description="File description",
+                                                             session_id="SESSION_ID",
+                                                             sha256="SHA256_HASH"
+                                                             )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "aid": "AGENT_ID",
+    "case_id": "CASE_ID",
+    "description": "File description",
+    "session_id": "SESSION_ID",
+    "sha256": "SHA256_HASH"
+}
+
+response = falcon.command("entities_retrieve_rtr_recent_file_post_v1", body=body_payload)
 
 print(response)
 ```
@@ -1181,6 +1390,190 @@ body_payload = {
 }
 
 response = falcon.command("aggregates_templates_post_v1", body=body_payload)
+
+print(response)
+```
+
+### aggregates_access_tags_post_v1
+Get access tag aggregates.
+
+#### PEP8 method name
+*get_access_tag_aggregations*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-green) | `/casemgmt/aggregates/access-tags/v1`|
+
+#### Required Scope
+![case-templates:read](https://img.shields.io/badge/Case_Templates-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __date_ranges__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary or list_ | Date range timeframe. |
+| __field__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Field to retrieve. |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | FQL syntax. |
+| __from__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | |
+| __size__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Field to sort on. |
+| __type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.get_access_tag_aggregations(date_ranges=[
+                                                  {
+                                                      "from": "2024-01-01T00:00:00Z",
+                                                      "to": "2024-12-31T23:59:59Z"
+                                                  }
+                                              ],
+                                              field="status",
+                                              filter="string",
+                                              name="string",
+                                              size=0,
+                                              sort="string",
+                                              type="terms"
+                                              )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.aggregates_access_tags_post_v1(date_ranges=[
+                                                      {
+                                                          "from": "2024-01-01T00:00:00Z",
+                                                          "to": "2024-12-31T23:59:59Z"
+                                                      }
+                                                  ],
+                                                  field="status",
+                                                  filter="string",
+                                                  name="string",
+                                                  size=0,
+                                                  sort="string",
+                                                  type="terms"
+                                                  )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "date_ranges": [
+        {
+            "from": "2024-01-01T00:00:00Z",
+            "to": "2024-12-31T23:59:59Z"
+        }
+    ],
+    "field": "status",
+    "filter": "string",
+    "from": 0,
+    "name": "string",
+    "size": 0,
+    "sort": "string",
+    "type": "terms"
+}
+
+response = falcon.command("aggregates_access_tags_post_v1", body=body_payload)
+
+print(response)
+```
+
+### entities_access_tags_get_v1
+Get access tags.
+
+#### PEP8 method name
+*get_access_tags*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-blue) | `/casemgmt/entities/access-tags/v1`|
+
+#### Required Scope
+![case-templates:read](https://img.shields.io/badge/Case_Templates-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | Resource IDs. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required when using other keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.get_access_tags(ids=id_list)
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.entities_access_tags_get_v1(ids=id_list)
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("entities_access_tags_get_v1",
+                          ids=["ID1", "ID2", "ID3"]
+                          )
 
 print(response)
 ```
@@ -3027,6 +3420,87 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("entities_templates_delete_v1",
                           ids=["ID1", "ID2", "ID3"]
+                          )
+
+print(response)
+```
+
+### queries_access_tags_get_v1
+Query access tags.
+
+#### PEP8 method name
+*query_access_tags*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-blue) | `/casemgmt/queries/access-tags/v1`|
+
+#### Required Scope
+![case-templates:read](https://img.shields.io/badge/Case_Templates-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __after__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Pagination token. |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter expression. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | Page size. Maximum value is 200. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Sort expression. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required when using other keywords. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.query_access_tags(filter="string",
+                                    sort="string",
+                                    limit=200,
+                                    after="string"
+                                    )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.queries_access_tags_get_v1(filter="string",
+                                             sort="string",
+                                             limit=200,
+                                             after="string"
+                                             )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("queries_access_tags_get_v1",
+                          filter="string",
+                          sort="string",
+                          limit=200,
+                          after="string"
                           )
 
 print(response)
