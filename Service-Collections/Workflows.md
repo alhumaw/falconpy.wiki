@@ -395,9 +395,7 @@ from falconpy import APIHarnessV2
 # Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID, client_secret=CLIENT_SECRET)
 
-workflow_schema = {
-    "schema details": "go here"
-}
+body = {}
 
 id_list = 'CID1,CID2,CID3'  # Can also pass a list here: ['CID1', 'CID2', 'CID3']
 
@@ -409,7 +407,7 @@ response = falcon.command("WorkflowExecuteInternal",
                           key="string",
                           depth=integer,
                           source_event_url="string",
-                          body=workflow_schema
+                          body=body
                           )
 print(response)
 ```
