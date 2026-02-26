@@ -103,6 +103,7 @@ response = falcon.command("report_executions_download_get", ids=id_list)
 open(save_file, 'wb').write(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### report_executions_retry
 Retry the execution of a report by ID.
@@ -184,6 +185,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### report_executions_get
 Retrieve report details for the provided report IDs.
 
@@ -260,6 +263,8 @@ response = falcon.command("report_executions_get", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### report_executions_query
 Find all report execution IDs matching the query with filter
