@@ -10,8 +10,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetSensorUsageHourly](#getsensorusagehourly)__</td></tr><tr><td>PEP8</td><td>[get_hourly_usage](#getsensorusagehourly)</td></tr></table> | Fetches hourly average. Each data point represents the average of how many unique AIDs were seen per hour for the previous 28 days. |
-| <table><tr><td colspan='2'>__[GetSensorUsageWeekly](#getsensorusageweekly)__</td></tr><tr><td>PEP8</td><td>[get_weekly_usage](#getsensorusageweekly)</td></tr></table> | Fetches weekly average. Each data point represents the average of how many unique AIDs were seen per week for the previous 28 days. |
+| <table><tr><td colspan='2'>__[GetSensorUsageHourly](#getsensorusagehourly)__</td></tr><tr><td>PEP 8</td><td>[get_hourly_usage](#getsensorusagehourly)</td></tr></table> | Fetches hourly average. Each data point represents the average of how many unique AIDs were seen per hour for the previous 28 days. |
+| <table><tr><td colspan='2'>__[GetSensorUsageWeekly](#getsensorusageweekly)__</td></tr><tr><td>PEP 8</td><td>[get_weekly_usage](#getsensorusageweekly)</td></tr></table> | Fetches weekly average. Each data point represents the average of how many unique AIDs were seen per week for the previous 28 days. |
 
 #### Passing credentials
 > **WARNING**
@@ -59,6 +59,7 @@ Fetches hourly average. Each data point represents the average of how many uniqu
 ```python
 from falconpy import SensorUsage
 
+# Do not hardcode API credentials!
 falcon = SensorUsage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -72,6 +73,7 @@ print(response)
 ```python
 from falconpy import SensorUsage
 
+# Do not hardcode API credentials!
 falcon = SensorUsage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -85,6 +87,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -133,6 +136,7 @@ Fetches weekly average. Each data point represents the average of how many uniqu
 ```python
 from falconpy import SensorUsage
 
+# Do not hardcode API credentials!
 falcon = SensorUsage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -146,6 +150,7 @@ print(response)
 ```python
 from falconpy import SensorUsage
 
+# Do not hardcode API credentials!
 falcon = SensorUsage(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -159,6 +164,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
