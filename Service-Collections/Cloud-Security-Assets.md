@@ -10,10 +10,10 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[cloud_security_assets_combined_application_findings](#cloud_security_assets_combined_application_findings)__</td></tr><tr><td>PEP8</td><td>[combined_application_findings](#cloud_security_assets_combined_application_findings)</td></tr></table> | Get findings for an application resource with pagination. |
-| <table><tr><td colspan='2'>__[cloud_security_assets_combined_compliance_by_account](#cloud_security_assets_combined_compliance_by_account)__</td></tr><tr><td>PEP8</td><td>[get_combined_compliance_by_account](#cloud_security_assets_combined_compliance_by_account)</td></tr></table> | Get combined compliance by account. |
-| <table><tr><td colspan='2'>__[cloud_security_assets_entities_get](#cloud_security_assets_entities_get)__</td></tr><tr><td>PEP8</td><td>[get_assets](#cloud_security_assets_entities_get)</td></tr></table> | Gets raw resources based on the provided IDs param.  Maximum of 100 resources can be requested with this method.  Use POST method with same path if more are required. |
-| <table><tr><td colspan='2'>__[cloud_security_assets_queries](#cloud_security_assets_queries)__</td></tr><tr><td>PEP8</td><td>[query_assets](#cloud_security_assets_queries)</td></tr></table> | Query cloud security assets. |
+| <table><tr><td colspan='2'>__[cloud_security_assets_combined_application_findings](#cloud_security_assets_combined_application_findings)__</td></tr><tr><td>PEP 8</td><td>[combined_application_findings](#cloud_security_assets_combined_application_findings)</td></tr></table> | Get findings for an application resource with pagination. |
+| <table><tr><td colspan='2'>__[cloud_security_assets_combined_compliance_by_account](#cloud_security_assets_combined_compliance_by_account)__</td></tr><tr><td>PEP 8</td><td>[get_combined_compliance_by_account](#cloud_security_assets_combined_compliance_by_account)</td></tr></table> | Get combined compliance by account. |
+| <table><tr><td colspan='2'>__[cloud_security_assets_entities_get](#cloud_security_assets_entities_get)__</td></tr><tr><td>PEP 8</td><td>[get_assets](#cloud_security_assets_entities_get)</td></tr></table> | Gets raw resources based on the provided IDs param.  Maximum of 100 resources can be requested with this method.  Use POST method with same path if more are required. |
+| <table><tr><td colspan='2'>__[cloud_security_assets_queries](#cloud_security_assets_queries)__</td></tr><tr><td>PEP 8</td><td>[query_assets](#cloud_security_assets_queries)</td></tr></table> | Query cloud security assets. |
 
 #### Passing credentials
 > **WARNING**
@@ -59,6 +59,7 @@ Get findings for an application resource with pagination.
 ```python
 from falconpy import CloudSecurityAssets
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
@@ -78,6 +79,7 @@ print(response)
 ```python
 from falconpy import CloudSecurityAssets
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
@@ -97,6 +99,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -111,6 +114,8 @@ response = falcon.command("cloud_security_assets_combined_application_findings",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_security_assets_combined_compliance_by_account
 Gets combined compliance data aggregated by account and region. Results can be filtered and sorted.
@@ -148,6 +153,7 @@ Gets combined compliance data aggregated by account and region. Results can be f
 ```python
 from falconpy import CloudSecurityAssets
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
@@ -167,6 +173,7 @@ print(response)
 ```python
 from falconpy import CloudSecurityAssets
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
@@ -186,6 +193,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -200,6 +208,8 @@ response = falcon.command("cloud_security_assets_combined_compliance_by_account"
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_security_assets_entities_get
 Gets raw resources based on the provided IDs param.  Maximum of 100 resources can be requested with this method.
@@ -232,6 +242,7 @@ Gets raw resources based on the provided IDs param.  Maximum of 100 resources ca
 ```python
 from falconpy import CloudSecurityAssets
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
@@ -248,6 +259,7 @@ print(response)
 ```python
 from falconpy import CloudSecurityAssets
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
@@ -264,6 +276,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -274,6 +287,8 @@ response = falcon.command("cloud_security_assets_entities_get", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_security_assets_queries
 Gets a list of resource IDs for the given parameters, filters and sort criteria.
@@ -310,6 +325,7 @@ Gets a list of resource IDs for the given parameters, filters and sort criteria.
 ```python
 from falconpy import CloudSecurityAssets
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
@@ -328,6 +344,7 @@ print(response)
 ```python
 from falconpy import CloudSecurityAssets
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityAssets(client_id=CLIENT_ID,
                              client_secret=CLIENT_SECRET
                              )
@@ -346,6 +363,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
