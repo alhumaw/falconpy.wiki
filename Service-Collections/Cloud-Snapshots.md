@@ -111,6 +111,8 @@ response = falcon.command("CombinedDetections",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadDeploymentsCombined
 Search for snapshot jobs identified by the provided filter.
 
@@ -193,6 +195,8 @@ response = falcon.command("ReadDeploymentsCombined",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RegisterCspmSnapshotAccount
 Register customer cloud account for snapshot scanning.
@@ -300,6 +304,8 @@ response = falcon.command("RegisterCspmSnapshotAccount", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadDeploymentsEntities
 Retrieve snapshot jobs identified by the provided IDs.
 
@@ -376,6 +382,8 @@ response = falcon.command("ReadDeploymentsEntities", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateDeploymentEntity
 Launch a snapshot scan for a given cloud asset.
 
@@ -399,7 +407,7 @@ Launch a snapshot scan for a given cloud asset.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __account_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Cloud provider account ID. |
 | __asset_identifier__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Cloud asset identifier. |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | Full body payload in JSON format. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _list of dictionaries_ | Full body payload in JSON format. |
 | __cloud_provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Cloud provider. |
 | __region__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Cloud provider region. |
 
@@ -469,6 +477,8 @@ response = falcon.command("CreateDeploymentEntity", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetCredentialsMixin0Mixin54
 Gets the registry credentials
 
@@ -535,6 +545,8 @@ response = falcon.command("GetCredentialsMixin0Mixin54")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetCredentialsIAC
 Gets the registry credentials (external endpoint)
@@ -603,6 +615,8 @@ response = falcon.command("GetCredentialsIAC")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetScanReport
 retrieve the scan report for an instance
 
@@ -633,6 +647,7 @@ retrieve the scan report for an instance
 ```python
 from falconpy import CloudSnapshots
 
+# Do not hardcode API credentials!
 falcon = CloudSnapshots(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -649,6 +664,7 @@ print(response)
 ```python
 from falconpy import CloudSnapshots
 
+# Do not hardcode API credentials!
 falcon = CloudSnapshots(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -665,6 +681,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -726,6 +743,7 @@ Create inventory from data received from a snapshot.
 ```python
 from falconpy import CloudSnapshots
 
+# Do not hardcode API credentials!
 falcon = CloudSnapshots(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -756,6 +774,7 @@ print(response)
 ```python
 from falconpy import CloudSnapshots
 
+# Do not hardcode API credentials!
 falcon = CloudSnapshots(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -786,6 +805,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
