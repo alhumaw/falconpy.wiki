@@ -82,6 +82,7 @@ Get rule input schema for given resource type.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -99,6 +100,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -116,6 +118,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -128,6 +131,8 @@ response = falcon.command("GetRuleInputSchema",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReplaceControlRules
 Assign rules to a compliance control (full replace).
@@ -152,7 +157,7 @@ Assign rules to a compliance control (full replace).
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The UUID of the compliance control to assign rules to.  |
 | __rule_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of strings_ | The Rule ID. |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format.  |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format.  |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -162,6 +167,7 @@ Assign rules to a compliance control (full replace).
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -177,6 +183,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -192,6 +199,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -208,6 +216,8 @@ response = falcon.command("ReplaceControlRules",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetComplianceControls
 Get compliance controls by ID.
@@ -240,6 +250,7 @@ Get compliance controls by ID.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -256,6 +267,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -272,6 +284,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -282,6 +295,8 @@ response = falcon.command("GetComplianceControls", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateComplianceControl
 Create a new custom compliance control.
@@ -304,11 +319,11 @@ Create a new custom compliance control.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The description of hte custom compliance control. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The name of the custom compliance control. |
-| __framework_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The framework ID of the custom compliance control. |
-| __section_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The section name of the custom compliance control. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The description of hte custom compliance control. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the custom compliance control. |
+| __framework_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The framework ID of the custom compliance control. |
+| __section_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The section name of the custom compliance control. |
 
 #### Usage
 
@@ -317,6 +332,7 @@ Create a new custom compliance control.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -334,6 +350,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -351,6 +368,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -365,6 +383,8 @@ BODY = {
 response = falcon.command("CreateComplianceControl", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateComplianceControl
 Update a custom compliance control.
@@ -388,9 +408,9 @@ Update a custom compliance control.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The uuid of compliance control to update.  |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format.  |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The description of hte custom compliance control. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The name of the custom compliance control. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format.  |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The description of hte custom compliance control. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the custom compliance control. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -400,6 +420,7 @@ Update a custom compliance control.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -416,6 +437,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -432,6 +454,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -447,6 +470,8 @@ response = falcon.command("UpdateComplianceControl",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### DeleteComplianceControl
 Delete custom compliance controls.
@@ -479,6 +504,7 @@ Delete custom compliance controls.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -495,6 +521,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -511,6 +538,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -521,6 +549,8 @@ response = falcon.command("DeleteComplianceControl", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryComplianceControls
 Query for compliance controls by various parameters.
@@ -556,6 +586,7 @@ Query for compliance controls by various parameters.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -573,6 +604,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -590,6 +622,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -602,6 +635,8 @@ response = falcon.command("QueryComplianceControls",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetRule
 Get a rule by id.
@@ -634,6 +669,7 @@ Get a rule by id.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -650,6 +686,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -666,6 +703,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -676,6 +714,8 @@ response = falcon.command("GetRule", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 
 ### RenameSectionComplianceFramework
@@ -701,8 +741,8 @@ Rename a section in a custom compliance framework.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | The uuid of compliance framework containing the section to rename. |
 | __sectionName__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The current name of the section to rename. |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __section_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The new section name of the custom compliance control. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __section_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The new section name of the custom compliance control. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -712,6 +752,7 @@ Rename a section in a custom compliance framework.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -728,6 +769,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -744,6 +786,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -759,6 +802,8 @@ response = falcon.command("RenameSectionComplianceFramework",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetComplianceFrameworks
 Get compliance frameworks by ID.
@@ -791,6 +836,7 @@ Get compliance frameworks by ID.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -807,6 +853,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -823,6 +870,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -833,6 +881,8 @@ response = falcon.command("GetComplianceFrameworks", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateComplianceFramework
 Create a new custom compliance framework.
@@ -855,10 +905,10 @@ Create a new custom compliance framework.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __active__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Value to determine if the compliance framework will be active. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The description of the new compliance framework. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The name of the new compliance framework. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __active__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Value to determine if the compliance framework will be active. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The description of the new compliance framework. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the new compliance framework. |
 
 #### Usage
 
@@ -867,6 +917,7 @@ Create a new custom compliance framework.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -883,6 +934,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -899,6 +951,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -912,6 +965,8 @@ BODY = {
 response = falcon.command("CreateComplianceFramework", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateComplianceFramework
 Update a custom compliance framework.
@@ -935,10 +990,10 @@ Update a custom compliance framework.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | The uuids of compliance framework to update. |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __active__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _boolean_ | Value to determine if the compliance framework will be active. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The description of the new compliance framework. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The name of the new compliance framework. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __active__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Value to determine if the compliance framework will be active. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The description of the new compliance framework. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the new compliance framework. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -948,6 +1003,7 @@ Update a custom compliance framework.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -965,6 +1021,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -982,6 +1039,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -998,6 +1056,8 @@ response = falcon.command("UpdateComplianceFramework",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### DeleteComplianceFramework
 Delete a custom compliance framework and all associated controls and rule assignments.
@@ -1030,6 +1090,7 @@ Delete a custom compliance framework and all associated controls and rule assign
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1046,6 +1107,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1062,6 +1124,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1072,6 +1135,8 @@ response = falcon.command("DeleteComplianceFramework", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetEnrichedAsset
 Get enriched assets that combine a primary resource with all its related resources.
@@ -1104,6 +1169,7 @@ Get enriched assets that combine a primary resource with all its related resourc
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1120,6 +1186,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1136,6 +1203,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1146,6 +1214,8 @@ response = falcon.command("GetEnrichedAsset", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetEvaluationResult
 Get evaluation results based on the provided rule.
@@ -1171,9 +1241,9 @@ Get evaluation results based on the provided rule.
 | __cloud_provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Cloud Service Provider of the provided IDs. |
 | __resource_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Resource Type of the provided IDs. |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ or _list of strings_ | List of assets to evaluate (maximum 100 IDs allowed). |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __input__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | The input for the provided rule. |
-| __logic__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The logic of the provided rule. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __input__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | The input for the provided rule. |
+| __logic__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The logic of the provided rule. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1183,6 +1253,7 @@ Get evaluation results based on the provided rule.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1201,6 +1272,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1219,6 +1291,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1236,6 +1309,8 @@ response = falcon.command("GetEvaluationResult",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetRuleOverride
 Get a rule override by ID.
@@ -1268,6 +1343,7 @@ Get a rule override by ID.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1283,6 +1359,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1298,6 +1375,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1307,6 +1385,8 @@ ids = "random_id"
 response = falcon.command("GetRuleOverride", ids=ids)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateRuleOverride
 Create a new rule override.
@@ -1329,8 +1409,8 @@ Create a new rule override.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __overrides__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | The new rule override. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __overrides__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | The new rule override. |
 
 #### Usage
 
@@ -1339,6 +1419,7 @@ Create a new rule override.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1363,6 +1444,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1387,6 +1469,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1410,6 +1493,8 @@ response = falcon.command("CreateRuleOverride", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateRuleOverride
 Update a rule override.
 
@@ -1431,8 +1516,8 @@ Update a rule override.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __overrides__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | The updated rule override. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __overrides__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | The updated rule override. |
 
 #### Usage
 
@@ -1441,6 +1526,7 @@ Update a rule override.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1465,6 +1551,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1489,6 +1576,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1511,6 +1599,8 @@ BODY = {
 response = falcon.command("UpdateRuleOverride", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### DeleteRuleOverride
 Delete a rule override.
@@ -1543,6 +1633,7 @@ Delete a rule override.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1559,6 +1650,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1575,6 +1667,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1585,6 +1678,8 @@ response = falcon.command("DeleteRuleOverride", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 
 ### CreateRuleMixin0
@@ -1608,22 +1703,22 @@ Create a new rule.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __alert_info__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The info of the alert. |
-| __attack_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The type of attacks. |
-| __controls__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | The authority and code of the rule. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The description of the rule. |
-| __domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The domain of the rule. |
-| __logic__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The logic for the rule. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The name of the rule. |
-| __parent_rule_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The id of the parent. |
-| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The platform covered by the rule. |
-| __provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The provider for the rule. |
-| __remediation_info__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The remediation info provided by the rule. |
-| __remediation_url__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The URL providing the remediation. |
-| __resource_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The type of the resource. |
-| __severity__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | The severity level. |
-| __subdomain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The subdomain for the rule. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __alert_info__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The info of the alert. |
+| __attack_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The type of attacks. |
+| __controls__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | The authority and code of the rule. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The description of the rule. |
+| __domain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The domain of the rule. |
+| __logic__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The logic for the rule. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the rule. |
+| __parent_rule_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The id of the parent. |
+| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The platform covered by the rule. |
+| __provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The provider for the rule. |
+| __remediation_info__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The remediation info provided by the rule. |
+| __remediation_url__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The URL providing the remediation. |
+| __resource_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The type of the resource. |
+| __severity__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | The severity level. |
+| __subdomain__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The subdomain for the rule. |
 
 #### Usage
 
@@ -1632,6 +1727,7 @@ Create a new rule.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1664,6 +1760,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1696,6 +1793,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1726,6 +1824,8 @@ response = falcon.command("CreateRuleMixin0", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateRule
 Update a rule.
 
@@ -1747,16 +1847,16 @@ Update a rule.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
-| __alert_info__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The info of the alert. |
-| __attack_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of strings_ | The type of attacks. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __alert_info__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The info of the alert. |
+| __attack_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of strings_ | The type of attacks. |
 | __category__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Rule category. |
-| __controls__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | The authority and code of the rule. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The description of the rule. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The name of the rule. |
-| __rule_logic_list__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _list of dictionaries_ | The logic list data. |
-| __severity__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _integer_ | The severity level. |
-| __uuid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The uuid of the rule to update. |
+| __controls__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | The authority and code of the rule. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The description of the rule. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the rule. |
+| __rule_logic_list__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of dictionaries_ | The logic list data. |
+| __severity__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | The severity level. |
+| __uuid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The uuid of the rule to update. |
 
 #### Usage
 
@@ -1765,6 +1865,7 @@ Update a rule.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1799,6 +1900,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1833,6 +1935,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1865,6 +1968,8 @@ response = falcon.command("UpdateRule", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteRuleMixin0
 Delete a rule.
 
@@ -1896,6 +2001,7 @@ Delete a rule.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1912,6 +2018,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1928,6 +2035,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1938,6 +2046,8 @@ response = falcon.command("DeleteRuleMixin0", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryComplianceFrameworks
 Query for compliance frameworks by various parameters.
@@ -1973,6 +2083,7 @@ Query for compliance frameworks by various parameters.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1990,6 +2101,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -2007,6 +2119,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2019,6 +2132,8 @@ response = falcon.command("QueryComplianceFrameworks",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryRule
 Query for rules by various parameters.
@@ -2041,10 +2156,10 @@ Query for rules by various parameters.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter, allowed props: `rule_origin`, `rule_parent_uuid`, `rule_name`, `rule_cloneable`, `rule_description`, `rule_domain`, `rule_status`, `rule_severity`, `rule_short_code`, `rule_service`, `rule_resource_type`, `rule_resource_type_name`, `rule_provider`, `rule_subdomain`, `rule_auto_remediable`, `rule_control_requirement`, `rule_control_section`, `rule_compliance_benchmark`, `rule_compliance_framework`, `rule_mitre_tactic`, `rule_mitre_technique`, `rule_created_at`, `rule_updated_at`, `rule_updated_by`, `rule_risk_factor`. |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter, allowed props: `rule_auto_remediable`, `rule_category`, `rule_cloneable`, `rule_compliance_benchmark`, `rule_compliance_benchmark_uuid`, `rule_compliance_framework`, `rule_control_requirement`, `rule_control_section`, `rule_created_at`, `rule_description`, `rule_domain`, `rule_mitre_tactic`, `rule_mitre_technique`, `rule_name`, `rule_origin`, `rule_parent_uuid`, `rule_provider`, `rule_resource_type`, `rule_resource_type_name`, `rule_risk_factor`, `rule_service`, `rule_severity`, `rule_short_code`, `rule_status`, `rule_subdomain`, `rule_updated_at`, `rule_updated_by`. |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum number of resources to return. The maximum allowed is 500. Default: 100. |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: 0. |
-| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to sort on. Sortable fields: `rule_origin`, `rule_parent_uuid`, `rule_name`, `rule_cloneable`, `rule_description`, `rule_domain`, `rule_status`, `rule_severity`, `rule_short_code`, `rule_service`, `rule_resource_type`, `rule_resource_type_name`, `rule_provider`, `rule_subdomain`, `rule_auto_remediable`, `rule_control_requirement`, `rule_control_section`, `rule_compliance_benchmark`, `rule_compliance_framework`, `rule_mitre_tactic`, `rule_mitre_technique`, `rule_created_at`, `rule_updated_at`, `rule_updated_by`, `rule_risk_factor`. Use the \|asc or \|desc suffix to specify sort direction. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to sort on. Sortable fields: `rule_auto_remediable`, `rule_category`, `rule_cloneable`, `rule_compliance_benchmark`, `rule_compliance_benchmark_uuid`, `rule_compliance_framework`, `rule_control_requirement`, `rule_control_section`, `rule_created_at`, `rule_description`, `rule_domain`, `rule_mitre_tactic`, `rule_mitre_technique`, `rule_name`, `rule_origin`, `rule_parent_uuid`, `rule_provider`, `rule_resource_type`, `rule_resource_type_name`, `rule_risk_factor`, `rule_service`, `rule_severity`, `rule_short_code`, `rule_status`, `rule_subdomain`, `rule_updated_at`, `rule_updated_by`. Use the \|asc or \|desc suffix to specify sort direction. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -2054,6 +2169,7 @@ Query for rules by various parameters.
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -2071,6 +2187,7 @@ print(response)
 ```python
 from falconpy import CloudPolicies
 
+# Do not hardcode API credentials!
 falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -2088,6 +2205,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2100,6 +2218,8 @@ response = falcon.command("QueryRule",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSuppressionRules
 Get Suppression Rules by ID.
@@ -2178,6 +2298,8 @@ response = falcon.command("GetSuppressionRules", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateSuppressionRule
 Create a new suppression rule.
 
@@ -2199,7 +2321,7 @@ Create a new suppression rule.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
 | __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Description of the suppression rule. |
 | __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The ID of the suppression rule. |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name of the suppression rule. |
@@ -2353,6 +2475,8 @@ response = falcon.command("CreateSuppressionRule", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### UpdateSuppressionRule
 Update a suppression rule.
 
@@ -2374,7 +2498,7 @@ Update a suppression rule.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
 | __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Description of the suppression rule. |
 | __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The ID of the suppression rule. |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name of the suppression rule. |
@@ -2528,6 +2652,8 @@ response = falcon.command("UpdateSuppressionRule", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteSuppressionRules
 Delete Suppression Rules by ID.
 
@@ -2604,6 +2730,8 @@ response = falcon.command("DeleteSuppressionRules", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QuerySuppressionRules
 Query suppression rules with filtering, sorting and pagination.
