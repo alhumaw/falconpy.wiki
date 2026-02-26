@@ -10,8 +10,8 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[cloud_compliance_framework_posture_summaries](#cloud_compliance_framework_posture_summaries)__</td></tr><tr><td>PEP8</td><td>[framework_posture_summaries](#cloud_compliance_framework_posture_summaries)</td></tr></table> | Get sections and requirements with scores for benchmarks. |
-| <table><tr><td colspan='2'>__[cloud_compliance_rule_posture_summaries](#cloud_compliance_rule_posture_summaries)__</td></tr><tr><td>PEP8</td><td>[rule_posture_summaries](#cloud_compliance_rule_posture_summaries)</td></tr></table> | Get compliance score and counts for rules. |
+| <table><tr><td colspan='2'>__[cloud_compliance_framework_posture_summaries](#cloud_compliance_framework_posture_summaries)__</td></tr><tr><td>PEP 8</td><td>[framework_posture_summaries](#cloud_compliance_framework_posture_summaries)</td></tr></table> | Get sections and requirements with scores for benchmarks. |
+| <table><tr><td colspan='2'>__[cloud_compliance_rule_posture_summaries](#cloud_compliance_rule_posture_summaries)__</td></tr><tr><td>PEP 8</td><td>[rule_posture_summaries](#cloud_compliance_rule_posture_summaries)</td></tr></table> | Get compliance score and counts for rules. |
 
 #### Passing credentials
 > **WARNING**
@@ -52,6 +52,7 @@ Get sections and requirements with scores for benchmarks.
 ```python
 from falconpy import CloudSecurityCompliance
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityCompliance(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -70,6 +71,7 @@ print(response)
 ```python
 from falconpy import CloudSecurityCompliance
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityCompliance(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -88,6 +90,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -101,6 +104,8 @@ response = falcon.command("cloud_compliance_framework_posture_summaries",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_compliance_rule_posture_summaries
 Get compliance score and counts for rules.
@@ -133,6 +138,7 @@ Get compliance score and counts for rules.
 ```python
 from falconpy import CloudSecurityCompliance
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityCompliance(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -151,6 +157,7 @@ print(response)
 ```python
 from falconpy import CloudSecurityCompliance
 
+# Do not hardcode API credentials!
 falcon = CloudSecurityCompliance(client_id=CLIENT_ID,
                                  client_secret=CLIENT_SECRET
                                  )
@@ -169,6 +176,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
