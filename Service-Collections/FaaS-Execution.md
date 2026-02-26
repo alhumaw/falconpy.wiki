@@ -10,7 +10,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadRequestBody](#readrequestbody)__</td></tr><tr><td>PEP8</td><td>[read_request_body](#readrequestbody)</td></tr></table> | Retrieve a large request body, such as a file, that has spilled into object storage. |
+| <table><tr><td colspan='2'>__[ReadRequestBody](#readrequestbody)__</td></tr><tr><td>PEP 8</td><td>[read_request_body](#readrequestbody)</td></tr></table> | Retrieve a large request body, such as a file, that has spilled into object storage. |
 
 #### Passing credentials
 > **WARNING**
@@ -54,6 +54,7 @@ Retrieve a large request body, such as a file, that has spilled into object stor
 ```python
 from falconpy import FaaSExecution
 
+# Do not hardcode API credentials!
 falcon = FaaSExecution(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -71,6 +72,7 @@ print(response)
 ```python
 from falconpy import FaaSExecution
 
+# Do not hardcode API credentials!
 falcon = FaaSExecution(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -88,6 +90,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
