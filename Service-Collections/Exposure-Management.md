@@ -10,18 +10,18 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[aggregate_external_assets](#aggregate_external_assets)__</td></tr><tr><td>PEP8</td><td>[aggregate_assets](#aggregate_external_assets)</td></tr></table> | Returns external assets aggregates. |
-| <table><tr><td colspan='2'>__[combined_ecosystem_subsidiaries](#combined_ecosystem_subsidiaries)__</td></tr><tr><td>PEP8</td><td>[query_combined_ecosystem_subsidiaries](#combined_ecosystem_subsidiaries)</td></tr></table> | Retrieves a list of ecosystem subsidiaries with their detailed information. |
-| <table><tr><td colspan='2'>__[blob_download_external_assets](#blob_download_external_assets)__</td></tr><tr><td>PEP8</td><td>[download_assets](#blob_download_external_assets)</td></tr></table> | Download the entire contents of the blob. The relative link to this endpoint is returned in the GET /entities/external-assets/v1 request. |
-| <table><tr><td colspan='2'>__[blob_preview_external_assets](#blob_preview_external_assets)__</td></tr><tr><td>PEP8</td><td>[preview_assets](#blob_preview_external_assets)</td></tr></table> | Download a preview of the blob. The relative link to this endpoint is returned in the GET /entities/external-assets/v1 request. |
-| <table><tr><td colspan='2'>__[get_ecosystem_subsidiaries](#get_ecosystem_subsidiaries)__</td></tr><tr><td>PEP8</td><td>[get_ecosystem_subsidiaries](#get_ecosystem_subsidiaries)</td></tr></table> | Retrieves detailed information about ecosystem subsidiaries by ID. |
-| <table><tr><td colspan='2'>__[post_external_assets_inventory_v1](#post_external_assets_inventory_v1)__</td></tr><tr><td>PEP8</td><td>[add_assets](#post_external_assets_inventory_v1)</td></tr></table> | Add external assets for external asset scanning. |
-| <table><tr><td colspan='2'>__[get_external_assets](#get_external_assets)__</td></tr><tr><td>PEP8</td><td>[get_assets](#get_external_assets)</td></tr></table> | Get details on external assets by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[delete_external_assets](#delete_external_assets)__</td></tr><tr><td>PEP8</td><td>[delete_assets](#delete_external_assets)</td></tr></table> | Delete multiple external assets. |
-| <table><tr><td colspan='2'>__[patch_external_assets](#patch_external_assets)__</td></tr><tr><td>PEP8</td><td>[update_assets](#patch_external_assets)</td></tr></table> | Update the details of external assets. |
-| <table><tr><td colspan='2'>__[query_ecosystem_subsidiaries](#query_ecosystem_subsidiaries)__</td></tr><tr><td>PEP8</td><td>[query_ecosystem_subsidiaries](#query_ecosystem_subsidiaries)</td></tr></table> | Retrieves a list of IDs for ecosystem subsidiaries. |
-| <table><tr><td colspan='2'>__[query_external_assets](#query_external_assets)__</td></tr><tr><td>PEP8</td><td>[query_assets_v1](#query_external_assets)</td></tr></table> | Get a list of external asset IDs that match the provided filter conditions. Use these IDs with the /entities/external-assets/v1 endpoints |
-| <table><tr><td colspan='2'>__[query_external_assets_v2](#query_external_assets_v2)__</td></tr><tr><td>PEP8</td><td>[query_assets](#query_external_assets_v2)</td></tr></table> | Query external assets (v2). |
+| <table><tr><td colspan='2'>__[aggregate_external_assets](#aggregate_external_assets)__</td></tr><tr><td>PEP 8</td><td>[aggregate_assets](#aggregate_external_assets)</td></tr></table> | Returns external assets aggregates. |
+| <table><tr><td colspan='2'>__[combined_ecosystem_subsidiaries](#combined_ecosystem_subsidiaries)__</td></tr><tr><td>PEP 8</td><td>[query_combined_ecosystem_subsidiaries](#combined_ecosystem_subsidiaries)</td></tr></table> | Retrieves a list of ecosystem subsidiaries with their detailed information. |
+| <table><tr><td colspan='2'>__[blob_download_external_assets](#blob_download_external_assets)__</td></tr><tr><td>PEP 8</td><td>[download_assets](#blob_download_external_assets)</td></tr></table> | Download the entire contents of the blob. The relative link to this endpoint is returned in the GET /entities/external-assets/v1 request. |
+| <table><tr><td colspan='2'>__[blob_preview_external_assets](#blob_preview_external_assets)__</td></tr><tr><td>PEP 8</td><td>[preview_assets](#blob_preview_external_assets)</td></tr></table> | Download a preview of the blob. The relative link to this endpoint is returned in the GET /entities/external-assets/v1 request. |
+| <table><tr><td colspan='2'>__[get_ecosystem_subsidiaries](#get_ecosystem_subsidiaries)__</td></tr><tr><td>PEP 8</td><td>[get_ecosystem_subsidiaries](#get_ecosystem_subsidiaries)</td></tr></table> | Retrieves detailed information about ecosystem subsidiaries by ID. |
+| <table><tr><td colspan='2'>__[post_external_assets_inventory_v1](#post_external_assets_inventory_v1)__</td></tr><tr><td>PEP 8</td><td>[add_assets](#post_external_assets_inventory_v1)</td></tr></table> | Add external assets for external asset scanning. |
+| <table><tr><td colspan='2'>__[get_external_assets](#get_external_assets)__</td></tr><tr><td>PEP 8</td><td>[get_assets](#get_external_assets)</td></tr></table> | Get details on external assets by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[delete_external_assets](#delete_external_assets)__</td></tr><tr><td>PEP 8</td><td>[delete_assets](#delete_external_assets)</td></tr></table> | Delete multiple external assets. |
+| <table><tr><td colspan='2'>__[patch_external_assets](#patch_external_assets)__</td></tr><tr><td>PEP 8</td><td>[update_assets](#patch_external_assets)</td></tr></table> | Update the details of external assets. |
+| <table><tr><td colspan='2'>__[query_ecosystem_subsidiaries](#query_ecosystem_subsidiaries)__</td></tr><tr><td>PEP 8</td><td>[query_ecosystem_subsidiaries](#query_ecosystem_subsidiaries)</td></tr></table> | Retrieves a list of IDs for ecosystem subsidiaries. |
+| <table><tr><td colspan='2'>__[query_external_assets](#query_external_assets)__</td></tr><tr><td>PEP 8</td><td>[query_assets_v1](#query_external_assets)</td></tr></table> | Get a list of external asset IDs that match the provided filter conditions. Use these IDs with the /entities/external-assets/v1 endpoints |
+| <table><tr><td colspan='2'>__[query_external_assets_v2](#query_external_assets_v2)__</td></tr><tr><td>PEP 8</td><td>[query_assets](#query_external_assets_v2)</td></tr></table> | Query external assets (v2). |
 
 #### Passing credentials
 > **WARNING**
@@ -78,6 +78,7 @@ Returns external assets aggregates.
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -117,6 +118,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -156,6 +158,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -232,6 +235,7 @@ Retrieves a list of ecosystem subsidiaries with their detailed information.
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -250,6 +254,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -268,6 +273,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -315,6 +321,7 @@ Download the entire contents of the blob. The relative link to this endpoint is 
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -328,6 +335,7 @@ with open("some_file.ext", "wb") as save_file:
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -341,6 +349,7 @@ with open("some_file.ext", "wb") as save_file:
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -382,6 +391,7 @@ Download a preview of the blob. The relative link to this endpoint is returned i
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -396,6 +406,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -410,6 +421,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -452,6 +464,7 @@ Retrieves detailed information about ecosystem subsidiaries by ID.
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -468,6 +481,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -484,6 +498,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -530,6 +545,7 @@ Add external assets for external asset scanning.
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -544,6 +560,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -558,6 +575,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -614,6 +632,7 @@ Get details on external assets by providing one or more IDs.
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -630,6 +649,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -646,6 +666,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -691,6 +712,7 @@ Delete multiple external assets.
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -707,6 +729,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -723,6 +746,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -779,6 +803,7 @@ Update the details of external assets.
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -801,6 +826,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -823,6 +849,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -885,6 +912,7 @@ Retrieves a list of IDs for ecosystem subsidiaries.
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -903,6 +931,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -921,6 +950,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1113,6 +1143,7 @@ Get a list of external asset IDs that match the provided filter conditions. Use 
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -1130,6 +1161,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -1147,6 +1179,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1195,6 +1228,7 @@ Get a list of external asset IDs that match the provided filter conditions.
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                            )
@@ -1212,6 +1246,7 @@ print(response)
 ```python
 from falconpy import ExposureManagement
 
+# Do not hardcode API credentials!
 falcon = ExposureManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                            )
@@ -1229,6 +1264,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
