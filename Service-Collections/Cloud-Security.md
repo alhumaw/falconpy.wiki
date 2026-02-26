@@ -11,13 +11,13 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[combined_cloud_risks](#combined_cloud_risks)__</td></tr><tr><td>PEP8</td><td>[combined_cloud_risks](#combined_cloud_risks)</td></tr></table> | Get cloud risks with full details based on filters and sort criteria. |
+| <table><tr><td colspan='2'>__[combined_cloud_risks](#combined_cloud_risks)__</td></tr><tr><td>PEP 8</td><td>[combined_cloud_risks](#combined_cloud_risks)</td></tr></table> | Get cloud risks with full details based on filters and sort criteria. |
 | <table><tr><td colspan='2'>__[ListCloudGroupsExternal](#listcloudgroupsexternal)__</td></tr><tr><td>PEP 8</td><td>[list_cloud_groups](#listcloudgroupsexternal)</td></tr></table> | Query Cloud Groups and return entities with full details. |
-| <table><tr><td colspan='2'>__[ListCloudGroupsByIDExternal](#listcloudgroupsbyidexternal)__</td></tr><tr><td>PEP8</td><td>[list_cloud_groups_by_id](#listcloudgroupsbyidexternal)</td></tr></table> | Retrieve Cloud Groups by their UUIDs. |
-| <table><tr><td colspan='2'>__[CreateCloudGroupExternal](#createcloudgroupexternal)__</td></tr><tr><td>PEP8</td><td>[create_cloud_group](#createcloudgroupexternal)</td></tr></table> | Create a new Cloud Group with specified properties and selectors. |
-| <table><tr><td colspan='2'>__[UpdateCloudGroupExternal](#updatecloudgroupexternal)__</td></tr><tr><td>PEP8</td><td>[update_cloud_group](#updatecloudgroupexternal)</td></tr></table> | Update an existing Cloud Group's properties. |
+| <table><tr><td colspan='2'>__[ListCloudGroupsByIDExternal](#listcloudgroupsbyidexternal)__</td></tr><tr><td>PEP 8</td><td>[list_cloud_groups_by_id](#listcloudgroupsbyidexternal)</td></tr></table> | Retrieve Cloud Groups by their UUIDs. |
+| <table><tr><td colspan='2'>__[CreateCloudGroupExternal](#createcloudgroupexternal)__</td></tr><tr><td>PEP 8</td><td>[create_cloud_group](#createcloudgroupexternal)</td></tr></table> | Create a new Cloud Group with specified properties and selectors. |
+| <table><tr><td colspan='2'>__[UpdateCloudGroupExternal](#updatecloudgroupexternal)__</td></tr><tr><td>PEP 8</td><td>[update_cloud_group](#updatecloudgroupexternal)</td></tr></table> | Update an existing Cloud Group's properties. |
 | <table><tr><td colspan='2'>__[DeleteCloudGroupsExternal](#deletecloudgroupsexternal)__</td></tr><tr><td>PEP 8</td><td>[delete_cloud_groups](#deletecloudgroupsexternal)</td></tr></table> | Delete Cloud Groups in batch by their UUIDs. |
-| <table><tr><td colspan='2'>__[ListCloudGroupIDsExternal](#listcloudgroupidsexternal)__</td></tr><tr><td>PEP8</td><td>[list_group_ids](#listcloudgroupidsexternal)</td></tr></table> | Query Cloud Groups and return only their IDs. |
+| <table><tr><td colspan='2'>__[ListCloudGroupIDsExternal](#listcloudgroupidsexternal)__</td></tr><tr><td>PEP 8</td><td>[list_group_ids](#listcloudgroupidsexternal)</td></tr></table> | Query Cloud Groups and return only their IDs. |
 
 
 #### Passing credentials
@@ -110,6 +110,8 @@ response = falcon.command("combined_cloud_risks",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ListCloudGroupsExternal
 Query Cloud Groups and return entities with full details.
 
@@ -193,6 +195,8 @@ response = falcon.command("ListCloudGroupsExternal",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ListCloudGroupsByIDExternal
 Retrieve Cloud Groups by their UUIDs.
 
@@ -268,6 +272,8 @@ response = falcon.command("ListCloudGroupsByIDExternal", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateCloudGroupExternal
 Create a new Cloud Group with specified properties and selectors.
@@ -445,6 +451,8 @@ response = falcon.command("CreateCloudGroupExternal", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateCloudGroupExternal
 Update an existing Cloud Group's properties.
@@ -649,6 +657,8 @@ response = falcon.command("UpdateCloudGroupExternal", group=group_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteCloudGroupsExternal
 Delete Cloud Groups in batch by their UUIDs.
 
@@ -724,6 +734,8 @@ response = falcon.command("DeleteCloudGroupsExternal", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ListCloudGroupIDsExternal
 Query Cloud Groups and return only their IDs.
