@@ -10,12 +10,12 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[combined_edges_get](#combined_edges_get)__</td></tr><tr><td>PEP8</td><td>[get_edges](#combined_edges_get)</td></tr></table> | Retrieve edges for a given vertex id.  One edge type must be specified |
-| <table><tr><td colspan='2'>__[combined_ran_on_get](#combined_ran_on_get)__</td></tr><tr><td>PEP8</td><td>[get_ran_on](#combined_ran_on_get)</td></tr></table> | Look up instances of indicators such as hashes, domain names, and ip addresses that have been seen on devices in your environment. |
-| <table><tr><td colspan='2'>__[combined_summary_get](#combined_summary_get)__</td></tr><tr><td>PEP8</td><td>[get_summary](#combined_summary_get)</td></tr></table> | Retrieve summary for a given vertex ID |
-| <table><tr><td colspan='2'>__[entities_vertices_get](#entities_vertices_get)__</td></tr><tr><td>PEP8</td><td>[get_vertices_v1](#entities_vertices_get)</td></tr></table> | Retrieve metadata for a given vertex ID |
-| <table><tr><td colspan='2'>__[entities_vertices_getv2](#entities_vertices_getv2)__</td></tr><tr><td>PEP8</td><td>[get_vertices](#entities_vertices_getv2)</td></tr></table> | Retrieve metadata for a given vertex ID |
-| <table><tr><td colspan='2'>__[queries_edgetypes_get](#queries_edgetypes_get)__</td></tr><tr><td>PEP8</td><td>[get_edge_types](#queries_edgetypes_get)</td></tr></table> | Show all available edge types |
+| <table><tr><td colspan='2'>__[combined_edges_get](#combined_edges_get)__</td></tr><tr><td>PEP 8</td><td>[get_edges](#combined_edges_get)</td></tr></table> | Retrieve edges for a given vertex id.  One edge type must be specified |
+| <table><tr><td colspan='2'>__[combined_ran_on_get](#combined_ran_on_get)__</td></tr><tr><td>PEP 8</td><td>[get_ran_on](#combined_ran_on_get)</td></tr></table> | Look up instances of indicators such as hashes, domain names, and ip addresses that have been seen on devices in your environment. |
+| <table><tr><td colspan='2'>__[combined_summary_get](#combined_summary_get)__</td></tr><tr><td>PEP 8</td><td>[get_summary](#combined_summary_get)</td></tr></table> | Retrieve summary for a given vertex ID |
+| <table><tr><td colspan='2'>__[entities_vertices_get](#entities_vertices_get)__</td></tr><tr><td>PEP 8</td><td>[get_vertices_v1](#entities_vertices_get)</td></tr></table> | Retrieve metadata for a given vertex ID |
+| <table><tr><td colspan='2'>__[entities_vertices_getv2](#entities_vertices_getv2)__</td></tr><tr><td>PEP 8</td><td>[get_vertices](#entities_vertices_getv2)</td></tr></table> | Retrieve metadata for a given vertex ID |
+| <table><tr><td colspan='2'>__[queries_edgetypes_get](#queries_edgetypes_get)__</td></tr><tr><td>PEP 8</td><td>[get_edge_types](#queries_edgetypes_get)</td></tr></table> | Show all available edge types |
 
 #### Passing credentials
 > **WARNING**
@@ -59,6 +59,7 @@ Retrieve edges for a given vertex id.  One edge type must be specified
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -81,6 +82,7 @@ print(response)
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -103,6 +105,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -156,6 +159,7 @@ Look up instances of indicators such as hashes, domain names, and ip addresses t
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -174,6 +178,7 @@ print(response)
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -192,6 +197,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -240,6 +246,7 @@ Retrieve summary for a given vertex ID
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -256,6 +263,7 @@ print(response)
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -276,6 +284,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -326,6 +335,7 @@ Retrieve metadata for a given vertex ID
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -342,6 +352,7 @@ print(response)
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -361,6 +372,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -410,6 +422,7 @@ Retrieve metadata for a given vertex ID
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -426,6 +439,7 @@ print(response)
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -445,6 +459,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -489,6 +504,7 @@ No keywords or arguments accepted
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -503,6 +519,7 @@ print(response)
 ```python
 from falconpy import ThreatGraph
 
+# Do not hardcode API credentials!
 falcon = ThreatGraph(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -517,6 +534,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
