@@ -110,6 +110,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### scheduled_reports_get
 Retrieve scheduled reports for the provided report IDs.
 
@@ -186,6 +188,8 @@ response = falcon.command("scheduled_reports_get", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### scheduled_reports_query
 Find all report IDs matching the query with filter
