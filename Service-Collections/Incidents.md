@@ -115,6 +115,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetBehaviors
 Get details on behaviors by providing behavior IDs
 
@@ -195,6 +197,8 @@ response = falcon.command("GetBehaviors", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### PerformIncidentAction
 Perform a set of actions on one or more incidents, such as adding tags or comments or updating the incident name or description
@@ -331,6 +335,8 @@ response = falcon.command("PerformIncidentAction",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetIncidents
 Get details on incidents by providing incident IDs
 
@@ -411,6 +417,8 @@ response = falcon.command("GetIncidents", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryBehaviors
 Search for behaviors by providing a FQL filter, sorting, and paging details
@@ -498,6 +506,8 @@ response = falcon.command("QueryBehaviors",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryIncidents
 Search for incidents by providing a FQL filter, sorting, and paging details
