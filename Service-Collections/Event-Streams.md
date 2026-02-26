@@ -113,6 +113,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### listAvailableStreamsOAuth2
 Discover all event streams in your environment
 
