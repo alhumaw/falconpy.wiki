@@ -10,27 +10,27 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[WorkflowActivitiesCombined](#workflowactivitiescombined)__</td></tr><tr><td>PEP8</td><td>[search_activities](#workflowactivitiescombined)</td></tr></table> | Search for activities by name. Returns all supported activities if no filter is specified. |
-| <table><tr><td colspan='2'>__[WorkflowActivitiesContentCombined](#workflowactivitiescontentcombined)__</td></tr><tr><td>PEP8</td><td>[search_activities_content](#workflowactivitiescontentcombined)</td></tr></table> | Search for activities by name. Returns all supported activities if no filter is specified. |
-| <table><tr><td colspan='2'>__[WorkflowExecute](#workflowexecute)__</td></tr><tr><td>PEP8</td><td>[execute](#workflowexecute)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
-| <table><tr><td colspan='2'>__[WorkflowExecuteInternal](#workflowexecuteinternal)__</td></tr><tr><td>PEP8</td><td>[execute_internal](#workflowexecuteinternal)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
-| <table><tr><td colspan='2'>__[WorkflowMockExecute](#workflowmockexecute)__</td></tr><tr><td>PEP8</td><td>[mock_execute](#workflowmockexecute)</td></tr></table> | Executes an on-demand Workflow with mocks |
-| <table><tr><td colspan='2'>__[WorkflowExecutionsAction](#workflowexecutionsaction)__</td></tr><tr><td>PEP8</td><td>[execution_action](#workflowexecutionsaction)</td></tr></table> | Allows a user to resume/retry a failed workflow execution. |
-| <table><tr><td colspan='2'>__[WorkflowExecutionResults](#workflowexecutionresults)__</td></tr><tr><td>PEP8</td><td>[execution_results](#workflowexecutionresults)</td></tr></table> | Get execution result of a given execution |
-| <table><tr><td colspan='2'>__[WorkflowSystemDefinitionsDeProvision](#workflowsystemdefinitionsdeprovision)__</td></tr><tr><td>PEP8</td><td>[deprovision](#workflowsystemdefinitionsdeprovision)</td></tr></table> | Deprovisions a system definition that was previously provisioned on the target CID |
-| <table><tr><td colspan='2'>__[WorkflowSystemDefinitionsPromote](#workflowsystemdefinitionspromote)__</td></tr><tr><td>PEP8</td><td>[promote](#workflowsystemdefinitionspromote)</td></tr></table> | Promote a version of a system definition |
-| <table><tr><td colspan='2'>__[WorkflowSystemDefinitionsProvision](#workflowsystemdefinitionsprovision)__</td></tr><tr><td>PEP8</td><td>[provision](#workflowsystemdefinitionsprovision)</td></tr></table> | Provisions a system definition onto the target CID by using the template and provided parameters |
-| <table><tr><td colspan='2'>__[WorkflowDefinitionsCombined](#workflowdefinitionscombined)__</td></tr><tr><td>PEP8</td><td>[search_definitions](#workflowdefinitionscombined)</td></tr></table> | Search workflow definitions based on the provided filter |
-| <table><tr><td colspan='2'>__[WorkflowTriggersCombined](#workflowtriggerscombined)__</td></tr><tr><td>PEP8</td><td>[search_triggers](#workflowtriggerscombined)</td></tr></table> | Search for triggers by namespaced identifier, i.e. `FalconAudit`, `Detection`, or `FalconAudit/Detection/Status`. Returns all triggers if no filter is specified. |
-| <table><tr><td colspan='2'>__[WorkflowExecutionsCombined](#workflowexecutionscombined)__</td></tr><tr><td>PEP8</td><td>[search_executions](#workflowexecutionscombined)</td></tr></table> | Search workflow executions based on the provided filter |
-| <table><tr><td colspan='2'>__[WorkflowDefinitionsExport](#workflowdefinitionsexport)__</td></tr><tr><td>PEP8</td><td>[export_definition](#workflowdefinitionsexport)</td></tr></table> | Exports a workflow definition for the given definition ID |
-| <table><tr><td colspan='2'>__[WorkflowDefinitionsImport](#workflowdefinitionsimport)__</td></tr><tr><td>PEP8</td><td>[import_definition](#workflowdefinitionsimport)</td></tr></table> | Imports a workflow definition based on the provided model |
-| <table><tr><td colspan='2'>__[WorkflowDefinitionsAction](#workflowdefinitionsaction)__</td></tr><tr><td>PEP8</td><td>[workflow_definition_action](#workflowdefinitionsaction)</td></tr></table> | Enable or disable a workflow definition, or stop all executions for a definition. |
-| <table><tr><td colspan='2'>__[WorkflowDefinitionsUpdate](#workflowdefinitionsupdate)__</td></tr><tr><td>PEP8</td><td>[update_definition](#workflowdefinitionsupdate)</td></tr></table> | Updates a workflow definition based on the provided model. |
-| <table><tr><td colspan='2'>__[WorkflowGetHumanInputV1](#workflowgethumaninputv1)__</td></tr><tr><td>PEP8</td><td>[get_human_input](#workflowgethumaninputv1)</td></tr></table> | Gets one or more specific human inputs by their IDs. |
-| <table><tr><td colspan='2'>__[WorkflowUpdateHumanInputV1](#workflowupdatehumaninputv1)__</td></tr><tr><td>PEP8</td><td>[update_human_input](#workflowupdatehumaninputv1)</td></tr></table> | Provides an input in response to a human input action. Depending on action configuration, one or more of Approve, Decline, and/or Escalate are permitted. |
-| <table><tr><td colspan='2'>__[WorkflowExecuteSingleNodeV1](#workflowexecutesinglenodev1)__</td></tr><tr><td>PEP8</td><td>[execute_single_activity_node](#workflowexecutesinglenodev1)</td></tr></table> | Executes a single activity node. |
-| <table><tr><td colspan='2'>__[v1_child_executions_query](#v1_child_executions_query)__</td></tr><tr><td>PEP8</td><td>[query_child_executions](#v1_child_executions_query)</td></tr></table> | Search for child executions by providing a FQL filter and paging details. |
+| <table><tr><td colspan='2'>__[WorkflowActivitiesCombined](#workflowactivitiescombined)__</td></tr><tr><td>PEP 8</td><td>[search_activities](#workflowactivitiescombined)</td></tr></table> | Search for activities by name. Returns all supported activities if no filter is specified. |
+| <table><tr><td colspan='2'>__[WorkflowActivitiesContentCombined](#workflowactivitiescontentcombined)__</td></tr><tr><td>PEP 8</td><td>[search_activities_content](#workflowactivitiescontentcombined)</td></tr></table> | Search for activities by name. Returns all supported activities if no filter is specified. |
+| <table><tr><td colspan='2'>__[WorkflowExecute](#workflowexecute)__</td></tr><tr><td>PEP 8</td><td>[execute](#workflowexecute)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
+| <table><tr><td colspan='2'>__[WorkflowExecuteInternal](#workflowexecuteinternal)__</td></tr><tr><td>PEP 8</td><td>[execute_internal](#workflowexecuteinternal)</td></tr></table> | Executes an on-demand Workflow, the body is JSON used to trigger the execution, the response the execution ID(s) |
+| <table><tr><td colspan='2'>__[WorkflowMockExecute](#workflowmockexecute)__</td></tr><tr><td>PEP 8</td><td>[mock_execute](#workflowmockexecute)</td></tr></table> | Executes an on-demand Workflow with mocks |
+| <table><tr><td colspan='2'>__[WorkflowExecutionsAction](#workflowexecutionsaction)__</td></tr><tr><td>PEP 8</td><td>[execution_action](#workflowexecutionsaction)</td></tr></table> | Allows a user to resume/retry a failed workflow execution. |
+| <table><tr><td colspan='2'>__[WorkflowExecutionResults](#workflowexecutionresults)__</td></tr><tr><td>PEP 8</td><td>[execution_results](#workflowexecutionresults)</td></tr></table> | Get execution result of a given execution |
+| <table><tr><td colspan='2'>__[WorkflowSystemDefinitionsDeProvision](#workflowsystemdefinitionsdeprovision)__</td></tr><tr><td>PEP 8</td><td>[deprovision](#workflowsystemdefinitionsdeprovision)</td></tr></table> | Deprovisions a system definition that was previously provisioned on the target CID |
+| <table><tr><td colspan='2'>__[WorkflowSystemDefinitionsPromote](#workflowsystemdefinitionspromote)__</td></tr><tr><td>PEP 8</td><td>[promote](#workflowsystemdefinitionspromote)</td></tr></table> | Promote a version of a system definition |
+| <table><tr><td colspan='2'>__[WorkflowSystemDefinitionsProvision](#workflowsystemdefinitionsprovision)__</td></tr><tr><td>PEP 8</td><td>[provision](#workflowsystemdefinitionsprovision)</td></tr></table> | Provisions a system definition onto the target CID by using the template and provided parameters |
+| <table><tr><td colspan='2'>__[WorkflowDefinitionsCombined](#workflowdefinitionscombined)__</td></tr><tr><td>PEP 8</td><td>[search_definitions](#workflowdefinitionscombined)</td></tr></table> | Search workflow definitions based on the provided filter |
+| <table><tr><td colspan='2'>__[WorkflowTriggersCombined](#workflowtriggerscombined)__</td></tr><tr><td>PEP 8</td><td>[search_triggers](#workflowtriggerscombined)</td></tr></table> | Search for triggers by namespaced identifier, i.e. `FalconAudit`, `Detection`, or `FalconAudit/Detection/Status`. Returns all triggers if no filter is specified. |
+| <table><tr><td colspan='2'>__[WorkflowExecutionsCombined](#workflowexecutionscombined)__</td></tr><tr><td>PEP 8</td><td>[search_executions](#workflowexecutionscombined)</td></tr></table> | Search workflow executions based on the provided filter |
+| <table><tr><td colspan='2'>__[WorkflowDefinitionsExport](#workflowdefinitionsexport)__</td></tr><tr><td>PEP 8</td><td>[export_definition](#workflowdefinitionsexport)</td></tr></table> | Exports a workflow definition for the given definition ID |
+| <table><tr><td colspan='2'>__[WorkflowDefinitionsImport](#workflowdefinitionsimport)__</td></tr><tr><td>PEP 8</td><td>[import_definition](#workflowdefinitionsimport)</td></tr></table> | Imports a workflow definition based on the provided model |
+| <table><tr><td colspan='2'>__[WorkflowDefinitionsAction](#workflowdefinitionsaction)__</td></tr><tr><td>PEP 8</td><td>[workflow_definition_action](#workflowdefinitionsaction)</td></tr></table> | Enable or disable a workflow definition, or stop all executions for a definition. |
+| <table><tr><td colspan='2'>__[WorkflowDefinitionsUpdate](#workflowdefinitionsupdate)__</td></tr><tr><td>PEP 8</td><td>[update_definition](#workflowdefinitionsupdate)</td></tr></table> | Updates a workflow definition based on the provided model. |
+| <table><tr><td colspan='2'>__[WorkflowGetHumanInputV1](#workflowgethumaninputv1)__</td></tr><tr><td>PEP 8</td><td>[get_human_input](#workflowgethumaninputv1)</td></tr></table> | Gets one or more specific human inputs by their IDs. |
+| <table><tr><td colspan='2'>__[WorkflowUpdateHumanInputV1](#workflowupdatehumaninputv1)__</td></tr><tr><td>PEP 8</td><td>[update_human_input](#workflowupdatehumaninputv1)</td></tr></table> | Provides an input in response to a human input action. Depending on action configuration, one or more of Approve, Decline, and/or Escalate are permitted. |
+| <table><tr><td colspan='2'>__[WorkflowExecuteSingleNodeV1](#workflowexecutesinglenodev1)__</td></tr><tr><td>PEP 8</td><td>[execute_single_activity_node](#workflowexecutesinglenodev1)</td></tr></table> | Executes a single activity node. |
+| <table><tr><td colspan='2'>__[v1_child_executions_query](#v1_child_executions_query)__</td></tr><tr><td>PEP 8</td><td>[query_child_executions](#v1_child_executions_query)</td></tr></table> | Search for child executions by providing a FQL filter and paging details. |
 
 #### Passing credentials
 > **WARNING**
@@ -123,6 +123,8 @@ response = falcon.command("WorkflowActivitiesCombined",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### WorkflowActivitiesContentCombined
 Search for activities by name. Returns all supported activities if no filter specified.
 
@@ -157,6 +159,7 @@ Search for activities by name. Returns all supported activities if no filter spe
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -174,6 +177,7 @@ print(response)
 ```python
 from falconpy import Workflows
 
+# Do not hardcode API credentials!
 falcon = Workflows(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -191,6 +195,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -203,6 +208,8 @@ response = falcon.command("WorkflowActivitiesContentCombined",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowExecute
 Execute an on-demand workflow. Response will contain the execution ID.
@@ -232,7 +239,7 @@ Execute an on-demand workflow. Response will contain the execution ID.
 | __depth__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Used to record the execution depth to help limit execution loops when a workflow triggers another. The maximum depth is 4. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __source_event_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Used to record a URL to the source that led to triggering this workflow |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
 
 #### Usage
 
@@ -303,6 +310,8 @@ response = falcon.command("WorkflowExecute",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### WorkflowExecuteInternal
 Execute an on-demand workflow. Response will contain the execution ID.
 
@@ -332,7 +341,7 @@ Execute an on-demand workflow. Response will contain the execution ID.
 | __depth__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Used to record the execution depth to help limit execution loops when a workflow triggers another. The maximum depth is 4. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __source_event_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Used to record a URL to the source that led to triggering this workflow |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format. |
 
 #### Usage
 
@@ -405,6 +414,8 @@ response = falcon.command("WorkflowExecuteInternal",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### WorkflowMockExecute
 Execute an on-demand workflow with mocks.
 
@@ -435,7 +446,7 @@ Execute an on-demand workflow with mocks.
 | __source_event_url__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Used to record a URL to the source that led to triggering this workflow |
 | __skip_validation__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Skip validation of the workflow definition. |
 | __ignore_activity_mock_references__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Ignore activity mock references during execution. |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format containing the schema definition, mocks, and the on demand trigger. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _string_ | Full body payload in JSON format containing the schema definition, mocks, and the on demand trigger. |
 | __validate_only__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Prevent execution after validating mocks against definition. |
 
 #### Usage
@@ -518,6 +529,8 @@ response = falcon.command("WorkflowMockExecute",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### WorkflowExecutionsAction
 Allows a user to resume/retry a failed workflow execution.
 
@@ -542,7 +555,7 @@ Allows a user to resume/retry a failed workflow execution.
 | __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Specify one of these actions:  - `resume`: resume/retry the workflow execution(s) specified in ids  - `cancel`: cancel the workflow execution(s) specified in ids |
 | __action_parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _list of dictionaries_ | List of actions to perform. |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. Not required when using other keywords. | 
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | Execution IDs. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | Execution IDs. |
 | __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (action_parameters) | _string_ | Action parameter name. |
 | __value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body (action_parameters) | _string_ | Action parameter value. |
 
@@ -606,6 +619,8 @@ response = falcon.command("WorkflowExecutionsAction", action_name="string", body
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowExecutionResults
 Get execution result of a given execution
@@ -677,6 +692,8 @@ response = falcon.command("WorkflowExecutionResults", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowSystemDefinitionsDeProvision
 Deprovisions a system definition that was previously provisioned on the target CID.
@@ -760,6 +777,8 @@ response = falcon.command("WorkflowSystemDefinitionsDeProvision", body=body_payl
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowSystemDefinitionsPromote
 Promote a version of a system definition.
@@ -960,6 +979,8 @@ response = falcon.command("WorkflowSystemDefinitionsPromote", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### WorkflowSystemDefinitionsProvision
 Provisions a system definition onto the target CID by using the template and provided parameters.
 
@@ -1154,6 +1175,7 @@ response = falcon.command("WorkflowSystemDefinitionsProvision", body=body_payloa
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowDefinitionsCombined
 Search workflow definitions based on the provided filter.
@@ -1239,6 +1261,8 @@ response = falcon.command("WorkflowDefinitionsCombined",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### WorkflowExecutionsCombined
 Search workflow executions based on the provided filter.
 
@@ -1323,6 +1347,8 @@ response = falcon.command("WorkflowExecutionsCombined",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### WorkflowTriggersCombined
 Search for triggers by namespaced identifier, i.e. `FalconAudit`, `Detection`, or `FalconAudit/Detection/Status`. Returns all triggers if no filter is specified.
 
@@ -1396,6 +1422,8 @@ response = falcon.command("WorkflowTriggersCombined", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### WorkflowDefinitionsExport
 Exports a workflow definition for the given definition ID.
 
@@ -1467,6 +1495,8 @@ response = falcon.command("WorkflowDefinitionsExport", id="string", sanitize=boo
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowDefinitionsImport
 Imports a workflow definition based on the provided model
@@ -1548,6 +1578,8 @@ with open("filename.yml", "r") as yaml_file:
                               )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowDefinitionsAction
 Enable or disable a workflow definition, or stop all executions for a definition.
@@ -1636,6 +1668,7 @@ response = falcon.command("WorkflowDefinitionsAction",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowDefinitionsUpdate
 Updates a workflow definition based on the provided model.
@@ -1692,12 +1725,12 @@ fc_params = {
     ]
 }
 
-response = falcon.WorkflowDefinitionsUpdate(change_log="string",
-                                            definition=workflow_definition,
-                                            flight_control=fc_params,
-                                            id="string",
-                                            validate_only=boolean
-                                            )
+response = falcon.update_definition(change_log="string",
+                                    definition=workflow_definition,
+                                    flight_control=fc_params,
+                                    id="string",
+                                    validate_only=boolean
+                                    )
 print(response)
 ```
 
@@ -1767,6 +1800,8 @@ response = falcon.command("WorkflowDefinitionsUpdate", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowGetHumanInputV1
 Gets one or more specific human inputs by their IDs.
@@ -1844,6 +1879,8 @@ response = falcon.command("WorkflowGetHumanInputV1", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowUpdateHumanInputV1
 Provides an input in response to a human input action. Depending on action configuration, one or more of Approve, Decline, and/or Escalate are permitted.
@@ -1923,6 +1960,8 @@ response = falcon.command("WorkflowUpdateHumanInputV1", id="string", body=body_p
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### WorkflowExecuteSingleNodeV1
 Executes a single activity node.
@@ -2016,6 +2055,7 @@ response = falcon.command("WorkflowExecuteSingleNodeV1",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### v1_child_executions_query
 Search for child executions by providing a FQL filter and paging details.
