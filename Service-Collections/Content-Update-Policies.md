@@ -10,17 +10,17 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[queryCombinedContentUpdatePolicyMembers](#querycombinedcontentupdatepolicymembers)__</td></tr><tr><td>PEP8</td><td>[query_policy_members_combined](#querycombinedcontentupdatepolicymembers)</td></tr></table> | Search for members of a Content Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria. |
-| <table><tr><td colspan='2'>__[queryCombinedContentUpdatePolicies](#querycombinedcontentupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[query_policies_combined](#querycombinedcontentupdatepolicies)</td></tr></table> | Search for Content Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Content Update Policies which match the filter criteria. |
-| <table><tr><td colspan='2'>__[performContentUpdatePoliciesAction](#performcontentupdatepoliciesaction)__</td></tr><tr><td>PEP8</td><td>[perform_action](#performcontentupdatepoliciesaction)</td></tr></table> | Perform the specified action on the Content Update Policies specified in the request. |
-| <table><tr><td colspan='2'>__[setContentUpdatePoliciesPrecedence](#setcontentupdatepoliciesprecedence)__</td></tr><tr><td>PEP8</td><td>[set_precedence](#setcontentupdatepoliciesprecedence)</td></tr></table> | Sets the precedence of Content Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies when updating precedence. |
-| <table><tr><td colspan='2'>__[getContentUpdatePolicies](#getcontentupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[get_policies](#getcontentupdatepolicies)</td></tr></table> | Retrieve a set of Content Update Policies by specifying their IDs. |
-| <table><tr><td colspan='2'>__[createContentUpdatePolicies](#createcontentupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[create_policies](#createcontentupdatepolicies)</td></tr></table> | Create Content Update Policies by specifying details about the policy to create. |
-| <table><tr><td colspan='2'>__[deleteContentUpdatePolicies](#deletecontentupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[delete_policies](#deletecontentupdatepolicies)</td></tr></table> | Delete a set of Content Update Policies by specifying their IDs. |
-| <table><tr><td colspan='2'>__[updateContentUpdatePolicies](#updatecontentupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[update_policies](#updatecontentupdatepolicies)</td></tr></table> | Update Content Update Policies by specifying the ID of the policy and details to update. |
-| <table><tr><td colspan='2'>__[queryContentUpdatePolicyMembers](#querycontentupdatepolicymembers)__</td></tr><tr><td>PEP8</td><td>[query_policy_members](#querycontentupdatepolicymembers)</td></tr></table> | Search for members of a Content Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[queryPinnableContentVersions](#querypinnablecontentversions)__</td></tr><tr><td>PEP8</td><td>[query_pinnable_content_versions](#querypinnablecontentversions)</td></tr></table> | Search for content versions available for pinning given the category. |
-| <table><tr><td colspan='2'>__[queryContentUpdatePolicies](#querycontentupdatepolicies)__</td></tr><tr><td>PEP8</td><td>[query_policies](#querycontentupdatepolicies)</td></tr></table> | Search for Content Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Content Update Policy IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[queryCombinedContentUpdatePolicyMembers](#querycombinedcontentupdatepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members_combined](#querycombinedcontentupdatepolicymembers)</td></tr></table> | Search for members of a Content Update Policy in your environment by providing an FQL filter and paging details. Returns a set of host details which match the filter criteria. |
+| <table><tr><td colspan='2'>__[queryCombinedContentUpdatePolicies](#querycombinedcontentupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies_combined](#querycombinedcontentupdatepolicies)</td></tr></table> | Search for Content Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Content Update Policies which match the filter criteria. |
+| <table><tr><td colspan='2'>__[performContentUpdatePoliciesAction](#performcontentupdatepoliciesaction)__</td></tr><tr><td>PEP 8</td><td>[perform_action](#performcontentupdatepoliciesaction)</td></tr></table> | Perform the specified action on the Content Update Policies specified in the request. |
+| <table><tr><td colspan='2'>__[setContentUpdatePoliciesPrecedence](#setcontentupdatepoliciesprecedence)__</td></tr><tr><td>PEP 8</td><td>[set_precedence](#setcontentupdatepoliciesprecedence)</td></tr></table> | Sets the precedence of Content Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies when updating precedence. |
+| <table><tr><td colspan='2'>__[getContentUpdatePolicies](#getcontentupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#getcontentupdatepolicies)</td></tr></table> | Retrieve a set of Content Update Policies by specifying their IDs. |
+| <table><tr><td colspan='2'>__[createContentUpdatePolicies](#createcontentupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[create_policies](#createcontentupdatepolicies)</td></tr></table> | Create Content Update Policies by specifying details about the policy to create. |
+| <table><tr><td colspan='2'>__[deleteContentUpdatePolicies](#deletecontentupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[delete_policies](#deletecontentupdatepolicies)</td></tr></table> | Delete a set of Content Update Policies by specifying their IDs. |
+| <table><tr><td colspan='2'>__[updateContentUpdatePolicies](#updatecontentupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[update_policies](#updatecontentupdatepolicies)</td></tr></table> | Update Content Update Policies by specifying the ID of the policy and details to update. |
+| <table><tr><td colspan='2'>__[queryContentUpdatePolicyMembers](#querycontentupdatepolicymembers)__</td></tr><tr><td>PEP 8</td><td>[query_policy_members](#querycontentupdatepolicymembers)</td></tr></table> | Search for members of a Content Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[queryPinnableContentVersions](#querypinnablecontentversions)__</td></tr><tr><td>PEP 8</td><td>[query_pinnable_content_versions](#querypinnablecontentversions)</td></tr></table> | Search for content versions available for pinning given the category. |
+| <table><tr><td colspan='2'>__[queryContentUpdatePolicies](#querycontentupdatepolicies)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#querycontentupdatepolicies)</td></tr></table> | Search for Content Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Content Update Policy IDs which match the filter criteria. |
 
 #### Passing credentials
 > **WARNING**
@@ -64,6 +64,7 @@ Search for members of a Content Update Policy in your environment by providing a
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -82,6 +83,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -100,6 +102,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -114,8 +117,7 @@ response = falcon.command("queryCombinedContentUpdatePolicyMembers",
 print(response)
 ```
 
-
-
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryCombinedContentUpdatePolicies
 Search for Content Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Content Update Policies which match the filter criteria.
@@ -150,6 +152,7 @@ Search for Content Update Policies in your environment by providing an FQL filte
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -167,6 +170,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -184,6 +188,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -196,6 +201,8 @@ response = falcon.command("queryCombinedContentUpdatePolicies",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### performContentUpdatePoliciesAction
 Perform the specified action on the Content Update Policies specified in the request.
@@ -230,6 +237,7 @@ Perform the specified action on the Content Update Policies specified in the req
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -253,6 +261,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -276,6 +285,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -298,6 +308,8 @@ response = falcon.command("performContentUpdatePoliciesAction",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### setContentUpdatePoliciesPrecedence
 Sets the precedence of Content Update Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies when updating precedence.
@@ -329,6 +341,7 @@ Sets the precedence of Content Update Policies based on the order of IDs specifi
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -345,6 +358,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -361,6 +375,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -375,6 +390,8 @@ response = falcon.command("setContentUpdatePoliciesPrecedence", body=body_payloa
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### getContentUpdatePolicies
 Retrieve a set of Content Update Policies by specifying their IDs.
@@ -406,6 +423,7 @@ Retrieve a set of Content Update Policies by specifying their IDs.
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -422,6 +440,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -438,6 +457,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -448,6 +468,8 @@ response = falcon.command("getContentUpdatePolicies", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createContentUpdatePolicies
 Create Content Update Policies by specifying details about the policy to create.
@@ -481,6 +503,7 @@ Create Content Update Policies by specifying details about the policy to create.
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -505,6 +528,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -531,6 +555,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -557,6 +582,8 @@ response = falcon.command("createContentUpdatePolicies", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### deleteContentUpdatePolicies
 Delete a set of Content Update Policies by specifying their IDs.
@@ -588,6 +615,7 @@ Delete a set of Content Update Policies by specifying their IDs.
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -604,6 +632,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -620,6 +649,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -630,6 +660,8 @@ response = falcon.command("deleteContentUpdatePolicies", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateContentUpdatePolicies
 Update Content Update Policies by specifying the ID of the policy and details to update.
@@ -664,6 +696,7 @@ Update Content Update Policies by specifying the ID of the policy and details to
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -691,6 +724,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -718,6 +752,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -745,6 +780,8 @@ response = falcon.command("updateContentUpdatePolicies", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryContentUpdatePolicyMembers
 Search for members of a Content Update Policy in your environment by providing an FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria.
@@ -780,6 +817,7 @@ Search for members of a Content Update Policy in your environment by providing a
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -798,6 +836,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -816,6 +855,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -829,6 +869,8 @@ response = falcon.command("queryContentUpdatePolicyMembers",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryPinnableContentVersions
 Search for content versions available for pinning given the category.
@@ -859,8 +901,9 @@ Search for content versions available for pinning given the category.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.content_update_policies import ContentUpdatePolicies
+from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -875,6 +918,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -889,6 +933,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -897,6 +942,8 @@ response = falcon.command("queryPinnableContentVersions", category="string", sor
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryContentUpdatePolicies
 Search for Content Update Policies in your environment by providing an FQL filter and paging details. Returns a set of Content Update Policy IDs which match the filter criteria.
@@ -931,6 +978,7 @@ Search for Content Update Policies in your environment by providing an FQL filte
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -948,6 +996,7 @@ print(response)
 ```python
 from falconpy import ContentUpdatePolicies
 
+# Do not hardcode API credentials!
 falcon = ContentUpdatePolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -965,6 +1014,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
