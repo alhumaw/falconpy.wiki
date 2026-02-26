@@ -231,6 +231,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### BatchActiveResponderCmd
 Batch executes a RTR active-responder command across the hosts mapped to the given batch ID.
 
@@ -377,6 +379,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### BatchCmd
 Batch executes a RTR read-only command across the hosts mapped to the given batch ID.
 
@@ -507,6 +511,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### BatchGetCmdStatus
 Retrieves the status of the specified batch get command.  Will return successful files when they are finished processing.
 
@@ -588,6 +594,8 @@ response = falcon.command("BatchGetCmdStatus",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### BatchGetCmd
 Batch executes a `get` command across hosts to retrieve files. After this call is made [`BatchGetCmdStatus`](#BatchGetCmdStatus) is used to query for the results.
@@ -691,6 +699,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### BatchInitSessions
 Batch initialize a RTR session on multiple hosts.  Before any RTR commands can be used, an active session is needed on the host.
 
@@ -793,6 +803,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### BatchRefreshSessions
 Batch refresh a RTR session on multiple hosts. RTR sessions will expire after 5 minutes unless refreshed.
 
@@ -890,6 +902,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RTR_CheckActiveResponderCommandStatus
 Get status of an executed active-responder command on a single host.
 
@@ -967,6 +981,8 @@ response = falcon.command("RTR_CheckActiveResponderCommandStatus",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_ExecuteActiveResponderCommand
 Execute an active responder command on a single host.
@@ -1100,6 +1116,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RTR_CheckCommandStatus
 Get status of an executed command on a single host.
 
@@ -1173,6 +1191,8 @@ response = falcon.command("RTR_CheckCommandStatus",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_ExecuteCommand
 Execute a command on a single host.
@@ -1283,6 +1303,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RTR_GetExtractedFileContents
 Get RTR extracted file contents for specified session and sha256.
 
@@ -1376,6 +1398,8 @@ with open(save_file, 'wb') as saved:
     saved.write(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RTR_ListFiles
 Get a list of files for the specified RTR session.
 
@@ -1446,6 +1470,8 @@ response = falcon.command("RTR_ListFiles", session_id="string")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_ListFilesV2
 Get a list of files for the specified RTR session.
@@ -1518,6 +1544,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RTR_DeleteFile
 Delete a RTR session file.
 
@@ -1589,6 +1617,7 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_DeleteFileV2
 Delete a RTR session file.
@@ -1660,6 +1689,8 @@ response = falcon.command("RTR_DeleteFileV2", session_id="string", ids="string")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_ListQueuedSessions
 Get queued session metadata by session ID.
@@ -1741,6 +1772,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RTR_DeleteQueuedSession
 Delete a queued session command
 
@@ -1814,6 +1847,8 @@ response = falcon.command("RTR_DeleteQueuedSession",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_PulseSession
 Refresh a session timeout on a single host.
@@ -1899,6 +1934,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RTR_ListSessions
 Get session metadata by session id.
 
@@ -1978,6 +2015,8 @@ response = falcon.command("RTR_ListSessions", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_InitSession
 Initialize a new session with the RTR cloud.
@@ -2071,6 +2110,8 @@ response = falcon.command("RTR_InitSession", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RTR_DeleteSession
 Delete a session.
 
@@ -2140,6 +2181,8 @@ response = falcon.command("RTR_DeleteSession", session_id="string")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RTR_ListAllSessions
 Get a list of session_ids.
