@@ -93,6 +93,7 @@ Get notification exposed data record aggregates as specified via JSON in request
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -138,6 +139,7 @@ print(response)
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -183,6 +185,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -893,6 +896,7 @@ Download the file associated with a job ID.
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -908,6 +912,7 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -923,6 +928,7 @@ open(save_file, 'wb').write(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -965,6 +971,7 @@ Get the status of export jobs based on their IDs. Export jobs can be launched by
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -981,6 +988,7 @@ print(response)
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -997,6 +1005,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1045,6 +1054,7 @@ Launch asynchronous export job. Use the job ID to poll the status of the job usi
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1064,6 +1074,7 @@ print(response)
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1083,6 +1094,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1132,6 +1144,7 @@ Delete export jobs (and their associated file(s)) based on their IDs.
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1148,6 +1161,7 @@ print(response)
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1164,6 +1178,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1363,6 +1378,7 @@ Get notifications exposed data records based on their IDs. IDs can be retrieved 
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1379,6 +1395,7 @@ print(response)
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -1395,6 +1412,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2210,7 +2228,7 @@ Query notifications exposed data records based on provided criteria. Use the IDs
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. Available filters:<ul><li>id</li><li>cid</li><li>user_uuid</li><li>created_date</li><li>exposure_date</li><li>rule.id</li><li>rule.name</li><li>rule.topic</li><li>notification_id</li><li>source_category</li><li>site</li><li>site_id</li><li>author</li><li>author_id</li><li>user_id</li><li>user_name</li><li>credentials_url</li><li>credentials_domain</li><li>credentials_ip</li><li>email</li><li>domain</li><li>hash_type</li><li>display_name</li><li>full_name</li><li>user_ip</li><li>phone_number</li><li>company</li><li>job_position</li><li>file.name</li><li>file.complete_data_set</li><li>file.download_urls</li><li>location.postal_code</li><li>location.city</li><li>location.state</li><li>location.federal_district</li><li>location.federal_admin_region</li><li>location.country_code</li><li>social.twitter_id</li><li>social.facebook_id</li><li>social.vk_id</li><li>social.vk_token</li><li>social.aim_id</li><li>social.icq_id</li><li>social.msn_id</li><li>social.instagram_id</li><li>social.skype_id</li><li>financial.credit_card</li><li>financial.bank_account</li><li>financial.crypto_currency_addresses</li><li>login_id</li><li>credential_status</li><li>_all</li><li>bot.operating_system.hardware_id</li><li>bot.bot_id</li></ul> |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | [FQL query](Falcon-Query-Language) expression that should be used to limit the results. Available filters:<ul><li>id</li><li>cid</li><li>user_uuid</li><li>created_date</li><li>exposure_date</li><li>rule.id</li><li>rule.name</li><li>rule.topic</li><li>notification_id</li><li>notification_group_id</li><li>source_category</li><li>site</li><li>site_id</li><li>author</li><li>author_id</li><li>user_id</li><li>user_name</li><li>credentials_url</li><li>credentials_domain</li><li>credentials_ip</li><li>email</li><li>domain</li><li>hash_type</li><li>display_name</li><li>full_name</li><li>user_ip</li><li>phone_number</li><li>company</li><li>job_position</li><li>file.name</li><li>file.complete_data_set</li><li>file.download_urls</li><li>location.postal_code</li><li>location.city</li><li>location.state</li><li>location.federal_district</li><li>location.federal_admin_region</li><li>location.country_code</li><li>social.twitter_id</li><li>social.facebook_id</li><li>social.vk_id</li><li>social.vk_token</li><li>social.aim_id</li><li>social.icq_id</li><li>social.msn_id</li><li>social.instagram_id</li><li>social.skype_id</li><li>financial.credit_card</li><li>financial.bank_account</li><li>financial.crypto_currency_addresses</li><li>login_id</li><li>credential_status</li><li>_all</li><li>bot.operating_system.hardware_id</li><li>bot.bot_id</li></ul> |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Maximum number of records to return. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | Starting index of overall result set from which to return ids. |
 | __q__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Free text search across all indexed fields. |
@@ -2225,6 +2243,7 @@ Query notifications exposed data records based on provided criteria. Use the IDs
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -2244,6 +2263,7 @@ print(response)
 ```python
 from falconpy import Recon
 
+# Do not hardcode API credentials!
 falcon = Recon(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
                )
@@ -2263,6 +2283,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
