@@ -10,10 +10,10 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[DownloadFile](#downloadfile)__</td></tr><tr><td>PEP8</td><td>[download](#downloadfile)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Gets pre-signed URL for the file. |
-| <table><tr><td colspan='2'>__[EnumerateFile](#enumeratefile)__</td></tr><tr><td>PEP8</td><td>[enumerate](#enumeratefile)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Enumerates a list of files available for CID. |
-| <table><tr><td colspan='2'>__[FetchFilesDownloadInfo](#fetchfilesdownloadinfo)__</td></tr><tr><td>PEP8</td><td>[fetch_download_info](#fetchfilesdownloadinfo)</td></tr></table> | Get files info and pre-signed download URLs |
-| <table><tr><td colspan='2'>__[FetchFilesDownloadInfoV2](#fetchfilesdownloadinfov2)__</td></tr><tr><td>PEP8</td><td>[fetch_download_info_v2](#fetchfilesdownloadinfov2)</td></tr></table> | Get cloud security tools info and pre-signed download URLs |
+| <table><tr><td colspan='2'>__[DownloadFile](#downloadfile)__</td></tr><tr><td>PEP 8</td><td>[download](#downloadfile)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Gets pre-signed URL for the file. |
+| <table><tr><td colspan='2'>__[EnumerateFile](#enumeratefile)__</td></tr><tr><td>PEP 8</td><td>[enumerate](#enumeratefile)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Enumerates a list of files available for CID. |
+| <table><tr><td colspan='2'>__[FetchFilesDownloadInfo](#fetchfilesdownloadinfo)__</td></tr><tr><td>PEP 8</td><td>[fetch_download_info](#fetchfilesdownloadinfo)</td></tr></table> | Get files info and pre-signed download URLs |
+| <table><tr><td colspan='2'>__[FetchFilesDownloadInfoV2](#fetchfilesdownloadinfov2)__</td></tr><tr><td>PEP 8</td><td>[fetch_download_info_v2](#fetchfilesdownloadinfov2)</td></tr></table> | Get cloud security tools info and pre-signed download URLs |
 
 #### Passing credentials
 > **WARNING**
@@ -58,6 +58,7 @@ This operation has been deprecated in favor of the [FetchFilesDownloadInfo](#fet
 ```python
 from falconpy import Downloads
 
+# Do not hardcode API credentials!
 falcon = Downloads(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -71,6 +72,7 @@ print(response)
 ```python
 from falconpy import Downloads
 
+# Do not hardcode API credentials!
 falcon = Downloads(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -84,6 +86,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -91,6 +94,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("DownloadFile", file_name="string", file_version="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### EnumerateFile
 Enumerates a list of files available for CID
@@ -131,6 +136,7 @@ This operation has been deprecated in favor of the [FetchFilesDownloadInfo](#fet
 ```python
 from falconpy import Downloads
 
+# Do not hardcode API credentials!
 falcon = Downloads(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -150,6 +156,7 @@ print(response)
 ```python
 from falconpy import Downloads
 
+# Do not hardcode API credentials!
 falcon = Downloads(client_id=CLIENT_ID,
                    client_secret=CLIENT_SECRET
                    )
@@ -169,6 +176,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -183,6 +191,8 @@ response = falcon.command("EnumerateFile",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### FetchFilesDownloadInfo
 Get files info and pre-signed download URLs
@@ -258,6 +268,8 @@ response = falcon.command("FetchFilesDownloadInfo",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### FetchFilesDownloadInfoV2
 Get cloud security tools info and pre-signed download URLs
