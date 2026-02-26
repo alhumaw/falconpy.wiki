@@ -15,13 +15,13 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[getChildrenV2](#getchildrenv2)__</td></tr><tr><td>PEP8</td><td>[get_children_v2](#getchildrenv2)</td></tr></table> | Get link to child customer by child CID(s) |
+| <table><tr><td colspan='2'>__[getChildrenV2](#getchildrenv2)__</td></tr><tr><td>PEP 8</td><td>[get_children_v2](#getchildrenv2)</td></tr></table> | Get link to child customer by child CID(s) |
 | <table><tr><td colspan='2'>__[getChildren](#getchildren)__</td></tr><tr><td>PEP 8</td><td>[get_children](#getchildren)</td></tr></table> | Get link to child customer by child CID(s) |
-| <table><tr><td colspan='2'>__[getCIDGroupMembersBy](#getcidgroupmembersby)__</td></tr><tr><td>PEP8</td><td>[get_cid_group_members_by](#getcidgroupmembersby)</td></tr></table> | Get CID group members by CID Group ID. |
+| <table><tr><td colspan='2'>__[getCIDGroupMembersBy](#getcidgroupmembersby)__</td></tr><tr><td>PEP 8</td><td>[get_cid_group_members_by](#getcidgroupmembersby)</td></tr></table> | Get CID group members by CID Group ID. |
 | <table><tr><td colspan='2'>__[getCIDGroupMembersByV1](#getcidgroupmembersbyv1)__</td></tr><tr><td>PEP 8</td><td>[get_cid_group_members_by_v1](#getcidgroupmembersbyv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Get CID Group members by CID Group IDs. |
 | <table><tr><td colspan='2'>__[addCIDGroupMembers](#addcidgroupmembers)__</td></tr><tr><td>PEP 8</td><td>[add_cid_group_members](#addcidgroupmembers)</td></tr></table> | Add new CID Group member. |
 | <table><tr><td colspan='2'>__[deleteCIDGroupMembers](#deletecidgroupmembers)__</td></tr><tr><td>PEP 8</td><td>[delete_cid_group_members](#deletecidgroupmembers)</td></tr></table> | Delete CID Group members entry. |
-| <table><tr><td colspan='2'>__[getCIDGroupById](#getcidgroupbyid)__</td></tr><tr><td>PEP8</td><td>[get_cid_group_by_id](#getcidgroupbyid)</td></tr></table> | Get CID Groups by ID. |
+| <table><tr><td colspan='2'>__[getCIDGroupById](#getcidgroupbyid)__</td></tr><tr><td>PEP 8</td><td>[get_cid_group_by_id](#getcidgroupbyid)</td></tr></table> | Get CID Groups by ID. |
 | <table><tr><td colspan='2'>__[getCIDGroupByIdV1](#getcidgroupbyidv1)__</td></tr><tr><td>PEP 8</td><td>[get_cid_group_by_id_v1](#getcidgroupbyidv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Get CID Group(s) by ID(s). |
 | <table><tr><td colspan='2'>__[createCIDGroups](#createcidgroups)__</td></tr><tr><td>PEP 8</td><td>[create_cid_groups](#createcidgroups)</td></tr></table> | Create new CID Group(s). Maximum 500 CID Group(s) allowed. |
 | <table><tr><td colspan='2'>__[deleteCIDGroups](#deletecidgroups)__</td></tr><tr><td>PEP 8</td><td>[delete_cid_groups](#deletecidgroups)</td></tr></table> | Delete CID Group(s) by ID(s). |
@@ -34,11 +34,11 @@
 | <table><tr><td colspan='2'>__[addUserGroupMembers](#addusergroupmembers)__</td></tr><tr><td>PEP 8</td><td>[add_user_group_members](#addusergroupmembers)</td></tr></table> | Add new User Group member. Maximum 500 members allowed per User Group. |
 | <table><tr><td colspan='2'>__[deleteUserGroupMembers](#deleteusergroupmembers)__</td></tr><tr><td>PEP 8</td><td>[delete_user_group_members](#deleteusergroupmembers)</td></tr></table> | Delete User Group members entry. |
 | <table><tr><td colspan='2'>__[getUserGroupsByID](#getusergroupsbyid)__</td></tr><tr><td>PEP 8</td><td>[get_user_groups_by_id](#getusergroupsbyid)</td></tr></table> | Get User Group by ID(s). |
-| <table><tr><td colspan='2'>__[getUserGroupsByIDV1](#getusergroupsbyidv1)__</td></tr><tr><td>PEP8</td><td>[get_user_groups_by_id_v1](#getusergroupsbyidv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Get user groups by ID. |
+| <table><tr><td colspan='2'>__[getUserGroupsByIDV1](#getusergroupsbyidv1)__</td></tr><tr><td>PEP 8</td><td>[get_user_groups_by_id_v1](#getusergroupsbyidv1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Get user groups by ID. |
 | <table><tr><td colspan='2'>__[createUserGroups](#createusergroups)__</td></tr><tr><td>PEP 8</td><td>[create_user_groups](#createusergroups)</td></tr></table> | Create new User Group(s). Maximum 500 User Group(s) allowed per customer. |
 | <table><tr><td colspan='2'>__[deleteUserGroups](#deleteusergroups)__</td></tr><tr><td>PEP 8</td><td>[delete_user_groups](#deleteusergroups)</td></tr></table> | Delete User Group(s) by ID(s). |
 | <table><tr><td colspan='2'>__[updateUserGroups](#updateusergroups)__</td></tr><tr><td>PEP 8</td><td>[update_user_groups](#updateusergroups)</td></tr></table> | Update existing User Group(s). User Group ID is expected for each User Group definition provided in request body. User Group member(s) remain unaffected. |
-| <table><tr><td colspan='2'>__[getUserGroupsByIDV2](#getusergroupsbyid)__</td></tr><tr><td>PEP8</td><td>[get_user_groups_by_id_v2](#getusergroupsbyid)</td></tr></table> | Get user groups by ID. |
+| <table><tr><td colspan='2'>__[getUserGroupsByIDV2](#getusergroupsbyid)__</td></tr><tr><td>PEP 8</td><td>[get_user_groups_by_id_v2](#getusergroupsbyid)</td></tr></table> | Get user groups by ID. |
 | <table><tr><td colspan='2'>__[queryChildren](#querychildren)__</td></tr><tr><td>PEP 8</td><td>[query_children](#querychildren)</td></tr></table> | Query for customers linked as children |
 | <table><tr><td colspan='2'>__[queryCIDGroupMembers](#querycidgroupmembers)__</td></tr><tr><td>PEP 8</td><td>[query_cid_group_members](#querycidgroupmembers)</td></tr></table> | Query a CID Groups members by associated CID. |
 | <table><tr><td colspan='2'>__[queryCIDGroups](#querycidgroups)__</td></tr><tr><td>PEP 8</td><td>[query_cid_groups](#querycidgroups)</td></tr></table> | Query CID Groups. |
@@ -76,15 +76,16 @@ Get link to child customer by child CID(s)
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | CID of a child customer. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | CID of a child customer. |
 
 #### Usage
 
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -101,6 +102,7 @@ print(response)
 ```python
 from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -117,6 +119,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -494,8 +497,9 @@ Get CID group members by CID Group ID.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -512,6 +516,7 @@ print(response)
 ```python
 from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -528,6 +533,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -918,8 +924,9 @@ Get CID Groups by ID.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -936,6 +943,7 @@ print(response)
 ```python
 from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -952,6 +960,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1532,8 +1541,9 @@ Get user group members by user group ID.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1550,6 +1560,7 @@ print(response)
 ```python
 from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1566,6 +1577,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1956,8 +1968,9 @@ Get user groups by ID.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.mssp import FlightControl
+from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1974,6 +1987,7 @@ print(response)
 ```python
 from falconpy import FlightControl
 
+# Do not hardcode API credentials!
 falcon = FlightControl(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -1990,6 +2004,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
