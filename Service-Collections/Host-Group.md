@@ -118,6 +118,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryCombinedHostGroups
 Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Groups which match the filter criteria
 
@@ -203,6 +205,8 @@ response = falcon.command("queryCombinedHostGroups",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### performGroupAction
 Perform the specified action on the Host Groups specified in the request
@@ -305,6 +309,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getHostGroups
 Retrieve a set of Host Groups by specifying their IDs
 
@@ -380,6 +386,8 @@ response = falcon.command("getHostGroups", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createHostGroups
 Create Host Groups by specifying details about the group to create
@@ -473,6 +481,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteHostGroups
 Delete a set of Host Groups by specifying their IDs
 
@@ -548,6 +558,8 @@ response = falcon.command("deleteHostGroups", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateHostGroups
 Update Host Groups by specifying the ID of the group and details to update
@@ -641,6 +653,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryGroupMembers
 Search for members of a Host Group in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
@@ -730,6 +744,8 @@ response = falcon.command("queryGroupMembers",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryHostGroups
 Search for Host Groups in your environment by providing a FQL filter and paging details. Returns a set of Host Group IDs which match the filter criteria
