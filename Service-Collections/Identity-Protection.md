@@ -196,6 +196,8 @@ response = falcon.command("GetSensorAggregates", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetSensorDetails
 Get details on one or more sensors by providing device IDs in a POST body. Supports up to a maximum of 5000 IDs.
 
@@ -216,8 +218,8 @@ Get details on one or more sensors by providing device IDs in a POST body. Suppo
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agent IDs used to get details on.<BR/>Maximum: __5000__ |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | The host agent IDs used to get details on.<BR/>Maximum: __5000__ |
 
 #### Usage
 
@@ -271,6 +273,8 @@ response = falcon.command("GetSensorDetails", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QuerySensorsByFilter
 Search for sensors in your environment by hostname, IP, and other criteria.
@@ -354,6 +358,8 @@ response = falcon.command("QuerySensorsByFilter",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### api_preempt_proxy_post_graphql
 Identity Protection GraphQL API. Allows to retrieve entities, timeline activities, identity-based incidents and security assessment. Allows to perform actions on entities and identity-based incidents.
@@ -505,6 +511,7 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_policy_rules
 Get policy rules.
@@ -565,6 +572,8 @@ response = falcon.command("get_policy_rules", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### post_policy_rules
 Create policy rules.
 
@@ -585,7 +594,7 @@ Create policy rules.
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :--- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
 | __destination__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _dictionary_ | Activity destination. |
 | __enabled__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _boolean_ | Flag indicating if the policy rule is enabled. |
 | __name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | Name of the policy rule. |
@@ -842,6 +851,8 @@ response = falcon.command("post_policy_rules", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### delete_policy_rules
 Delete policy rules.
 
@@ -900,6 +911,8 @@ response = falcon.command("delete_policy_rules", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_policy_rules_query
 Query policy rule IDs.
