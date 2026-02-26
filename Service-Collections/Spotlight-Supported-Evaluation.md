@@ -29,7 +29,7 @@ Perform a combined query and get for RiskSupportedEvaluation entities.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/spotlight/combined/supported-evaluation-external/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/spotlight/combined/supported-evaluation-external/v1` |
 
 #### Content-Type
 - Produces: _application/json_
