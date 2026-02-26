@@ -249,7 +249,7 @@ Launch an export job of a Lambda Security resource. Maximum of 1 job in progress
 | __fql__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Filter the export using Falcon Query Language (FQL). |
 | __resource__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The resource to export. Supported resources: `function.detections`, `function.vulnerabilities-expanded`, `function.vulnerabilities`. |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The fields to sort the records on. |
-| __body__ | ![No Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload as a JSON formatted dictionary. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload as a JSON formatted dictionary. |
 
 #### Usage
 
