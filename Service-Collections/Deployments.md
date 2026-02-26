@@ -10,12 +10,12 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[CombinedReleaseNotesV1](#combinedreleasenotesv1)__</td></tr><tr><td>PEP8</td><td>[query_release_notes](#combinedreleasenotesv1)</td></tr></table> | Queries for releases resources and returns details. |
-| <table><tr><td colspan='2'>__[CombinedReleasesV1Mixin0](#combinedreleasesv1mixin0)__</td></tr><tr><td>PEP8</td><td>[query_releases](#combinedreleasesv1mixin0)</td></tr></table> | Queries for releases resources and returns details. |
-| <table><tr><td colspan='2'>__[GetDeploymentsExternalV1](#getdeploymentsexternalv1)__</td></tr><tr><td>PEP8</td><td>[get_deployments](#getdeploymentsexternalv1)</td></tr></table> | Get deployment resources by IDs. |
-| <table><tr><td colspan='2'>__[GetEntityIDsByQueryPOST](#getentityidsbyquerypost)__</td></tr><tr><td>PEP8</td><td>[get_release_notes_v1](#getentityidsbyquerypost)</td></tr></table> | Returns the release notes for the IDs in the request. |
-| <table><tr><td colspan='2'>__[GetEntityIDsByQueryPOSTV2](#getentityidsbyquerypostv2)__</td></tr><tr><td>PEP8</td><td>[get_release_notes](#getentityidsbyquerypostv2)</td></tr></table> | Get entity IDs by query (v2). |
-| <table><tr><td colspan='2'>__[QueryReleaseNotesV1](#queryreleasenotesv1)__</td></tr><tr><td>PEP8</td><td>[query_release_note_ids](#queryreleasenotesv1)</td></tr></table> | Queries for release-notes resources and returns IDs. |
+| <table><tr><td colspan='2'>__[CombinedReleaseNotesV1](#combinedreleasenotesv1)__</td></tr><tr><td>PEP 8</td><td>[query_release_notes](#combinedreleasenotesv1)</td></tr></table> | Queries for releases resources and returns details. |
+| <table><tr><td colspan='2'>__[CombinedReleasesV1Mixin0](#combinedreleasesv1mixin0)__</td></tr><tr><td>PEP 8</td><td>[query_releases](#combinedreleasesv1mixin0)</td></tr></table> | Queries for releases resources and returns details. |
+| <table><tr><td colspan='2'>__[GetDeploymentsExternalV1](#getdeploymentsexternalv1)__</td></tr><tr><td>PEP 8</td><td>[get_deployments](#getdeploymentsexternalv1)</td></tr></table> | Get deployment resources by IDs. |
+| <table><tr><td colspan='2'>__[GetEntityIDsByQueryPOST](#getentityidsbyquerypost)__</td></tr><tr><td>PEP 8</td><td>[get_release_notes_v1](#getentityidsbyquerypost)</td></tr></table> | Returns the release notes for the IDs in the request. |
+| <table><tr><td colspan='2'>__[GetEntityIDsByQueryPOSTV2](#getentityidsbyquerypostv2)__</td></tr><tr><td>PEP 8</td><td>[get_release_notes](#getentityidsbyquerypostv2)</td></tr></table> | Get entity IDs by query (v2). |
+| <table><tr><td colspan='2'>__[QueryReleaseNotesV1](#queryreleasenotesv1)__</td></tr><tr><td>PEP 8</td><td>[query_release_note_ids](#queryreleasenotesv1)</td></tr></table> | Queries for release-notes resources and returns IDs. |
 
 #### Passing credentials
 > **WARNING**
@@ -60,15 +60,16 @@ Queries for release-notes resources and returns details.
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
 
-response = falcon.CombinedReleaseNotesV1(filter="string",
-                                         limit=integer,
-                                         offset="string",
-                                         sort="string"
-                                         )
+response = falcon.query_release_notes(filter="string",
+                                      limit=integer,
+                                      offset="string",
+                                      sort="string"
+                                      )
 print(response)
 ```
 
@@ -77,6 +78,7 @@ print(response)
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -94,6 +96,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -106,6 +109,8 @@ response = falcon.command("CombinedReleaseNotesV1",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CombinedReleasesV1Mixin0
 Queries for releases resources and returns details.
@@ -142,6 +147,7 @@ Queries for releases resources and returns details.
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -159,6 +165,7 @@ print(response)
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -176,6 +183,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -188,6 +196,8 @@ response = falcon.command("CombinedReleasesV1Mixin0",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetDeploymentsExternalV1
 Get deployment resources by IDs.
@@ -220,6 +230,7 @@ Get deployment resources by IDs.
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -236,6 +247,7 @@ print(response)
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -252,6 +264,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -262,6 +275,8 @@ response = falcon.command("GetDeploymentsExternalV1", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetEntityIDsByQueryPOST
 Returns the release notes for the IDs in the request.
@@ -294,6 +309,7 @@ Returns the release notes for the IDs in the request.
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -310,6 +326,7 @@ print(response)
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -326,6 +343,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -340,6 +358,8 @@ response = falcon.command("GetEntityIDsByQueryPOST", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetEntityIDsByQueryPOSTV2
 Return the release notes for the IDs in the request.
@@ -362,8 +382,8 @@ Return the release notes for the IDs in the request.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format |
-| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ or _list of strings_ | Release note IDs to be retrieved |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list of strings_ | Release note IDs to be retrieved |
 
 #### Usage
 
@@ -372,6 +392,7 @@ Return the release notes for the IDs in the request.
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -389,6 +410,7 @@ print(response)
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -402,6 +424,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -415,6 +438,8 @@ body_payload = {
 response = falcon.command("GetEntityIDsByQueryPOSTV2", body=body_payload)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryReleaseNotesV1
 Queries for release-notes resources and returns IDs
@@ -451,6 +476,7 @@ Queries for release-notes resources and returns IDs
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -468,6 +494,7 @@ print(response)
 ```python
 from falconpy import Deployments
 
+# Do not hardcode API credentials!
 falcon = Deployments(client_id=CLIENT_ID,
                      client_secret=CLIENT_SECRET
                      )
@@ -485,6 +512,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
