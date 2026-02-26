@@ -127,6 +127,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryCombinedDeviceControlPolicies
 Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policies which match the filter criteria
 
@@ -212,6 +214,8 @@ response = falcon.command("queryCombinedDeviceControlPolicies",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### getDefaultDeviceControlPolicies
 Retrieve the configuration for the Default Device Control Policy.
@@ -487,6 +491,8 @@ response = falcon.command("performDeviceControlPoliciesAction", action_name="str
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getDefaultDeviceControlSettings
 Get default device control settings (USB and Bluetooth).
 
@@ -514,6 +520,7 @@ No keywords or arguments accepted.
 ```python
 from falconpy import DeviceControlPolicies
 
+# Do not hardcode API credentials!
 falcon = DeviceControlPolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -528,6 +535,7 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
+# Do not hardcode API credentials!
 falcon = DeviceControlPolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -542,6 +550,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -550,6 +559,8 @@ response = falcon.command("getDefaultDeviceControlSettings")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateDefaultDeviceControlSettings
 Update the configuration for Default Device Control Settings.
@@ -582,6 +593,7 @@ Update the configuration for Default Device Control Settings.
 ```python
 from falconpy import DeviceControlPolicies
 
+# Do not hardcode API credentials!
 falcon = DeviceControlPolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -615,6 +627,7 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
+# Do not hardcode API credentials!
 falcon = DeviceControlPolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -648,6 +661,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -675,6 +689,8 @@ response = falcon.command("updateDefaultDeviceControlSettings", body=body_payloa
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### setDeviceControlPoliciesPrecedence
 Sets the precedence of Device Control Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
@@ -758,6 +774,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getDeviceControlPolicies
 Retrieve a set of Device Control Policies by specifying their IDs
 
@@ -834,6 +852,8 @@ response = falcon.command("getDeviceControlPolicies", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getDeviceControlPoliciesV2
 Get device control policies for the given filter criteria. Supports USB and Bluetooth.
 
@@ -909,6 +929,8 @@ response = falcon.command("getDeviceControlPoliciesV2", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createDeviceControlPolicies
 Create Device Control Policies by specifying details about the policy to create
@@ -1086,6 +1108,8 @@ response = falcon.command("createDeviceControlPolicies", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### postDeviceControlPoliciesV2
 Create Device Control Policies by specifying details about the policy to create
@@ -1268,6 +1292,8 @@ response = falcon.command("postDeviceControlPoliciesV2", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteDeviceControlPolicies
 Delete a set of Device Control Policies by specifying their IDs
 
@@ -1344,6 +1370,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### patchDeviceControlPoliciesClassesV1
 Update device control policy's classes (USB and Bluetooth).
 
@@ -1379,6 +1407,7 @@ Update device control policy's classes (USB and Bluetooth).
 ```python
 from falconpy import DeviceControlPolicies
 
+# Do not hardcode API credentials!
 falcon = DeviceControlPolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -1426,6 +1455,7 @@ print(response)
 ```python
 from falconpy import DeviceControlPolicies
 
+# Do not hardcode API credentials!
 falcon = DeviceControlPolicies(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -1473,6 +1503,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1518,6 +1549,8 @@ response = falcon.command("patchDeviceControlPoliciesClassesV1", body=body_paylo
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateDeviceControlPolicies
 Update Device Control Policies by specifying the ID of the policy and details to update
@@ -1693,6 +1726,8 @@ response = falcon.command("updateDeviceControlPolicies", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### patchDeviceControlPoliciesV2
 Update Device Control Policies by specifying the ID of the policy and details to update
@@ -1871,6 +1906,8 @@ response = falcon.command("patchDeviceControlPoliciesV2", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryDeviceControlPolicyMembers
 Search for members of a Device Control Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
@@ -1960,6 +1997,8 @@ response = falcon.command("queryDeviceControlPolicyMembers",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryDeviceControlPolicies
 Search for Device Control Policies in your environment by providing a FQL filter and paging details. Returns a set of Device Control Policy IDs which match the filter criteria
