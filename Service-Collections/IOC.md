@@ -13,25 +13,25 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[indicator_aggregate_v1](#indicator_aggregate_v1)__</td></tr><tr><td>PEP8</td><td>[indicator_aggregate](#indicator_aggregate_v1)</td></tr></table> | Get Indicators aggregates as specified via json in the request body. |
+| <table><tr><td colspan='2'>__[indicator_aggregate_v1](#indicator_aggregate_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_aggregate](#indicator_aggregate_v1)</td></tr></table> | Get Indicators aggregates as specified via json in the request body. |
 | <table><tr><td colspan='2'>__[indicator_combined_v1](#indicator_combined_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_combined](#indicator_combined_v1)</td></tr></table> | Get Combined for Indicators. |
-| <table><tr><td colspan='2'>__[action_get_v1](#action_get_v1)__</td></tr><tr><td>PEP8</td><td>[action_get](#action_get_v1)</td></tr></table> | Get Actions by ids. |
-| <table><tr><td colspan='2'>__[GetIndicatorsReport](#getindicatorsreport)__</td></tr><tr><td>PEP8</td><td>[get_indicators_report](#getindicatorsreport)</td></tr></table> | Launch an indicators report creation job |
+| <table><tr><td colspan='2'>__[action_get_v1](#action_get_v1)__</td></tr><tr><td>PEP 8</td><td>[action_get](#action_get_v1)</td></tr></table> | Get Actions by ids. |
+| <table><tr><td colspan='2'>__[GetIndicatorsReport](#getindicatorsreport)__</td></tr><tr><td>PEP 8</td><td>[get_indicators_report](#getindicatorsreport)</td></tr></table> | Launch an indicators report creation job |
 | <table><tr><td colspan='2'>__[indicator_get_v1](#indicator_get_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_get](#indicator_get_v1)</td></tr></table> | Get Indicators by ids. |
 | <table><tr><td colspan='2'>__[indicator_create_v1](#indicator_create_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_create](#indicator_create_v1)</td></tr></table> | Create Indicators. |
 | <table><tr><td colspan='2'>__[indicator_delete_v1](#indicator_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_delete](#indicator_delete_v1)</td></tr></table> | Delete Indicators by ids. |
 | <table><tr><td colspan='2'>__[indicator_update_v1](#indicator_update_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_update](#indicator_update_v1)</td></tr></table> | Update Indicators. |
-| <table><tr><td colspan='2'>__[action_query_v1](#action_query_v1)__</td></tr><tr><td>PEP8</td><td>[action_query](#action_query_v1)</td></tr></table> | Query Actions. |
+| <table><tr><td colspan='2'>__[action_query_v1](#action_query_v1)__</td></tr><tr><td>PEP 8</td><td>[action_query](#action_query_v1)</td></tr></table> | Query Actions. |
 | <table><tr><td colspan='2'>__[indicator_search_v1](#indicator_search_v1)__</td></tr><tr><td>PEP 8</td><td>[indicator_search](#indicator_search_v1)</td></tr></table> | Search for Indicators. |
-| <table><tr><td colspan='2'>__[ioc_type_query_v1](#ioc_type_query_v1)__</td></tr><tr><td>PEP8</td><td>[ioc_type_query](#ioc_type_query_v1)</td></tr></table> | Query IOC Types. |
-| <table><tr><td colspan='2'>__[platform_query_v1](#platform_query_v1)__</td></tr><tr><td>PEP8</td><td>[platform_query](#platform_query_v1)</td></tr></table> | Query Platforms. |
-| <table><tr><td colspan='2'>__[severity_query_v1](#severity_query_v1)__</td></tr><tr><td>PEP8</td><td>[severity_query](#severity_query_v1)</td></tr></table> | Query Severities. |
+| <table><tr><td colspan='2'>__[ioc_type_query_v1](#ioc_type_query_v1)__</td></tr><tr><td>PEP 8</td><td>[ioc_type_query](#ioc_type_query_v1)</td></tr></table> | Query IOC Types. |
+| <table><tr><td colspan='2'>__[platform_query_v1](#platform_query_v1)__</td></tr><tr><td>PEP 8</td><td>[platform_query](#platform_query_v1)</td></tr></table> | Query Platforms. |
+| <table><tr><td colspan='2'>__[severity_query_v1](#severity_query_v1)__</td></tr><tr><td>PEP 8</td><td>[severity_query](#severity_query_v1)</td></tr></table> | Query Severities. |
 | <table><tr><td colspan='2'>__[DevicesCount](#devicescountlegacy)__</td></tr><tr><td>PEP 8</td><td>[devices_count_legacy](#devicescountlegacy)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
-| <table><tr><td colspan='2'>__[indicator_get_device_count_v1](#indicatorgetdevicecountv1)__</td></tr><tr><td>PEP 8</td><td>[devices_count](#indicatorgetdevicecountv1)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
+| <table><tr><td colspan='2'>__[indicator_get_device_count_v1](#indicator_get_device_count_v1)__</td></tr><tr><td>PEP 8</td><td>[devices_count](#indicator_get_device_count_v1)</td></tr></table> | Number of hosts in your customer account that have observed a given custom IOC |
 | <table><tr><td colspan='2'>__[DevicesRanOn](#devicesranonlegacy)__</td></tr><tr><td>PEP 8</td><td>[devices_ran_on_legacy](#devicesranonlegacy)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
-| <table><tr><td colspan='2'>__[indicator_get_devices_ran_on_v1](#indicatorgetdevicesranonv1)__</td></tr><tr><td>PEP 8</td><td>[devices_ran_on](#indicatorgetdevicesranonv1)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
+| <table><tr><td colspan='2'>__[indicator_get_devices_ran_on_v1](#indicator_get_devices_ran_on_v1)__</td></tr><tr><td>PEP 8</td><td>[devices_ran_on](#indicator_get_devices_ran_on_v1)</td></tr></table> | Find hosts that have observed a given custom IOC. For details about those hosts, use GET /devices/entities/devices/v1 |
 | <table><tr><td colspan='2'>__[ProcessesRanOn](#processesranonlegacy)__</td></tr><tr><td>PEP 8</td><td>[processes_ran_on_legacy](#processesranonlegacy)</td></tr></table> | Search for processes associated with a custom IOC (Deprecated)|
-| <table><tr><td colspan='2'>__[indicator_get_processes_ran_on_v1](#indicatorgetprocessesranonv1)__</td></tr><tr><td>PEP 8</td><td>[processes_ran_on](#indicatorgetprocessesranonv1)</td></tr></table> | Search for processes associated with a custom IOC |
+| <table><tr><td colspan='2'>__[indicator_get_processes_ran_on_v1](#indicator_get_processes_ran_on_v1)__</td></tr><tr><td>PEP 8</td><td>[processes_ran_on](#indicator_get_processes_ran_on_v1)</td></tr></table> | Search for processes associated with a custom IOC |
 | <table><tr><td colspan='2'>__[entities_processes](#entities_processes)__</td></tr><tr><td>PEP 8</td><td>[entities_processes](#entities_processes)</td></tr></table> | For the provided ProcessID retrieve the process details |
 
 #### Passing credentials
@@ -88,8 +88,9 @@ Get Indicators aggregates as specified via json in the request body.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ioc import IOC
+from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -130,6 +131,7 @@ print(response)
 ```python
 from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -170,6 +172,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -344,8 +347,9 @@ Get Actions by ids.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ioc import IOC
+from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -362,6 +366,7 @@ print(response)
 ```python
 from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -378,6 +383,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -426,8 +432,9 @@ Launch an indicators report creation job
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ioc import IOC
+from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -447,6 +454,7 @@ print(response)
 ```python
 from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -466,6 +474,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1042,8 +1051,9 @@ Query Actions.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ioc import IOC
+from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -1058,6 +1068,7 @@ print(response)
 ```python
 from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -1072,6 +1083,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1211,8 +1223,9 @@ Query IOC Types.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ioc import IOC
+from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -1227,6 +1240,7 @@ print(response)
 ```python
 from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -1241,6 +1255,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1283,8 +1298,9 @@ Query Platforms.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ioc import IOC
+from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -1299,6 +1315,7 @@ print(response)
 ```python
 from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -1313,6 +1330,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1354,8 +1372,9 @@ Query Severities.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.ioc import IOC
+from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -1370,6 +1389,7 @@ print(response)
 ```python
 from falconpy import IOC
 
+# Do not hardcode API credentials!
 falcon = IOC(client_id=CLIENT_ID,
              client_secret=CLIENT_SECRET
              )
@@ -1384,6 +1404,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1399,7 +1420,7 @@ print(response)
 Number of hosts in your customer account that have observed a given custom IOC
 
 #### Deprecated operation
-This operation has been superseded by the [indicator_get_device_count_v1](#indicatorgetdevicecountv1) operation.
+This operation has been superseded by the [indicator_get_device_count_v1](#indicator_get_device_count_v1) operation.
 
 #### PEP8 method name
 *devices_count_legacy*
@@ -1550,7 +1571,7 @@ print(response)
 Find hosts that have observed a given custom IOC.
 
 #### Deprecated operation
-This operation has been superseded by the [indicator_get_devices_ran_on_v1](#indicatorgetdevicesranonv1) operation.
+This operation has been superseded by the [indicator_get_devices_ran_on_v1](#indicator_get_devices_ran_on_v1) operation.
 
 #### PEP8 method name
 *devices_ran_on_legacy*
@@ -1731,7 +1752,7 @@ print(response)
 Search for processes associated with a custom IOC
 
 #### Deprecated operation
-This operation has been superseded by the [indicator_get_processes_ran_on_v1](#indicatorgetprocessesranonv1) operation.
+This operation has been superseded by the [indicator_get_processes_ran_on_v1](#indicator_get_processes_ran_on_v1) operation.
 
 #### PEP8 method name
 *processes_ran_on_legacy*
