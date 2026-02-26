@@ -10,17 +10,17 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ListReposV1](#listreposv1)__</td></tr><tr><td>PEP8</td><td>[list_repos](#listreposv1)</td></tr></table> | Lists available repositories and views |
-| <table><tr><td colspan='2'>__[IngestDataAsyncV1](#ingestdataasyncv1)__</td></tr><tr><td>PEP8</td><td>[ingest_data_async](#ingestdataasyncv1)</td></tr></table> | Ingest data into the application repository asynchronously |
-| <table><tr><td colspan='2'>__[IngestDataV1](#ingestdatav1)__</td></tr><tr><td>PEP8</td><td>[ingest_data](#ingestdatav1)</td></tr></table> | Ingest data into the application repository |
-| <table><tr><td colspan='2'>__[CreateFileV1](#createfilev1)__</td></tr><tr><td>PEP8</td><td>[create_file](#createfilev1)</td></tr></table> | Creates a lookup file. |
-| <table><tr><td colspan='2'>__[UpdateFileV1](#updatefilev1)__</td></tr><tr><td>PEP8</td><td>[update_file](#updatefilev1)</td></tr></table> | Updates a lookup file. |
-| <table><tr><td colspan='2'>__[CreateSavedSearchesDynamicExecuteV1](#createsavedsearchesdynamicexecutev1)__</td></tr><tr><td>PEP8</td><td>[execute_dynamic](#createsavedsearchesdynamicexecutev1)</td></tr></table> | Execute a dynamic saved search |
-| <table><tr><td colspan='2'>__[GetSavedSearchesExecuteV1](#getsavedsearchesexecutev1)__</td></tr><tr><td>PEP8</td><td>[get_search_results](#getsavedsearchesexecutev1)</td></tr></table> | Get the results of a saved search |
-| <table><tr><td colspan='2'>__[CreateSavedSearchesExecuteV1](#createsavedsearchesexecutev1)__</td></tr><tr><td>PEP8</td><td>[execute](#createsavedsearchesexecutev1)</td></tr></table> | Execute a saved search |
-| <table><tr><td colspan='2'>__[CreateSavedSearchesIngestV1](#createsavedsearchesingestv1)__</td></tr><tr><td>PEP8</td><td>[populate](#createsavedsearchesingestv1)</td></tr></table> | Populate a saved search |
-| <table><tr><td colspan='2'>__[GetSavedSearchesJobResultsDownloadV1](#getsavedsearchesjobresultsdownloadv1)__</td></tr><tr><td>PEP8</td><td>[download_results](#getsavedsearchesjobresultsdownloadv1)</td></tr></table> | Get the results of a saved search as a file |
-| <table><tr><td colspan='2'>__[ListViewV1](#listviewv1)__</td></tr><tr><td>PEP8</td><td>[list_views](#listviewv1)</td></tr></table> | List views |
+| <table><tr><td colspan='2'>__[ListReposV1](#listreposv1)__</td></tr><tr><td>PEP 8</td><td>[list_repos](#listreposv1)</td></tr></table> | Lists available repositories and views |
+| <table><tr><td colspan='2'>__[IngestDataAsyncV1](#ingestdataasyncv1)__</td></tr><tr><td>PEP 8</td><td>[ingest_data_async](#ingestdataasyncv1)</td></tr></table> | Ingest data into the application repository asynchronously |
+| <table><tr><td colspan='2'>__[IngestDataV1](#ingestdatav1)__</td></tr><tr><td>PEP 8</td><td>[ingest_data](#ingestdatav1)</td></tr></table> | Ingest data into the application repository |
+| <table><tr><td colspan='2'>__[CreateFileV1](#createfilev1)__</td></tr><tr><td>PEP 8</td><td>[create_file](#createfilev1)</td></tr></table> | Creates a lookup file. |
+| <table><tr><td colspan='2'>__[UpdateFileV1](#updatefilev1)__</td></tr><tr><td>PEP 8</td><td>[update_file](#updatefilev1)</td></tr></table> | Updates a lookup file. |
+| <table><tr><td colspan='2'>__[CreateSavedSearchesDynamicExecuteV1](#createsavedsearchesdynamicexecutev1)__</td></tr><tr><td>PEP 8</td><td>[execute_dynamic](#createsavedsearchesdynamicexecutev1)</td></tr></table> | Execute a dynamic saved search |
+| <table><tr><td colspan='2'>__[GetSavedSearchesExecuteV1](#getsavedsearchesexecutev1)__</td></tr><tr><td>PEP 8</td><td>[get_search_results](#getsavedsearchesexecutev1)</td></tr></table> | Get the results of a saved search |
+| <table><tr><td colspan='2'>__[CreateSavedSearchesExecuteV1](#createsavedsearchesexecutev1)__</td></tr><tr><td>PEP 8</td><td>[execute](#createsavedsearchesexecutev1)</td></tr></table> | Execute a saved search |
+| <table><tr><td colspan='2'>__[CreateSavedSearchesIngestV1](#createsavedsearchesingestv1)__</td></tr><tr><td>PEP 8</td><td>[populate](#createsavedsearchesingestv1)</td></tr></table> | Populate a saved search |
+| <table><tr><td colspan='2'>__[GetSavedSearchesJobResultsDownloadV1](#getsavedsearchesjobresultsdownloadv1)__</td></tr><tr><td>PEP 8</td><td>[download_results](#getsavedsearchesjobresultsdownloadv1)</td></tr></table> | Get the results of a saved search as a file |
+| <table><tr><td colspan='2'>__[ListViewV1](#listviewv1)__</td></tr><tr><td>PEP 8</td><td>[list_views](#listviewv1)</td></tr></table> | List views |
 
 #### Passing credentials
 > **WARNING**
@@ -95,6 +95,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("ListReposV1", check_test_data=boolean)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### IngestDataAsyncV1
 Ingest data into the application repository asynchronously
@@ -195,6 +197,8 @@ with open("file_name.ext", "rb") as upload_file:
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### IngestDataV1
 Ingest data into the application repository
 
@@ -289,6 +293,8 @@ with open("file_name.ext", "rb") as upload_file:
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateFileV1
 Creates a lookup file
 
@@ -324,6 +330,7 @@ Creates a lookup file
 ```python
 from falconpy import FoundryLogscale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogscale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -343,6 +350,7 @@ print(response)
 ```python
 from falconpy import FoundryLogscale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogscale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -362,6 +370,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -381,6 +390,8 @@ with open("file_name.ext", "rb") as upload_file:
                               )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateFileV1
 Updates a lookup file.
@@ -415,6 +426,7 @@ Updates a lookup file.
 ```python
 from falconpy import FoundryLogscale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogscale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -432,6 +444,7 @@ print(response)
 ```python
 from falconpy import FoundryLogscale
 
+# Do not hardcode API credentials!
 falcon = FoundryLogscale(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -449,6 +462,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -466,6 +480,8 @@ with open("file_name.ext", "rb") as upload_file:
                               )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateSavedSearchesDynamicExecuteV1
 Execute a dynamic saved search
@@ -496,7 +512,7 @@ Execute a dynamic saved search
 | __match_response_schema__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to validate search results against their schema. |
 | __metadata__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to include metadata in the response |
 | __mode__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Mode to execute the query under. |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | Full body payload in JSON format, not required if using other keywords. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload in JSON format, not required if using other keywords. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 | __repo_or_view__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Repository or view to search |
 | __search_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search query to perform |
@@ -586,6 +602,8 @@ response = falcon.command("CreateSavedSearchesDynamicExecuteV1",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSavedSearchesExecuteV1
 Get the results of a saved search
@@ -691,6 +709,8 @@ response = falcon.command("GetSavedSearchesExecuteV1",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateSavedSearchesExecuteV1
 Execute a saved search
 
@@ -713,7 +733,7 @@ Execute a saved search
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __app_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Application ID |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Full body payload in JSON format. Not required if using other keywords. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload in JSON format. Not required if using other keywords. |
 | __detailed__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to include search field details |
 | __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Saved search end. |
 | __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Saved search ID. |
@@ -923,6 +943,8 @@ response = falcon.command("CreateSavedSearchesExecuteV1",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateSavedSearchesIngestV1
 Populate a saved search
 
@@ -990,6 +1012,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("CreateSavedSearchesIngestV1", app_id="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSavedSearchesJobResultsDownloadV1
 Get the results of a saved search as a file
@@ -1070,6 +1094,8 @@ with open("some_file.ext", "wb", encoding="utf-8") as save_file:
                                    infer_json_types=boolean
                                    ))
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ListViewV1
 List views
