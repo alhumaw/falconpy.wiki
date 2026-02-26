@@ -10,16 +10,16 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadVulnerabilityCountByActivelyExploited](#readvulnerabilitycountbyactivelyexploited)__</td></tr><tr><td>PEP8</td><td>[read_vulnerability_counts_by_active_exploited](#readvulnerabilitycountbyactivelyexploited)</td></tr></table> | Aggregate count of vulnerabilities grouped by actively exploited |
-| <table><tr><td colspan='2'>__[ReadVulnerabilityCountByCPSRating](#readvulnerabilitycountbycpsrating)__</td></tr><tr><td>PEP8</td><td>[read_vulnerability_counts_by_cps_rating](#readvulnerabilitycountbycpsrating)</td></tr></table> | Aggregate count of vulnerabilities grouped by csp_rating |
-| <table><tr><td colspan='2'>__[ReadVulnerabilityCountByCVSSScore](#readvulnerabilitycountbycvssscore)__</td></tr><tr><td>PEP8</td><td>[read_vulnerability_counts_by_cvss_score](#readvulnerabilitycountbycvssscore)</td></tr></table> | Aggregate count of vulnerabilities grouped by cvss score |
-| <table><tr><td colspan='2'>__[ReadVulnerabilityCountBySeverity](#readvulnerabilitycountbyseverity)__</td></tr><tr><td>PEP8</td><td>[read_vulnerability_counts_by_severity](#readvulnerabilitycountbyseverity)</td></tr></table> | Aggregate count of vulnerabilities grouped by severity |
-| <table><tr><td colspan='2'>__[ReadVulnerabilityCount](#readvulnerabilitycount)__</td></tr><tr><td>PEP8</td><td>[read_vulnerability_count](#readvulnerabilitycount)</td></tr></table> | Aggregate count of vulnerabilities |
-| <table><tr><td colspan='2'>__[ReadVulnerabilitiesByImageCount](#readvulnerabilitiesbyimagecount)__</td></tr><tr><td>PEP8</td><td>[read_vulnerabilities_by_count](#readvulnerabilitiesbyimagecount)</td></tr></table> | Retrieve top x vulnerabilities with the most impacted images |
-| <table><tr><td colspan='2'>__[ReadVulnerabilitiesPublicationDate](#readvulnerabilitiespublicationdate)__</td></tr><tr><td>PEP8</td><td>[read_vulnerabilities_by_pub_date](#readvulnerabilitiespublicationdate)</td></tr></table> | Retrieve top x vulnerabilities with the most recent publication date |
-| <table><tr><td colspan='2'>__[ReadCombinedVulnerabilitiesDetails](#readcombinedvulnerabilitiesdetails)__</td></tr><tr><td>PEP8</td><td>[read_combined_vulnerability_detail](#readcombinedvulnerabilitiesdetails)</td></tr></table> | Retrieve vulnerability details related to an image |
-| <table><tr><td colspan='2'>__[ReadCombinedVulnerabilitiesInfo](#readcombinedvulnerabilitiesinfo)__</td></tr><tr><td>PEP8</td><td>[read_combined_vulnerabilities_info](#readcombinedvulnerabilitiesinfo)</td></tr></table> | Retrieve vulnerability and package related info for this customer |
-| <table><tr><td colspan='2'>__[ReadCombinedVulnerabilities](#readcombinedvulnerabilities)__</td></tr><tr><td>PEP8</td><td>[read_combined_vulnerabilities](#readcombinedvulnerabilities)</td></tr></table> | Retrieve vulnerability and aggregate data filtered by the provided FQL |
+| <table><tr><td colspan='2'>__[ReadVulnerabilityCountByActivelyExploited](#readvulnerabilitycountbyactivelyexploited)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerability_counts_by_active_exploited](#readvulnerabilitycountbyactivelyexploited)</td></tr></table> | Aggregate count of vulnerabilities grouped by actively exploited |
+| <table><tr><td colspan='2'>__[ReadVulnerabilityCountByCPSRating](#readvulnerabilitycountbycpsrating)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerability_counts_by_cps_rating](#readvulnerabilitycountbycpsrating)</td></tr></table> | Aggregate count of vulnerabilities grouped by csp_rating |
+| <table><tr><td colspan='2'>__[ReadVulnerabilityCountByCVSSScore](#readvulnerabilitycountbycvssscore)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerability_counts_by_cvss_score](#readvulnerabilitycountbycvssscore)</td></tr></table> | Aggregate count of vulnerabilities grouped by cvss score |
+| <table><tr><td colspan='2'>__[ReadVulnerabilityCountBySeverity](#readvulnerabilitycountbyseverity)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerability_counts_by_severity](#readvulnerabilitycountbyseverity)</td></tr></table> | Aggregate count of vulnerabilities grouped by severity |
+| <table><tr><td colspan='2'>__[ReadVulnerabilityCount](#readvulnerabilitycount)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerability_count](#readvulnerabilitycount)</td></tr></table> | Aggregate count of vulnerabilities |
+| <table><tr><td colspan='2'>__[ReadVulnerabilitiesByImageCount](#readvulnerabilitiesbyimagecount)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerabilities_by_count](#readvulnerabilitiesbyimagecount)</td></tr></table> | Retrieve top x vulnerabilities with the most impacted images |
+| <table><tr><td colspan='2'>__[ReadVulnerabilitiesPublicationDate](#readvulnerabilitiespublicationdate)__</td></tr><tr><td>PEP 8</td><td>[read_vulnerabilities_by_pub_date](#readvulnerabilitiespublicationdate)</td></tr></table> | Retrieve top x vulnerabilities with the most recent publication date |
+| <table><tr><td colspan='2'>__[ReadCombinedVulnerabilitiesDetails](#readcombinedvulnerabilitiesdetails)__</td></tr><tr><td>PEP 8</td><td>[read_combined_vulnerability_detail](#readcombinedvulnerabilitiesdetails)</td></tr></table> | Retrieve vulnerability details related to an image |
+| <table><tr><td colspan='2'>__[ReadCombinedVulnerabilitiesInfo](#readcombinedvulnerabilitiesinfo)__</td></tr><tr><td>PEP 8</td><td>[read_combined_vulnerabilities_info](#readcombinedvulnerabilitiesinfo)</td></tr></table> | Retrieve vulnerability and package related info for this customer |
+| <table><tr><td colspan='2'>__[ReadCombinedVulnerabilities](#readcombinedvulnerabilities)__</td></tr><tr><td>PEP 8</td><td>[read_combined_vulnerabilities](#readcombinedvulnerabilities)</td></tr></table> | Retrieve vulnerability and aggregate data filtered by the provided FQL |
 
 #### Passing credentials
 > **WARNING**
@@ -107,6 +107,8 @@ response = falcon.command("ReadVulnerabilityCountByActivelyExploited",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadVulnerabilityCountByCPSRating
 Aggregate count of vulnerabilities grouped by csp_rating
 
@@ -185,6 +187,8 @@ response = falcon.command("ReadVulnerabilityCountByCPSRating",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadVulnerabilityCountByCVSSScore
 Aggregate count of vulnerabilities grouped by cvss score
@@ -266,6 +270,8 @@ response = falcon.command("ReadVulnerabilityCountByCVSSScore",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadVulnerabilityCountBySeverity
 Aggregate count of vulnerabilities grouped by severity
 
@@ -344,6 +350,8 @@ response = falcon.command("ReadVulnerabilityCountBySeverity",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadVulnerabilityCount
 Aggregate count of vulnerabilities
@@ -424,6 +432,8 @@ response = falcon.command("ReadVulnerabilityCount",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadVulnerabilitiesByImageCount
 Retrieve top x vulnerabilities with the most impacted images
 
@@ -503,6 +513,8 @@ response = falcon.command("ReadVulnerabilitiesByImageCount",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadVulnerabilitiesPublicationDate
 Retrieve top x vulnerabilities with the most recent publication date
 
@@ -581,6 +593,8 @@ response = falcon.command("ReadVulnerabilitiesPublicationDate",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadCombinedVulnerabilitiesDetails
 Retrieve vulnerability details related to an image
@@ -665,6 +679,8 @@ response = falcon.command("ReadCombinedVulnerabilitiesDetails",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadCombinedVulnerabilitiesInfo
 Retrieve vulnerability and package related info for this customer
 
@@ -743,6 +759,8 @@ response = falcon.command("ReadCombinedVulnerabilitiesInfo",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadCombinedVulnerabilities
 Retrieve vulnerability and aggregate data filtered by the provided FQL
