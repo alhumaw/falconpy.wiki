@@ -225,6 +225,7 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateAllowList
 Retrieve aggregate allowlist ticket values based on the matched filter
@@ -413,6 +414,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregateBlockList
 Retrieve aggregate blocklist ticket values based on the matched filter
 
@@ -599,6 +602,8 @@ response = falcon.command("AggregateBlockList", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateDeviceCountCollection
 Retrieve aggregate host/devices count based on the matched filter
@@ -787,6 +792,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregateEscalations
 Retrieve aggregate escalation ticket values based on the matched filter
 
@@ -973,6 +980,8 @@ response = falcon.command("AggregateEscalations", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateFCIncidents
 Retrieve aggregate incident values based on the matched filter
@@ -1161,6 +1170,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregateRemediations
 Retrieve aggregate remediation ticket values based on the matched filter
 
@@ -1348,6 +1359,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregatePreventionPolicy
 Retrieve aggregate prevention policy values based on the matched filter
 
@@ -1532,6 +1545,8 @@ response = falcon.command("AggregatePreventionPolicy", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateSensorUpdatePolicy
 Retrieve aggregate sensor update policy values based on the matched filter
@@ -1718,6 +1733,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregateSupportIssues
 Retrieve aggregate support issue values based on the matched filter
 
@@ -1902,6 +1919,8 @@ response = falcon.command("AggregateSupportIssues", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateTotalDeviceCounts
 Retrieve aggregate remediation ticket values based on the matched filter
@@ -2088,6 +2107,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryAlertIdsByFilter
 Retrieve Alert IDs that match the provided FQL filter criteria with scrolling enabled.
 
@@ -2127,11 +2148,11 @@ falcon = CompleteDashboard(client_id=CLIENT_ID,
                            client_secret=CLIENT_SECRET
                            )
 
-response = falcon.query_alert_ids_by_filter(limit=integer,
-                                            sort="string",
-                                            filter="string",
-                                            offset="string"
-                                            )
+response = falcon.query_alert_ids_by_filter_v1(limit=integer,
+                                               sort="string",
+                                               filter="string",
+                                               offset="string"
+                                               )
 print(response)
 
 ```
@@ -2174,6 +2195,8 @@ response = falcon.command("QueryAlertIdsByFilter",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryAlertIdsByFilterV2
 Retrieve Alert IDs that match the provided FQL filter criteria with scrolling enabled.
@@ -2262,6 +2285,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryAllowListFilter
 Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled
 
@@ -2348,6 +2373,8 @@ response = falcon.command("QueryAllowListFilter",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryBlockListFilter
 Retrieve block list tickets that match the provided filter criteria with scrolling enabled
@@ -2436,6 +2463,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetDeviceCountCollectionQueriesByFilter
 Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled
 
@@ -2522,6 +2551,8 @@ response = falcon.command("GetDeviceCountCollectionQueriesByFilter",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryEscalationsFilter
 Retrieve escalation tickets that match the provided filter criteria with scrolling enabled
@@ -2610,6 +2641,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### QueryIncidentIdsByFilter
 Retrieve incidents that match the provided filter criteria with scrolling enabled
 
@@ -2696,6 +2729,8 @@ response = falcon.command("QueryIncidentIdsByFilter",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### QueryRemediationsFilter
 Retrieve remediation tickets that match the provided filter criteria with scrolling enabled
