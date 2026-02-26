@@ -92,6 +92,7 @@ Get user aggregates as specified via json in request body.
 ```python
 from falconpy import UserManagement
 
+# Do not hardcode API credentials!
 falcon = UserManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -136,6 +137,7 @@ print(response)
 ```python
 from falconpy import UserManagement
 
+# Do not hardcode API credentials!
 falcon = UserManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -180,6 +182,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -227,6 +230,8 @@ response = falcon.command("aggregateUsersV1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetRoles
 Get info about a role
@@ -304,6 +309,8 @@ response = falcon.command("GetRoles", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### combinedUserRolesV1
 Get User Grant(s). This operation lists both direct as well as flight control grants between a User and a Customer.
@@ -404,6 +411,8 @@ response = falcon.command("combinedUserRolesV1",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CombinedUserRolesV2
 Get User Grant(s). This endpoint lists both direct as well as flight control grants between a User and a Customer.
 
@@ -442,6 +451,7 @@ Get User Grant(s). This endpoint lists both direct as well as flight control gra
 ```python
 from falconpy import UserManagement
 
+# Do not hardcode API credentials!
 falcon = UserManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -462,6 +472,7 @@ print(response)
 ```python
 from falconpy import UserManagement
 
+# Do not hardcode API credentials!
 falcon = UserManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -482,6 +493,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -497,6 +509,8 @@ response = falcon.command("CombinedUserRolesV2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queriesRolesV1
 Show role IDs for all roles available in your customer account. Supports Flight Control.
@@ -577,6 +591,8 @@ response = falcon.command("queriesRolesV1",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryUserV1
 List user IDs for all users in your customer account.
@@ -662,6 +678,8 @@ response = falcon.command("queryUserV1",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### entitiesRolesV1
 **DEPRECATED** : Please use [entitiesRolesGETV2](#entitiesrolesgetv2). Get information about a role, supports Flight Control.
 
@@ -739,6 +757,8 @@ response = falcon.command("entitiesRolesV1", cid="string", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 
 ### entitiesRolesGETV2
@@ -819,6 +839,8 @@ response = falcon.command("entitiesRolesGETV2", cid="string", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### userActionV1
 Apply actions to one or more users.
 
@@ -842,8 +864,8 @@ Apply actions to one or more users.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body (action parameter) | _string_ | Action to perform.<BR/>Allowed values: `reset_2fa`, `reset_password`. Must be provided as a keyword or as part of the `body` payload. |
 | __action_value__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body (action parameter) | _string_ | Value to provide for action. |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format, not required when using other keywords. |
-| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | body | _string_ or _list of strings_ | User IDs to apply actions to. Supports comma-delimited strings. Must be provided as a keyword or as part of the `body` payload. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format, not required when using other keywords. |
+| __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ or _list of strings_ | User IDs to apply actions to. Supports comma-delimited strings. Must be provided as a keyword or as part of the `body` payload. |
 
 #### Usage
 
@@ -911,6 +933,8 @@ response = falcon.command("userActionV1", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 
 
 ### userRolesActionV1
@@ -935,10 +959,10 @@ Grant or Revoke one or more role(s) to a user against a CID.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __action__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body (action parameter) | _string_ | Action to perform.<BR/>Allowed values: `grant`, `revoke`. Must be provided as a keyword or as part of the `body` payload. |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format, not required when using other keywords. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="50"> | body | _dictionary_ | Full body payload in JSON format, not required when using other keywords. |
 | __cid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | Customer ID of the tenant to take action within. Must be provided as a keyword or as part of the `body` payload. |
-| __role_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | body | _string_ or _list of strings_ | Role IDs you want to adjust within the user id. Must be provided as a keyword or as part of the `body` payload. |
-| __uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | body | _string_ | User ID to grant roles access to. Must be provided as a keyword or as part of the `body` payload. |
+| __role_ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ or _list of strings_ | Role IDs you want to adjust within the user id. Must be provided as a keyword or as part of the `body` payload. |
+| __uuid__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="100"> | body | _string_ | User ID to grant roles access to. Must be provided as a keyword or as part of the `body` payload. |
 
 
 #### Usage
@@ -1007,6 +1031,8 @@ response = falcon.command("userRolesActionV1", body=BODY)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GrantUserRoleIds
 Assign one or more roles to a user
@@ -1092,6 +1118,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RevokeUserRoleIds
 Revoke one or more roles from a user
 
@@ -1170,6 +1198,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetAvailableRoleIds
 Show role IDs for all roles available in your customer account. For more information on each role, provide the role ID to [GetRoles](#getroles).
 
@@ -1237,6 +1267,8 @@ response = falcon.command("GetAvailableRoleIds")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetUserRoleIds
 Show role IDs of roles assigned to a user. For more information on each role, provide the role ID to [GetRoles](#getroles).
@@ -1308,6 +1340,8 @@ response = falcon.command("GetUserRoleIds", user_uuid="string")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RetrieveUser
 Get info about a user
@@ -1386,6 +1420,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### retrieveUsersGETV1
 Get info about users including their name, UID and CID by providing user UUIDs.
 
@@ -1407,7 +1443,7 @@ Get info about users including their name, UID and CID by providing user UUIDs.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
 | __ids__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ or _list of strings_ | List of user IDs to retrieve. Find a user's ID using [RetrieveUserUUID](#retrieveuseruuid). Must be provided as an argument, keyword, or part of the `body` payload. |
 
 #### Usage
@@ -1466,6 +1502,8 @@ response = falcon.command("retrieveUsersGETV1", body=BODY)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateUser
 Create a new user. After creating a user, assign one or more roles with [GrantUserRoleIds](#grantuserroleids).
@@ -1556,6 +1594,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### createUserV1
 Create a new user. Supports Flight Control. After creating a user, assign one or more roles with [userRolesActionV1](#userRolesActionV1).
 
@@ -1640,6 +1680,8 @@ response = falcon.command("createUserV1", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteUser
 Delete a user permanently
 
@@ -1711,6 +1753,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteUserV1
 Delete a user permanently. Supports Flight Control.
 
@@ -1781,6 +1825,8 @@ response = falcon.command("deleteUserV1", user_uuid="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateUser
 Modify an existing user's first or last name
@@ -1863,6 +1909,8 @@ BODY = {
 response = falcon.command("UpdateUser", user_uuid="string", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateUserV1
 Modify an existing user's first or last name. Supports Flight Control.
@@ -1948,6 +1996,8 @@ response = falcon.command("updateUserV1", user_uuid="string", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RetrieveEmailsByCID
 List the usernames (usually an email address) for all users in your customer account
 
@@ -2016,6 +2066,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### RetrieveUserUUIDsByCID
 List user IDs for all users in your customer account. For more information on each user, provide the user ID to [RetrieveUser](#retrieveuser).
 
@@ -2083,6 +2135,8 @@ response = falcon.command("RetrieveUserUUIDsByCID")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### RetrieveUserUUID
 Get a user's ID by providing a username (usually an email address)
