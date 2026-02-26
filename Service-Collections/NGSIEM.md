@@ -10,47 +10,53 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[UploadLookupV1](#uploadlookupv1)__</td></tr><tr><td>PEP8</td><td>[upload_file](#uploadlookupv1)</td></tr></table> | Upload a lookup file to NGSIEM. |
-| <table><tr><td colspan='2'>__[GetLookupV1](#getlookupv1)__</td></tr><tr><td>PEP8</td><td>[get_file](#getlookupv1)</td></tr></table> | Download lookup file from NGSIEM. |
-| <table><tr><td colspan='2'>__[GetLookupFromPackageWithNamespaceV1](#getlookupfrompackagewithnamespacev1)__</td></tr><tr><td>PEP8</td><td>[get_file_from_package_with_namespace](#getlookupfrompackagewithnamespacev1)</td></tr></table> | Download lookup file in namespaced package from NGSIEM. |
-| <table><tr><td colspan='2'>__[GetLookupFromPackageV1](#getlookupfrompackagev1)__</td></tr><tr><td>PEP8</td><td>[get_file_from_package](#getlookupfrompackagev1)</td></tr></table> | Download lookup file in package from NGSIEM. |
-| <table><tr><td colspan='2'>__[StartSearchV1](#startsearchv1)__</td></tr><tr><td>PEP8</td><td>[start_search](#startsearchv1)</td></tr></table> | Initiate a NGSIEM search. |
-| <table><tr><td colspan='2'>__[GetSearchStatusV1](#getsearchstatusv1)__</td></tr><tr><td>PEP8</td><td>[get_search_status](#getsearchstatusv1)</td></tr></table> | Get status of a NGSIEM search. |
-| <table><tr><td colspan='2'>__[StopSearchV1](#stopsearchv1)__</td></tr><tr><td>PEP8</td><td>[stop_search](#stopsearchv1)</td></tr></table> | Stop a NGSIEM search. |
-| <table><tr><td colspan='2'>__[GetDashboardTemplate](#getdashboardtemplate)__</td></tr><tr><td>PEP8</td><td>[get_dashboard_template](#getdashboardtemplate)</td></tr></table> | Get dashboard template by ID. |
-| <table><tr><td colspan='2'>__[CreateDashboardFromTemplate](#createdashboardfromtemplate)__</td></tr><tr><td>PEP8</td><td>[create_dashboard_from_template](#createdashboardfromtemplate)</td></tr></table> | Create dashboard from template. |
-| <table><tr><td colspan='2'>__[UpdateDashboardFromTemplate](#updatedashboardfromtemplate)__</td></tr><tr><td>PEP8</td><td>[update_dashboard_from_template](#updatedashboardfromtemplate)</td></tr></table> | Update dashboard from template. |
-| <table><tr><td colspan='2'>__[DeleteDashboard](#deletedashboard)__</td></tr><tr><td>PEP8</td><td>[delete_dashboard](#deletedashboard)</td></tr></table> | Delete dashboard. |
-| <table><tr><td colspan='2'>__[GetLookupFile](#getlookupfile)__</td></tr><tr><td>PEP8</td><td>[get_lookup_file](#getlookupfile)</td></tr></table> | Get lookup file by ID. |
-| <table><tr><td colspan='2'>__[CreateLookupFile](#createlookupfile)__</td></tr><tr><td>PEP8</td><td>[create_lookup_file](#createlookupfile)</td></tr></table> | Create lookup file. |
-| <table><tr><td colspan='2'>__[UpdateLookupFile](#updatelookupfile)__</td></tr><tr><td>PEP8</td><td>[update_lookup_file](#updatelookupfile)</td></tr></table> | Update lookup file. |
-| <table><tr><td colspan='2'>__[DeleteLookupFile](#deletelookupfile)__</td></tr><tr><td>PEP8</td><td>[delete_lookup_file](#deletelookupfile)</td></tr></table> | Delete lookup file. |
-| <table><tr><td colspan='2'>__[GetParserTemplate](#getparsertemplate)__</td></tr><tr><td>PEP8</td><td>[get_parser_template](#getparsertemplate)</td></tr></table> | Get parser template by ID. |
-| <table><tr><td colspan='2'>__[CreateParserFromTemplate](#createparserfromtemplate)__</td></tr><tr><td>PEP8</td><td>[create_parser_from_template](#createparserfromtemplate)</td></tr></table> | Create Parser in NGSIEM from template. |
-| <table><tr><td colspan='2'>__[GetParser](#getparser)__</td></tr><tr><td>PEP8</td><td>[get_parser](#getparser)</td></tr></table> | Get parser by ID. |
-| <table><tr><td colspan='2'>__[CreateParser](#createparser)__</td></tr><tr><td>PEP8</td><td>[create_parser](#createparser)</td></tr></table> | Create Parser in NGSIEM. |
-| <table><tr><td colspan='2'>__[UpdateParser](#updateparser)__</td></tr><tr><td>PEP8</td><td>[update_parser](#updateparser)</td></tr></table> | Update parser. |
-| <table><tr><td colspan='2'>__[DeleteParser](#deleteparser)__</td></tr><tr><td>PEP8</td><td>[delete_parser](#deleteparser)</td></tr></table> | Delete Parser in NGSIEM. |
-| <table><tr><td colspan='2'>__[GetSavedQueryTemplate](#getsavedquerytemplate)__</td></tr><tr><td>PEP8</td><td>[get_saved_query_template](#getsavedquerytemplate)</td></tr></table> | Retrieve Saved Query in NGSIEM as LogScale YAML Template by ID. |
-| <table><tr><td colspan='2'>__[CreateSavedQuery](#createsavedquery)__</td></tr><tr><td>PEP8</td><td>[create_saved_query](#createsavedquery)</td></tr></table> | Create Saved Query from LogScale YAML Template in NGSIEM. |
-| <table><tr><td colspan='2'>__[UpdateSavedQueryFromTemplate](#updatesavedqueryfromtemplate)__</td></tr><tr><td>PEP8</td><td>[update_saved_query_from_template](#updatesavedqueryfromtemplate)</td></tr></table> | Update Saved Query from LogScale YAML Template in NGSIEM. |
-| <table><tr><td colspan='2'>__[DeleteSavedQuery](#deletesavedquery)__</td></tr><tr><td>PEP8</td><td>[delete_saved_query](#deletesavedquery)</td></tr></table> | Delete Saved Query in NGSIEM. |
-| <table><tr><td colspan='2'>__[ListDashboards](#listdashboards)__</td></tr><tr><td>PEP8</td><td>[list_dashboards](#listdashboards)</td></tr></table> | List dashboards. |
-| <table><tr><td colspan='2'>__[ListLookupFiles](#listlookupfiles)__</td></tr><tr><td>PEP8</td><td>[list_lookup_files](#listlookupfiles)</td></tr></table> | List lookup files. |
-| <table><tr><td colspan='2'>__[ListParsers](#listparsers)__</td></tr><tr><td>PEP8</td><td>[list_parsers](#listparsers)</td></tr></table> | List parsers. |
-| <table><tr><td colspan='2'>__[ListSavedQueries](#listsavedqueries)__</td></tr><tr><td>PEP8</td><td>[list_saved_queries](#listsavedqueries)</td></tr></table> | List saved queries. |
-| <table><tr><td colspan='2'>__[UpdateLookupFileEntries](#updatelookupfileentries)__</td></tr><tr><td>PEP8</td><td>[update_lookup_file_entries](#updatelookupfileentries)</td></tr></table> | Update entries in an existing Lookup File in NGSIEM. |
-| <table><tr><td colspan='2'>__[ExternalListDataConnections](#externallistdataconnections)__</td></tr><tr><td>PEP8</td><td>[list_data_connections](#externallistdataconnections)</td></tr></table> | List and search data connections. |
-| <table><tr><td colspan='2'>__[ExternalListDataConnectors](#externallistdataconnectors)__</td></tr><tr><td>PEP8</td><td>[list_data_connectors](#externallistdataconnectors)</td></tr></table> | List available data connectors. |
-| <table><tr><td colspan='2'>__[ExternalGetDataConnectionStatus](#externalgetdataconnectionstatus)__</td></tr><tr><td>PEP8</td><td>[get_provisioning_status](#externalgetdataconnectionstatus)</td></tr></table> | Get data connection provisioning status. |
-| <table><tr><td colspan='2'>__[ExternalUpdateDataConnectionStatus](#externalupdatedataconnectionstatus)__</td></tr><tr><td>PEP8</td><td>[update_connection_status](#externalupdatedataconnectionstatus)</td></tr></table> | Update data connection status. |
-| <table><tr><td colspan='2'>__[ExternalGetDataConnectionToken](#externalgetdataconnectiontoken)__</td></tr><tr><td>PEP8</td><td>[get_ingest_token](#externalgetdataconnectiontoken)</td></tr></table> | Get Ingest token for data connection. |
-| <table><tr><td colspan='2'>__[ExternalRegenerateDataConnectionToken](#externalregeneratedataconnectiontoken)__</td></tr><tr><td>PEP8</td><td>[regenerate_ingest_token](#externalregeneratedataconnectiontoken)</td></tr></table> | Regenerate Ingest token for data connection. |
-| <table><tr><td colspan='2'>__[ExternalGetDataConnectionByID](#externalgetdataconnectionbyid)__</td></tr><tr><td>PEP8</td><td>[get_connection_by_id](#externalgetdataconnectionbyid)</td></tr></table> | Get data connection by ID. |
-| <table><tr><td colspan='2'>__[ExternalCreateDataConnection](#externalcreatedataconnection)__</td></tr><tr><td>PEP8</td><td>[create_data_connection](#externalcreatedataconnection)</td></tr></table> | Create a new data connection. |
-| <table><tr><td colspan='2'>__[ExternalUpdateDataConnection](#externalupdatedataconnection)__</td></tr><tr><td>PEP8</td><td>[update_data_connection](#externalupdatedataconnection)</td></tr></table> | Update a data connection. |
-| <table><tr><td colspan='2'>__[ExternalDeleteDataConnection](#externaldeletedataconnection)__</td></tr><tr><td>PEP8</td><td>[delete_data_connection](#externaldeletedataconnection)</td></tr></table> | Delete a data connection. |
-| <table><tr><td colspan='2'>__[ExternalListConnectorConfigs](#externallistconnectorconfigs)__</td></tr><tr><td>PEP8</td><td>[list_connector_configs](#externallistconnectorconfigs)</td></tr></table> | List configurations for a data connector. |
+| <table><tr><td colspan='2'>__[UploadLookupV1](#uploadlookupv1)__</td></tr><tr><td>PEP 8</td><td>[upload_file](#uploadlookupv1)</td></tr></table> | Upload a lookup file to NGSIEM. |
+| <table><tr><td colspan='2'>__[GetLookupV1](#getlookupv1)__</td></tr><tr><td>PEP 8</td><td>[get_file](#getlookupv1)</td></tr></table> | Download lookup file from NGSIEM. |
+| <table><tr><td colspan='2'>__[GetLookupFromPackageWithNamespaceV1](#getlookupfrompackagewithnamespacev1)__</td></tr><tr><td>PEP 8</td><td>[get_file_from_package_with_namespace](#getlookupfrompackagewithnamespacev1)</td></tr></table> | Download lookup file in namespaced package from NGSIEM. |
+| <table><tr><td colspan='2'>__[GetLookupFromPackageV1](#getlookupfrompackagev1)__</td></tr><tr><td>PEP 8</td><td>[get_file_from_package](#getlookupfrompackagev1)</td></tr></table> | Download lookup file in package from NGSIEM. |
+| <table><tr><td colspan='2'>__[StartSearchV1](#startsearchv1)__</td></tr><tr><td>PEP 8</td><td>[start_search](#startsearchv1)</td></tr></table> | Initiate a NGSIEM search. |
+| <table><tr><td colspan='2'>__[GetSearchStatusV1](#getsearchstatusv1)__</td></tr><tr><td>PEP 8</td><td>[get_search_status](#getsearchstatusv1)</td></tr></table> | Get status of a NGSIEM search. |
+| <table><tr><td colspan='2'>__[StopSearchV1](#stopsearchv1)__</td></tr><tr><td>PEP 8</td><td>[stop_search](#stopsearchv1)</td></tr></table> | Stop a NGSIEM search. |
+| <table><tr><td colspan='2'>__[GetDashboardTemplate](#getdashboardtemplate)__</td></tr><tr><td>PEP 8</td><td>[get_dashboard_template](#getdashboardtemplate)</td></tr></table> | Get dashboard template by ID. |
+| <table><tr><td colspan='2'>__[CreateDashboardFromTemplate](#createdashboardfromtemplate)__</td></tr><tr><td>PEP 8</td><td>[create_dashboard_from_template](#createdashboardfromtemplate)</td></tr></table> | Create dashboard from template. |
+| <table><tr><td colspan='2'>__[UpdateDashboardFromTemplate](#updatedashboardfromtemplate)__</td></tr><tr><td>PEP 8</td><td>[update_dashboard_from_template](#updatedashboardfromtemplate)</td></tr></table> | Update dashboard from template. |
+| <table><tr><td colspan='2'>__[DeleteDashboard](#deletedashboard)__</td></tr><tr><td>PEP 8</td><td>[delete_dashboard](#deletedashboard)</td></tr></table> | Delete dashboard. |
+| <table><tr><td colspan='2'>__[GetLookupFile](#getlookupfile)__</td></tr><tr><td>PEP 8</td><td>[get_lookup_file](#getlookupfile)</td></tr></table> | Get lookup file by ID. |
+| <table><tr><td colspan='2'>__[CreateLookupFile](#createlookupfile)__</td></tr><tr><td>PEP 8</td><td>[create_lookup_file](#createlookupfile)</td></tr></table> | Create lookup file. |
+| <table><tr><td colspan='2'>__[UpdateLookupFile](#updatelookupfile)__</td></tr><tr><td>PEP 8</td><td>[update_lookup_file](#updatelookupfile)</td></tr></table> | Update lookup file. |
+| <table><tr><td colspan='2'>__[DeleteLookupFile](#deletelookupfile)__</td></tr><tr><td>PEP 8</td><td>[delete_lookup_file](#deletelookupfile)</td></tr></table> | Delete lookup file. |
+| <table><tr><td colspan='2'>__[GetParserTemplate](#getparsertemplate)__</td></tr><tr><td>PEP 8</td><td>[get_parser_template](#getparsertemplate)</td></tr></table> | Get parser template by ID. |
+| <table><tr><td colspan='2'>__[CreateParserFromTemplate](#createparserfromtemplate)__</td></tr><tr><td>PEP 8</td><td>[create_parser_from_template](#createparserfromtemplate)</td></tr></table> | Create Parser in NGSIEM from template. |
+| <table><tr><td colspan='2'>__[GetParser](#getparser)__</td></tr><tr><td>PEP 8</td><td>[get_parser](#getparser)</td></tr></table> | Get parser by ID. |
+| <table><tr><td colspan='2'>__[CreateParser](#createparser)__</td></tr><tr><td>PEP 8</td><td>[create_parser](#createparser)</td></tr></table> | Create Parser in NGSIEM. |
+| <table><tr><td colspan='2'>__[UpdateParser](#updateparser)__</td></tr><tr><td>PEP 8</td><td>[update_parser](#updateparser)</td></tr></table> | Update parser. |
+| <table><tr><td colspan='2'>__[DeleteParser](#deleteparser)__</td></tr><tr><td>PEP 8</td><td>[delete_parser](#deleteparser)</td></tr></table> | Delete Parser in NGSIEM. |
+| <table><tr><td colspan='2'>__[UpdateParserAutoUpdatePolicy](#updateparserautoupdatepolicy)__</td></tr><tr><td>PEP 8</td><td>[update_parser_auto_update_policy](#updateparserautoupdatepolicy)</td></tr></table> | Update a parser auto update policy. |
+| <table><tr><td colspan='2'>__[InstallParser](#installparser)__</td></tr><tr><td>PEP 8</td><td>[install_parser](#installparser)</td></tr></table> | Install a CrowdStrike-managed out-of-the-box (OOTB) parser. |
+| <table><tr><td colspan='2'>__[BulkInstallParsers](#bulkinstallparsers)__</td></tr><tr><td>PEP 8</td><td>[bulk_install_parsers](#bulkinstallparsers)</td></tr></table> | Install multiple CrowdStrike-managed out-of-the-box (OOTB) parsers. |
+| <table><tr><td colspan='2'>__[GetSavedQueryTemplate](#getsavedquerytemplate)__</td></tr><tr><td>PEP 8</td><td>[get_saved_query_template](#getsavedquerytemplate)</td></tr></table> | Retrieve Saved Query in NGSIEM as LogScale YAML Template by ID. |
+| <table><tr><td colspan='2'>__[CreateSavedQuery](#createsavedquery)__</td></tr><tr><td>PEP 8</td><td>[create_saved_query](#createsavedquery)</td></tr></table> | Create Saved Query from LogScale YAML Template in NGSIEM. |
+| <table><tr><td colspan='2'>__[UpdateSavedQueryFromTemplate](#updatesavedqueryfromtemplate)__</td></tr><tr><td>PEP 8</td><td>[update_saved_query_from_template](#updatesavedqueryfromtemplate)</td></tr></table> | Update Saved Query from LogScale YAML Template in NGSIEM. |
+| <table><tr><td colspan='2'>__[DeleteSavedQuery](#deletesavedquery)__</td></tr><tr><td>PEP 8</td><td>[delete_saved_query](#deletesavedquery)</td></tr></table> | Delete Saved Query in NGSIEM. |
+| <table><tr><td colspan='2'>__[ListDashboards](#listdashboards)__</td></tr><tr><td>PEP 8</td><td>[list_dashboards](#listdashboards)</td></tr></table> | List dashboards. |
+| <table><tr><td colspan='2'>__[ListLookupFiles](#listlookupfiles)__</td></tr><tr><td>PEP 8</td><td>[list_lookup_files](#listlookupfiles)</td></tr></table> | List lookup files. |
+| <table><tr><td colspan='2'>__[ListParsers](#listparsers)__</td></tr><tr><td>PEP 8</td><td>[list_parsers](#listparsers)</td></tr></table> | List parsers. |
+| <table><tr><td colspan='2'>__[ListSavedQueries](#listsavedqueries)__</td></tr><tr><td>PEP 8</td><td>[list_saved_queries](#listsavedqueries)</td></tr></table> | List saved queries. |
+| <table><tr><td colspan='2'>__[UpdateLookupFileEntries](#updatelookupfileentries)__</td></tr><tr><td>PEP 8</td><td>[update_lookup_file_entries](#updatelookupfileentries)</td></tr></table> | Update entries in an existing Lookup File in NGSIEM. |
+| <table><tr><td colspan='2'>__[ExternalListDataConnections](#externallistdataconnections)__</td></tr><tr><td>PEP 8</td><td>[list_data_connections](#externallistdataconnections)</td></tr></table> | List and search data connections. |
+| <table><tr><td colspan='2'>__[ExternalListDataConnectors](#externallistdataconnectors)__</td></tr><tr><td>PEP 8</td><td>[list_data_connectors](#externallistdataconnectors)</td></tr></table> | List available data connectors. |
+| <table><tr><td colspan='2'>__[ExternalGetDataConnectionStatus](#externalgetdataconnectionstatus)__</td></tr><tr><td>PEP 8</td><td>[get_provisioning_status](#externalgetdataconnectionstatus)</td></tr></table> | Get data connection provisioning status. |
+| <table><tr><td colspan='2'>__[ExternalUpdateDataConnectionStatus](#externalupdatedataconnectionstatus)__</td></tr><tr><td>PEP 8</td><td>[update_connection_status](#externalupdatedataconnectionstatus)</td></tr></table> | Update data connection status. |
+| <table><tr><td colspan='2'>__[ExternalGetDataConnectionToken](#externalgetdataconnectiontoken)__</td></tr><tr><td>PEP 8</td><td>[get_ingest_token](#externalgetdataconnectiontoken)</td></tr></table> | Get Ingest token for data connection. |
+| <table><tr><td colspan='2'>__[ExternalRegenerateDataConnectionToken](#externalregeneratedataconnectiontoken)__</td></tr><tr><td>PEP 8</td><td>[regenerate_ingest_token](#externalregeneratedataconnectiontoken)</td></tr></table> | Regenerate Ingest token for data connection. |
+| <table><tr><td colspan='2'>__[ExternalGetDataConnectionByID](#externalgetdataconnectionbyid)__</td></tr><tr><td>PEP 8</td><td>[get_connection_by_id](#externalgetdataconnectionbyid)</td></tr></table> | Get data connection by ID. |
+| <table><tr><td colspan='2'>__[ExternalCreateDataConnection](#externalcreatedataconnection)__</td></tr><tr><td>PEP 8</td><td>[create_data_connection](#externalcreatedataconnection)</td></tr></table> | Create a new data connection. |
+| <table><tr><td colspan='2'>__[ExternalUpdateDataConnection](#externalupdatedataconnection)__</td></tr><tr><td>PEP 8</td><td>[update_data_connection](#externalupdatedataconnection)</td></tr></table> | Update a data connection. |
+| <table><tr><td colspan='2'>__[ExternalDeleteDataConnection](#externaldeletedataconnection)__</td></tr><tr><td>PEP 8</td><td>[delete_data_connection](#externaldeletedataconnection)</td></tr></table> | Delete a data connection. |
+| <table><tr><td colspan='2'>__[ExternalListConnectorConfigs](#externallistconnectorconfigs)__</td></tr><tr><td>PEP 8</td><td>[list_connector_configs](#externallistconnectorconfigs)</td></tr></table> | List configurations for a data connector. |
+| <table><tr><td colspan='2'>__[ExternalCreateConnectorConfig](#externalcreateconnectorconfig)__</td></tr><tr><td>PEP 8</td><td>[create_connector_config](#externalcreateconnectorconfig)</td></tr></table> | Create a new configuration for a data connector. |
+| <table><tr><td colspan='2'>__[ExternalPatchConnectorConfig](#externalpatchconnectorconfig)__</td></tr><tr><td>PEP 8</td><td>[patch_connector_config](#externalpatchconnectorconfig)</td></tr></table> | Patch configurations for a data connector. |
+| <table><tr><td colspan='2'>__[ExternalDeleteConnectorConfigs](#externaldeleteconnectorconfigs)__</td></tr><tr><td>PEP 8</td><td>[delete_connector_configs](#externaldeleteconnectorconfigs)</td></tr></table> | Delete data connection config. |
 
 #### Passing credentials
 > **WARNING**
@@ -1796,6 +1802,264 @@ response = falcon.command("DeleteParser",
 print(response)
 ```
 
+### UpdateParserAutoUpdatePolicy
+Update a parser auto update policy.
+
+Enables or disables auto-updates for parsers.
+
+#### PEP8 method name
+*update_parser_auto_update_policy*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PUT](https://img.shields.io/badge/-PUT-orange) | `/ngsiem-content/entities/parsers/autoupdate/v1`|
+
+#### Required Scope
+![ngsiem-parsers:write](https://img.shields.io/badge/NGSIEM_Parsers-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __autoupdate_policy__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The auto update policy setting ('on' or 'off'). |
+| __reason__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Reason for changing the auto update policy. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.update_parser_auto_update_policy(autoupdate_policy="on",
+                                                   reason="string"
+                                                   )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.UpdateParserAutoUpdatePolicy(autoupdate_policy="on",
+                                               reason="string"
+                                               )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "autoupdate_policy": "on",
+    "reason": "string"
+}
+
+response = falcon.command("UpdateParserAutoUpdatePolicy", body=body_payload)
+
+print(response)
+```
+
+### InstallParser
+Install a CrowdStrike-managed out-of-the-box (OOTB) parser.
+
+Provisions a pre-built parser with a specific version for the requesting customer ID (CID). The parser is installed as-is and cannot be modified by the customer.
+
+#### PEP8 method name
+*install_parser*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ngsiem-content/entities/parsers/install/v1`|
+
+#### Required Scope
+![ngsiem-parsers:write](https://img.shields.io/badge/NGSIEM_Parsers-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __parser_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The unique identifier of the parser to install. |
+| __version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The version of the parser to install. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.install_parser(parser_id="string",
+                                 version="string"
+                                 )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.InstallParser(parser_id="string",
+                                version="string"
+                                )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "parser_id": "string",
+    "version": "string"
+}
+
+response = falcon.command("InstallParser", body=body_payload)
+
+print(response)
+```
+
+### BulkInstallParsers
+Install multiple CrowdStrike-managed out-of-the-box (OOTB) parsers.
+
+Provisions multiple pre-built parsers with their specific versions for the requesting customer ID (CID). The parsers are installed as-is and cannot be modified by the customer. Maximum 100 parsers per request.
+
+#### PEP8 method name
+*bulk_install_parsers*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ngsiem-content/entities/parsers/bulk-install/v1`|
+
+#### Required Scope
+![ngsiem-parsers:write](https://img.shields.io/badge/NGSIEM_Parsers-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CfffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __parsers__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list_ | List of parser objects containing parser_id and version. List of dictionaries. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.bulk_install_parsers(parsers=[
+    {
+        "parser_id": "string",
+        "version": "string"
+    }
+])
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.BulkInstallParsers(parsers=[
+    {
+        "parser_id": "string",
+        "version": "string"
+    }
+])
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "parsers": [
+        {
+            "parser_id": "string",
+            "version": "string"
+        }
+    ]
+}
+
+response = falcon.command("BulkInstallParsers", body=body_payload)
+
+print(response)
+```
+
 ### GetSavedQueryTemplate
 Retrieve Saved Query in NGSIEM as LogScale YAML Template by ID.
 
@@ -2313,7 +2577,9 @@ List parsers.
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Number of results to offset the returned results by (default: 0, max: 9999) |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter to apply to the name of the content, only currently support text match on name field: name:~'value' |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of repository, options; parsers-repository |
-| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __update_available__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter parsers by update availability. Allowed values: true, false |
+| __parser_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter parsers by type. Allowed values: ootb, custom |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
 
@@ -2330,7 +2596,9 @@ falcon = NGSIEM(client_id=CLIENT_ID,
 response = falcon.list_parsers(limit="string",
                                offset="string",
                                filter="string",
-                               repository="string"
+                               repository="string",
+                               update_available="string",
+                               parser_type="string"
                                )
 
 print(response)
@@ -2349,7 +2617,9 @@ falcon = NGSIEM(client_id=CLIENT_ID,
 response = falcon.ListParsers(limit="string",
                               offset="string",
                               filter="string",
-                              repository="string"
+                              repository="string",
+                              update_available="string",
+                              parser_type="string"
                               )
 
 print(response)
@@ -2369,7 +2639,9 @@ response = falcon.command("ListParsers",
                           limit="string",
                           offset="string",
                           filter="string",
-                          repository="string"
+                          repository="string",
+                          update_available="string",
+                          parser_type="string"
                           )
 
 print(response)
@@ -3487,6 +3759,285 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 response = falcon.command("ExternalListConnectorConfigs", ids="string")
+
+print(response)
+```
+
+### ExternalCreateConnectorConfig
+Create a new configuration for a data connector.
+
+#### PEP8 method name
+*create_connector_config*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/ngsiem/entities/connectors/configs/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration details for the connector including authentication and parameters. |
+| __connector_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Unique identifier of the data connector. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+config = {
+    "auth": {},
+    "name": "string",
+    "params": {}
+}
+
+response = falcon.create_connector_config(config=config,
+                                          connector_id="string"
+                                          )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+config = {
+    "auth": {},
+    "name": "string",
+    "params": {}
+}
+
+response = falcon.ExternalCreateConnectorConfig(config=config,
+                                                connector_id="string"
+                                                )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "config": {
+        "auth": {},
+        "name": "string",
+        "params": {}
+    },
+    "connector_id": "string"
+}
+
+response = falcon.command("ExternalCreateConnectorConfig", body=body_payload)
+
+print(response)
+```
+
+### ExternalPatchConnectorConfig
+Patch configurations for a data connector.
+
+#### PEP8 method name
+*patch_connector_config*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-purple) | `/ngsiem/entities/connectors/configs/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Unique id of the config to update. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration details for the connector including authentication and parameters. |
+| __connector_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Unique identifier of the data connector. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+config = {
+    "auth": {},
+    "name": "string",
+    "params": {}
+}
+
+response = falcon.patch_connector_config(ids="string",
+                                         config=config,
+                                         connector_id="string"
+                                         )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+config = {
+    "auth": {},
+    "name": "string",
+    "params": {}
+}
+
+response = falcon.ExternalPatchConnectorConfig(ids="string",
+                                               config=config,
+                                               connector_id="string"
+                                               )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "config": {
+        "auth": {},
+        "name": "string",
+        "params": {}
+    },
+    "connector_id": "string"
+}
+
+response = falcon.command("ExternalPatchConnectorConfig",
+                          ids="string",
+                          body=body_payload
+                          )
+
+print(response)
+```
+
+### ExternalDeleteConnectorConfigs
+Delete data connection config.
+
+#### PEP8 method name
+*delete_connector_configs*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/ngsiem/entities/connectors/configs/v1`|
+
+#### Required Scope
+![ngsiem:write](https://img.shields.io/badge/NGSIEM-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __connector_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Unique identifier of the connector. |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string or list of strings_ | Unique identifiers of the config(s) to delete. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.delete_connector_configs(connector_id="string",
+                                           ids="string"
+                                           )
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import NGSIEM
+
+# Do not hardcode API credentials!
+falcon = NGSIEM(client_id=CLIENT_ID,
+                client_secret=CLIENT_SECRET
+                )
+
+response = falcon.ExternalDeleteConnectorConfigs(connector_id="string",
+                                                 ids="string"
+                                                 )
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("ExternalDeleteConnectorConfigs",
+                          connector_id="string",
+                          ids="string"
+                          )
 
 print(response)
 ```
