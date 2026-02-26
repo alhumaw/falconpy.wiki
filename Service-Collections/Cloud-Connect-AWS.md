@@ -49,7 +49,7 @@ This operation has been superseded by the [GetCSPMAwsAccount](CSPM-Registration#
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/cloud-connect-aws/combined/accounts/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/combined/accounts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -136,7 +136,7 @@ This operation has been deprecated and will be removed from the SDK when this en
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/cloud-connect-aws/combined/settings/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/combined/settings/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -204,7 +204,7 @@ This operation has been superseded by the [GetCSPMAwsAccount](CSPM-Registration#
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/cloud-connect-aws/entities/accounts/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/entities/accounts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -281,7 +281,7 @@ This operation has been superseded by the [CreateCSPMAwsAccount](CSPM-Registrati
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-green) | `/cloud-connect-aws/entities/accounts/v1` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-aws/entities/accounts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -570,7 +570,7 @@ This operation has been deprecated and will be removed from the SDK when this en
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-green) | `/cloud-connect-aws/entities/settings/v1` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-aws/entities/settings/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -655,7 +655,7 @@ This operation has been deprecated and will be removed from the SDK when this en
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-green) | `/cloud-connect-aws/entities/verify-account-access/v1` |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/cloud-connect-aws/entities/verify-account-access/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
@@ -729,7 +729,7 @@ Search for provisioned AWS Accounts by providing a FQL filter and paging details
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![GET](https://img.shields.io/badge/-GET-blue) | `/cloud-connect-aws/queries/accounts/v1` |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/cloud-connect-aws/queries/accounts/v1` |
 
 #### Content-Type
 - Consumes: _application/json_
