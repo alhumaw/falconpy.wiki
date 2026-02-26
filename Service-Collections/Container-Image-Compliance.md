@@ -74,6 +74,7 @@ Get the assessments for each cluster.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -88,6 +89,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -102,6 +104,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -170,6 +173,7 @@ Get the assessments for each image.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -183,6 +187,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -196,6 +201,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -264,6 +270,7 @@ Get the assessments for each rule.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -277,6 +284,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -290,6 +298,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -355,6 +364,7 @@ Get the containers grouped into rules on which they failed.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -368,6 +378,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -381,6 +392,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -447,6 +459,7 @@ Get the failed containers count grouped into severity levels.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -460,6 +473,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -473,6 +487,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -538,6 +553,7 @@ Get the images grouped into rules on which they failed.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -551,6 +567,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -564,6 +581,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -629,6 +647,7 @@ Get the failed images count grouped into severity levels.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -642,6 +661,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -655,6 +675,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -719,6 +740,7 @@ Get the failed rules for each cluster grouped into severity levels.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -732,6 +754,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -745,6 +768,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -810,6 +834,7 @@ Get images with failed rules, rule count grouped by severity for each image.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -823,6 +848,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -836,6 +862,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -900,6 +927,7 @@ Get the failed rules count grouped into severity levels.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -913,6 +941,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -926,6 +955,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -990,6 +1020,7 @@ Get the rules grouped by their statuses.
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -1003,6 +1034,7 @@ print(response)
 ```python
 from falconpy import ContainerImageCompliance
 
+# Do not hardcode API credentials!
 falcon = ContainerImageCompliance(client_id=CLIENT_ID,
                                   client_secret=CLIENT_SECRET
                                   )
@@ -1016,6 +1048,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
