@@ -16,14 +16,14 @@
 | <table><tr><td colspan='2'>__[aggregate_rules](#aggregate_rules)__</td></tr><tr><td>PEP 8</td><td>[aggregate_rules](#aggregate_rules)</td></tr></table> | Aggregate rules for customer |
 | <table><tr><td colspan='2'>__[get_events](#get_events)__</td></tr><tr><td>PEP 8</td><td>[get_events](#get_events)</td></tr></table> | Get events entities by ID and optionally version |
 | <table><tr><td colspan='2'>__[get_firewall_fields](#get_firewall_fields)__</td></tr><tr><td>PEP 8</td><td>[get_firewall_fields](#get_firewall_fields)</td></tr></table> | Get the firewall field specifications by ID |
-| <table><tr><td colspan='2'>__[get_network_locations_details](#get_network_locations_details)__</td></tr><tr><td>PEP8</td><td>[get_network_locations_details](#get_network_locations_details)</td></tr></table> | Get network locations entities by ID |
-| <table><tr><td colspan='2'>__[update_network_locations_metadata](#update_network_locations_metadata)__</td></tr><tr><td>PEP8</td><td>[update_network_locations_metadata](#update_network_locations_metadata)</td></tr></table> | Updates the network locations metadata such as polling_intervals for the cid |
-| <table><tr><td colspan='2'>__[update_network_locations_precedence](#update_network_locations_precedence)__</td></tr><tr><td>PEP8</td><td>[update_network_locations_precedence](#update_network_locations_precedence)</td></tr></table> | Updates the network locations precedence according to the list of ids provided. |
-| <table><tr><td colspan='2'>__[get_network_locations](#get_network_locations)__</td></tr><tr><td>PEP8</td><td>[get_network_locations](#get_network_locations)</td></tr></table> | Get a summary of network locations entities by ID |
-| <table><tr><td colspan='2'>__[upsert_network_locations](#upsert_network_locations)__</td></tr><tr><td>PEP8</td><td>[upsert_network_locations](#upsert_network_locations)</td></tr></table> | Updates the network locations provided, and return the ID. |
-| <table><tr><td colspan='2'>__[create_network_locations](#create_network_locations)__</td></tr><tr><td>PEP8</td><td>[create_network_locations](#create_network_locations)</td></tr></table> | Create new network locations provided, and return the ID. |
-| <table><tr><td colspan='2'>__[delete_network_locations](#delete_network_locations)__</td></tr><tr><td>PEP8</td><td>[delete_network_locations](#delete_network_locations)</td></tr></table> | Delete network location entities by ID. |
-| <table><tr><td colspan='2'>__[update_network_locations](#update_network_locations)__</td></tr><tr><td>PEP8</td><td>[update_network_locations](#update_network_locations)</td></tr></table> | Updates the network locations provided, and return the ID. |
+| <table><tr><td colspan='2'>__[get_network_locations_details](#get_network_locations_details)__</td></tr><tr><td>PEP 8</td><td>[get_network_locations_details](#get_network_locations_details)</td></tr></table> | Get network locations entities by ID |
+| <table><tr><td colspan='2'>__[update_network_locations_metadata](#update_network_locations_metadata)__</td></tr><tr><td>PEP 8</td><td>[update_network_locations_metadata](#update_network_locations_metadata)</td></tr></table> | Updates the network locations metadata such as polling_intervals for the cid |
+| <table><tr><td colspan='2'>__[update_network_locations_precedence](#update_network_locations_precedence)__</td></tr><tr><td>PEP 8</td><td>[update_network_locations_precedence](#update_network_locations_precedence)</td></tr></table> | Updates the network locations precedence according to the list of ids provided. |
+| <table><tr><td colspan='2'>__[get_network_locations](#get_network_locations)__</td></tr><tr><td>PEP 8</td><td>[get_network_locations](#get_network_locations)</td></tr></table> | Get a summary of network locations entities by ID |
+| <table><tr><td colspan='2'>__[upsert_network_locations](#upsert_network_locations)__</td></tr><tr><td>PEP 8</td><td>[upsert_network_locations](#upsert_network_locations)</td></tr></table> | Updates the network locations provided, and return the ID. |
+| <table><tr><td colspan='2'>__[create_network_locations](#create_network_locations)__</td></tr><tr><td>PEP 8</td><td>[create_network_locations](#create_network_locations)</td></tr></table> | Create new network locations provided, and return the ID. |
+| <table><tr><td colspan='2'>__[delete_network_locations](#delete_network_locations)__</td></tr><tr><td>PEP 8</td><td>[delete_network_locations](#delete_network_locations)</td></tr></table> | Delete network location entities by ID. |
+| <table><tr><td colspan='2'>__[update_network_locations](#update_network_locations)__</td></tr><tr><td>PEP 8</td><td>[update_network_locations](#update_network_locations)</td></tr></table> | Updates the network locations provided, and return the ID. |
 | <table><tr><td colspan='2'>__[get_platforms](#get_platforms)__</td></tr><tr><td>PEP 8</td><td>[get_platforms](#get_platforms)</td></tr></table> | Get platforms by ID, e.g., windows or mac or droid |
 | <table><tr><td colspan='2'>__[get_policy_containers](#get_policy_containers)__</td></tr><tr><td>PEP 8</td><td>[get_policy_containers](#get_policy_containers)</td></tr></table> | Get policy container entities by policy ID |
 | <table><tr><td colspan='2'>__[update_policy_container_v1](#update_policy_container_v1)__</td></tr><tr><td>PEP 8</td><td>[update_policy_container_v1](#update_policy_container_v1)</td></tr></table> ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)  | Update an identified policy container |
@@ -32,13 +32,13 @@
 | <table><tr><td colspan='2'>__[create_rule_group](#create_rule_group)__</td></tr><tr><td>PEP 8</td><td>[create_rule_group](#create_rule_group)</td></tr></table> | Create new rule group on a platform for a customer with a name and description, and return the ID |
 | <table><tr><td colspan='2'>__[delete_rule_groups](#delete_rule_groups)__</td></tr><tr><td>PEP 8</td><td>[delete_rule_groups](#delete_rule_groups)</td></tr></table> | Delete rule group entities by ID |
 | <table><tr><td colspan='2'>__[update_rule_group](#update_rule_group)__</td></tr><tr><td>PEP 8</td><td>[update_rule_group](#update_rule_group)</td></tr></table> | Update name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
-| <table><tr><td colspan='2'>__[create_rule_group_validation](#create_rule_group_validation)__</td></tr><tr><td>PEP8</td><td>[create_rule_group_validation](#create_rule_group_validation)</td></tr></table> | Validates the request of creating a new rule group on a platform for a customer with a name and description |
-| <table><tr><td colspan='2'>__[update_rule_group_validation](#update_rule_group_validation)__</td></tr><tr><td>PEP8</td><td>[update_rule_group_validation](#update_rule_group_validation)</td></tr></table> | Validates the request of updating name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
+| <table><tr><td colspan='2'>__[create_rule_group_validation](#create_rule_group_validation)__</td></tr><tr><td>PEP 8</td><td>[create_rule_group_validation](#create_rule_group_validation)</td></tr></table> | Validates the request of creating a new rule group on a platform for a customer with a name and description |
+| <table><tr><td colspan='2'>__[update_rule_group_validation](#update_rule_group_validation)__</td></tr><tr><td>PEP 8</td><td>[update_rule_group_validation](#update_rule_group_validation)</td></tr></table> | Validates the request of updating name, description, or enabled status of a rule group, or create, edit, delete, or reorder rules |
 | <table><tr><td colspan='2'>__[get_rules](#get_rules)__</td></tr><tr><td>PEP 8</td><td>[get_rules](#get_rules)</td></tr></table> | Get rule entities by ID (64-bit unsigned int as decimal string) or Family ID (32-character hexadecimal string) |
-| <table><tr><td colspan='2'>__[validate_filepath_pattern](#validate_filepath_pattern)__</td></tr><tr><td>PEP8</td><td>[validate_filepath_pattern](#validate_filepath_pattern)</td></tr></table> | Validates that the test pattern matches the executable filepath glob pattern. |
+| <table><tr><td colspan='2'>__[validate_filepath_pattern](#validate_filepath_pattern)__</td></tr><tr><td>PEP 8</td><td>[validate_filepath_pattern](#validate_filepath_pattern)</td></tr></table> | Validates that the test pattern matches the executable filepath glob pattern. |
 | <table><tr><td colspan='2'>__[query_events](#query_events)__</td></tr><tr><td>PEP 8</td><td>[query_events](#query_events)</td></tr></table> | Find all event IDs matching the query with filter |
 | <table><tr><td colspan='2'>__[query_firewall_fields](#query_firewall_fields)__</td></tr><tr><td>PEP 8</td><td>[query_firewall_fields](#query_firewall_fields)</td></tr></table> | Get the firewall field specification IDs for the provided platform |
-| <table><tr><td colspan='2'>__[query_network_locations](#query_network_locations)__</td></tr><tr><td>PEP8</td><td>[query_network_locations](#query_network_locations)</td></tr></table> | Get a list of network location IDs |
+| <table><tr><td colspan='2'>__[query_network_locations](#query_network_locations)__</td></tr><tr><td>PEP 8</td><td>[query_network_locations](#query_network_locations)</td></tr></table> | Get a list of network location IDs |
 | <table><tr><td colspan='2'>__[query_platforms](#query_platforms)__</td></tr><tr><td>PEP 8</td><td>[query_platforms](#query_platforms)</td></tr></table> | Get the list of platform names |
 | <table><tr><td colspan='2'>__[query_policy_rules](#query_policy_rules)__</td></tr><tr><td>PEP 8</td><td>[query_policy_rules](#query_policy_rules)</td></tr></table> | Find all firewall rule IDs matching the query with filter, and return them in precedence order |
 | <table><tr><td colspan='2'>__[query_rule_groups](#query_rule_groups)__</td></tr><tr><td>PEP 8</td><td>[query_rule_groups](#query_rule_groups)</td></tr></table> | Find all rule group IDs matching the query with filter |
@@ -770,8 +770,9 @@ Get network locations entities by ID
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -788,6 +789,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -836,8 +838,9 @@ Updates the network locations metadata such as polling_intervals for the cid
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -860,6 +863,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -913,8 +917,9 @@ Updates the network locations precedence according to the list of ids provided.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -934,6 +939,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -980,8 +986,9 @@ Get a summary of network locations entities by ID
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -998,6 +1005,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1058,8 +1066,9 @@ Updates the network locations provided, and return the ID.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -1126,6 +1135,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1234,8 +1244,9 @@ Create new network locations provided, and return the ID.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -1298,6 +1309,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1391,8 +1403,9 @@ Delete network location entities by ID.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -1409,6 +1422,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1468,8 +1482,9 @@ Updates the network locations provided, and return the ID.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -1536,6 +1551,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1763,8 +1779,9 @@ Update an identified policy container.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -1791,6 +1808,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2398,8 +2416,9 @@ Validates the request of creating a new rule group on a platform for a customer 
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -2482,6 +2501,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2601,16 +2621,14 @@ Validates the request of updating name, description, or enabled status of a rule
 | __tracking__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Tracking. |
 
 
-| | __comment__ | query | _string_ | Audit log comment for this action |
-| :white_check_mark: | __body__ | body | _string_ 
-
 #### Usage
 
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -2640,6 +2658,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2762,8 +2781,9 @@ Validates that the test pattern matches the executable filepath glob pattern.
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -2780,6 +2800,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2970,8 +2991,9 @@ Get a list of network location IDs
 ##### Service class example (PEP8 / Operation ID syntax)
 
 ```python
-from falconpy.firewall_management import FirewallManagement
+from falconpy import FirewallManagement
 
+# Do not hardcode API credentials!
 falcon = FirewallManagement(client_id=CLIENT_ID,
                             client_secret=CLIENT_SECRET
                             )
@@ -2992,6 +3014,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
