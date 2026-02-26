@@ -14,6 +14,8 @@
 
 > This service collection has been superseded by the [CSPMRegistration](CSPMRegistration) service collection and is now deprecated. Developers should move code over to use the new operations available within the updated collection.
 
+> **DEPRECATED**: This entire service collection is deprecated.
+
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
