@@ -10,13 +10,13 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadPackagesByImageCount](#readpackagesbyimagecount)__</td></tr><tr><td>PEP8</td><td>[read_packages_by_image_count](#readpackagesbyimagecount)</td></tr></table> | Retrieves the N most frequently used packages across images. |
-| <table><tr><td colspan='2'>__[ReadPackagesCountByZeroDay](#readpackagescountbyzeroday)__</td></tr><tr><td>PEP8</td><td>[read_zero_day_counts](#readpackagescountbyzeroday)</td></tr></table> | Retrieve packages count affected by zero day vulnerabilities. |
-| <table><tr><td colspan='2'>__[ReadPackagesByFixableVulnCount](#readpackagesbyfixablevulncount)__</td></tr><tr><td>PEP8</td><td>[read_fixable_vuln_count](#readpackagesbyfixablevulncount)</td></tr></table> | Retrieve top x app packages with the most fixable vulnerabilities. |
-| <table><tr><td colspan='2'>__[ReadPackagesByVulnCount](#readpackagesbyvulncount)__</td></tr><tr><td>PEP8</td><td>[read_vuln_count](#readpackagesbyvulncount)</td></tr></table> | Retrieve top x packages with the most vulnerabilities. |
-| <table><tr><td colspan='2'>__[ReadPackagesCombinedExport](#readpackagescombinedexport)__</td></tr><tr><td>PEP8</td><td>[read_combined_export](#readpackagescombinedexport)</td></tr></table> | Retrieve packages identified by the provided filter criteria for the purpose of export. |
-| <table><tr><td colspan='2'>__[ReadPackagesCombined](#readpackagescombined)__</td></tr><tr><td>PEP8</td><td>[read_combined](#readpackagescombined)</td></tr></table> | Retrieve packages identified by the provided filter criteria. |
-| <table><tr><td colspan='2'>__[ReadPackagesCombinedV2](#readpackagescombinedv2)__</td></tr><tr><td>PEP8</td><td>[read_packages](#readpackagescombinedv2)</td></tr></table> | Retrieve packages identified by the provided filter criteria. |
+| <table><tr><td colspan='2'>__[ReadPackagesByImageCount](#readpackagesbyimagecount)__</td></tr><tr><td>PEP 8</td><td>[read_packages_by_image_count](#readpackagesbyimagecount)</td></tr></table> | Retrieves the N most frequently used packages across images. |
+| <table><tr><td colspan='2'>__[ReadPackagesCountByZeroDay](#readpackagescountbyzeroday)__</td></tr><tr><td>PEP 8</td><td>[read_zero_day_counts](#readpackagescountbyzeroday)</td></tr></table> | Retrieve packages count affected by zero day vulnerabilities. |
+| <table><tr><td colspan='2'>__[ReadPackagesByFixableVulnCount](#readpackagesbyfixablevulncount)__</td></tr><tr><td>PEP 8</td><td>[read_fixable_vuln_count](#readpackagesbyfixablevulncount)</td></tr></table> | Retrieve top x app packages with the most fixable vulnerabilities. |
+| <table><tr><td colspan='2'>__[ReadPackagesByVulnCount](#readpackagesbyvulncount)__</td></tr><tr><td>PEP 8</td><td>[read_vuln_count](#readpackagesbyvulncount)</td></tr></table> | Retrieve top x packages with the most vulnerabilities. |
+| <table><tr><td colspan='2'>__[ReadPackagesCombinedExport](#readpackagescombinedexport)__</td></tr><tr><td>PEP 8</td><td>[read_combined_export](#readpackagescombinedexport)</td></tr></table> | Retrieve packages identified by the provided filter criteria for the purpose of export. |
+| <table><tr><td colspan='2'>__[ReadPackagesCombined](#readpackagescombined)__</td></tr><tr><td>PEP 8</td><td>[read_combined](#readpackagescombined)</td></tr></table> | Retrieve packages identified by the provided filter criteria. |
+| <table><tr><td colspan='2'>__[ReadPackagesCombinedV2](#readpackagescombinedv2)__</td></tr><tr><td>PEP 8</td><td>[read_packages](#readpackagescombinedv2)</td></tr></table> | Retrieve packages identified by the provided filter criteria. |
 
 #### Passing credentials
 > **WARNING**
@@ -54,8 +54,9 @@ Retrieves the N most frequently used packages across images.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.container_packages import ContainerPackages
+from falconpy import ContainerPackages
 
+# Do not hardcode API credentials!
 falcon = ContainerPackages(client_id=CLIENT_ID,
                            client_secret=CLIENT_SECRET
                            )
@@ -70,6 +71,7 @@ print(response)
 ```python
 from falconpy import ContainerPackages
 
+# Do not hardcode API credentials!
 falcon = ContainerPackages(client_id=CLIENT_ID,
                            client_secret=CLIENT_SECRET
                            )
@@ -84,6 +86,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -92,6 +95,8 @@ response = falcon.command("ReadPackagesByImageCount", filter="string", limit=int
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadPackagesCountByZeroDay
 Retrieve packages count affected by zero day vulnerabilities.
@@ -162,6 +167,8 @@ response = falcon.command("ReadPackagesCountByZeroDay", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadPackagesByFixableVulnCount
 Retrieve top x app packages with the most fixable vulnerabilities.
@@ -242,6 +249,8 @@ response = falcon.command("ReadPackagesByFixableVulnCount",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadPackagesByVulnCount
 Retrieve top x packages with the most vulnerabilities.
 
@@ -320,6 +329,8 @@ response = falcon.command("ReadPackagesByVulnCount",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadPackagesCombinedExport
 Retrieve packages identified by the provided filter criteria for the purpose of export.
@@ -408,6 +419,8 @@ response = falcon.command("ReadPackagesCombinedExport",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadPackagesCombined
 Retrieve packages identified by the provided filter criteria.
 
@@ -495,6 +508,8 @@ response = falcon.command("ReadPackagesCombined",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadPackagesCombinedV2
 Retrieve packages identified by the provided filter criteria.
 
@@ -527,8 +542,9 @@ Retrieve packages identified by the provided filter criteria.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.container_packages import ContainerPackages
+from falconpy import ContainerPackages
 
+# Do not hardcode API credentials!
 falcon = ContainerPackages(client_id=CLIENT_ID,
                            client_secret=CLIENT_SECRET
                            )
@@ -547,6 +563,7 @@ print(response)
 ```python
 from falconpy import ContainerPackages
 
+# Do not hardcode API credentials!
 falcon = ContainerPackages(client_id=CLIENT_ID,
                            client_secret=CLIENT_SECRET
                            )
@@ -565,6 +582,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
