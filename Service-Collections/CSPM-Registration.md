@@ -27,7 +27,7 @@
 | <table><tr><td colspan='2'>__[UpdateCSPMAzureAccountClientID](#updatecspmazureaccountclientid)__</td></tr><tr><td>PEP 8</td><td>[update_azure_account_client_id](#updatecspmazureaccountclientid)</td></tr></table> | Update an Azure service account in our system by with the user-created client_id created with the public key we've provided |
 | <table><tr><td colspan='2'>__[UpdateCSPMAzureTenantDefaultSubscriptionID](#updatecspmazuretenantdefaultsubscriptionid)__</td></tr><tr><td>PEP 8</td><td>[update_azure_tenant_default_subscription_id](#updatecspmazuretenantdefaultsubscriptionid)</td></tr></table> | Update an Azure default subscription_id in our system for given tenant_id |
 | <table><tr><td colspan='2'>__[AzureDownloadCertificate](#azuredownloadcertificate)__</td></tr><tr><td>PEP 8</td><td>[azure_download_certificate](#azuredownloadcertificate)</td></tr></table> | Returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
-| <table><tr><td colspan='2'>__[AzureRefreshCertificate](#azurerefreshcertificate)__</td></tr><tr><td>PEP8</td><td>[azure_refresh_certificate](#azurerefreshcertificate)</td></tr></table> | Refresh certificate and returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
+| <table><tr><td colspan='2'>__[AzureRefreshCertificate](#azurerefreshcertificate)__</td></tr><tr><td>PEP 8</td><td>[azure_refresh_certificate](#azurerefreshcertificate)</td></tr></table> | Refresh certificate and returns JSON object(s) that contain the base64 encoded certificate for a service principal. |
 | <table><tr><td colspan='2'>__[GetCSPMAzureUserScriptsAttachment](#getcspmazureuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_azure_user_scripts_attachment](#getcspmazureuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their Azure environment as a downloadable attachment |
 | <table><tr><td colspan='2'>__[GetBehaviorDetections](#getbehaviordetections)__</td></tr><tr><td>PEP 8</td><td>[get_behavior_detections](#getbehaviordetections)</td></tr></table> | Retrieve a list of detected behaviors. |
 | <table><tr><td colspan='2'>__[GetConfigurationDetections](#getconfigurationdetections)__</td></tr><tr><td>PEP 8</td><td>[get_configuration_detections](#getconfigurationdetections)</td></tr></table> <!-- ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) --> | Retrieve a list of active misconfigurations. |
@@ -39,19 +39,19 @@
 | <table><tr><td colspan='2'>__[UpdateCSPMPolicySettings](#updatecspmpolicysettings)__</td></tr><tr><td>PEP 8</td><td>[update_policy_settings](#updatecspmpolicysettings)</td></tr></table> | Updates a policy setting - can be used to override policy severity or to disable a policy entirely. |
 | <table><tr><td colspan='2'>__[GetCSPMScanSchedule](#getcspmscanschedule)__</td></tr><tr><td>PEP 8</td><td>[get_scan_schedule](#getcspmscanschedule)</td></tr></table> | Returns scan schedule configuration for one or more cloud platforms. |
 | <table><tr><td colspan='2'>__[UpdateCSPMScanSchedule](#updatecspmscanschedule)__</td></tr><tr><td>PEP 8</td><td>[update_scan_schedule](#updatecspmscanschedule)</td></tr></table> | Updates scan schedule configuration for one or more cloud platforms. |
-| <table><tr><td colspan='2'>__[GetCSPMAzureManagementGroup](#getcspmazuremanagementgroup)__</td></tr><tr><td>PEP8</td><td>[get_azure_management_group](#getcspmazuremanagementgroup)</td></tr></table> | Return information about Azure management group registration |
-| <table><tr><td colspan='2'>__[DeleteCSPMAzureManagementGroup](#deletecspmazuremanagementgroup)__</td></tr><tr><td>PEP8</td><td>[delete_azure_management_group](#deletecspmazuremanagementgroup)</td></tr></table> | Deletes Azure management groups from the system. |
-| <table><tr><td colspan='2'>__[CreateCSPMAzureManagementGroup](#createcspmazuremanagementgroup)__</td></tr><tr><td>PEP8</td><td>[default_subscription_id--IDofthedefaultazuresubscription.String.](#createcspmazuremanagementgroup)</td></tr></table> | Creates a new management group in our system for a customer. |
-| <table><tr><td colspan='2'>__[GetCSPMCGPAccount](#getcspmcgpaccount)__</td></tr><tr><td>PEP8</td><td>[get_gcp_account](#getcspmcgpaccount)</td></tr></table> | Returns information about the current status of an GCP account. |
-| <table><tr><td colspan='2'>__[CreateCSPMGCPAccount](#createcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[create_gcp_account](#createcspmgcpaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
-| <table><tr><td colspan='2'>__[DeleteCSPMGCPAccount](#deletecspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[delete_gcp_account](#deletecspmgcpaccount)</td></tr></table> | Deletes a GCP account from the system. |
-| <table><tr><td colspan='2'>__[UpdateCSPMGCPAccount](#updatecspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[update_gcp_account](#updatecspmgcpaccount)</td></tr></table> | Patches a existing account in our system for a customer. |
-| <table><tr><td colspan='2'>__[ConnectCSPMGCPAccount](#connectcspmgcpaccount)__</td></tr><tr><td>PEP8</td><td>[connect_gcp_account](#connectcspmgcpaccount)</td></tr></table> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
-| <table><tr><td colspan='2'>__[GetCSPMGCPServiceAccountsExt](#getcspmgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[get_gcp_service_account](#getcspmgcpserviceaccountsext)</td></tr></table> | Returns the service account id and client email for external clients. |
-| <table><tr><td colspan='2'>__[UpdateCSPMGCPServiceAccountsExt](#updatecspmgcpserviceaccountsext)__</td></tr><tr><td>PEP8</td><td>[update_gcp_service_account](#updatecspmgcpserviceaccountsext)</td></tr></table> | Updates an existing GCP service account. |
-| <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
-| <table><tr><td colspan='2'>__[GetCSPMGCPValidateAccountsExt](#getcspmgcpvalidateaccountsext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_account](#getcspmgcpvalidateaccountsext)</td></tr></table> | Run a synchronous health check. |
-| <table><tr><td colspan='2'>__[ValidateCSPMGCPServiceAccountExt](#validatecspmgcpserviceaccountext)__</td></tr><tr><td>PEP8</td><td>[validate_gcp_service_account](#validatecspmgcpserviceaccountext)</td></tr></table> | Validates credentials for a service account |
+| <table><tr><td colspan='2'>__[GetCSPMAzureManagementGroup](#getcspmazuremanagementgroup)__</td></tr><tr><td>PEP 8</td><td>[get_azure_management_group](#getcspmazuremanagementgroup)</td></tr></table> | Return information about Azure management group registration |
+| <table><tr><td colspan='2'>__[DeleteCSPMAzureManagementGroup](#deletecspmazuremanagementgroup)__</td></tr><tr><td>PEP 8</td><td>[delete_azure_management_group](#deletecspmazuremanagementgroup)</td></tr></table> | Deletes Azure management groups from the system. |
+| <table><tr><td colspan='2'>__[CreateCSPMAzureManagementGroup](#createcspmazuremanagementgroup)__</td></tr><tr><td>PEP 8</td><td>[default_subscription_id--IDofthedefaultazuresubscription.String.](#createcspmazuremanagementgroup)</td></tr></table> | Creates a new management group in our system for a customer. |
+| <table><tr><td colspan='2'>__[GetCSPMCGPAccount](#getcspmcgpaccount)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_account](#getcspmcgpaccount)</td></tr></table> | Returns information about the current status of an GCP account. |
+| <table><tr><td colspan='2'>__[CreateCSPMGCPAccount](#createcspmgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[create_gcp_account](#createcspmgcpaccount)</td></tr></table> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
+| <table><tr><td colspan='2'>__[DeleteCSPMGCPAccount](#deletecspmgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[delete_gcp_account](#deletecspmgcpaccount)</td></tr></table> | Deletes a GCP account from the system. |
+| <table><tr><td colspan='2'>__[UpdateCSPMGCPAccount](#updatecspmgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[update_gcp_account](#updatecspmgcpaccount)</td></tr></table> | Patches a existing account in our system for a customer. |
+| <table><tr><td colspan='2'>__[ConnectCSPMGCPAccount](#connectcspmgcpaccount)__</td></tr><tr><td>PEP 8</td><td>[connect_gcp_account](#connectcspmgcpaccount)</td></tr></table> | Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: parent_id, parent_type and service_account_id |
+| <table><tr><td colspan='2'>__[GetCSPMGCPServiceAccountsExt](#getcspmgcpserviceaccountsext)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_service_account](#getcspmgcpserviceaccountsext)</td></tr></table> | Returns the service account id and client email for external clients. |
+| <table><tr><td colspan='2'>__[UpdateCSPMGCPServiceAccountsExt](#updatecspmgcpserviceaccountsext)__</td></tr><tr><td>PEP 8</td><td>[update_gcp_service_account](#updatecspmgcpserviceaccountsext)</td></tr></table> | Updates an existing GCP service account. |
+| <table><tr><td colspan='2'>__[GetCSPMGCPUserScriptsAttachment](#getcspmgcpuserscriptsattachment)__</td></tr><tr><td>PEP 8</td><td>[get_gcp_user_scripts_attachment](#getcspmgcpuserscriptsattachment)</td></tr></table> | Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment |
+| <table><tr><td colspan='2'>__[GetCSPMGCPValidateAccountsExt](#getcspmgcpvalidateaccountsext)__</td></tr><tr><td>PEP 8</td><td>[validate_gcp_account](#getcspmgcpvalidateaccountsext)</td></tr></table> | Run a synchronous health check. |
+| <table><tr><td colspan='2'>__[ValidateCSPMGCPServiceAccountExt](#validatecspmgcpserviceaccountext)__</td></tr><tr><td>PEP 8</td><td>[validate_gcp_service_account](#validatecspmgcpserviceaccountext)</td></tr></table> | Validates credentials for a service account |
 
 #### Passing credentials
 > **WARNING**
@@ -91,6 +91,7 @@ Get list of related cloud event LogScale IDs for a given IOA.
 ```python
 from falconpy import CSPMRegistration
 
+# Do not hardcode API credentials!
 falcon = CSPMRegistration(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                          )
@@ -104,6 +105,7 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
+# Do not hardcode API credentials!
 falcon = CSPMRegistration(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                          )
@@ -117,6 +119,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -125,6 +128,8 @@ response = falcon.command("GetCloudEventIDs",
                           id="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetCSPMAwsAccount
 Returns information about the current status of an AWS account.
@@ -1135,7 +1140,7 @@ Update an Azure service account in our system by with the user-created client_id
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="160"> | body | _string_ | This field is not used. Ignore. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="160"> | body | _string_ | This field is not used. Ignore. |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure Client ID to use for the Service Principal associated with the Azure account. |
 | __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure tenant ID to update the Client ID for. Required if multiple tenants are registered. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
@@ -1209,7 +1214,7 @@ Update an Azure default subscription_id in our system for given tenant_id
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="160"> | body | _string_ | This field is not used. Ignore. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="160"> | body | _string_ | This field is not used. Ignore. |
 | __subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure subscription ID to use as a default for all subscriptions within the tenant. |
 | __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ or _list of strings_ | The Azure tenant ID to update the Client ID for. Required if multiple tenants are registered. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
@@ -1372,8 +1377,9 @@ Refresh certificate and returns JSON object(s) that contain the base64 encoded c
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.cspm_registration import CSPMRegistration
+from falconpy import CSPMRegistration
 
+# Do not hardcode API credentials!
 falcon = CSPMRegistration(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1390,6 +1396,7 @@ print(response)
 ```python
 from falconpy import CSPMRegistration
 
+# Do not hardcode API credentials!
 falcon = CSPMRegistration(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1406,6 +1413,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2839,6 +2847,8 @@ response = falcon.command("GetCSPMAzureManagementGroup",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteCSPMAzureManagementGroup
 Deletes Azure management groups from the system.
 
@@ -2916,6 +2926,8 @@ response = falcon.command("DeleteCSPMAzureManagementGroup", tenant_ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateCSPMAzureManagementGroup
 Creates a new management group in our system for a customer.
 
@@ -2937,7 +2949,6 @@ Creates a new management group in our system for a customer.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| :white_check_mark: | __body__ | body | _string_ 
 | __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
 | __default_subscription_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS Account ID. |
 | __tenant_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | AWS Account ID. |
@@ -3001,6 +3012,8 @@ response = falcon.command("CreateCSPMAzureManagementGroup", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 
 ### GetCSPMCGPAccount
@@ -3105,6 +3118,8 @@ response = falcon.command("GetCSPMCGPAccount",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CreateCSPMGCPAccount
 Creates a new account and generates a new service account to add access to your GCP environment.
 
@@ -3186,6 +3201,8 @@ response = falcon.command("CreateCSPMGCPAccount", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeleteCSPMGCPAccount
 Deletes a GCP account from the system.
 
@@ -3262,6 +3279,8 @@ response = falcon.command("DeleteCSPMGCPAccount", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateCSPMGCPAccount
 Updates an existing GCP account.
@@ -3343,6 +3362,8 @@ response = falcon.command("UpdateCSPMGCPAccount", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ConnectCSPMGCPAccount
 Creates a new GCP account with newly-uploaded service account or connects with existing service account with only the following fields: `parent_id`, `parent_type` and `service_account_id`.
@@ -3451,6 +3472,8 @@ response = falcon.command("ConnectCSPMGCPAccount", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetCSPMGCPServiceAccountsExt
 Returns the service account id and client email for external clients.
 
@@ -3522,6 +3545,8 @@ response = falcon.command("GetCSPMGCPServiceAccountsExt", id="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdateCSPMGCPServiceAccountsExt
 Updates an existing GCP service account.
@@ -3660,6 +3685,8 @@ response = falcon.command("UpdateCSPMGCPServiceAccountsExt", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetCSPMGCPUserScriptsAttachment
 Return a script for customer to run in their cloud environment to grant us access to their GCP environment as a downloadable attachment
 
@@ -3736,6 +3763,8 @@ response = falcon.command("GetCSPMGCPUserScriptsAttachment", parent_type="string
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 
 ### GetCSPMGCPValidateAccountsExt
@@ -3819,6 +3848,8 @@ response = falcon.command("GetCSPMGCPValidateAccountsExt", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 
 ### ValidateCSPMGCPServiceAccountExt
