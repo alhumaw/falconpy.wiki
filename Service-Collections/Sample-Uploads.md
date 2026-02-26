@@ -287,7 +287,7 @@ response = falcon.command("ArchiveUploadV1",
                           password="string",
                           is_confidential=boolean,
                           comment="string",
-                          file_data=PAYLOAD
+                          data=PAYLOAD
                           )
 
 print(response)
