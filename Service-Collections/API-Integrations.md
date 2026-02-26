@@ -10,9 +10,9 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetCombinedPluginConfigs](#getcombinedpluginconfigs)__</td></tr><tr><td>PEP8</td><td>[get_plugin_configs](#getcombinedpluginconfigs)</td></tr></table> | Queries for config resources and returns details |
-| <table><tr><td colspan='2'>__[ExecuteCommandProxy](#executecommandproxy)__</td></tr><tr><td>PEP8</td><td>[execute_command_proxy](#executecommandproxy)</td></tr></table> | Execute a command and proxy the response directly. |
-| <table><tr><td colspan='2'>__[ExecuteCommand](#executecommand)__</td></tr><tr><td>PEP8</td><td>[execute_command](#executecommand)</td></tr></table> | Execute a command. |
+| <table><tr><td colspan='2'>__[GetCombinedPluginConfigs](#getcombinedpluginconfigs)__</td></tr><tr><td>PEP 8</td><td>[get_plugin_configs](#getcombinedpluginconfigs)</td></tr></table> | Queries for config resources and returns details |
+| <table><tr><td colspan='2'>__[ExecuteCommandProxy](#executecommandproxy)__</td></tr><tr><td>PEP 8</td><td>[execute_command_proxy](#executecommandproxy)</td></tr></table> | Execute a command and proxy the response directly. |
+| <table><tr><td colspan='2'>__[ExecuteCommand](#executecommand)__</td></tr><tr><td>PEP 8</td><td>[execute_command](#executecommand)</td></tr></table> | Execute a command. |
 
 #### Passing credentials
 > **WARNING**
@@ -55,6 +55,7 @@ Queries for config resources and returns details
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -72,6 +73,7 @@ print(response)
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -89,6 +91,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -147,6 +150,7 @@ Execute a command and proxy the response directly.
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -168,6 +172,7 @@ print(response)
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -189,6 +194,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -267,6 +273,7 @@ Execute a command.
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -288,6 +295,7 @@ print(response)
 ```python
 from falconpy import APIIntegrations
 
+# Do not hardcode API credentials!
 falcon = APIIntegrations(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
@@ -308,6 +316,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
