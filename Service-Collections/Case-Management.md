@@ -105,6 +105,7 @@ Get file details aggregates as specified via json in the request body.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -122,6 +123,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -139,6 +141,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -151,6 +154,8 @@ response = falcon.command("aggregates_file_details_post_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### combined_file_details_get_v1
 Query file details
@@ -184,6 +189,7 @@ Query file details
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -200,6 +206,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -216,6 +223,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -228,6 +236,8 @@ response = falcon.command("combined_file_details_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_files_upload_post_v1
 Upload file for case
@@ -261,6 +271,7 @@ Upload file for case
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -277,6 +288,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -293,6 +305,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -305,6 +318,8 @@ response = falcon.command("entities_files_upload_post_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_file_details_patch_v1
 Update file details
@@ -338,6 +353,7 @@ Update file details
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -353,6 +369,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -368,6 +385,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -382,6 +400,8 @@ response = falcon.command("entities_file_details_patch_v1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_file_details_get_v1
 Get file details by id
@@ -413,6 +433,7 @@ Get file details by id
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -428,6 +449,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -443,6 +465,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -453,6 +476,8 @@ response = falcon.command("entities_file_details_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_files_bulk_download_post_v1
 Download multiple existing file from case as a ZIP
@@ -485,6 +510,7 @@ Download multiple existing file from case as a ZIP
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -498,6 +524,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -511,6 +538,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -523,6 +551,8 @@ response = falcon.command("entities_files_bulk_download_post_v1", body=body_payl
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_files_download_get_v1
 Download existing file from case
@@ -554,6 +584,7 @@ Download existing file from case
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -567,6 +598,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -580,6 +612,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -590,6 +623,8 @@ response = falcon.command("entities_files_download_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_files_download_post_v1
 Download existing files from case.
@@ -621,6 +656,7 @@ Download existing files from case.
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -629,6 +665,8 @@ response = falcon.command("entities_files_download_post_v1", body={})
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_files_delete_v1
 Delete file details by id
@@ -660,6 +698,7 @@ Delete file details by id
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -675,6 +714,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -690,6 +730,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -700,6 +741,8 @@ response = falcon.command("entities_files_delete_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_file_details_get_v1
 Query for ids of file details
@@ -733,6 +776,7 @@ Query for ids of file details
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -749,6 +793,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -765,6 +810,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -777,6 +823,8 @@ response = falcon.command("queries_file_details_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_get_rtr_file_metadata_post_v1
 Get metadata for a file via RTR without retrieving it.
@@ -810,6 +858,7 @@ Get metadata for a file via RTR without retrieving it.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -825,6 +874,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -840,6 +890,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -853,6 +904,8 @@ response = falcon.command("entities_get_rtr_file_metadata_post_v1", body=body_pa
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_retrieve_rtr_file_post_v1
 Retrieve a file from host using RTR and add it to a case.
@@ -885,6 +938,7 @@ Retrieve a file from host using RTR and add it to a case.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -902,6 +956,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -919,6 +974,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -934,6 +990,8 @@ response = falcon.command("entities_retrieve_rtr_file_post_v1", body=body_payloa
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_retrieve_rtr_recent_file_post_v1
 Retrieve a recently fetched RTR file and add it to a case.
@@ -970,6 +1028,7 @@ Retrieve a recently fetched RTR file and add it to a case.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -988,6 +1047,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1006,6 +1066,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1022,6 +1083,8 @@ response = falcon.command("entities_retrieve_rtr_recent_file_post_v1", body=body
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### aggregates_notification_groups_post_v1
 Get notification groups aggregations
@@ -1062,6 +1125,7 @@ Get notification groups aggregations
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1087,6 +1151,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1112,6 +1177,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1136,6 +1202,8 @@ response = falcon.command("aggregates_notification_groups_post_v1", body=body_pa
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### aggregates_notification_groups_post_v2
 Get notification groups aggregations
@@ -1175,6 +1243,7 @@ Get notification groups aggregations
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1200,6 +1269,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1225,6 +1295,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1249,6 +1320,8 @@ response = falcon.command("aggregates_notification_groups_post_v2", body=body_pa
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### aggregates_slas_post_v1
 Get SLA aggregations
@@ -1288,6 +1361,7 @@ Get SLA aggregations
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1313,6 +1387,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1338,6 +1413,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1362,6 +1438,8 @@ response = falcon.command("aggregates_slas_post_v1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### aggregates_templates_post_v1
 Get templates aggregations
@@ -1401,6 +1479,7 @@ Get templates aggregations
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1426,6 +1505,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1451,6 +1531,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1475,6 +1556,8 @@ response = falcon.command("aggregates_templates_post_v1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### aggregates_access_tags_post_v1
 Get access tag aggregates.
@@ -1514,6 +1597,7 @@ Get access tag aggregates.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1539,6 +1623,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1564,6 +1649,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1588,6 +1674,8 @@ response = falcon.command("aggregates_access_tags_post_v1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_access_tags_get_v1
 Get access tags.
@@ -1619,6 +1707,7 @@ Get access tags.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1634,6 +1723,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1649,6 +1739,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1659,6 +1750,8 @@ response = falcon.command("entities_access_tags_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_notification_groups_get_v1
 Get notification groups by ID
@@ -1690,6 +1783,7 @@ Get notification groups by ID
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1705,6 +1799,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1720,6 +1815,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1730,6 +1826,8 @@ response = falcon.command("entities_notification_groups_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_notification_groups_post_v1
 Create notification group
@@ -1764,6 +1862,7 @@ Create notification group
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1792,6 +1891,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1820,6 +1920,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1844,6 +1945,8 @@ response = falcon.command("entities_notification_groups_post_v1", body=body_payl
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_notification_groups_patch_v1
 Update notification group
@@ -1879,6 +1982,7 @@ Update notification group
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1908,6 +2012,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -1936,6 +2041,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1961,6 +2067,8 @@ response = falcon.command("entities_notification_groups_patch_v1", body=body_pay
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_notification_groups_delete_v1
 Delete notification groups by ID
@@ -1992,6 +2100,7 @@ Delete notification groups by ID
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2007,6 +2116,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2022,6 +2132,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2032,6 +2143,8 @@ response = falcon.command("entities_notification_groups_delete_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_notification_groups_get_v2
 Get notification groups by ID
@@ -2063,6 +2176,7 @@ Get notification groups by ID
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2078,6 +2192,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2093,6 +2208,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2103,6 +2219,8 @@ response = falcon.command("entities_notification_groups_get_v2",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_notification_groups_post_v2
 Create notification group
@@ -2137,6 +2255,7 @@ Create notification group
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2162,6 +2281,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2187,6 +2307,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2209,6 +2330,8 @@ response = falcon.command("entities_notification_groups_post_v2", body=body_payl
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_notification_groups_patch_v2
 Update notification group
@@ -2244,6 +2367,7 @@ Update notification group
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2270,6 +2394,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2296,6 +2421,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2318,6 +2444,8 @@ response = falcon.command("entities_notification_groups_patch_v2", body=body_pay
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_notification_groups_delete_v2
 Delete notification groups by ID
@@ -2349,6 +2477,7 @@ Delete notification groups by ID
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2364,6 +2493,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2379,6 +2509,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2389,6 +2520,8 @@ response = falcon.command("entities_notification_groups_delete_v2",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_fields_get_v1
 Get fields by ID
@@ -2420,6 +2553,7 @@ Get fields by ID
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2435,6 +2569,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2450,6 +2585,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2460,6 +2596,8 @@ response = falcon.command("entities_fields_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_slas_get_v1
 Get SLAs by ID
@@ -2491,6 +2629,7 @@ Get SLAs by ID
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2506,6 +2645,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2521,6 +2661,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2531,6 +2672,8 @@ response = falcon.command("entities_slas_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_slas_post_v1
 Create SLA
@@ -2565,6 +2708,7 @@ Create SLA
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2596,6 +2740,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2627,6 +2772,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2654,6 +2800,8 @@ body_payload = {
 response = falcon.command("entities_slas_post_v1", body=body_payload)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_slas_patch_v1
 Update SLA
@@ -2689,6 +2837,7 @@ Update SLA
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2720,6 +2869,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2751,6 +2901,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2777,6 +2928,8 @@ body_payload = {
 response = falcon.command("entities_slas_patch_v1", body=body_payload)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_slas_delete_v1
 Delete SLAs
@@ -2808,6 +2961,7 @@ Delete SLAs
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2823,6 +2977,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2838,6 +2993,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2848,6 +3004,8 @@ response = falcon.command("entities_slas_delete_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_template_snapshots_get_v1
 Get template snapshots
@@ -2881,6 +3039,7 @@ Get template snapshots
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2908,6 +3067,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2930,6 +3090,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2950,6 +3111,8 @@ response = falcon.command("entities_template_snapshots_get_v1",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_templates_export_get_v1
 Export templates to files in a zip archive
@@ -2983,6 +3146,7 @@ Export templates to files in a zip archive
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -2998,6 +3162,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3013,6 +3178,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3024,6 +3190,8 @@ response = falcon.command("entities_templates_export_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_templates_import_post_v1
 Import a template from a file
@@ -3059,6 +3227,7 @@ Import a template from a file
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3074,6 +3243,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3089,6 +3259,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3100,6 +3271,8 @@ response = falcon.command("entities_templates_import_post_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_templates_get_v1
 Get templates by ID
@@ -3131,6 +3304,7 @@ Get templates by ID
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3146,6 +3320,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3161,6 +3336,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3171,6 +3347,8 @@ response = falcon.command("entities_templates_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_templates_post_v1
 Create template
@@ -3206,6 +3384,7 @@ Create template
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3239,6 +3418,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3272,6 +3452,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3301,6 +3482,8 @@ response = falcon.command("entities_templates_post_v1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_templates_patch_v1
 Update template
@@ -3338,6 +3521,7 @@ Update template
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3372,6 +3556,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3406,6 +3591,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3435,6 +3621,8 @@ response = falcon.command("entities_templates_patch_v1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_templates_delete_v1
 Delete templates
@@ -3466,6 +3654,7 @@ Delete templates
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3481,6 +3670,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3496,6 +3686,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3506,6 +3697,8 @@ response = falcon.command("entities_templates_delete_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_access_tags_get_v1
 Query access tags.
@@ -3540,6 +3733,7 @@ Query access tags.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3557,6 +3751,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3574,6 +3769,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3587,6 +3783,8 @@ response = falcon.command("queries_access_tags_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_fields_get_v1
 Query fields
@@ -3620,6 +3818,7 @@ Query fields
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3636,6 +3835,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3652,6 +3852,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3664,6 +3865,8 @@ response = falcon.command("queries_fields_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_notification_groups_get_v1
 Query notification groups
@@ -3698,6 +3901,7 @@ Query notification groups
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3715,6 +3919,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3732,6 +3937,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3745,6 +3951,8 @@ response = falcon.command("queries_notification_groups_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_notification_groups_get_v2
 Query notification groups
@@ -3779,6 +3987,7 @@ Query notification groups
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3796,6 +4005,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3813,6 +4023,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3826,6 +4037,8 @@ response = falcon.command("queries_notification_groups_get_v2",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_slas_get_v1
 Query SLAs
@@ -3860,6 +4073,7 @@ Query SLAs
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3877,6 +4091,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3894,6 +4109,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3907,6 +4123,8 @@ response = falcon.command("queries_slas_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_template_snapshots_get_v1
 Query template snapshots
@@ -3940,6 +4158,7 @@ Query template snapshots
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3956,6 +4175,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -3972,6 +4192,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3984,6 +4205,8 @@ response = falcon.command("queries_template_snapshots_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_templates_get_v1
 Query templates
@@ -4018,6 +4241,7 @@ Query templates
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4035,6 +4259,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4052,6 +4277,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4065,6 +4291,8 @@ response = falcon.command("queries_templates_get_v1",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_alert_evidence_post_v1
 Adds the given list of alert evidence to the specified case.
@@ -4098,6 +4326,7 @@ Adds the given list of alert evidence to the specified case.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4113,6 +4342,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4128,6 +4358,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4145,6 +4376,8 @@ response = falcon.command("entities_alert_evidence_post_v1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_case_tags_post_v1
 Adds the given list of tags to the specified case.
@@ -4178,6 +4411,7 @@ Adds the given list of tags to the specified case.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4193,6 +4427,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4208,6 +4443,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4222,6 +4458,8 @@ response = falcon.command("entities_case_tags_post_v1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_case_tags_delete_v1
 Removes the specified tags from the specified case.
@@ -4254,6 +4492,7 @@ Removes the specified tags from the specified case.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4269,6 +4508,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4284,6 +4524,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4296,6 +4537,8 @@ response = falcon.command("entities_case_tags_delete_v1",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### entities_cases_put_v2
 Creates the given Case
 
@@ -4305,7 +4548,7 @@ Creates the given Case
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PUT](https://img.shields.io/badge/-PUT-purple) | `/cases/entities/cases/v2`|
+| ![PUT](https://img.shields.io/badge/-PUT-orange) | `/cases/entities/cases/v2`|
 
 #### Required Scope
 ![case-templates:write](https://img.shields.io/badge/Case_Templates-WRITE-blue?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Au2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -4317,7 +4560,7 @@ Creates the given Case
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload as a dictionary. Not required if using other keywords. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload as a dictionary. Not required if using other keywords. |
 | __assigned_to_user_uuid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | UUID of the user to assign the case to. |
 | __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The description of the case. |
 | __evidence__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | The case evidence info. |
@@ -4334,6 +4577,7 @@ Creates the given Case
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4373,6 +4617,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4412,6 +4657,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4453,6 +4699,8 @@ response = falcon.command("entities_cases_put_v2", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### entities_cases_post_v2
 Retrieves all Cases given their IDs.
 
@@ -4484,6 +4732,7 @@ Retrieves all Cases given their IDs.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4497,6 +4746,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4510,6 +4760,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4522,6 +4773,8 @@ response = falcon.command("entities_cases_post_v2", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_cases_patch_v2
 Updates given fields on the specified case.
@@ -4544,7 +4797,7 @@ Updates given fields on the specified case.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload as a dictionary. Not required if using other keywords. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload as a dictionary. Not required if using other keywords. |
 | __expected_consistency_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | The consistency version. |
 | __expected_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | The version. |
 | __fields__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | The updated given fields for the specified case. |
@@ -4557,6 +4810,7 @@ Updates given fields on the specified case.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4596,6 +4850,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4635,6 +4890,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4671,6 +4927,8 @@ response = falcon.command("entities_cases_patch_v2", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### entities_event_evidence_post_v1
 Adds the given list of event evidence to the specified case.
 
@@ -4703,6 +4961,7 @@ Adds the given list of event evidence to the specified case.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4718,6 +4977,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4733,6 +4993,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -4750,6 +5011,8 @@ response = falcon.command("entities_event_evidence_post_v1", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_cases_get_v1
 Retrieves all Cases IDs that match a given query.
@@ -4785,6 +5048,7 @@ Retrieves all Cases IDs that match a given query.
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4803,6 +5067,7 @@ print(response)
 ```python
 from falconpy import CaseManagement
 
+# Do not hardcode API credentials!
 falcon = CaseManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
@@ -4821,6 +5086,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
