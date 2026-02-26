@@ -10,9 +10,9 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadContainerAlertsCountBySeverity](#readcontaineralertscountbyseverity)__</td></tr><tr><td>PEP8</td><td>[read_counts_by_severity](#readcontaineralertscountbyseverity)</td></tr></table> | Get Container Alert counts by severity. |
-| <table><tr><td colspan='2'>__[ReadContainerAlertsCount](#readcontaineralertscount)__</td></tr><tr><td>PEP8</td><td>[read_counts](#readcontaineralertscount)</td></tr></table> | Search Container Alerts by the provided search criteria. |
-| <table><tr><td colspan='2'>__[SearchAndReadContainerAlerts](#searchandreadcontaineralerts)__</td></tr><tr><td>PEP8</td><td>[search_and_read](#searchandreadcontaineralerts)</td></tr></table> | Search Container Alerts by the provided search criteria. |
+| <table><tr><td colspan='2'>__[ReadContainerAlertsCountBySeverity](#readcontaineralertscountbyseverity)__</td></tr><tr><td>PEP 8</td><td>[read_counts_by_severity](#readcontaineralertscountbyseverity)</td></tr></table> | Get Container Alert counts by severity. |
+| <table><tr><td colspan='2'>__[ReadContainerAlertsCount](#readcontaineralertscount)__</td></tr><tr><td>PEP 8</td><td>[read_counts](#readcontaineralertscount)</td></tr></table> | Search Container Alerts by the provided search criteria. |
+| <table><tr><td colspan='2'>__[SearchAndReadContainerAlerts](#searchandreadcontaineralerts)__</td></tr><tr><td>PEP 8</td><td>[search_and_read](#searchandreadcontaineralerts)</td></tr></table> | Search Container Alerts by the provided search criteria. |
 
 #### Passing credentials
 > **WARNING**
@@ -91,6 +91,8 @@ response = falcon.command("ReadContainerAlertsCountBySeverity", parameters=PARAM
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadContainerAlertsCount
 Search Container Alerts by the provided search criteria
 
@@ -160,6 +162,8 @@ response = falcon.command("ReadContainerAlertsCount", parameters=PARAMS)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### SearchAndReadContainerAlerts
 Search Container Alerts by the provided search criteria
