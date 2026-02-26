@@ -10,7 +10,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[entities_rules_ownership_put_v1](#entities_rules_ownership_put_v1)__</td></tr><tr><td>PEP8</td><td>[change_correlation_rule_owner](#entities_rules_ownership_put_v1)</td></tr></table> | Change the owner of an existing Correlation Rule |
+| <table><tr><td colspan='2'>__[entities_rules_ownership_put_v1](#entities_rules_ownership_put_v1)__</td></tr><tr><td>PEP 8</td><td>[change_correlation_rule_owner](#entities_rules_ownership_put_v1)</td></tr></table> | Change the owner of an existing Correlation Rule |
 
 #### Passing credentials
 > **WARNING**
@@ -54,6 +54,7 @@ Change the owner of an existing Correlation Rule
 ```python
 from falconpy import CorrelationRulesAdmin
 
+# Do not hardcode API credentials!
 falcon = CorrelationRulesAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -72,6 +73,7 @@ print(response)
 ```python
 from falconpy import CorrelationRulesAdmin
 
+# Do not hardcode API credentials!
 falcon = CorrelationRulesAdmin(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -90,6 +92,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
