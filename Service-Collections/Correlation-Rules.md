@@ -10,21 +10,21 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[aggregates_rule_versions_post_v1](#aggregates_rule_versions_post_v1)__</td></tr><tr><td>PEP8</td><td>[aggregate_rule_versions](#aggregates_rule_versions_post_v1)</td></tr></table> | Get rules aggregates as specified via json in the request body. |
-| <table><tr><td colspan='2'>__[combined_rules_get_v1](#combined_rules_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_rules_combined](#combined_rules_get_v1)</td></tr></table> | Find all rules matching the query and filter. |
-| <table><tr><td colspan='2'>__[combined_rules_get_v2](#combined_rules_get_v2)__</td></tr><tr><td>PEP8</td><td>[get_rules_combined_v2](#combined_rules_get_v2)</td></tr></table> | Find all rules matching the query and filter. |
-| <table><tr><td colspan='2'>__[entities_latest_rules_get_v1](#entities_latest_rules_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_latest_rule_versions](#entities_latest_rules_get_v1)</td></tr></table> | Retrieve latest rule versions by rule IDs |
-| <table><tr><td colspan='2'>__[entities_rule_versions_export_post_v1](#entities_rule_versions_export_post_v1)__</td></tr><tr><td>PEP8</td><td>[export_rule](#entities_rule_versions_export_post_v1)</td></tr></table> | Export rule versions |
-| <table><tr><td colspan='2'>__[entities_rule_versions_import_post_v1](#entities_rule_versions_import_post_v1)__</td></tr><tr><td>PEP8</td><td>[import_rule](#entities_rule_versions_import_post_v1)</td></tr></table> | Import rule versions |
-| <table><tr><td colspan='2'>__[entities_rule_versions_publish_patch_v1](#entities_rule_versions_publish_patch_v1)__</td></tr><tr><td>PEP8</td><td>[publish_rule_version](#entities_rule_versions_publish_patch_v1)</td></tr></table> | Publish existing rule version |
-| <table><tr><td colspan='2'>__[entities_rule_versions_delete_v1](#entities_rule_versions_delete_v1)__</td></tr><tr><td>PEP8</td><td>[delete_rule_versions](#entities_rule_versions_delete_v1)</td></tr></table> | Delete versions by IDs |
-| <table><tr><td colspan='2'>__[entities_rules_get_v1](#entities_rules_get_v1)__</td></tr><tr><td>PEP8</td><td>[get_rules](#entities_rules_get_v1)</td></tr></table> | Retrieve rules by IDs. |
-| <table><tr><td colspan='2'>__[entities_rules_post_v1](#entities_rules_post_v1)__</td></tr><tr><td>PEP8</td><td>[create_rule](#entities_rules_post_v1)</td></tr></table> | Create a correlation rule. |
-| <table><tr><td colspan='2'>__[entities_rules_delete_v1](#entities_rules_delete_v1)__</td></tr><tr><td>PEP8</td><td>[delete_rules](#entities_rules_delete_v1)</td></tr></table> | Delete rules by IDs. |
-| <table><tr><td colspan='2'>__[entities_rules_patch_v1](#entities_rules_patch_v1)__</td></tr><tr><td>PEP8</td><td>[update_rule](#entities_rules_patch_v1)</td></tr></table> | Update a correlation rule. |
-| <table><tr><td colspan='2'>__[entities_rules_get_v2](#entities_rules_get_v2)__</td></tr><tr><td>PEP8</td><td>[get_rules_v2](#entities_rules_get_v2)</td></tr></table> | Retrieve rule versions by IDs |
-| <table><tr><td colspan='2'>__[queries_rules_get_v1](#queries_rules_get_v1)__</td></tr><tr><td>PEP8</td><td>[query_rules](#queries_rules_get_v1)</td></tr></table> | Find all rule IDs matching the query and filter. |
-| <table><tr><td colspan='2'>__[queries_rules_get_v2](#queries_rules_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_rules_v2](#queries_rules_get_v2)</td></tr></table> | Find all rule version IDs matching the query and filter. |
+| <table><tr><td colspan='2'>__[aggregates_rule_versions_post_v1](#aggregates_rule_versions_post_v1)__</td></tr><tr><td>PEP 8</td><td>[aggregate_rule_versions](#aggregates_rule_versions_post_v1)</td></tr></table> | Get rules aggregates as specified via json in the request body. |
+| <table><tr><td colspan='2'>__[combined_rules_get_v1](#combined_rules_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_rules_combined](#combined_rules_get_v1)</td></tr></table> | Find all rules matching the query and filter. |
+| <table><tr><td colspan='2'>__[combined_rules_get_v2](#combined_rules_get_v2)__</td></tr><tr><td>PEP 8</td><td>[get_rules_combined_v2](#combined_rules_get_v2)</td></tr></table> | Find all rules matching the query and filter. |
+| <table><tr><td colspan='2'>__[entities_latest_rules_get_v1](#entities_latest_rules_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_latest_rule_versions](#entities_latest_rules_get_v1)</td></tr></table> | Retrieve latest rule versions by rule IDs |
+| <table><tr><td colspan='2'>__[entities_rule_versions_export_post_v1](#entities_rule_versions_export_post_v1)__</td></tr><tr><td>PEP 8</td><td>[export_rule](#entities_rule_versions_export_post_v1)</td></tr></table> | Export rule versions |
+| <table><tr><td colspan='2'>__[entities_rule_versions_import_post_v1](#entities_rule_versions_import_post_v1)__</td></tr><tr><td>PEP 8</td><td>[import_rule](#entities_rule_versions_import_post_v1)</td></tr></table> | Import rule versions |
+| <table><tr><td colspan='2'>__[entities_rule_versions_publish_patch_v1](#entities_rule_versions_publish_patch_v1)__</td></tr><tr><td>PEP 8</td><td>[publish_rule_version](#entities_rule_versions_publish_patch_v1)</td></tr></table> | Publish existing rule version |
+| <table><tr><td colspan='2'>__[entities_rule_versions_delete_v1](#entities_rule_versions_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_rule_versions](#entities_rule_versions_delete_v1)</td></tr></table> | Delete versions by IDs |
+| <table><tr><td colspan='2'>__[entities_rules_get_v1](#entities_rules_get_v1)__</td></tr><tr><td>PEP 8</td><td>[get_rules](#entities_rules_get_v1)</td></tr></table> | Retrieve rules by IDs. |
+| <table><tr><td colspan='2'>__[entities_rules_post_v1](#entities_rules_post_v1)__</td></tr><tr><td>PEP 8</td><td>[create_rule](#entities_rules_post_v1)</td></tr></table> | Create a correlation rule. |
+| <table><tr><td colspan='2'>__[entities_rules_delete_v1](#entities_rules_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_rules](#entities_rules_delete_v1)</td></tr></table> | Delete rules by IDs. |
+| <table><tr><td colspan='2'>__[entities_rules_patch_v1](#entities_rules_patch_v1)__</td></tr><tr><td>PEP 8</td><td>[update_rule](#entities_rules_patch_v1)</td></tr></table> | Update a correlation rule. |
+| <table><tr><td colspan='2'>__[entities_rules_get_v2](#entities_rules_get_v2)__</td></tr><tr><td>PEP 8</td><td>[get_rules_v2](#entities_rules_get_v2)</td></tr></table> | Retrieve rule versions by IDs |
+| <table><tr><td colspan='2'>__[queries_rules_get_v1](#queries_rules_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_rules](#queries_rules_get_v1)</td></tr></table> | Find all rule IDs matching the query and filter. |
+| <table><tr><td colspan='2'>__[queries_rules_get_v2](#queries_rules_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_rules_v2](#queries_rules_get_v2)</td></tr></table> | Find all rule version IDs matching the query and filter. |
 
 #### Passing credentials
 > **WARNING**
@@ -65,8 +65,9 @@ Get rules aggregates as specified via json in the request body.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -83,6 +84,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -99,6 +101,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -111,6 +114,8 @@ response = falcon.command("aggregates_rule_versions_post_v1", body=body_payload,
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### combined_rules_get_v1
 Find all rules matching the query and filter.
@@ -146,6 +151,7 @@ Find all rules matching the query and filter.
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -164,6 +170,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -182,6 +189,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -195,6 +203,8 @@ response = falcon.command("combined_rules_get_v1",
                          )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### combined_rules_get_v2
 Find all rules matching the query and filter.
@@ -228,8 +238,9 @@ Find all rules matching the query and filter.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -248,6 +259,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -266,6 +278,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -279,6 +292,8 @@ response = falcon.command("combined_rules_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_latest_rules_get_v1
 Retrieve latest rule versions by rule IDs.
@@ -308,8 +323,9 @@ Retrieve latest rule versions by rule IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -326,6 +342,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -342,6 +359,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -352,6 +370,8 @@ response = falcon.command("entities_latest_rules_get_v1", rule_ids=rule_id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_rule_versions_export_post_v1
 Export rule versions.
@@ -386,8 +406,9 @@ Export rule versions.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -405,6 +426,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -422,6 +444,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -439,6 +462,8 @@ response = falcon.command("entities_rule_versions_export_post_v1", body=body_pay
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_rule_versions_import_post_v1
 Import rule versions.
@@ -469,8 +494,9 @@ Import rule versions.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -496,6 +522,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -521,6 +548,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -540,6 +568,8 @@ response = falcon.command("entities_rule_versions_import_post_v1", body=body_pay
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_rule_versions_publish_patch_v1
 Publish existing rule version.
@@ -570,8 +600,9 @@ Publish existing rule version.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -586,6 +617,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -600,6 +632,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -612,6 +645,8 @@ response = falcon.command("entities_rule_versions_publish_patch_v1", body=body_p
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_rule_versions_delete_v1
 Delete versions by IDs.
@@ -641,8 +676,9 @@ Delete versions by IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -659,6 +695,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -675,6 +712,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -685,6 +723,8 @@ response = falcon.command("entities_rule_versions_delete_v1", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_rules_get_v1
 Retrieve rules by IDs.
@@ -716,6 +756,7 @@ Retrieve rules by IDs.
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -732,6 +773,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -748,6 +790,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -758,6 +801,8 @@ response = falcon.command("entities_rules_get_v1", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_rules_get_v2
 Retrieve rule versions by IDs
@@ -787,8 +832,9 @@ Retrieve rule versions by IDs
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -805,6 +851,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -821,6 +868,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -831,6 +879,8 @@ response = falcon.command("entities_rules_get_v2", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_rules_post_v1
 Create a correlation rule.
@@ -874,6 +924,7 @@ Create a correlation rule.
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -933,6 +984,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -993,6 +1045,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1046,6 +1099,8 @@ response = falcon.command("entities_rules_post_v1", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### entities_rules_delete_v1
 Delete rules by IDs.
 
@@ -1076,6 +1131,7 @@ Delete rules by IDs.
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1092,6 +1148,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1108,6 +1165,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1118,6 +1176,8 @@ response = falcon.command("entities_rules_delete_v1", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_rules_patch_v1
 Update a correlation rule.
@@ -1162,6 +1222,7 @@ Update a correlation rule.
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1223,6 +1284,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1284,6 +1346,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1338,6 +1401,8 @@ response = falcon.command("entities_rules_patch_v1", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queries_rules_get_v1
 Find all rule IDs matching the query and filter.
 
@@ -1372,6 +1437,7 @@ Find all rule IDs matching the query and filter.
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1390,6 +1456,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1408,6 +1475,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1421,6 +1489,8 @@ response = falcon.command("queries_rules_get_v1",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_rules_get_v2
 Find all rule version IDs matching the query and filter.
@@ -1453,8 +1523,9 @@ Find all rule version IDs matching the query and filter.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.correlation_rules import CorrelationRules
+from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1473,6 +1544,7 @@ print(response)
 ```python
 from falconpy import CorrelationRules
 
+# Do not hardcode API credentials!
 falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
@@ -1491,6 +1563,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
