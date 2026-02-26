@@ -21,6 +21,7 @@
 | <table><tr><td colspan='2'>__[entities_files_delete_v1](#entities_files_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_file_details](#entities_files_delete_v1)</td></tr></table> | Delete file details by id |
 | <table><tr><td colspan='2'>__[queries_file_details_get_v1](#queries_file_details_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_file_detail_ids](#queries_file_details_get_v1)</td></tr></table> | Query for ids of file details |
 | <table><tr><td colspan='2'>__[entities_get_rtr_file_metadata_post_v1](#entities_get_rtr_file_metadata_post_v1)__</td></tr><tr><td>PEP 8</td><td>[get_rtr_file_metadata](#entities_get_rtr_file_metadata_post_v1)</td></tr></table> | Get metadata for a file via RTR without retrieving it |
+| <table><tr><td colspan='2'>__[entities_retrieve_rtr_file_post_v1](#entities_retrieve_rtr_file_post_v1)__</td></tr><tr><td>PEP 8</td><td>[retrieve_rtr_file](#entities_retrieve_rtr_file_post_v1)</td></tr></table> | Retrieve a file from host using RTR and add it to a case |
 | <table><tr><td colspan='2'>__[entities_retrieve_rtr_recent_file_post_v1](#entities_retrieve_rtr_recent_file_post_v1)__</td></tr><tr><td>PEP 8</td><td>[retrieve_rtr_recent_file](#entities_retrieve_rtr_recent_file_post_v1)</td></tr></table> | Retrieve a recently fetched RTR file and add it to a case |
 | <table><tr><td colspan='2'>__[aggregates_notification_groups_post_v1](#aggregates_notification_groups_post_v1)__</td></tr><tr><td>PEP 8</td><td>[get_notification_groups_aggregation](#aggregates_notification_groups_post_v1)</td></tr></table> | Get notification groups aggregations |
 | <table><tr><td colspan='2'>__[aggregates_notification_groups_post_v2](#aggregates_notification_groups_post_v2)__</td></tr><tr><td>PEP 8</td><td>[get_notification_groups_aggregation_v2](#aggregates_notification_groups_post_v2)</td></tr></table> | Get notification groups aggregations |
@@ -849,6 +850,87 @@ body_payload = {
 }
 
 response = falcon.command("entities_get_rtr_file_metadata_post_v1", body=body_payload)
+
+print(response)
+```
+
+### entities_retrieve_rtr_file_post_v1
+Retrieve a file from host using RTR and add it to a case.
+
+#### PEP8 method name
+*retrieve_rtr_file*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/case-files/entities/retrieve-rtr-file/v1`|
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __aid__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The agent ID of the host to retrieve the file from. |
+| __case_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The ID of the case to add the file to. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | A description of the file being retrieved. |
+| __file_path__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The path to the file on the host. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.retrieve_rtr_file(aid="AGENT_ID",
+                                    case_id="CASE_ID",
+                                    description="File description",
+                                    file_path="/path/to/file"
+                                    )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import CaseManagement
+
+falcon = CaseManagement(client_id=CLIENT_ID,
+                        client_secret=CLIENT_SECRET
+                        )
+
+response = falcon.entities_retrieve_rtr_file_post_v1(aid="AGENT_ID",
+                                                      case_id="CASE_ID",
+                                                      description="File description",
+                                                      file_path="/path/to/file"
+                                                      )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "aid": "AGENT_ID",
+    "case_id": "CASE_ID",
+    "description": "File description",
+    "file_path": "/path/to/file"
+}
+
+response = falcon.command("entities_retrieve_rtr_file_post_v1", body=body_payload)
 
 print(response)
 ```
