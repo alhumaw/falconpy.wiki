@@ -122,6 +122,8 @@ response = falcon.command("cloud_registration_gcp_get_entities",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### cloud_registration_gcp_trigger_health_check
 Trigger health check scan for GCP registrations
 
@@ -153,6 +155,7 @@ Trigger health check scan for GCP registrations
 ```python
 from falconpy import CloudGoogleCloudRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -169,6 +172,7 @@ print(response)
 ```python
 from falconpy import CloudGoogleCloudRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -185,6 +189,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -195,6 +200,8 @@ response = falcon.command("cloud_registration_gcp_trigger_health_check", ids=id_
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_gcp_get_registration
 Retrieve a Google Cloud Registration.
@@ -226,6 +233,7 @@ Retrieve a Google Cloud Registration.
 ```python
 from falconpy import CloudGoogleCloudRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -240,6 +248,7 @@ print(response)
 ```python
 from falconpy import CloudGoogleCloudRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -254,6 +263,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -262,6 +272,8 @@ response = falcon.command("cloud_registration_gcp_get_registration", ids="string
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_gcp_put_registration
 Creates/Updates a Google Cloud Registration.
@@ -390,6 +402,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -440,6 +453,8 @@ response = falcon.command("cloud_registration_gcp_put_registration", body=body_p
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### cloud_registration_gcp_create_registration
 Create a Google Cloud Registration.
 
@@ -485,6 +500,7 @@ Create a Google Cloud Registration.
 ```python
 from falconpy import CloudGoogleCloudRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -525,6 +541,7 @@ print(response)
 ```python
 from falconpy import CloudGoogleCloudRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -565,6 +582,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -614,6 +632,8 @@ response = falcon.command("cloud_registration_gcp_create_registration", body=bod
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_gcp_update_registration
 Update a Google Cloud Registration.
@@ -746,6 +766,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -799,6 +820,8 @@ response = falcon.command("cloud_registration_gcp_update_registration",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### cloud_registration_gcp_delete_registration
 Deletes a Google Cloud Registration and returns the deleted registration in the response body.
 
@@ -829,6 +852,7 @@ Deletes a Google Cloud Registration and returns the deleted registration in the 
 ```python
 from falconpy import CloudGoogleCloudRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -843,6 +867,7 @@ print(response)
 ```python
 from falconpy import CloudGoogleCloudRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudGoogleCloudRegistration(client_id=CLIENT_ID,
                               client_secret=CLIENT_SECRET
                               )
@@ -857,6 +882,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
