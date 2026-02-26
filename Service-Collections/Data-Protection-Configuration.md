@@ -10,42 +10,43 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[entities_classification_get_v2](#entities_classification_get_v2)__</td></tr><tr><td>PEP8</td><td>[get_classification](#entities_classification_get_v2)</td></tr></table> | Get the classifications that match the provided ids. |
-| <table><tr><td colspan='2'>__[entities_classification_post_v2](#entities_classification_post_v2)__</td></tr><tr><td>PEP8</td><td>[create_classification](#entities_classification_post_v2)</td></tr></table> | Create classifications. |
-| <table><tr><td colspan='2'>__[entities_classification_patch_v2](#entities_classification_patch_v2)__</td></tr><tr><td>PEP8</td><td>[update_classifications](#entities_classification_patch_v2)</td></tr></table> | Update classifications. |
-| <table><tr><td colspan='2'>__[entities_classification_delete_v2](#entities_classification_delete_v2)__</td></tr><tr><td>PEP8</td><td>[delete_classification](#entities_classification_delete_v2)</td></tr></table> | Delete classifications that match the provided ids. |
-| <table><tr><td colspan='2'>__[entities_cloud_application_get](#entities_cloud_application_get)__</td></tr><tr><td>PEP8</td><td>[get_cloud_application](#entities_cloud_application_get)</td></tr></table> | Get a particular cloud-application. |
-| <table><tr><td colspan='2'>__[entities_cloud_application_create](#entities_cloud_application_create)__</td></tr><tr><td>PEP8</td><td>[create_cloud_application](#entities_cloud_application_create)</td></tr></table> | Persist the given cloud application for the provided entity instance. |
-| <table><tr><td colspan='2'>__[entities_cloud_application_patch](#entities_cloud_application_patch)__</td></tr><tr><td>PEP8</td><td>[update_cloud_application](#entities_cloud_application_patch)</td></tr></table> | Update a cloud application. |
-| <table><tr><td colspan='2'>__[entities_cloud_application_delete](#entities_cloud_application_delete)__</td></tr><tr><td>PEP8</td><td>[delete_cloud_application](#entities_cloud_application_delete)</td></tr></table> | Delete cloud application. |
-| <table><tr><td colspan='2'>__[entities_content_pattern_get](#entities_content_pattern_get)__</td></tr><tr><td>PEP8</td><td>[get_content_pattern](#entities_content_pattern_get)</td></tr></table> | Get a particular content-pattern(s). |
-| <table><tr><td colspan='2'>__[entities_content_pattern_create](#entities_content_pattern_create)__</td></tr><tr><td>PEP8</td><td>[create_content_pattern](#entities_content_pattern_create)</td></tr></table> | Persist the given content pattern for the provided entity instance. |
-| <table><tr><td colspan='2'>__[entities_content_pattern_patch](#entities_content_pattern_patch)__</td></tr><tr><td>PEP8</td><td>[update_content_pattern](#entities_content_pattern_patch)</td></tr></table> | Update a content pattern. |
-| <table><tr><td colspan='2'>__[entities_content_pattern_delete](#entities_content_pattern_delete)__</td></tr><tr><td>PEP8</td><td>[delete_content_pattern](#entities_content_pattern_delete)</td></tr></table> | Delete content pattern. |
-| <table><tr><td colspan='2'>__[entities_enterprise_account_get](#entities_enterprise_account_get)__</td></tr><tr><td>PEP8</td><td>[get_enterprise_account](#entities_enterprise_account_get)</td></tr></table> | Get a particular enterprise-account(s). |
-| <table><tr><td colspan='2'>__[entities_enterprise_account_create](#entities_enterprise_account_create)__</td></tr><tr><td>PEP8</td><td>[create_enterprise_account](#entities_enterprise_account_create)</td></tr></table> | Persist the given enterprise account for the provided entity instance. |
-| <table><tr><td colspan='2'>__[entities_enterprise_account_patch](#entities_enterprise_account_patch)__</td></tr><tr><td>PEP8</td><td>[update_enterprise_account](#entities_enterprise_account_patch)</td></tr></table> | Update a enterprise account. |
-| <table><tr><td colspan='2'>__[entities_enterprise_account_delete](#entities_enterprise_account_delete)__</td></tr><tr><td>PEP8</td><td>[delete_enterprise_account](#entities_enterprise_account_delete)</td></tr></table> | Delete enterprise account. |
-| <table><tr><td colspan='2'>__[entities_file_type_get](#entities_file_type_get)__</td></tr><tr><td>PEP8</td><td>[get_file_type](#entities_file_type_get)</td></tr></table> | Get a particular file-type. |
-| <table><tr><td colspan='2'>__[entities_sensitivity_label_get_v2](#entities_sensitivity_label_get_v2)__</td></tr><tr><td>PEP8</td><td>[get_sensitivity_label](#entities_sensitivity_label_get_v2)</td></tr></table> | Get sensitivity label matching the IDs (V2). |
-| <table><tr><td colspan='2'>__[entities_sensitivity_label_create_v2](#entities_sensitivity_label_create_v2)__</td></tr><tr><td>PEP8</td><td>[create_sensitivity_label](#entities_sensitivity_label_create_v2)</td></tr></table> | Create new sensitivity label (V2). |
-| <table><tr><td colspan='2'>__[entities_sensitivity_label_delete_v2](#entities_sensitivity_label_delete_v2)__</td></tr><tr><td>PEP8</td><td>[delete_sensitivity_label](#entities_sensitivity_label_delete_v2)</td></tr></table> | Delete sensitivity labels matching the IDs (V2). |
-| <table><tr><td colspan='2'>__[entities_policy_get_v2](#entities_policy_get_v2)__</td></tr><tr><td>PEP8</td><td>[get_policies](#entities_policy_get_v2)</td></tr></table> | Get policies that match the provided ids. |
-| <table><tr><td colspan='2'>__[entities_policy_post_v2](#entities_policy_post_v2)__</td></tr><tr><td>PEP8</td><td>[create_policy](#entities_policy_post_v2)</td></tr></table> | Create policies. |
-| <table><tr><td colspan='2'>__[entities_policy_patch_v2](#entities_policy_patch_v2)__</td></tr><tr><td>PEP8</td><td>[update_policies](#entities_policy_patch_v2)</td></tr></table> | Update policies. |
-| <table><tr><td colspan='2'>__[entities_policy_delete_v2](#entities_policy_delete_v2)__</td></tr><tr><td>PEP8</td><td>[delete_policies](#entities_policy_delete_v2)</td></tr></table> | Delete policies that match the provided ids. |
-| <table><tr><td colspan='2'>__[entities_web_location_get_v2](#entities_web_location_get_v2)__</td></tr><tr><td>PEP8</td><td>[get_web_location](#entities_web_location_get_v2)</td></tr></table> | Get web-location entities matching the provided ID(s). |
-| <table><tr><td colspan='2'>__[entities_web_location_create_v2](#entities_web_location_create_v2)__</td></tr><tr><td>PEP8</td><td>[create_web_location](#entities_web_location_create_v2)</td></tr></table> | Persist the given web-locations. |
-| <table><tr><td colspan='2'>__[entities_web_location_patch_v2](#entities_web_location_patch_v2)__</td></tr><tr><td>PEP8</td><td>[update_web_location](#entities_web_location_patch_v2)</td></tr></table> | Update a web-location. |
-| <table><tr><td colspan='2'>__[entities_web_location_delete_v2](#entities_web_location_delete_v2)__</td></tr><tr><td>PEP8</td><td>[delete_web_location](#entities_web_location_delete_v2)</td></tr></table> | Delete web-location. |
-| <table><tr><td colspan='2'>__[queries_classification_get_v2](#queries_classification_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_classifications](#queries_classification_get_v2)</td></tr></table> | Search for classifications that match the provided criteria. |
-| <table><tr><td colspan='2'>__[queries_cloud_application_get_v2](#queries_cloud_application_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_cloud_applications](#queries_cloud_application_get_v2)</td></tr></table> | Get all cloud-application IDs matching the query with filter. |
-| <table><tr><td colspan='2'>__[queries_content_pattern_get_v2](#queries_content_pattern_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_content_patterns](#queries_content_pattern_get_v2)</td></tr></table> | Get all content-pattern IDs matching the query with filter. |
-| <table><tr><td colspan='2'>__[queries_enterprise_account_get_v2](#queries_enterprise_account_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_enterprise_accounts](#queries_enterprise_account_get_v2)</td></tr></table> | Get all enterprise-account IDs matching the query with filter. |
-| <table><tr><td colspan='2'>__[queries_file_type_get_v2](#queries_file_type_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_file_type](#queries_file_type_get_v2)</td></tr></table> | Get all file-type IDs matching the query with filter. |
-| <table><tr><td colspan='2'>__[queries_sensitivity_label_get_v2](#queries_sensitivity_label_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_sensitivity_label](#queries_sensitivity_label_get_v2)</td></tr></table> | Get all sensitivity label IDs matching the query with filter. |
-| <table><tr><td colspan='2'>__[queries_policy_get_v2](#queries_policy_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_policies](#queries_policy_get_v2)</td></tr></table> | Search for policies that match the provided criteria. |
-| <table><tr><td colspan='2'>__[queries_web_location_get_v2](#queries_web_location_get_v2)__</td></tr><tr><td>PEP8</td><td>[query_web_locations](#queries_web_location_get_v2)</td></tr></table> | Get web-location IDs matching the query with filter. |
+| <table><tr><td colspan='2'>__[entities_classification_get_v2](#entities_classification_get_v2)__</td></tr><tr><td>PEP 8</td><td>[get_classification](#entities_classification_get_v2)</td></tr></table> | Get the classifications that match the provided ids. |
+| <table><tr><td colspan='2'>__[entities_classification_post_v2](#entities_classification_post_v2)__</td></tr><tr><td>PEP 8</td><td>[create_classification](#entities_classification_post_v2)</td></tr></table> | Create classifications. |
+| <table><tr><td colspan='2'>__[entities_classification_patch_v2](#entities_classification_patch_v2)__</td></tr><tr><td>PEP 8</td><td>[update_classifications](#entities_classification_patch_v2)</td></tr></table> | Update classifications. |
+| <table><tr><td colspan='2'>__[entities_classification_delete_v2](#entities_classification_delete_v2)__</td></tr><tr><td>PEP 8</td><td>[delete_classification](#entities_classification_delete_v2)</td></tr></table> | Delete classifications that match the provided ids. |
+| <table><tr><td colspan='2'>__[entities_cloud_application_get](#entities_cloud_application_get)__</td></tr><tr><td>PEP 8</td><td>[get_cloud_application](#entities_cloud_application_get)</td></tr></table> | Get a particular cloud-application. |
+| <table><tr><td colspan='2'>__[entities_cloud_application_create](#entities_cloud_application_create)__</td></tr><tr><td>PEP 8</td><td>[create_cloud_application](#entities_cloud_application_create)</td></tr></table> | Persist the given cloud application for the provided entity instance. |
+| <table><tr><td colspan='2'>__[entities_cloud_application_patch](#entities_cloud_application_patch)__</td></tr><tr><td>PEP 8</td><td>[update_cloud_application](#entities_cloud_application_patch)</td></tr></table> | Update a cloud application. |
+| <table><tr><td colspan='2'>__[entities_cloud_application_delete](#entities_cloud_application_delete)__</td></tr><tr><td>PEP 8</td><td>[delete_cloud_application](#entities_cloud_application_delete)</td></tr></table> | Delete cloud application. |
+| <table><tr><td colspan='2'>__[entities_content_pattern_get](#entities_content_pattern_get)__</td></tr><tr><td>PEP 8</td><td>[get_content_pattern](#entities_content_pattern_get)</td></tr></table> | Get a particular content-pattern(s). |
+| <table><tr><td colspan='2'>__[entities_content_pattern_create](#entities_content_pattern_create)__</td></tr><tr><td>PEP 8</td><td>[create_content_pattern](#entities_content_pattern_create)</td></tr></table> | Persist the given content pattern for the provided entity instance. |
+| <table><tr><td colspan='2'>__[entities_content_pattern_patch](#entities_content_pattern_patch)__</td></tr><tr><td>PEP 8</td><td>[update_content_pattern](#entities_content_pattern_patch)</td></tr></table> | Update a content pattern. |
+| <table><tr><td colspan='2'>__[entities_content_pattern_delete](#entities_content_pattern_delete)__</td></tr><tr><td>PEP 8</td><td>[delete_content_pattern](#entities_content_pattern_delete)</td></tr></table> | Delete content pattern. |
+| <table><tr><td colspan='2'>__[entities_policy_precedence_post_v1](#entities_policy_precedence_post_v1)__</td></tr><tr><td>PEP 8</td><td>[update_policy_precedence](#entities_policy_precedence_post_v1)</td></tr></table> | Update Policy Precedence. |
+| <table><tr><td colspan='2'>__[entities_enterprise_account_get](#entities_enterprise_account_get)__</td></tr><tr><td>PEP 8</td><td>[get_enterprise_account](#entities_enterprise_account_get)</td></tr></table> | Get a particular enterprise-account(s). |
+| <table><tr><td colspan='2'>__[entities_enterprise_account_create](#entities_enterprise_account_create)__</td></tr><tr><td>PEP 8</td><td>[create_enterprise_account](#entities_enterprise_account_create)</td></tr></table> | Persist the given enterprise account for the provided entity instance. |
+| <table><tr><td colspan='2'>__[entities_enterprise_account_patch](#entities_enterprise_account_patch)__</td></tr><tr><td>PEP 8</td><td>[update_enterprise_account](#entities_enterprise_account_patch)</td></tr></table> | Update a enterprise account. |
+| <table><tr><td colspan='2'>__[entities_enterprise_account_delete](#entities_enterprise_account_delete)__</td></tr><tr><td>PEP 8</td><td>[delete_enterprise_account](#entities_enterprise_account_delete)</td></tr></table> | Delete enterprise account. |
+| <table><tr><td colspan='2'>__[entities_file_type_get](#entities_file_type_get)__</td></tr><tr><td>PEP 8</td><td>[get_file_type](#entities_file_type_get)</td></tr></table> | Get a particular file-type. |
+| <table><tr><td colspan='2'>__[entities_sensitivity_label_get_v2](#entities_sensitivity_label_get_v2)__</td></tr><tr><td>PEP 8</td><td>[get_sensitivity_label](#entities_sensitivity_label_get_v2)</td></tr></table> | Get sensitivity label matching the IDs (V2). |
+| <table><tr><td colspan='2'>__[entities_sensitivity_label_create_v2](#entities_sensitivity_label_create_v2)__</td></tr><tr><td>PEP 8</td><td>[create_sensitivity_label](#entities_sensitivity_label_create_v2)</td></tr></table> | Create new sensitivity label (V2). |
+| <table><tr><td colspan='2'>__[entities_sensitivity_label_delete_v2](#entities_sensitivity_label_delete_v2)__</td></tr><tr><td>PEP 8</td><td>[delete_sensitivity_label](#entities_sensitivity_label_delete_v2)</td></tr></table> | Delete sensitivity labels matching the IDs (V2). |
+| <table><tr><td colspan='2'>__[entities_policy_get_v2](#entities_policy_get_v2)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#entities_policy_get_v2)</td></tr></table> | Get policies that match the provided ids. |
+| <table><tr><td colspan='2'>__[entities_policy_post_v2](#entities_policy_post_v2)__</td></tr><tr><td>PEP 8</td><td>[create_policy](#entities_policy_post_v2)</td></tr></table> | Create policies. |
+| <table><tr><td colspan='2'>__[entities_policy_patch_v2](#entities_policy_patch_v2)__</td></tr><tr><td>PEP 8</td><td>[update_policies](#entities_policy_patch_v2)</td></tr></table> | Update policies. |
+| <table><tr><td colspan='2'>__[entities_policy_delete_v2](#entities_policy_delete_v2)__</td></tr><tr><td>PEP 8</td><td>[delete_policies](#entities_policy_delete_v2)</td></tr></table> | Delete policies that match the provided ids. |
+| <table><tr><td colspan='2'>__[entities_web_location_get_v2](#entities_web_location_get_v2)__</td></tr><tr><td>PEP 8</td><td>[get_web_location](#entities_web_location_get_v2)</td></tr></table> | Get web-location entities matching the provided ID(s). |
+| <table><tr><td colspan='2'>__[entities_web_location_create_v2](#entities_web_location_create_v2)__</td></tr><tr><td>PEP 8</td><td>[create_web_location](#entities_web_location_create_v2)</td></tr></table> | Persist the given web-locations. |
+| <table><tr><td colspan='2'>__[entities_web_location_patch_v2](#entities_web_location_patch_v2)__</td></tr><tr><td>PEP 8</td><td>[update_web_location](#entities_web_location_patch_v2)</td></tr></table> | Update a web-location. |
+| <table><tr><td colspan='2'>__[entities_web_location_delete_v2](#entities_web_location_delete_v2)__</td></tr><tr><td>PEP 8</td><td>[delete_web_location](#entities_web_location_delete_v2)</td></tr></table> | Delete web-location. |
+| <table><tr><td colspan='2'>__[queries_classification_get_v2](#queries_classification_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_classifications](#queries_classification_get_v2)</td></tr></table> | Search for classifications that match the provided criteria. |
+| <table><tr><td colspan='2'>__[queries_cloud_application_get_v2](#queries_cloud_application_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_cloud_applications](#queries_cloud_application_get_v2)</td></tr></table> | Get all cloud-application IDs matching the query with filter. |
+| <table><tr><td colspan='2'>__[queries_content_pattern_get_v2](#queries_content_pattern_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_content_patterns](#queries_content_pattern_get_v2)</td></tr></table> | Get all content-pattern IDs matching the query with filter. |
+| <table><tr><td colspan='2'>__[queries_enterprise_account_get_v2](#queries_enterprise_account_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_enterprise_accounts](#queries_enterprise_account_get_v2)</td></tr></table> | Get all enterprise-account IDs matching the query with filter. |
+| <table><tr><td colspan='2'>__[queries_file_type_get_v2](#queries_file_type_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_file_type](#queries_file_type_get_v2)</td></tr></table> | Get all file-type IDs matching the query with filter. |
+| <table><tr><td colspan='2'>__[queries_sensitivity_label_get_v2](#queries_sensitivity_label_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_sensitivity_label](#queries_sensitivity_label_get_v2)</td></tr></table> | Get all sensitivity label IDs matching the query with filter. |
+| <table><tr><td colspan='2'>__[queries_policy_get_v2](#queries_policy_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#queries_policy_get_v2)</td></tr></table> | Search for policies that match the provided criteria. |
+| <table><tr><td colspan='2'>__[queries_web_location_get_v2](#queries_web_location_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_web_locations](#queries_web_location_get_v2)</td></tr></table> | Get web-location IDs matching the query with filter. |
 
 #### Passing credentials
 > **WARNING**
@@ -1238,6 +1239,90 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
 response = falcon.command("entities_content_pattern_delete", ids=id_list)
 
+print(response)
+```
+
+### entities_policy_precedence_post_v1
+Update Policy Precedence.
+
+#### PEP8 method name
+*update_policy_precedence*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/data-protection/entities/data-protection-precedence/v1`|
+
+#### Required Scope
+![data-protection:write](https://img.shields.io/badge/Data_Protection-WRITE-orange?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkQYUyUnIRcemhCtCU2JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG+i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CeffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6C81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgBcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
+| __platform__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The platform for the policy precedence update (e.g., 'win' or 'mac'). |
+| __precedence__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of strings_ | Ordered list of policy IDs defining the precedence order. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.update_policy_precedence(platform="win",
+                                           precedence=["policy_id_1", "policy_id_2"]
+                                           )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.entities_policy_precedence_post_v1(platform="win",
+                                                     precedence=["policy_id_1", "policy_id_2"]
+                                                     )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("entities_policy_precedence_post_v1",
+                          body={
+                              "resources": [
+                                  {
+                                      "platform": "win",
+                                      "precedence": [
+                                          "policy_id_1",
+                                          "policy_id_2"
+                                      ]
+                                  }
+                              ]
+                          })
 print(response)
 ```
 
