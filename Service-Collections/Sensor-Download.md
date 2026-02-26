@@ -118,6 +118,7 @@ response = falcon.command("GetCombinedSensorInstallersByQuery",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetCombinedSensorInstallersByQueryV2
 Get sensor installer details by provided query
@@ -204,6 +205,7 @@ response = falcon.command("GetCombinedSensorInstallersByQueryV2",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### DownloadSensorInstallerById
 Download sensor installer by SHA256 ID
@@ -290,6 +292,7 @@ if not isinstance(response, dict):
         download_file.write(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### DownloadSensorInstallerByIdV2
 Download sensor installer by SHA256 ID
@@ -376,6 +379,8 @@ if not isinstance(response, dict):
         download_file.write(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetSensorInstallersEntities
 Get sensor installer details by provided SHA256 IDs
 
@@ -453,6 +458,7 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSensorInstallersEntitiesV2
 Get sensor installer details by provided SHA256 IDs
@@ -531,6 +537,8 @@ response = falcon.command("GetSensorInstallersEntitiesV2", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetSensorInstallersCCIDByQuery
 Get CCID to use with sensor installers
 
@@ -598,6 +606,8 @@ response = falcon.command("GetSensorInstallersCCIDByQuery")
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSensorInstallersByQuery
 Get sensor installer IDs by provided query
@@ -688,7 +698,7 @@ print(response)
 
 ```
 
-
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSensorInstallersByQueryV2
 Get sensor installer IDs by provided query
