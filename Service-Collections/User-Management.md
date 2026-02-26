@@ -13,7 +13,7 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[aggregateUsersV1](#aggregateusersv1)__</td></tr><tr><td>PEP8</td><td>[aggregate_users](#aggregateusersv1)</td></tr></table> | Get user aggregates as specified via json in request body. |
+| <table><tr><td colspan='2'>__[aggregateUsersV1](#aggregateusersv1)__</td></tr><tr><td>PEP 8</td><td>[aggregate_users](#aggregateusersv1)</td></tr></table> | Get user aggregates as specified via json in request body. |
 | <table><tr><td colspan='2'>__[GetRoles](#getroles)__</td></tr><tr><td>PEP 8</td><td>[get_roles](#getroles)</td></tr></table> | Get info about a role. |
 | <table><tr><td colspan='2'>__[combinedUserRolesV1](#combineduserrolesv1)__</td></tr><tr><td>PEP 8</td><td>[get_user_grants_v1](#combineduserrolesv1)</td></tr></table>  ![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red) | Get user grant(s). This operation lists both direct as well as flight control grants between a User and a Customer. |
 | <table><tr><td colspan='2'>__[CombinedUserRolesV2](#combineduserrolesv2)__</td></tr><tr><td>PEP 8</td><td>[get_user_grants](#combineduserrolesv2)</td></tr></table> | Get user grant(s). This operation lists both direct as well as flight control grants between a User and a Customer. |
@@ -446,14 +446,14 @@ falcon = UserManagement(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-response = falcon.CombinedUserRolesV2(user_uuid="string",
-                                      cid="string",
-                                      direct_only=boolean,
-                                      filter="string",
-                                      offset=integer,
-                                      limit=integer,
-                                      sort="string"
-                                      )
+response = falcon.get_user_grants(user_uuid="string",
+                                  cid="string",
+                                  direct_only=boolean,
+                                  filter="string",
+                                  offset=integer,
+                                  limit=integer,
+                                  sort="string"
+                                  )
 print(response)
 ```
 
