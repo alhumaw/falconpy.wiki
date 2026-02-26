@@ -9,17 +9,17 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ReadPolicies](#readpolicies)__</td></tr><tr><td>PEP8</td><td>[read_policies](#readpolicies)</td></tr></table> | Get all Image Assessment policies |
-| <table><tr><td colspan='2'>__[CreatePolicies](#createpolicies)__</td></tr><tr><td>PEP8</td><td>[create_policies](#createpolicies)</td></tr></table> | Create Image Assessment policies |
-| <table><tr><td colspan='2'>__[DeletePolicy](#deletepolicy)__</td></tr><tr><td>PEP8</td><td>[delete_policy](#deletepolicy)</td></tr></table> | Delete Image Assessment Policy by policy UUID |
-| <table><tr><td colspan='2'>__[UpdatePolicies](#updatepolicies)__</td></tr><tr><td>PEP8</td><td>[update_policies](#updatepolicies)</td></tr></table> | Update Image Assessment Policy entities |
-| <table><tr><td colspan='2'>__[ReadPolicyExclusions](#readpolicyexclusions)__</td></tr><tr><td>PEP8</td><td>[read_policy_exclusions](#readpolicyexclusions)</td></tr></table> | Retrieve Image Assessment Policy Exclusion entities |
-| <table><tr><td colspan='2'>__[UpdatePolicyExclusions](#updatepolicyexclusions)__</td></tr><tr><td>PEP8</td><td>[update_policy_exclusions](#updatepolicyexclusions)</td></tr></table> | Update Image Assessment Policy Exclusion entities |
-| <table><tr><td colspan='2'>__[ReadPolicyGroups](#readpolicygroups)__</td></tr><tr><td>PEP8</td><td>[read_policy_groups](#readpolicygroups)</td></tr></table> | Retrieve Image Assessment Policy Group entities |
-| <table><tr><td colspan='2'>__[CreatePolicyGroups](#createpolicygroups)__</td></tr><tr><td>PEP8</td><td>[create_policy_groups](#createpolicygroups)</td></tr></table> | Create Image Assessment Policy Group entities |
-| <table><tr><td colspan='2'>__[DeletePolicyGroup](#deletepolicygroup)__</td></tr><tr><td>PEP8</td><td>[delete_policy_group](#deletepolicygroup)</td></tr></table> | Delete Image Assessment Policy Group entities |
-| <table><tr><td colspan='2'>__[UpdatePolicyGroups](#updatepolicygroups)__</td></tr><tr><td>PEP8</td><td>[update_policy_groups](#updatepolicygroups)</td></tr></table> | Update Image Assessment Policy Group entities |
-| <table><tr><td colspan='2'>__[UpdatePolicyPrecedence](#updatepolicyprecedence)__</td></tr><tr><td>PEP8</td><td>[update_policy_precedence](#updatepolicyprecedence)</td></tr></table> | Update Image Assessment Policy precedence |
+| <table><tr><td colspan='2'>__[ReadPolicies](#readpolicies)__</td></tr><tr><td>PEP 8</td><td>[read_policies](#readpolicies)</td></tr></table> | Get all Image Assessment policies |
+| <table><tr><td colspan='2'>__[CreatePolicies](#createpolicies)__</td></tr><tr><td>PEP 8</td><td>[create_policies](#createpolicies)</td></tr></table> | Create Image Assessment policies |
+| <table><tr><td colspan='2'>__[DeletePolicy](#deletepolicy)__</td></tr><tr><td>PEP 8</td><td>[delete_policy](#deletepolicy)</td></tr></table> | Delete Image Assessment Policy by policy UUID |
+| <table><tr><td colspan='2'>__[UpdatePolicies](#updatepolicies)__</td></tr><tr><td>PEP 8</td><td>[update_policies](#updatepolicies)</td></tr></table> | Update Image Assessment Policy entities |
+| <table><tr><td colspan='2'>__[ReadPolicyExclusions](#readpolicyexclusions)__</td></tr><tr><td>PEP 8</td><td>[read_policy_exclusions](#readpolicyexclusions)</td></tr></table> | Retrieve Image Assessment Policy Exclusion entities |
+| <table><tr><td colspan='2'>__[UpdatePolicyExclusions](#updatepolicyexclusions)__</td></tr><tr><td>PEP 8</td><td>[update_policy_exclusions](#updatepolicyexclusions)</td></tr></table> | Update Image Assessment Policy Exclusion entities |
+| <table><tr><td colspan='2'>__[ReadPolicyGroups](#readpolicygroups)__</td></tr><tr><td>PEP 8</td><td>[read_policy_groups](#readpolicygroups)</td></tr></table> | Retrieve Image Assessment Policy Group entities |
+| <table><tr><td colspan='2'>__[CreatePolicyGroups](#createpolicygroups)__</td></tr><tr><td>PEP 8</td><td>[create_policy_groups](#createpolicygroups)</td></tr></table> | Create Image Assessment Policy Group entities |
+| <table><tr><td colspan='2'>__[DeletePolicyGroup](#deletepolicygroup)__</td></tr><tr><td>PEP 8</td><td>[delete_policy_group](#deletepolicygroup)</td></tr></table> | Delete Image Assessment Policy Group entities |
+| <table><tr><td colspan='2'>__[UpdatePolicyGroups](#updatepolicygroups)__</td></tr><tr><td>PEP 8</td><td>[update_policy_groups](#updatepolicygroups)</td></tr></table> | Update Image Assessment Policy Group entities |
+| <table><tr><td colspan='2'>__[UpdatePolicyPrecedence](#updatepolicyprecedence)__</td></tr><tr><td>PEP 8</td><td>[update_policy_precedence](#updatepolicyprecedence)</td></tr></table> | Update Image Assessment Policy precedence |
 
 #### Passing credentials
 > **WARNING**
@@ -94,6 +94,8 @@ response = falcon.command("ReadPolicies")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreatePolicies
 Create Image Assessment policies.
@@ -171,6 +173,8 @@ response = falcon.command("CreatePolicies", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeletePolicy
 Delete Image Assessment Policy by policy UUID.
 
@@ -240,6 +244,8 @@ response = falcon.command("DeletePolicy", id="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdatePolicies
 Update Image Assessment Policy entities.
@@ -367,6 +373,8 @@ response = falcon.command("UpdatePolicies",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadPolicyExclusions
 Retrieve Image Assessment Policy Exclusion entities.
 
@@ -433,6 +441,8 @@ response = falcon.command("ReadPolicyExclusions")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdatePolicyExclusions
 Update Image Assessment Policy Exclusion entities.
@@ -546,6 +556,8 @@ response = falcon.command("UpdatePolicyExclusions", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ReadPolicyGroups
 Retrieve Image Assessment Policy Group entities.
 
@@ -612,6 +624,8 @@ response = falcon.command("ReadPolicyGroups")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreatePolicyGroups
 Create Image Assessment Policy Group entities.
@@ -712,6 +726,8 @@ response = falcon.command("CreatePolicyGroups", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### DeletePolicyGroup
 Delete Image Assessment Policy Group entities
 
@@ -781,6 +797,8 @@ response = falcon.command("DeletePolicyGroup", id="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdatePolicyGroups
 Update Image Assessment Policy Group entities
@@ -882,6 +900,8 @@ response = falcon.command("UpdatePolicyGroups", id="string", body=body_payload)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### UpdatePolicyPrecedence
 Update Image Assessment Policy precedence
