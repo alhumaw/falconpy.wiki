@@ -10,9 +10,9 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetIndicatorAggregates](#getindicatoraggregates)__</td></tr><tr><td>PEP8</td><td>[aggregate_indicators](#getindicatoraggregates)</td></tr></table> | Get indicator aggregates as specified via json in request body. |
-| <table><tr><td colspan='2'>__[LookupIndicators](#lookupindicators)__</td></tr><tr><td>PEP8</td><td>[lookup_indicators](#lookupindicators)</td></tr></table> | Get indicators based on their value. |
-| <table><tr><td colspan='2'>__[SearchIndicators](#searchindicators)__</td></tr><tr><td>PEP8</td><td>[search](#searchindicators)</td></tr></table> | Search indicators based on FQL filter. |
+| <table><tr><td colspan='2'>__[GetIndicatorAggregates](#getindicatoraggregates)__</td></tr><tr><td>PEP 8</td><td>[aggregate_indicators](#getindicatoraggregates)</td></tr></table> | Get indicator aggregates as specified via json in request body. |
+| <table><tr><td colspan='2'>__[LookupIndicators](#lookupindicators)__</td></tr><tr><td>PEP 8</td><td>[lookup_indicators](#lookupindicators)</td></tr></table> | Get indicators based on their value. |
+| <table><tr><td colspan='2'>__[SearchIndicators](#searchindicators)__</td></tr><tr><td>PEP 8</td><td>[search](#searchindicators)</td></tr></table> | Search indicators based on FQL filter. |
 
 #### Passing credentials
 > **WARNING**
@@ -71,6 +71,7 @@ Get indicator aggregates as specified via json in request body.
 ```python
 from falconpy import IntelligenceIndicatorGraph
 
+# Do not hardcode API credentials!
 falcon = IntelligenceIndicatorGraph(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -115,6 +116,7 @@ print(response)
 ```python
 from falconpy import IntelligenceIndicatorGraph
 
+# Do not hardcode API credentials!
 falcon = IntelligenceIndicatorGraph(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -159,6 +161,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -207,6 +210,8 @@ response = falcon.command("GetIndicatorAggregates", body=body_payload)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### LookupIndicators
 Get indicators based on their value.
 
@@ -237,6 +242,7 @@ Get indicators based on their value.
 ```python
 from falconpy import IntelligenceIndicatorGraph
 
+# Do not hardcode API credentials!
 falcon = IntelligenceIndicatorGraph(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                    )
@@ -249,6 +255,7 @@ print(response)
 ```python
 from falconpy import IntelligenceIndicatorGraph
 
+# Do not hardcode API credentials!
 falcon = IntelligenceIndicatorGraph(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                    )
@@ -261,6 +268,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -272,6 +280,8 @@ body_payload = {
 response = falcon.command("LookupIndicators", body=body_payload)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### SearchIndicators
 Search indicators based on FQL filter.
@@ -308,6 +318,7 @@ Search indicators based on FQL filter.
 ```python
 from falconpy import IntelligenceIndicatorGraph
 
+# Do not hardcode API credentials!
 falcon = IntelligenceIndicatorGraph(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -327,6 +338,7 @@ print(response)
 ```python
 from falconpy import IntelligenceIndicatorGraph
 
+# Do not hardcode API credentials!
 falcon = IntelligenceIndicatorGraph(client_id=CLIENT_ID,
                                     client_secret=CLIENT_SECRET
                                     )
@@ -349,6 +361,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
