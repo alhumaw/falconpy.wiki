@@ -13,19 +13,19 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[combined_applications](#combined_applications)__</td></tr><tr><td>PEP8</td><td>[query_combined_applications](#combined_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on applications which match the filter criteria. |
-| <table><tr><td colspan='2'>__[combined_hosts](#combined_hosts)__</td></tr><tr><td>PEP8</td><td>[query_combined_hosts](#combined_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on assets which match the filter criteria. |
-| <table><tr><td colspan='2'>__[get_accounts](#get_accounts)__</td></tr><tr><td>PEP8</td><td>[get_accounts](#get_accounts)</td></tr></table> | Get details on accounts by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[get_applications](#get_applications)__</td></tr><tr><td>PEP8</td><td>[get_applications](#get_applications)</td></tr></table> | Get details on applications by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[get_hosts](#get_hosts)__</td></tr><tr><td>PEP8</td><td>[get_hosts](#get_hosts)</td></tr></table> | Get details on assets by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[get_iot_hosts](#get_iot_hosts)__</td></tr><tr><td>PEP8</td><td>[get_iot_hosts](#get_iot_hosts)</td></tr></table> | Get details on IoT assets by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[get_logins](#get_logins)__</td></tr><tr><td>PEP8</td><td>[get_logins](#get_logins)</td></tr></table> | Get details on logins by providing one or more IDs. |
-| <table><tr><td colspan='2'>__[query_accounts](#query_accounts)__</td></tr><tr><td>PEP8</td><td>[query_accounts](#query_accounts)</td></tr></table> | Search for accounts in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_applications](#query_applications)__</td></tr><tr><td>PEP8</td><td>[query_applications](#query_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of application IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_hosts](#query_hosts)__</td></tr><tr><td>PEP8</td><td>[query_hosts](#query_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_iot_hosts](#query_iot_hosts)__</td></tr><tr><td>PEP8</td><td>[query_iot_hosts](#query_iot_hosts)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_iot_hostsV2](#query_iot_hostsv2)__</td></tr><tr><td>PEP8</td><td>[query_iot_hosts_v2](#query_iot_hostsv2)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
-| <table><tr><td colspan='2'>__[query_logins](#query_logins)__</td></tr><tr><td>PEP8</td><td>[query_logins](#query_logins)</td></tr></table> | Search for logins in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[combined_applications](#combined_applications)__</td></tr><tr><td>PEP 8</td><td>[query_combined_applications](#combined_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on applications which match the filter criteria. |
+| <table><tr><td colspan='2'>__[combined_hosts](#combined_hosts)__</td></tr><tr><td>PEP 8</td><td>[query_combined_hosts](#combined_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns details on assets which match the filter criteria. |
+| <table><tr><td colspan='2'>__[get_accounts](#get_accounts)__</td></tr><tr><td>PEP 8</td><td>[get_accounts](#get_accounts)</td></tr></table> | Get details on accounts by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[get_applications](#get_applications)__</td></tr><tr><td>PEP 8</td><td>[get_applications](#get_applications)</td></tr></table> | Get details on applications by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[get_hosts](#get_hosts)__</td></tr><tr><td>PEP 8</td><td>[get_hosts](#get_hosts)</td></tr></table> | Get details on assets by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[get_iot_hosts](#get_iot_hosts)__</td></tr><tr><td>PEP 8</td><td>[get_iot_hosts](#get_iot_hosts)</td></tr></table> | Get details on IoT assets by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[get_logins](#get_logins)__</td></tr><tr><td>PEP 8</td><td>[get_logins](#get_logins)</td></tr></table> | Get details on logins by providing one or more IDs. |
+| <table><tr><td colspan='2'>__[query_accounts](#query_accounts)__</td></tr><tr><td>PEP 8</td><td>[query_accounts](#query_accounts)</td></tr></table> | Search for accounts in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_applications](#query_applications)__</td></tr><tr><td>PEP 8</td><td>[query_applications](#query_applications)</td></tr></table> | Search for applications in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of application IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_hosts](#query_hosts)__</td></tr><tr><td>PEP 8</td><td>[query_hosts](#query_hosts)</td></tr></table> | Search for assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_iot_hosts](#query_iot_hosts)__</td></tr><tr><td>PEP 8</td><td>[query_iot_hosts](#query_iot_hosts)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_iot_hostsV2](#query_iot_hostsv2)__</td></tr><tr><td>PEP 8</td><td>[query_iot_hosts_v2](#query_iot_hostsv2)</td></tr></table> | Search for IoT assets in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
+| <table><tr><td colspan='2'>__[query_logins](#query_logins)__</td></tr><tr><td>PEP 8</td><td>[query_logins](#query_logins)</td></tr></table> | Search for logins in your environment by providing a [FQL](Falcon-Query-Language) (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria. |
 
 #### Passing credentials
 > **WARNING**
@@ -169,6 +169,8 @@ response = falcon.command("combined_applications",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### combined_hosts
 Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns details on assets which match the filter criteria.
 
@@ -294,6 +296,8 @@ response = falcon.command("combined_hosts",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_accounts
 Get details on assets by providing one or more IDs.
 
@@ -352,6 +356,8 @@ response = falcon.command("get_accounts", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_applications
 Get details on applications by providing one or more IDs.
@@ -412,6 +418,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_hosts
 Get details on assets by providing one or more IDs.
 
@@ -470,6 +478,8 @@ response = falcon.command("get_hosts", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_iot_hosts
 Get details on assets by providing one or more IDs.
@@ -530,6 +540,8 @@ response = falcon.command("get_iot_hosts", ids=id_list)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_logins
 Get details on assets by providing one or more IDs.
 
@@ -588,6 +600,8 @@ response = falcon.command("get_logins", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_accounts
 Search for accounts in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
@@ -677,6 +691,8 @@ response = falcon.command("query_accounts",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_applications
 Search for applications in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of application IDs which match the filter criteria.
@@ -790,6 +806,8 @@ response = falcon.command("query_applications",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### query_hosts
 Search for assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
 
@@ -885,6 +903,8 @@ response = falcon.command("query_hosts",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_iot_hosts
 Search for IoT assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
@@ -989,6 +1009,8 @@ response = falcon.command("query_iot_hosts",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### query_logins
 Search for accounts in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
 
@@ -1080,6 +1102,7 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_iot_hostsV2
 Search for IoT assets in your environment by providing an FQL (Falcon Query Language) filter and paging details. Returns a set of asset IDs which match the filter criteria.
