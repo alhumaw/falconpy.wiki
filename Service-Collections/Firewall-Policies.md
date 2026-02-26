@@ -119,6 +119,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryCombinedFirewallPolicies
 Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policies which match the filter criteria
 
@@ -204,6 +206,8 @@ response = falcon.command("queryCombinedFirewallPolicies",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### performFirewallPoliciesAction
 Perform the specified action on the Firewall Policies specified in the request
@@ -305,6 +309,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### setFirewallPoliciesPrecedence
 Sets the precedence of Firewall Policies based on the order of IDs specified in the request. The first ID specified will have the highest precedence and the last ID specified will have the lowest. You must specify all non-Default Policies for a platform when updating precedence
 
@@ -386,6 +392,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### getFirewallPolicies
 Retrieve a set of Firewall Policies by specifying their IDs
 
@@ -461,6 +469,8 @@ response = falcon.command("getFirewallPolicies", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### createFirewallPolicies
 Create Firewall Policies by specifying details about the policy to create
@@ -553,6 +563,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteFirewallPolicies
 Delete a set of Firewall Policies by specifying their IDs
 
@@ -627,6 +639,8 @@ response = falcon.command("deleteFirewallPolicies", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateFirewallPolicies
 Update Firewall Policies by specifying the ID of the policy and details to update
@@ -719,6 +733,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### queryFirewallPolicyMembers
 Search for members of a Firewall Policy in your environment by providing a FQL filter and paging details. Returns a set of Agent IDs which match the filter criteria
 
@@ -808,6 +824,8 @@ response = falcon.command("queryFirewallPolicyMembers",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryFirewallPolicies
 Search for Firewall Policies in your environment by providing a FQL filter and paging details. Returns a set of Firewall Policy IDs which match the filter criteria
