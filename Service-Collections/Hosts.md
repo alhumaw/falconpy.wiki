@@ -659,7 +659,7 @@ Performs the specified action on the provided prevention policy IDs.
 ##### Service class example (PEP8 syntax)
 
 ```python
-from falconpy.hosts import Hosts
+from falconpy import Hosts
 
 falcon = Hosts(client_id=CLIENT_ID,
                client_secret=CLIENT_SECRET
