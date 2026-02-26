@@ -118,6 +118,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_platformsMixin0
 Get platforms by ID.
 
@@ -194,6 +196,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_rule_groupsMixin0
 Get rule groups by ID.
 
@@ -269,6 +273,8 @@ response = falcon.command("get_rule_groupsMixin0", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### create_rule_groupMixin0
 Create a rule group for a platform with a name and an optional description. Returns the rule group.
@@ -359,6 +365,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### delete_rule_groupsMixin0
 Delete rule groups by ID.
 
@@ -435,6 +443,8 @@ response = falcon.command("delete_rule_groupsMixin0", comment="string", ids=id_l
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### update_rule_groupMixin0
 Update a rule group. The following properties can be modified: name, description, enabled.
@@ -534,6 +544,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_rule_types
 Get rule types by ID.
 
@@ -609,6 +621,8 @@ response = falcon.command("get_rule_types", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### get_rules_get
 Get rules by ID and optionally version in the following format: `ID[:version]`.
@@ -691,6 +705,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### get_rulesMixin0
 Get rules by ID and optionally version in the following format: `ID[:version]`. The max number of IDs is constrained by URL size.
 
@@ -766,6 +782,8 @@ response = falcon.command("get_rulesMixin0", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### create_rule
 Create a rule within a rule group. Returns the rule.
@@ -914,6 +932,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### delete_rules
 Delete rules from a rule group by ID.
 
@@ -995,6 +1015,8 @@ response = falcon.command("delete_rules",
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### update_rules
 Update rules within a rule group. Return the updated rules.
@@ -1160,6 +1182,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### update_rules_v2
 Update name, description, enabled or field_values for individual rules within a rule group. The v1 flavor of this call requires the caller to specify the complete state for all the rules in the rule group, instead the v2 flavor will accept the subset of rules in the rule group and apply the attribute updates to the subset of rules in the rule group. Returns the updated rules.
 
@@ -1224,11 +1248,11 @@ rule_update = {
     "rulegroup_version": integer
 }
 
-response = falcon.update_rules(comment="string",
-                               rule_updates=rule_update,
-                               rulegroup_id="string",
-                               rulegroup_version=integer
-                               )
+response = falcon.update_rules_v2(comment="string",
+                                  rule_updates=rule_update,
+                                  rulegroup_id="string",
+                                  rulegroup_version=integer
+                                  )
 print(response)
 ```
 
@@ -1267,11 +1291,11 @@ rule_update = {
     "rulegroup_version": integer
 }
 
-response = falcon.update_rules(comment="string",
-                               rule_updates=rule_update,
-                               rulegroup_id="string",
-                               rulegroup_version=integer
-                               )
+response = falcon.update_rules_v2(comment="string",
+                                  rule_updates=rule_update,
+                                  rulegroup_id="string",
+                                  rulegroup_version=integer
+                                  )
 print(response)
 ```
 
@@ -1317,10 +1341,12 @@ BODY = {
     "rulegroup_version": integer
 }
 
-response = falcon.command("update_rules", body=BODY)
+response = falcon.command("update_rules_v2", body=BODY)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### validate
 Validates field values and checks for matches if a test string is provided.
@@ -1433,6 +1459,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### query_patterns
 Get all pattern severity IDs.
 
@@ -1504,6 +1532,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### query_platformsMixin0
 Get all platform IDs.
 
@@ -1574,6 +1604,8 @@ response = falcon.command("query_platformsMixin0", offset=integer, limit=integer
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_rule_groups_full
 Find all rule groups matching the query with optional filter.
@@ -1665,6 +1697,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### query_rule_groupsMixin0
 Finds all rule group IDs matching the query with optional filter.
 
@@ -1755,6 +1789,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### query_rule_types
 Get all rule type IDs.
 
@@ -1825,6 +1861,8 @@ response = falcon.command("query_rule_types", offset=integer, limit=integer)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### query_rulesMixin0
 Finds all rule IDs matching the query with optional filter.
