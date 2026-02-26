@@ -100,6 +100,8 @@ print(response)
 
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### createMLExclusionsV1
 Create the ML exclusions
 
@@ -193,6 +195,8 @@ response = falcon.command("createMLExclusionsV1", body=BODY)
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### deleteMLExclusionsV1
 Delete the ML exclusions by id
 
@@ -269,6 +273,8 @@ response = falcon.command("deleteMLExclusionsV1", comment="string", ids=id_list)
 print(response)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### updateMLExclusionsV1
 Update the ML exclusions
@@ -360,6 +366,8 @@ BODY = {
 response = falcon.command("updateMLExclusionsV1", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queryMLExclusionsV1
 Search for ML exclusions.
