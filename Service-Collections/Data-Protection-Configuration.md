@@ -87,6 +87,7 @@ Gets the classifications that match the provided ids
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -100,6 +101,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -113,6 +115,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -122,6 +125,8 @@ response = falcon.command("entities_classification_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_classification_post_v2
 Create classifications
@@ -155,6 +160,7 @@ Create classifications
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -199,6 +205,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -243,6 +250,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -304,6 +312,8 @@ response = falcon.command("entities_classification_post_v2",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### entities_classification_patch_v2
 Update classifications
 
@@ -313,7 +323,7 @@ Update classifications
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PATCH](https://img.shields.io/badge/-PATCH-yellow) | `/data-protection/entities/classifications/v2`|
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/data-protection/entities/classifications/v2`|
 
 #### Required Scope
 ![data-protection:write](https://img.shields.io/badge/Data_Protection-WRITE-orange?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -325,7 +335,7 @@ Update classifications
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _dictionary_ | Full body payload in JSON format. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
 | __classification_properties__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | The properties of the new classification. |
 | __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the new classification. |
 
@@ -336,6 +346,7 @@ Update classifications
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -381,6 +392,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -425,6 +437,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -485,6 +498,8 @@ response = falcon.command("entities_classification_patch_v2",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### entities_classification_delete_v2
 Deletes classifications that match the provided ids
 
@@ -516,6 +531,7 @@ Deletes classifications that match the provided ids
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -529,6 +545,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -542,6 +559,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -552,6 +570,7 @@ response = falcon.command("entities_classification_delete_v2",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_cloud_application_get
 Get a particular cloud-application
@@ -584,6 +603,7 @@ Get a particular cloud-application
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -597,6 +617,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -610,6 +631,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -620,6 +642,7 @@ response = falcon.command("entities_cloud_application_get",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_cloud_application_create
 Persist the given cloud application for the provided entity instance
@@ -654,6 +677,7 @@ Persist the given cloud application for the provided entity instance
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -675,6 +699,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -696,6 +721,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -716,6 +742,8 @@ response = falcon.command("entities_cloud_application_create",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_cloud_application_patch
 Update a cloud application.
@@ -752,6 +780,7 @@ Update a cloud application.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -774,6 +803,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -796,6 +826,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -817,6 +848,8 @@ response = falcon.command("entities_cloud_application_patch",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_cloud_application_delete
 Delete cloud application.
@@ -849,6 +882,7 @@ Delete cloud application.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -865,6 +899,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -881,6 +916,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -891,6 +927,8 @@ response = falcon.command("entities_cloud_application_delete", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_content_pattern_get
 Get a particular content-pattern(s).
@@ -923,6 +961,7 @@ Get a particular content-pattern(s).
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -936,6 +975,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -949,6 +989,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -958,6 +999,8 @@ response = falcon.command("entities_content_pattern_get",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_content_pattern_create
 Persist the given content pattern for the provided entity instance.
@@ -996,6 +1039,7 @@ Persist the given content pattern for the provided entity instance.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1018,6 +1062,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1040,6 +1085,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1059,6 +1105,8 @@ BODY = {
 response = falcon.command("entities_content_pattern_create", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_content_pattern_patch
 Update a content pattern.
@@ -1099,6 +1147,7 @@ Update a content pattern.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1122,6 +1171,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1145,6 +1195,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1167,6 +1218,8 @@ response = falcon.command("entities_content_pattern_patch",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_content_pattern_delete
 Delete content pattern.
@@ -1199,6 +1252,7 @@ Delete content pattern.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1215,6 +1269,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1231,6 +1286,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1241,6 +1297,8 @@ response = falcon.command("entities_content_pattern_delete", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_policy_precedence_post_v1
 Update Policy Precedence.
@@ -1326,6 +1384,8 @@ response = falcon.command("entities_policy_precedence_post_v1",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### entities_enterprise_account_get
 Get a particular enterprise-account(s).
 
@@ -1357,6 +1417,7 @@ Get a particular enterprise-account(s).
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1370,6 +1431,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1383,6 +1445,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1392,6 +1455,8 @@ response = falcon.command("entities_enterprise_account_get",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_enterprise_account_create
 Persist the given enterprise account for the provided entity instance.
@@ -1427,6 +1492,7 @@ Persist the given enterprise account for the provided entity instance.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1447,6 +1513,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1467,6 +1534,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1484,6 +1552,8 @@ BODY = {
 response = falcon.command("entities_enterprise_account_create", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_enterprise_account_patch
 Update a enterprise account.
@@ -1521,6 +1591,7 @@ Update a enterprise account.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1542,6 +1613,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1563,6 +1635,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1584,6 +1657,8 @@ response = falcon.command("entities_enterprise_account_patch",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_enterprise_account_delete
 Delete enterprise account.
@@ -1616,6 +1691,7 @@ Delete enterprise account.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1632,6 +1708,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1648,6 +1725,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1658,6 +1736,8 @@ response = falcon.command("entities_enterprise_account_delete", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_file_type_get
 Get a particular file-type.
@@ -1690,6 +1770,7 @@ Get a particular file-type.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1703,6 +1784,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1716,6 +1798,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1725,6 +1808,8 @@ response = falcon.command("entities_file_type_get",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_sensitivity_label_get_v2
 Get sensitivity label matching the IDs (V2).
@@ -1757,6 +1842,7 @@ Get sensitivity label matching the IDs (V2).
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1770,6 +1856,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1783,6 +1870,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1792,6 +1880,8 @@ response = falcon.command("entities_sensitivity_label_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_sensitivity_label_create_v2
 Create new sensitivity label (V2).
@@ -1830,6 +1920,7 @@ Create new sensitivity label (V2).
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1850,6 +1941,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1870,6 +1962,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1887,6 +1980,8 @@ BODY = {
 response = falcon.command("entities_sensitivity_label_create_v2", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_sensitivity_label_delete_v2
 Delete sensitivity labels matching the IDs (V2).
@@ -1919,6 +2014,7 @@ Delete sensitivity labels matching the IDs (V2).
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1935,6 +2031,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -1951,6 +2048,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -1961,6 +2059,8 @@ response = falcon.command("entities_sensitivity_label_delete_v2", ids=id_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_policy_get_v2
 Get policies that match the provided ids.
@@ -1993,6 +2093,7 @@ Get policies that match the provided ids.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2006,6 +2107,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2019,6 +2121,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2028,6 +2131,8 @@ response = falcon.command("entities_policy_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_policy_post_v2
 Create policies.
@@ -2065,6 +2170,7 @@ Create policies.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2124,6 +2230,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2147,6 +2254,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2173,6 +2281,8 @@ response = falcon.command("entities_policy_post_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_policy_patch_v2
 Update policies.
@@ -2210,6 +2320,7 @@ Update policies.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2242,6 +2353,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2265,6 +2377,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2291,6 +2404,8 @@ response = falcon.command("entities_policy_patch_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_policy_delete_v2
 Delete policies that match the provided ids.
@@ -2324,6 +2439,7 @@ Delete policies that match the provided ids.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2340,6 +2456,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2356,6 +2473,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2368,6 +2486,8 @@ response = falcon.command("entities_policy_delete_v2",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_web_location_get_v2
 Get web-location entities matching the provided ID(s).
@@ -2400,6 +2520,7 @@ Get web-location entities matching the provided ID(s).
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2413,6 +2534,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2426,6 +2548,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2435,6 +2558,8 @@ response = falcon.command("entities_web_location_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_web_location_create_v2
 Persist the given web-locations.
@@ -2474,6 +2599,7 @@ Persist the given web-locations.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2495,6 +2621,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2516,6 +2643,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2538,6 +2666,8 @@ BODY = {
 response = falcon.command("entities_web_location_create_v2", body=BODY)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_web_location_patch_v2
 Update a web-location.
@@ -2579,6 +2709,7 @@ Update a web-location.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2601,6 +2732,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2623,6 +2755,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2648,6 +2781,8 @@ response = falcon.command("entities_web_location_patch_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### entities_web_location_delete_v2
 Delete web-location.
@@ -2680,6 +2815,7 @@ Delete web-location.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2696,6 +2832,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2712,6 +2849,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2721,6 +2859,8 @@ id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 response = falcon.command("entities_web_location_delete_v2", ids=id_list)
 
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_classification_get_v2
 Search for classifications that match the provided criteria.
@@ -2756,6 +2896,7 @@ Search for classifications that match the provided criteria.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2773,6 +2914,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2790,6 +2932,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2802,6 +2945,8 @@ response = falcon.command("queries_classification_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_cloud_application_get_v2
 Get all cloud-application IDs matching the query with filter.
@@ -2837,6 +2982,7 @@ Get all cloud-application IDs matching the query with filter.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2854,6 +3000,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2871,6 +3018,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2883,6 +3031,8 @@ response = falcon.command("queries_cloud_application_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_content_pattern_get_v2
 Get all content-pattern IDs matching the query with filter.
@@ -2918,6 +3068,7 @@ Get all content-pattern IDs matching the query with filter.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2934,6 +3085,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -2950,6 +3102,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -2961,6 +3114,8 @@ response = falcon.command("queries_content_pattern_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_enterprise_account_get_v2
 Get all enterprise-account IDs matching the query with filter.
@@ -2996,6 +3151,7 @@ Get all enterprise-account IDs matching the query with filter.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3012,6 +3168,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3028,6 +3185,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3039,6 +3197,8 @@ response = falcon.command("queries_enterprise_account_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_file_type_get_v2
 Get all file-type IDs matching the query with filter.
@@ -3074,6 +3234,7 @@ Get all file-type IDs matching the query with filter.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3090,6 +3251,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3106,6 +3268,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3117,6 +3280,8 @@ response = falcon.command("queries_file_type_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_sensitivity_label_get_v2
 Get all sensitivity label IDs matching the query with filter.
@@ -3152,6 +3317,7 @@ Get all sensitivity label IDs matching the query with filter.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3168,6 +3334,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3184,6 +3351,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3195,6 +3363,8 @@ response = falcon.command("queries_sensitivity_label_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_policy_get_v2
 Search for policies that match the provided criteria.
@@ -3231,6 +3401,7 @@ Search for policies that match the provided criteria.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3248,6 +3419,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3265,6 +3437,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -3277,6 +3450,8 @@ response = falcon.command("queries_policy_get_v2",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### queries_web_location_get_v2
 Get web-location IDs matching the query with filter.
@@ -3312,6 +3487,7 @@ Get web-location IDs matching the query with filter.
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3329,6 +3505,7 @@ print(response)
 ```python
 from falconpy import DataProtectionConfiguration
 
+# Do not hardcode API credentials!
 falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
@@ -3346,6 +3523,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
