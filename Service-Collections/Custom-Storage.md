@@ -10,24 +10,24 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[ListCollections](#listcollections)__</td></tr><tr><td>PEP8</td><td>[list_collections](#listcollections)</td></tr></table> | List available collection names in alphabetical order. |
-| <table><tr><td colspan='2'>__[DescribeCollections](#describecollections)__</td></tr><tr><td>PEP8</td><td>[describe_collections](#describecollections)</td></tr></table> | Fetch metadata about one or more existing collections. |
-| <table><tr><td colspan='2'>__[DescribeCollection](#describecollection)__</td></tr><tr><td>PEP8</td><td>[describe_collection](#describecollection)</td></tr></table> | Fetch metadata about an existing collection. |
-| <table><tr><td colspan='2'>__[ListObjects](#listobjects)__</td></tr><tr><td>PEP8</td><td>[list](#listobjects)</td></tr></table> | List the object keys in the specified collection in alphabetical order. |
-| <table><tr><td colspan='2'>__[SearchObjects](#searchobjects)__</td></tr><tr><td>PEP8</td><td>[search](#searchobjects)</td></tr></table> | Search for objects that match the specified filter criteria (returns metadata, not actual objects). |
-| <table><tr><td colspan='2'>__[GetObject](#getobject)__</td></tr><tr><td>PEP8</td><td>[get](#getobject)</td></tr></table> | Get the bytes for the specified object. |
-| <table><tr><td colspan='2'>__[PutObject](#putobject)__</td></tr><tr><td>PEP8</td><td>[upload](#putobject)</td></tr></table> | Put the specified new object at the given key or overwrite an existing object at the given key. |
-| <table><tr><td colspan='2'>__[DeleteObject](#deleteobject)__</td></tr><tr><td>PEP8</td><td>[delete](#deleteobject)</td></tr></table> | Delete the specified object. |
-| <table><tr><td colspan='2'>__[GetObjectMetadata](#getobjectmetadata)__</td></tr><tr><td>PEP8</td><td>[metadata](#getobjectmetadata)</td></tr></table> | Get the metadata for the specified object. |
-| <table><tr><td colspan='2'>__[ListSchemas](#listschemas)__</td></tr><tr><td>PEP8</td><td>[list_schemas](#listschemas)</td></tr></table> | Get the list of schemas for the requested collection in reverse version order (latest first). |
-| <table><tr><td colspan='2'>__[GetSchema](#getschema)__</td></tr><tr><td>PEP8</td><td>[get_schema](#getschema)</td></tr></table> | Get the bytes of the specified schema of the requested collection. |
-| <table><tr><td colspan='2'>__[GetSchemaMetadata](#getschemametadata)__</td></tr><tr><td>PEP8</td><td>[schema_metadata](#getschemametadata)</td></tr></table> | Get the metadata for the specified schema of the requested collection. |
-| <table><tr><td colspan='2'>__[ListObjectsByVersion](#listobjectsbyversion)__</td></tr><tr><td>PEP8</td><td>[list_by_version](#listobjectsbyversion)</td></tr></table> | List the object keys in the specified collection in alphabetical order. |
-| <table><tr><td colspan='2'>__[SearchObjectsByVersion](#searchobjectsbyversion)__</td></tr><tr><td>PEP8</td><td>[search_by_version](#searchobjectsbyversion)</td></tr></table> | Search for objects that match the specified filter criteria (returns metadata, not actual objects). |
-| <table><tr><td colspan='2'>__[GetVersionedObject](#getversionedobject)__</td></tr><tr><td>PEP8</td><td>[get_version](#getversionedobject)</td></tr></table> | Get the bytes for the specified object. |
-| <table><tr><td colspan='2'>__[PutObjectByVersion](#putobjectbyversion)__</td></tr><tr><td>PEP8</td><td>[upload_version](#putobjectbyversion)</td></tr></table> | Put the specified new object at the given key or overwrite an existing object at the given key. |
-| <table><tr><td colspan='2'>__[DeleteVersionedObject](#deleteversionedobject)__</td></tr><tr><td>PEP8</td><td>[delete_version](#deleteversionedobject)</td></tr></table> | Delete the specified versioned object. |
-| <table><tr><td colspan='2'>__[GetVersionedObjectMetadata](#getversionedobjectmetadata)__</td></tr><tr><td>PEP8</td><td>[version_metadata](#getversionedobjectmetadata)</td></tr></table> | Get the metadata for the specified object. |
+| <table><tr><td colspan='2'>__[ListCollections](#listcollections)__</td></tr><tr><td>PEP 8</td><td>[list_collections](#listcollections)</td></tr></table> | List available collection names in alphabetical order. |
+| <table><tr><td colspan='2'>__[DescribeCollections](#describecollections)__</td></tr><tr><td>PEP 8</td><td>[describe_collections](#describecollections)</td></tr></table> | Fetch metadata about one or more existing collections. |
+| <table><tr><td colspan='2'>__[DescribeCollection](#describecollection)__</td></tr><tr><td>PEP 8</td><td>[describe_collection](#describecollection)</td></tr></table> | Fetch metadata about an existing collection. |
+| <table><tr><td colspan='2'>__[ListObjects](#listobjects)__</td></tr><tr><td>PEP 8</td><td>[list](#listobjects)</td></tr></table> | List the object keys in the specified collection in alphabetical order. |
+| <table><tr><td colspan='2'>__[SearchObjects](#searchobjects)__</td></tr><tr><td>PEP 8</td><td>[search](#searchobjects)</td></tr></table> | Search for objects that match the specified filter criteria (returns metadata, not actual objects). |
+| <table><tr><td colspan='2'>__[GetObject](#getobject)__</td></tr><tr><td>PEP 8</td><td>[get](#getobject)</td></tr></table> | Get the bytes for the specified object. |
+| <table><tr><td colspan='2'>__[PutObject](#putobject)__</td></tr><tr><td>PEP 8</td><td>[upload](#putobject)</td></tr></table> | Put the specified new object at the given key or overwrite an existing object at the given key. |
+| <table><tr><td colspan='2'>__[DeleteObject](#deleteobject)__</td></tr><tr><td>PEP 8</td><td>[delete](#deleteobject)</td></tr></table> | Delete the specified object. |
+| <table><tr><td colspan='2'>__[GetObjectMetadata](#getobjectmetadata)__</td></tr><tr><td>PEP 8</td><td>[metadata](#getobjectmetadata)</td></tr></table> | Get the metadata for the specified object. |
+| <table><tr><td colspan='2'>__[ListSchemas](#listschemas)__</td></tr><tr><td>PEP 8</td><td>[list_schemas](#listschemas)</td></tr></table> | Get the list of schemas for the requested collection in reverse version order (latest first). |
+| <table><tr><td colspan='2'>__[GetSchema](#getschema)__</td></tr><tr><td>PEP 8</td><td>[get_schema](#getschema)</td></tr></table> | Get the bytes of the specified schema of the requested collection. |
+| <table><tr><td colspan='2'>__[GetSchemaMetadata](#getschemametadata)__</td></tr><tr><td>PEP 8</td><td>[schema_metadata](#getschemametadata)</td></tr></table> | Get the metadata for the specified schema of the requested collection. |
+| <table><tr><td colspan='2'>__[ListObjectsByVersion](#listobjectsbyversion)__</td></tr><tr><td>PEP 8</td><td>[list_by_version](#listobjectsbyversion)</td></tr></table> | List the object keys in the specified collection in alphabetical order. |
+| <table><tr><td colspan='2'>__[SearchObjectsByVersion](#searchobjectsbyversion)__</td></tr><tr><td>PEP 8</td><td>[search_by_version](#searchobjectsbyversion)</td></tr></table> | Search for objects that match the specified filter criteria (returns metadata, not actual objects). |
+| <table><tr><td colspan='2'>__[GetVersionedObject](#getversionedobject)__</td></tr><tr><td>PEP 8</td><td>[get_version](#getversionedobject)</td></tr></table> | Get the bytes for the specified object. |
+| <table><tr><td colspan='2'>__[PutObjectByVersion](#putobjectbyversion)__</td></tr><tr><td>PEP 8</td><td>[upload_version](#putobjectbyversion)</td></tr></table> | Put the specified new object at the given key or overwrite an existing object at the given key. |
+| <table><tr><td colspan='2'>__[DeleteVersionedObject](#deleteversionedobject)__</td></tr><tr><td>PEP 8</td><td>[delete_version](#deleteversionedobject)</td></tr></table> | Delete the specified versioned object. |
+| <table><tr><td colspan='2'>__[GetVersionedObjectMetadata](#getversionedobjectmetadata)__</td></tr><tr><td>PEP 8</td><td>[version_metadata](#getversionedobjectmetadata)</td></tr></table> | Get the metadata for the specified object. |
 
 #### Passing credentials
 > **WARNING**
@@ -69,6 +69,7 @@ List available collection names in alphabetical order.
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -85,6 +86,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -101,6 +103,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -112,6 +115,8 @@ response = falcon.command("ListCollections",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### DescribeCollections
 Fetch metadata about one or more existing collections.
@@ -144,6 +149,7 @@ Fetch metadata about one or more existing collections.
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -159,6 +165,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -175,6 +182,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -185,6 +193,8 @@ response = falcon.command("DescribeCollections", names=name_list)
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### DescribeCollection
 Fetch metadata about an existing collection.
@@ -216,6 +226,7 @@ Fetch metadata about an existing collection.
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -230,6 +241,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -244,6 +256,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -252,6 +265,8 @@ response = falcon.command("DescribeCollection", collection_name="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ListObjects
 List the object keys in the specified collection in alphabetical order
@@ -336,6 +351,8 @@ response = falcon.command("ListObjects",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### SearchObjects
 Search for objects that match the specified filter criteria (returns metadata, not actual objects)
@@ -425,6 +442,8 @@ response = falcon.command("SearchObjects",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetObject
 Get the bytes for the specified object
 
@@ -493,6 +512,8 @@ with open("some_file.ext", "wb", encoding="utf-8") as save_file:
     save_file.write(falcon.command("GetObject", collection_name="string", object_key="string"))
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### PutObject
 Put the specified new object at the given key or overwrite an existing object at the given key
 
@@ -514,7 +535,7 @@ Put the specified new object at the given key or overwrite an existing object at
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The object to be uploaded in binary format. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | The object to be uploaded in binary format. |
 | __collection_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | The name of the collection. |
 | __dry_run__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | If false, run the operation as normal.  If true, validate that the request *would* succeed, but don't execute it. |
 | __object_key__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | The object key. |
@@ -581,6 +602,8 @@ with open("some_file.ext", "rb") as upload_file:
                               )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### DeleteObject
 Delete the specified object
@@ -658,6 +681,8 @@ response = falcon.command("DeleteObject",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetObjectMetadata
 Get the metadata for the specified object
 
@@ -726,6 +751,8 @@ response = falcon.command("GetObjectMetadata", collection_name="string", object_
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### ListSchemas
 Get the list of schemas for the requested collection in reverse version order (latest first).
 
@@ -760,6 +787,7 @@ Get the list of schemas for the requested collection in reverse version order (l
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -776,6 +804,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -792,6 +821,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -803,6 +833,8 @@ response = falcon.command("ListSchemas",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSchema
 Get the bytes of the specified schema of the requested collection.
@@ -835,6 +867,7 @@ Get the bytes of the specified schema of the requested collection.
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -849,6 +882,7 @@ with open(save_file, "wb") as file_output:
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -863,6 +897,7 @@ with open(save_file, "wb") as file_output:
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -871,6 +906,8 @@ save_file = "some_file.ext"
 with open(save_file, "wb") as file_output:
     file_output.write(falcon.command("GetSchema", collection_name="string", schema_version="string"))
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetSchemaMetadata
 Get the metadata for the specified schema of the requested collection.
@@ -903,6 +940,7 @@ Get the metadata for the specified schema of the requested collection.
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -917,6 +955,7 @@ print(response)
 ```python
 from falconpy import CustomStorage
 
+# Do not hardcode API credentials!
 falcon = CustomStorage(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
@@ -931,6 +970,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -939,6 +979,8 @@ response = falcon.command("GetSchemaMetadata", collection_name="string", schema_
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ListObjectsByVersion
 List the object keys in the specified collection in alphabetical order
@@ -1027,6 +1069,8 @@ response = falcon.command("ListObjectsByVersion",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### SearchObjectsByVersion
 Search for objects that match the specified filter criteria (returns metadata, not actual objects)
@@ -1120,6 +1164,8 @@ response = falcon.command("SearchObjectsByVersion",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### GetVersionedObject
 Get the bytes for the specified object
 
@@ -1199,6 +1245,8 @@ with open("some_file.ext", "wb", encoding="utf-8") as save_file:
                                    ))
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### PutObjectByVersion
 Put the specified new object at the given key or overwrite an existing object at the given key
 
@@ -1220,7 +1268,7 @@ Put the specified new object at the given key or overwrite an existing object at
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | body | _string_ | The object to be uploaded in binary format. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | The object to be uploaded in binary format. |
 | __collection_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | The name of the collection. |
 | __collection_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | The version of the collection. |
 | __dry_run__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | If false, run the operation as normal.  If true, validate that the request *would* succeed, but don't execute it. |
@@ -1291,6 +1339,8 @@ with open("some_file.ext", "rb") as upload_file:
                               )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### DeleteVersionedObject
 Delete the specified versioned object
@@ -1375,6 +1425,8 @@ response = falcon.command("DeleteVersionedObject",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetVersionedObjectMetadata
 Get the metadata for the specified object
