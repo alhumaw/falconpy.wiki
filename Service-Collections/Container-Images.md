@@ -10,19 +10,19 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[AggregateImageAssessmentHistory](#aggregateimageassessmenthistory)__</td></tr><tr><td>PEP8</td><td>[aggregate_assessment_history](#aggregateimageassessmenthistory)</td></tr></table> | Image assessment history |
-| <table><tr><td colspan='2'>__[AggregateImageCountByBaseOS](#aggregateimagecountbybaseos)__</td></tr><tr><td>PEP8</td><td>[aggregate_count_by_base_os](#aggregateimagecountbybaseos)</td></tr></table> | Aggregate count of images grouped by Base OS distribution |
-| <table><tr><td colspan='2'>__[AggregateImageCountByState](#aggregateimagecountbystate)__</td></tr><tr><td>PEP8</td><td>[aggregate_count_by_state](#aggregateimagecountbystate)</td></tr></table> | Aggregate count of images grouped by state |
-| <table><tr><td colspan='2'>__[AggregateImageCount](#aggregateimagecount)__</td></tr><tr><td>PEP8</td><td>[aggregate_count](#aggregateimagecount)</td></tr></table> | Aggregate count of images |
-| <table><tr><td colspan='2'>__[CombinedBaseImages](#combinedbaseimages)__</td></tr><tr><td>PEP8</td><td>[get_combined_base_images](#combinedbaseimages)</td></tr></table> | Retrieve base images identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Get image assessment results by providing an FQL filter and paging details |
-| <table><tr><td colspan='2'>__[CombinedImageByVulnerabilityCount](#combinedimagebyvulnerabilitycount)__</td></tr><tr><td>PEP8</td><td>[get_combined_images_by_vulnerability_count](#combinedimagebyvulnerabilitycount)</td></tr></table> | Retrieve top x images with the most vulnerabilities |
-| <table><tr><td colspan='2'>__[CombinedImageDetail](#combinedimagedetail)__</td></tr><tr><td>PEP8</td><td>[get_combined_detail](#combinedimagedetail)</td></tr></table> | Retrieve image entities identified by the provided filter criteria |
-| <table><tr><td colspan='2'>__[ReadCombinedImagesExport](#readcombinedimagesexport)__</td></tr><tr><td>PEP8</td><td>[read_combined_export](#readcombinedimagesexport)</td></tr></table> | Retrieve images with an option to expand aggregated vulnerabilities/detections |
-| <table><tr><td colspan='2'>__[CombinedImageIssuesSummary](#combinedimageissuessummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_issues_summary](#combinedimageissuessummary)</td></tr></table> | Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities |
-| <table><tr><td colspan='2'>__[CombinedImageVulnerabilitySummary](#combinedimagevulnerabilitysummary)__</td></tr><tr><td>PEP8</td><td>[get_combined_vulnerabilities_summary](#combinedimagevulnerabilitysummary)</td></tr></table> | aggregates information about vulnerabilities for an image |
-| <table><tr><td colspan='2'>__[CreateBaseImagesEntities](#createbaseimagesentities)__</td></tr><tr><td>PEP8</td><td>[create_base_images](#createbaseimagesentities)</td></tr></table> | Creates base images using the provided details |
-| <table><tr><td colspan='2'>__[DeleteBaseImages](#deletebaseimages)__</td></tr><tr><td>PEP8</td><td>[delete_base_images](#deletebaseimages)</td></tr></table> | Delete base images by base image UUID |
+| <table><tr><td colspan='2'>__[AggregateImageAssessmentHistory](#aggregateimageassessmenthistory)__</td></tr><tr><td>PEP 8</td><td>[aggregate_assessment_history](#aggregateimageassessmenthistory)</td></tr></table> | Image assessment history |
+| <table><tr><td colspan='2'>__[AggregateImageCountByBaseOS](#aggregateimagecountbybaseos)__</td></tr><tr><td>PEP 8</td><td>[aggregate_count_by_base_os](#aggregateimagecountbybaseos)</td></tr></table> | Aggregate count of images grouped by Base OS distribution |
+| <table><tr><td colspan='2'>__[AggregateImageCountByState](#aggregateimagecountbystate)__</td></tr><tr><td>PEP 8</td><td>[aggregate_count_by_state](#aggregateimagecountbystate)</td></tr></table> | Aggregate count of images grouped by state |
+| <table><tr><td colspan='2'>__[AggregateImageCount](#aggregateimagecount)__</td></tr><tr><td>PEP 8</td><td>[aggregate_count](#aggregateimagecount)</td></tr></table> | Aggregate count of images |
+| <table><tr><td colspan='2'>__[CombinedBaseImages](#combinedbaseimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_base_images](#combinedbaseimages)</td></tr></table> | Retrieve base images identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[GetCombinedImages](#getcombinedimages)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images](#getcombinedimages)</td></tr></table> | Get image assessment results by providing an FQL filter and paging details |
+| <table><tr><td colspan='2'>__[CombinedImageByVulnerabilityCount](#combinedimagebyvulnerabilitycount)__</td></tr><tr><td>PEP 8</td><td>[get_combined_images_by_vulnerability_count](#combinedimagebyvulnerabilitycount)</td></tr></table> | Retrieve top x images with the most vulnerabilities |
+| <table><tr><td colspan='2'>__[CombinedImageDetail](#combinedimagedetail)__</td></tr><tr><td>PEP 8</td><td>[get_combined_detail](#combinedimagedetail)</td></tr></table> | Retrieve image entities identified by the provided filter criteria |
+| <table><tr><td colspan='2'>__[ReadCombinedImagesExport](#readcombinedimagesexport)__</td></tr><tr><td>PEP 8</td><td>[read_combined_export](#readcombinedimagesexport)</td></tr></table> | Retrieve images with an option to expand aggregated vulnerabilities/detections |
+| <table><tr><td colspan='2'>__[CombinedImageIssuesSummary](#combinedimageissuessummary)__</td></tr><tr><td>PEP 8</td><td>[get_combined_issues_summary](#combinedimageissuessummary)</td></tr></table> | Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities |
+| <table><tr><td colspan='2'>__[CombinedImageVulnerabilitySummary](#combinedimagevulnerabilitysummary)__</td></tr><tr><td>PEP 8</td><td>[get_combined_vulnerabilities_summary](#combinedimagevulnerabilitysummary)</td></tr></table> | aggregates information about vulnerabilities for an image |
+| <table><tr><td colspan='2'>__[CreateBaseImagesEntities](#createbaseimagesentities)__</td></tr><tr><td>PEP 8</td><td>[create_base_images](#createbaseimagesentities)</td></tr></table> | Creates base images using the provided details |
+| <table><tr><td colspan='2'>__[DeleteBaseImages](#deletebaseimages)__</td></tr><tr><td>PEP 8</td><td>[delete_base_images](#deletebaseimages)</td></tr></table> | Delete base images by base image UUID |
 
 #### Passing credentials
 > **WARNING**
@@ -101,6 +101,8 @@ response = falcon.command("AggregateImageAssessmentHistory", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregateImageCountByBaseOS
 Aggregate count of images grouped by Base OS distribution
 
@@ -170,6 +172,8 @@ response = falcon.command("AggregateImageCountByBaseOS", filter="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateImageCountByState
 Aggregate count of images grouped by state
@@ -241,6 +245,8 @@ response = falcon.command("AggregateImageCountByState", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### AggregateImageCount
 Aggregate count of images
 
@@ -311,6 +317,8 @@ response = falcon.command("AggregateImageCount", filter="string")
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CombinedBaseImages
 Retrieve base images identified by the provided filter criteria
 
@@ -376,6 +384,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("CombinedImageDetail", filter="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### GetCombinedImages
 Get image assessment results by providing an FQL filter and paging details
@@ -460,6 +470,8 @@ response = falcon.command("GetCombinedImages",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CombinedImageByVulnerabilityCount
 Retrieve top x images with the most vulnerabilities
 
@@ -538,6 +550,8 @@ response = falcon.command("CombinedImageByVulnerabilityCount",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CombinedImageDetail
 Retrieve image entities identified by the provided filter criteria
@@ -625,6 +639,8 @@ response = falcon.command("CombinedImageDetail",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### ReadCombinedImagesExport
 Retrieve images with an option to expand aggregated vulnerabilities/detections
@@ -717,6 +733,8 @@ response = falcon.command("ReadCombinedImagesExport",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CombinedImageIssuesSummary
 Retrieve image issues summary such as Image detections, Runtime detections, Policies, vulnerabilities
 
@@ -808,6 +826,8 @@ response = falcon.command("CombinedImageIssuesSummary",
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### CombinedImageVulnerabilitySummary
 aggregates information about vulnerabilities for an image
 
@@ -898,6 +918,8 @@ response = falcon.command("CombinedImageVulnerabilitySummary",
                           )
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### CreateBaseImagesEntities
 Creates base images using the provided details
@@ -991,6 +1013,8 @@ body_payload = {
 response = falcon.command("CreateBaseImagesEntities", body=body_payload)
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### DeleteBaseImages
 Delete base images by base image UUID
