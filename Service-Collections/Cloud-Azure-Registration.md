@@ -10,16 +10,16 @@
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[cloud_registration_azure_create_registration](#cloud_registration_azure_create_registration)__</td></tr><tr><td>PEP8</td><td>[create_registration](#cloud_registration_azure_create_registration)</td></tr></table> | Create an Azure registration for a tenant. |
-| <table><tr><td colspan='2'>__[cloud_registration_azure_delete_legacy_subscription](#cloud_registration_azure_delete_legacy_subscription)__</td></tr><tr><td>PEP8</td><td>[delete_legacy_subscription](#cloud_registration_azure_delete_legacy_subscription)</td></tr></table> | Delete existing legacy Azure subscriptions. |
-| <table><tr><td colspan='2'>__[cloud_registration_azure_delete_registration](#cloud_registration_azure_delete_registration)__</td></tr><tr><td>PEP8</td><td>[delete_registration](#cloud_registration_azure_delete_registration)</td></tr></table> | Deletes existing Azure registrations. |
-| <table><tr><td colspan='2'>__[cloud_registration_azure_download_script](#cloud_registration_azure_download_script)__</td></tr><tr><td>PEP8</td><td>[download_script](#cloud_registration_azure_download_script)</td></tr></table> | Retrieve script to create resources |
-| <table><tr><td colspan='2'>__[cloud_registration_azure_get_registration](#cloud_registration_azure_get_registration)__</td></tr><tr><td>PEP8</td><td>[get_registration](#cloud_registration_azure_get_registration)</td></tr></table> | Retrieve existing Azure registration for a tenant. |
-| <table><tr><td colspan='2'>__[cloud_registration_azure_trigger_health_check](#cloud_registration_azure_trigger_health_check)__</td></tr><tr><td>PEP8</td><td>[health_check](#cloud_registration_azure_trigger_health_check)</td></tr></table> | Trigger health check scan for Azure registrations |
-| <table><tr><td colspan='2'>__[cloud_registration_azure_update_registration](#cloud_registration_azure_update_registration)__</td></tr><tr><td>PEP8</td><td>[update_registration](#cloud_registration_azure_update_registration)</td></tr></table> | Update an existing Azure registration for a tenant. |
-| <table><tr><td colspan='2'>__[cloud_registration_azure_validate_registration](#cloud_registration_azure_validate_registration)__</td></tr><tr><td>PEP8</td><td>[validate_registration](#cloud_registration_azure_validate_registration)</td></tr></table> | Validate an Azure registration by checking service principal, role assignments and deployment stack |
-| <table><tr><td colspan='2'>__[download_azure_script](#download_azure_script)__</td></tr><tr><td>PEP8</td><td>[deployment_script](#download_azure_script)</td></tr></table> | Download Azure deployment script (Terraform or Bicep) |
-| <table><tr><td colspan='2'>__[GetAzureInstallationToken](#getazureinstallationtoken)__</td></tr><tr><td>PEP8</td><td>[get_azure_installation_token](#getazureinstallationtoken)</td></tr></table> | Gets Azure installation token |
+| <table><tr><td colspan='2'>__[cloud_registration_azure_create_registration](#cloud_registration_azure_create_registration)__</td></tr><tr><td>PEP 8</td><td>[create_registration](#cloud_registration_azure_create_registration)</td></tr></table> | Create an Azure registration for a tenant. |
+| <table><tr><td colspan='2'>__[cloud_registration_azure_delete_legacy_subscription](#cloud_registration_azure_delete_legacy_subscription)__</td></tr><tr><td>PEP 8</td><td>[delete_legacy_subscription](#cloud_registration_azure_delete_legacy_subscription)</td></tr></table> | Delete existing legacy Azure subscriptions. |
+| <table><tr><td colspan='2'>__[cloud_registration_azure_delete_registration](#cloud_registration_azure_delete_registration)__</td></tr><tr><td>PEP 8</td><td>[delete_registration](#cloud_registration_azure_delete_registration)</td></tr></table> | Deletes existing Azure registrations. |
+| <table><tr><td colspan='2'>__[cloud_registration_azure_download_script](#cloud_registration_azure_download_script)__</td></tr><tr><td>PEP 8</td><td>[download_script](#cloud_registration_azure_download_script)</td></tr></table> | Retrieve script to create resources |
+| <table><tr><td colspan='2'>__[cloud_registration_azure_get_registration](#cloud_registration_azure_get_registration)__</td></tr><tr><td>PEP 8</td><td>[get_registration](#cloud_registration_azure_get_registration)</td></tr></table> | Retrieve existing Azure registration for a tenant. |
+| <table><tr><td colspan='2'>__[cloud_registration_azure_trigger_health_check](#cloud_registration_azure_trigger_health_check)__</td></tr><tr><td>PEP 8</td><td>[health_check](#cloud_registration_azure_trigger_health_check)</td></tr></table> | Trigger health check scan for Azure registrations |
+| <table><tr><td colspan='2'>__[cloud_registration_azure_update_registration](#cloud_registration_azure_update_registration)__</td></tr><tr><td>PEP 8</td><td>[update_registration](#cloud_registration_azure_update_registration)</td></tr></table> | Update an existing Azure registration for a tenant. |
+| <table><tr><td colspan='2'>__[cloud_registration_azure_validate_registration](#cloud_registration_azure_validate_registration)__</td></tr><tr><td>PEP 8</td><td>[validate_registration](#cloud_registration_azure_validate_registration)</td></tr></table> | Validate an Azure registration by checking service principal, role assignments and deployment stack |
+| <table><tr><td colspan='2'>__[download_azure_script](#download_azure_script)__</td></tr><tr><td>PEP 8</td><td>[deployment_script](#download_azure_script)</td></tr></table> | Download Azure deployment script (Terraform or Bicep) |
+
 
 #### Passing credentials
 > **WARNING**
@@ -60,6 +60,7 @@ Retrieve existing Azure registration for a tenant.
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -73,6 +74,7 @@ print(response)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                client_secret=CLIENT_SECRET
                                )
@@ -86,6 +88,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -93,6 +96,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("cloud_registration_azure_get_registration", tenant_id="string")
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_azure_trigger_health_check
 Trigger health check scan for Azure registrations
@@ -125,6 +130,7 @@ Trigger health check scan for Azure registrations
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -139,6 +145,7 @@ print(response)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -153,6 +160,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -161,6 +169,8 @@ response = falcon.command("cloud_registration_azure_trigger_health_check", tenan
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_azure_create_registration
 Create an Azure registration for a tenant.
@@ -216,6 +226,7 @@ Create an Azure registration for a tenant.
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -280,6 +291,7 @@ print(response)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -344,6 +356,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -415,6 +428,8 @@ response = falcon.command("cloud_registration_azure_create_registration", body=b
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### cloud_registration_azure_update_registration
 Update an existing Azure registration for a tenant.
 
@@ -424,7 +439,7 @@ Update an existing Azure registration for a tenant.
 #### Endpoint
 | Method | Route |
 | :-: | :-- |
-| ![PATCH](https://img.shields.io/badge/-PATCH-orange) | `/cloud-security-registration-azure/entities/registrations/v1`|
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/cloud-security-registration-azure/entities/registrations/v1`|
 
 #### Required Scope
 ![cloud-security-azure-registration:write](https://img.shields.io/badge/Cloud_Security_Azure_Registration-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
@@ -469,6 +484,7 @@ Update an existing Azure registration for a tenant.
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -533,6 +549,7 @@ print(response)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -597,6 +614,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -668,6 +686,8 @@ response = falcon.command("cloud_registration_azure_update_registration", body=b
 print(response)
 ```
 
+> Back to [Table of Contents](#table-of-contents)
+
 ### cloud_registration_azure_delete_legacy_subscription
 Delete existing legacy Azure subscriptions.
 
@@ -701,6 +721,7 @@ Delete existing legacy Azure subscriptions.
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -718,6 +739,7 @@ print(response)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -735,6 +757,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -753,6 +776,8 @@ response = falcon.command("cloud_registration_azure_delete_legacy_subscription",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_azure_validate_registration
 Validate an Azure registration by checking service principal, role assignments and deployment stack (if the deployment method is Bicep)
@@ -786,6 +811,7 @@ Validate an Azure registration by checking service principal, role assignments a
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -802,6 +828,7 @@ print(response)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -818,6 +845,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -829,6 +857,8 @@ response = falcon.command("cloud_registration_azure_validate_registration",
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_azure_delete_registration
 Deletes existing Azure registrations.
@@ -861,6 +891,7 @@ Deletes existing Azure registrations.
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -875,6 +906,7 @@ print(response)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -889,6 +921,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -897,6 +930,8 @@ response = falcon.command("cloud_registration_azure_delete_registration", tenant
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### download_azure_script
 Download Azure deployment script (Terraform or Bicep)
@@ -929,6 +964,7 @@ Download Azure deployment script (Terraform or Bicep)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -943,6 +979,7 @@ print(response)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -957,6 +994,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -965,6 +1003,8 @@ response = falcon.command("download_azure_script", tenant_id="string")
 
 print(response)
 ```
+
+> Back to [Table of Contents](#table-of-contents)
 
 ### cloud_registration_azure_download_script
 Retrieve script to create resources
@@ -997,6 +1037,7 @@ Retrieve script to create resources
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -1011,6 +1052,7 @@ print(response)
 ```python
 from falconpy import CloudAzureRegistration
 
+# Do not hardcode API credentials!
 falcon = CloudAzureRegistration(client_id=CLIENT_ID,
                                 client_secret=CLIENT_SECRET
                                 )
@@ -1025,6 +1067,7 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
+# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
