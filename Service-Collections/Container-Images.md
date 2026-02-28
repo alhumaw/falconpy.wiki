@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -123,7 +123,7 @@ Aggregate count of images grouped by Base OS distribution
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `source`, and `tag` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `source`, and `tag` |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 
 #### Usage
@@ -195,7 +195,7 @@ Aggregate count of images grouped by state
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `source`, and `tag` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `source`, and `tag` |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 
 #### Usage
@@ -267,7 +267,7 @@ Aggregate count of images
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `ai_vulnerability_count`, `arch`, `base_os`, `cid`, `container_id`, `container_running_status`, `cps_rating`, `crowdstrike_user`, `cve_id`, `detection_count`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `include_base_image_vuln`, `layer_digest`, `package_name_version`, `registry`, `repository`, `source`, `tag`, `vulnerability_count`, and `vulnerability_severity` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `ai_vulnerability_count`, `arch`, `base_os`, `cid`, `container_id`, `container_running_status`, `cps_rating`, `crowdstrike_user`, `cve_id`, `detection_count`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `include_base_image_vuln`, `index_digest`, `layer_digest`, `package_name_version`, `registry`, `repository`, `source`, `tag`, `vulnerability_count`, and `vulnerability_severity` |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
 
 #### Usage
@@ -353,7 +353,7 @@ falcon = ContainerImages(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.get_combined_detail(filter="string")
+response = falcon.get_combined_base_images(filter="string")
 print(response)
 ```
 
@@ -367,7 +367,7 @@ falcon = ContainerImages(client_id=CLIENT_ID,
                          client_secret=CLIENT_SECRET
                          )
 
-response = falcon.CombinedImageDetail(filter="string")
+response = falcon.CombinedBaseImages(filter="string")
 print(response)
 ```
 
@@ -381,7 +381,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("CombinedImageDetail", filter="string")
+response = falcon.command("CombinedBaseImages", filter="string")
 print(response)
 ```
 
@@ -407,7 +407,7 @@ Get image assessment results by providing an FQL filter and paging details
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `container_id`, `container_running_status`, `cve_id`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `tag`, and `vulnerability_severity` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `container_id`, `container_running_status`, `cve_id`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `tag`, and `vulnerability_severity` |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve [1-100] |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
@@ -492,7 +492,7 @@ Retrieve top x images with the most vulnerabilities
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `source`, and `tag` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `source`, and `tag` |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | This is not used in the backend but is added here for compatibility purposes as some clients expects this i.e UI widgets. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. Not required if using other keywords. |
@@ -573,7 +573,7 @@ Retrieve image entities identified by the provided filter criteria
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `registry`, `repository`, `source`, and `tag` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `arch`, `base_os`, `cid`, `first_seen`, `image_digest`, `image_id`, `index_digest`, `registry`, `repository`, `source`, and `tag` |
 | __with_config__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | (true/false) include image config, default is false |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The offset from where to begin. |
@@ -662,7 +662,7 @@ Retrieve images with an option to expand aggregated vulnerabilities/detections
 #### Keyword Arguments
 | Name | Service | Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `ai_vulnerability_count`, `arch`, `base_os`, `cid`, `container_id`, `container_running_status`, `cps_rating`,`crowdstrike_user`, `cve_id`, `detection_count`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `include_base_image_vuln`, `layer_digest`, `package_name_version`, `registry`, `repository`, `source`, `tag`, `vulnerability_count`, `vulnerability_severity` |
+| __filter__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Filter images using a query in Falcon Query Language (FQL). Supported filters:  `ai_related`, `ai_vulnerability_count`, `arch`, `base_os`, `cid`, `container_id`, `container_running_status`, `cps_rating`,`crowdstrike_user`, `cve_id`, `detection_count`, `detection_name`, `detection_severity`, `first_seen`, `image_digest`, `image_id`, `include_base_image_vuln`, `index_digest`, `layer_digest`, `package_name_version`, `registry`, `repository`, `source`, `tag`, `vulnerability_count`, `vulnerability_severity` |
 | __expand_vulnerabilities__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | expand vulnerabilities |
 | __expand_detections__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | expand detections |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The upper-bound on the number of records to retrieve. |
