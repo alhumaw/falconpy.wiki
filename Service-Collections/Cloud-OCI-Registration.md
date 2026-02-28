@@ -657,7 +657,7 @@ body_payload = {
   ]
 }
 
-response = falcon.command("cloud_security_registration_oci_update_account", body=BODY)
+response = falcon.command("cloud_security_registration_oci_update_account", body=body_payload)
 print(response)
 
 ```
