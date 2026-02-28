@@ -156,15 +156,12 @@ Get the assessments for each image.
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
-| container_id | Container ID |
-| container_name | Container name |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | image_digest | Image digest (sha256 digest) |
 | image_id | Image ID |
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -244,7 +241,6 @@ Get the assessments for each rule.
 
 | Filter | Description |
 | :-- | :-- |
-| asset_type | asset type (`container`, `image`) |
 | cid | Customer ID |
 | cloud_info.cloud_account_id | Cloud account ID |
 | cloud_info.cloud_provider | Cloud provider |
@@ -253,15 +249,12 @@ Get the assessments for each rule.
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
-| container_id | Container ID |
-| container_name | Container name |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | image_digest | Image digest (sha256 digest) |
 | image_id | Image ID |
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -337,7 +330,6 @@ Get the containers grouped into rules on which they failed.
 
 | Filter | Description |
 | :-- | :-- |
-| asset_type | asset type (`container`, `image`) |
 | cid | Customer ID |
 | cloud_info.cloud_account_id | Cloud account ID |
 | cloud_info.cloud_provider | Cloud provider |
@@ -347,15 +339,12 @@ Get the containers grouped into rules on which they failed.
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
-| container_id | Container ID |
-| container_name | Container name |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | image_digest | Image digest (sha256 digest) |
 | image_id | Image ID |
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -432,7 +421,6 @@ Get the failed containers count grouped into severity levels.
 
 | Filter | Description |
 | :-- | :-- |
-| asset_type | asset type (`container`, `image`) |
 | cid | Customer ID |
 | cloud_info.cloud_account_id | Cloud account ID |
 | cloud_info.cloud_provider | Cloud provider |
@@ -442,15 +430,12 @@ Get the failed containers count grouped into severity levels.
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
-| container_id | Container ID |
-| container_name | Container name |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | image_digest | Image digest (sha256 digest) |
 | image_id | Image ID |
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -526,7 +511,6 @@ Get the images grouped into rules on which they failed.
 
 | Filter | Description |
 | :-- | :-- |
-| asset_type | asset type (`container`, `image`) |
 | cid | Customer ID |
 | cloud_info.cloud_account_id | Cloud account ID |
 | cloud_info.cloud_provider | Cloud provider |
@@ -536,15 +520,12 @@ Get the images grouped into rules on which they failed.
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
-| container_id | Container ID |
-| container_name | Container name |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | image_digest | Image digest (sha256 digest) |
 | image_id | Image ID |
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -620,7 +601,6 @@ Get the failed images count grouped into severity levels.
 
 | Filter | Description |
 | :-- | :-- |
-| asset_type | asset type (`container`, `image`) |
 | cid | Customer ID |
 | cloud_info.cloud_account_id | Cloud account ID |
 | cloud_info.cloud_provider | Cloud provider |
@@ -630,15 +610,12 @@ Get the failed images count grouped into severity levels.
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
-| container_id | Container ID |
-| container_name | Container name |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | image_digest | Image digest (sha256 digest) |
 | image_id | Image ID |
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -723,15 +700,12 @@ Get the failed rules for each cluster grouped into severity levels.
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
-| container_id | Container ID |
-| container_name | Container name |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | image_digest | Image digest (sha256 digest) |
 | image_id | Image ID |
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -814,18 +788,16 @@ Get images with failed rules, rule count grouped by severity for each image.
 | cloud_info.cloud_provider | Cloud provider |
 | cloud_info.cloud_region | Cloud region |
 | cloud_info.cluster_name | Kubernetes cluster name |
+| cloud_info.namespace | Kubernetes namespace |
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
-| container_id | Container ID |
-| container_name | Container name |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | image_digest | Image digest (sha256 digest) |
 | image_id | Image ID |
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -910,15 +882,12 @@ Get the failed rules count grouped into severity levels.
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
-| container_id | Container ID |
-| container_name | Container name |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | image_digest | Image digest (sha256 digest) |
 | image_id | Image ID |
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
@@ -1003,7 +972,7 @@ Get the rules grouped by their statuses.
 | compliance_finding.framework | Compliance finding framework (available values: `CIS`) |
 | compliance_finding.id | Compliance finding ID |
 | compliance_finding.name | Compliance finding Name |
-| compliance_finding.severity | Compliance finding |
+| compliance_finding.severity | Compliance finding severity; available values: `4`, `3`, `2`, `1` (`4`: critical, `3`: high, `2`: medium, `1`: low) |
 | container_id | Container ID |
 | container_name | Container name |
 | image_digest | Image digest (sha256 digest)   |
@@ -1011,7 +980,6 @@ Get the rules grouped by their statuses.
 | image_registry | Image registry |
 | image_repository | Image repository |
 | image_tag | Image tag |
-| severity | Finding severity (available values: `4` - _critical_, `3` - _high_, `2` - _medium_, `1` - _low_) |
 
 #### Usage
 
