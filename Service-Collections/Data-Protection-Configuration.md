@@ -31,6 +31,14 @@
 | <table><tr><td colspan='2'>__[entities_sensitivity_label_get_v2](#entities_sensitivity_label_get_v2)__</td></tr><tr><td>PEP 8</td><td>[get_sensitivity_label](#entities_sensitivity_label_get_v2)</td></tr></table> | Get sensitivity label matching the IDs (V2). |
 | <table><tr><td colspan='2'>__[entities_sensitivity_label_create_v2](#entities_sensitivity_label_create_v2)__</td></tr><tr><td>PEP 8</td><td>[create_sensitivity_label](#entities_sensitivity_label_create_v2)</td></tr></table> | Create new sensitivity label (V2). |
 | <table><tr><td colspan='2'>__[entities_sensitivity_label_delete_v2](#entities_sensitivity_label_delete_v2)__</td></tr><tr><td>PEP 8</td><td>[delete_sensitivity_label](#entities_sensitivity_label_delete_v2)</td></tr></table> | Delete sensitivity labels matching the IDs (V2). |
+| <table><tr><td colspan='2'>__[entities_local_application_group_get](#entities_local_application_group_get)__</td></tr><tr><td>PEP 8</td><td>[get_local_application_group](#entities_local_application_group_get)</td></tr></table> | Get particular local application groups. |
+| <table><tr><td colspan='2'>__[entities_local_application_group_create](#entities_local_application_group_create)__</td></tr><tr><td>PEP 8</td><td>[create_local_application_group](#entities_local_application_group_create)</td></tr></table> | Persist the given local application group for the provided entity instance. |
+| <table><tr><td colspan='2'>__[entities_local_application_group_patch](#entities_local_application_group_patch)__</td></tr><tr><td>PEP 8</td><td>[update_local_application_group](#entities_local_application_group_patch)</td></tr></table> | Update a local application group. |
+| <table><tr><td colspan='2'>__[entities_local_application_group_delete](#entities_local_application_group_delete)__</td></tr><tr><td>PEP 8</td><td>[delete_local_application_group](#entities_local_application_group_delete)</td></tr></table> | Soft Delete local application. The application won't be visible anymore, but will still be in the database. |
+| <table><tr><td colspan='2'>__[entities_local_application_get](#entities_local_application_get)__</td></tr><tr><td>PEP 8</td><td>[get_local_application](#entities_local_application_get)</td></tr></table> | Get a particular local application. |
+| <table><tr><td colspan='2'>__[entities_local_application_create](#entities_local_application_create)__</td></tr><tr><td>PEP 8</td><td>[create_local_application](#entities_local_application_create)</td></tr></table> | Persist the given local application for the provided entity instance. |
+| <table><tr><td colspan='2'>__[entities_local_application_patch](#entities_local_application_patch)__</td></tr><tr><td>PEP 8</td><td>[update_local_application](#entities_local_application_patch)</td></tr></table> | Update a local application. |
+| <table><tr><td colspan='2'>__[entities_local_application_delete](#entities_local_application_delete)__</td></tr><tr><td>PEP 8</td><td>[delete_local_application](#entities_local_application_delete)</td></tr></table> | Soft Delete local application. The application wont be visible anymore, but will still be in the database. |
 | <table><tr><td colspan='2'>__[entities_policy_get_v2](#entities_policy_get_v2)__</td></tr><tr><td>PEP 8</td><td>[get_policies](#entities_policy_get_v2)</td></tr></table> | Get policies that match the provided ids. |
 | <table><tr><td colspan='2'>__[entities_policy_post_v2](#entities_policy_post_v2)__</td></tr><tr><td>PEP 8</td><td>[create_policy](#entities_policy_post_v2)</td></tr></table> | Create policies. |
 | <table><tr><td colspan='2'>__[entities_policy_patch_v2](#entities_policy_patch_v2)__</td></tr><tr><td>PEP 8</td><td>[update_policies](#entities_policy_patch_v2)</td></tr></table> | Update policies. |
@@ -45,6 +53,8 @@
 | <table><tr><td colspan='2'>__[queries_enterprise_account_get_v2](#queries_enterprise_account_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_enterprise_accounts](#queries_enterprise_account_get_v2)</td></tr></table> | Get all enterprise-account IDs matching the query with filter. |
 | <table><tr><td colspan='2'>__[queries_file_type_get_v2](#queries_file_type_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_file_type](#queries_file_type_get_v2)</td></tr></table> | Get all file-type IDs matching the query with filter. |
 | <table><tr><td colspan='2'>__[queries_sensitivity_label_get_v2](#queries_sensitivity_label_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_sensitivity_label](#queries_sensitivity_label_get_v2)</td></tr></table> | Get all sensitivity label IDs matching the query with filter. |
+| <table><tr><td colspan='2'>__[queries_local_application_group_get](#queries_local_application_group_get)__</td></tr><tr><td>PEP 8</td><td>[query_local_application_groups](#queries_local_application_group_get)</td></tr></table> | Get all local application group IDs matching the query with filter. |
+| <table><tr><td colspan='2'>__[queries_local_application_get](#queries_local_application_get)__</td></tr><tr><td>PEP 8</td><td>[query_local_applications](#queries_local_application_get)</td></tr></table> | Get all local-application IDs matching the query with filter. |
 | <table><tr><td colspan='2'>__[queries_policy_get_v2](#queries_policy_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_policies](#queries_policy_get_v2)</td></tr></table> | Search for policies that match the provided criteria. |
 | <table><tr><td colspan='2'>__[queries_web_location_get_v2](#queries_web_location_get_v2)__</td></tr><tr><td>PEP 8</td><td>[query_web_locations](#queries_web_location_get_v2)</td></tr></table> | Get web-location IDs matching the query with filter. |
 
@@ -2062,6 +2072,678 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
+### entities_local_application_group_get
+Get particular local application groups.
+
+#### PEP8 method name
+*get_local_application_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/data-protection/entities/local-application-groups/v1`|
+
+#### Required Scope
+![data-protection:read](https://img.shields.io/badge/Data_Protection-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _list of strings_ | The local application group id(s) to get. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.get_local_application_group(ids=['string', 'string'])
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.entities_local_application_group_get(ids=['string', 'string'])
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("entities_local_application_group_get",
+                          ids=['string', 'string']
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### entities_local_application_group_create
+Persist the given local application group for the provided entity instance.
+
+#### PEP8 method name
+*create_local_application_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/data-protection/entities/local-application-groups/v1`|
+
+#### Required Scope
+![data-protection:write](https://img.shields.io/badge/Data_Protection-WRITE-orange?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The description of the local application group. |
+| __local_application_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of strings_ | List of local application IDs to include in the group. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the local application group. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.create_local_application_group(description="string",
+                                                  local_application_ids=["string"],
+                                                  name="string"
+                                                  )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.entities_local_application_group_create(description="string",
+                                                           local_application_ids=["string"],
+                                                           name="string"
+                                                           )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+BODY = {
+    "description": "string",
+    "local_application_ids": [
+        "string"
+    ],
+    "name": "string"
+}
+
+response = falcon.command("entities_local_application_group_create",
+                          body=BODY
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### entities_local_application_group_patch
+Update a local application group.
+
+#### PEP8 method name
+*update_local_application_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/data-protection/entities/local-application-groups/v1`|
+
+#### Required Scope
+![data-protection:write](https://img.shields.io/badge/Data_Protection-WRITE-orange?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The local app id to update. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The description of the local application group. |
+| __local_application_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of strings_ | List of local application IDs to include in the group. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the local application group. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.update_local_application_group(id="string",
+                                                  description="string",
+                                                  local_application_ids=["string"],
+                                                  name="string"
+                                                  )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.entities_local_application_group_patch(id="string",
+                                                          description="string",
+                                                          local_application_ids=["string"],
+                                                          name="string"
+                                                          )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+BODY = {
+    "description": "string",
+    "local_application_ids": [
+        "string"
+    ],
+    "name": "string"
+}
+
+response = falcon.command("entities_local_application_group_patch",
+                          id="string",
+                          body=BODY
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### entities_local_application_group_delete
+Soft Delete local application. The application won't be visible anymore, but will still be in the database.
+
+#### PEP8 method name
+*delete_local_application_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/data-protection/entities/local-application-groups/v1`|
+
+#### Required Scope
+![data-protection:write](https://img.shields.io/badge/Data_Protection-WRITE-orange?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _list of strings_ | The id of the local application group to delete. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_local_application_group(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.entities_local_application_group_delete(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("entities_local_application_group_delete", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### entities_local_application_get
+Get a particular local application.
+
+#### PEP8 method name
+*get_local_application*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/data-protection/entities/local-applications/v1`|
+
+#### Required Scope
+![data-protection:read](https://img.shields.io/badge/Data_Protection-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _list of strings_ | The local application id(s) to get. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.get_local_application(ids=['string', 'string'])
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.entities_local_application_get(ids=['string', 'string'])
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("entities_local_application_get",
+                          ids=['string', 'string']
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### entities_local_application_create
+Persist the given local application for the provided entity instance.
+
+#### PEP8 method name
+*create_local_application*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/data-protection/entities/local-applications/v1`|
+
+#### Required Scope
+![data-protection:write](https://img.shields.io/badge/Data_Protection-WRITE-orange?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __apply_rules_for_children_processes__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Whether to apply rules for children processes of this application. |
+| __executable_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The executable name of the local application. |
+| __group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of strings_ | List of group IDs to associate with this local application. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the local application. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.create_local_application(apply_rules_for_children_processes=True,
+                                            executable_name="string",
+                                            group_ids=["string"],
+                                            name="string"
+                                            )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.entities_local_application_create(apply_rules_for_children_processes=True,
+                                                     executable_name="string",
+                                                     group_ids=["string"],
+                                                     name="string"
+                                                     )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+BODY = {
+    "apply_rules_for_children_processes": True,
+    "executable_name": "string",
+    "group_ids": [
+        "string"
+    ],
+    "name": "string"
+}
+
+response = falcon.command("entities_local_application_create",
+                          body=BODY
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### entities_local_application_patch
+Update a local application.
+
+#### PEP8 method name
+*update_local_application*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![PATCH](https://img.shields.io/badge/-PATCH-af0) | `/data-protection/entities/local-applications/v1`|
+
+#### Required Scope
+![data-protection:write](https://img.shields.io/badge/Data_Protection-WRITE-orange?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The local app id to update. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __apply_rules_for_children_processes__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Whether to apply rules for children processes of this application. |
+| __executable_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The executable name of the local application. |
+| __group_ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of strings_ | List of group IDs to associate with this local application. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The name of the local application. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.update_local_application(id="string",
+                                            apply_rules_for_children_processes=True,
+                                            executable_name="string",
+                                            group_ids=["string"],
+                                            name="string"
+                                            )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.entities_local_application_patch(id="string",
+                                                    apply_rules_for_children_processes=True,
+                                                    executable_name="string",
+                                                    group_ids=["string"],
+                                                    name="string"
+                                                    )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+BODY = {
+    "apply_rules_for_children_processes": True,
+    "executable_name": "string",
+    "group_ids": [
+        "string"
+    ],
+    "name": "string"
+}
+
+response = falcon.command("entities_local_application_patch",
+                          id="string",
+                          body=BODY
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### entities_local_application_delete
+Soft Delete local application. The application wont be visible anymore, but will still be in the database.
+
+#### PEP8 method name
+*delete_local_application*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/data-protection/entities/local-applications/v1`|
+
+#### Required Scope
+![data-protection:write](https://img.shields.io/badge/Data_Protection-WRITE-orange?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _list of strings_ | The id of the local application to delete. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.delete_local_application(ids=id_list)
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.entities_local_application_delete(ids=id_list)
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
+
+response = falcon.command("entities_local_application_delete", ids=id_list)
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
 ### entities_policy_get_v2
 Get policies that match the provided ids.
 
@@ -2883,10 +3565,10 @@ Search for classifications that match the provided criteria.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter results by specific attributes. |
-| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. |
-| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. |
-| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter results by specific attributes. Allowed attributes are: `name`, `created_at`, `modified_at`, `properties.content_patterns`, `properties.content_patterns_operator`, `properties.file_types`, `properties.sensitivity_labels`, `created_by`, `modified_by`, `properties.evidence_duplication_enabled`, `properties.protection_mode`, `properties.web_sources`. |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. Allowed fields are: `name`, `created_at`, `modified_at`. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. [maximum: 500, minimum: 0, default: 100] |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. [maximum: 10000, minimum: 0] |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -3366,6 +4048,170 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
+### queries_local_application_group_get
+Get all local application group IDs matching the query with filter.
+
+#### PEP8 method name
+*query_local_application_groups*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/data-protection/queries/local-application-groups/v1`|
+
+#### Required Scope
+![data-protection:read](https://img.shields.io/badge/Data_Protection-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Optional filter for searching local application groups. Allowed filters are: `name` (string), `is_deleted` (boolean), `platform` (string), `created_at` and `updated_at`. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of items to return in this response (default: 100, max: 500). Use with the offset parameter to manage pagination of results. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. Use with the limit parameter to manage pagination of results. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.query_local_application_groups(filter="name:'*group*'",
+                                                  limit=100,
+                                                  offset=0
+                                                  )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.queries_local_application_group_get(filter="name:'*group*'",
+                                                       limit=100,
+                                                       offset=0
+                                                       )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("queries_local_application_group_get",
+                          filter="name:'*group*'",
+                          limit=100,
+                          offset=0
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### queries_local_application_get
+Get all local-application IDs matching the query with filter.
+
+#### PEP8 method name
+*query_local_applications*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/data-protection/queries/local-applications/v1`|
+
+#### Required Scope
+![data-protection:read](https://img.shields.io/badge/Data_Protection-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Optional filter for searching local applications. Allowed filters are: `name` (string), `is_deleted` (boolean), `created_at` and `updated_at`. |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of items to return in this response (default: 100, max: 500). Use with the offset parameter to manage pagination of results. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. Use with the limit parameter to manage pagination of results. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.query_local_applications(filter="name:'*app*'",
+                                            limit=100,
+                                            offset=0
+                                            )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import DataProtectionConfiguration
+
+# Do not hardcode API credentials!
+falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
+                                     client_secret=CLIENT_SECRET
+                                     )
+
+response = falcon.queries_local_application_get(filter="name:'*app*'",
+                                                 limit=100,
+                                                 offset=0
+                                                 )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("queries_local_application_get",
+                          filter="name:'*app*'",
+                          limit=100,
+                          offset=0
+                          )
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
 ### queries_policy_get_v2
 Search for policies that match the provided criteria.
 
@@ -3388,10 +4234,10 @@ Search for policies that match the provided criteria.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __platform_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | platform name of the policies to search, either 'win' or 'mac'. |
-| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter results by specific attributes. |
-| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. |
-| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. |
-| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter results by specific attributes. Allowed attributes are: `name`, `properties.enable_content_inspection`, `properties.be_exclude_domains`, `properties.be_upload_timeout_response`, `properties.be_paste_clipboard_max_size`, `properties.evidence_storage_max_size`, `precedence`, `created_at`, `modified_at`, `properties.similarity_threshold`, `properties.enable_clipboard_inspection`, `properties.evidence_encrypted_enabled`, `properties.enable_network_inspection`, `properties.besplash_message_source`, `properties.min_confidence_level`, `properties.unsupported_browsers_action`, `properties.similarity_detection`, `properties.classifications`, `properties.besplash_enabled`, `properties.be_paste_timeout_response`, `properties.be_paste_clipboard_min_size_unit`, `properties.be_paste_clipboard_over_size_behaviour_block`, `properties.browsers_without_active_extension`, `description`, `is_enabled`, `created_by`, `properties.max_file_size_to_inspect_unit`, `properties.block_all_data_access`, `properties.be_paste_timeout_duration_milliseconds`, `properties.be_paste_clipboard_min_size`, `is_default`, `modified_by`, `properties.enable_context_inspection`, `properties.inspection_depth`, `properties.evidence_download_enabled`, `properties.besplash_custom_message`, `properties.be_upload_timeout_duration_seconds`, `properties.enable_end_user_notifications_unsupported_browser`, `properties.custom_allow_notification`, `properties.custom_block_notification`, `properties.be_paste_clipboard_max_size_unit`, `properties.evidence_storage_free_disk_perc`, `properties.max_file_size_to_inspect`, `properties.allow_notifications`, `properties.block_notifications`, `properties.evidence_duplication_enabled_default`, `properties.network_inspection_files_exceeding_size_limit`. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. [maximum: 10000, minimum: 0] |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. [maximum: 500, minimum: 0, default: 100] |
+| __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. Allowed fields are: `modified_at`, `name`, `precedence`, `created_at`. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
