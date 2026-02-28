@@ -12,13 +12,14 @@
 | Operation ID | Description |
 | :--- | :--- |
 | <table><tr><td colspan='2'>__[CombinedDetections](#combineddetections)__</td></tr><tr><td>PEP 8</td><td>[search_detections](#combineddetections)</td></tr></table> | Search IaC Detections using a query in Falcon Query Language. |
-| <table><tr><td colspan='2'>__[CreateDeploymentEntity](#createdeploymententity)__</td></tr><tr><td>PEP 8</td><td>[launch_scan_job](#createdeploymententity)</td></tr></table> | Launch a snapshot scan for a given cloud asset. |
-| <table><tr><td colspan='2'>__[GetCredentialsIAC](#getcredentialsiac)__</td></tr><tr><td>PEP 8</td><td>[get_iac_credentials](#getcredentialsiac)</td></tr></table> | Gets the registry credentials (external endpoint). |
-| <table><tr><td colspan='2'>__[GetCredentialsMixin0Mixin54](#getcredentialsmixin0mixin54)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentialsmixin0mixin54)</td></tr></table> | Gets the registry credentials. |
-| <table><tr><td colspan='2'>__[GetScanReport](#getscanreport)__</td></tr><tr><td>PEP 8</td><td>[get_scan_reports](#getscanreport)</td></tr></table> | Retrieve the scan report for an instance. |
 | <table><tr><td colspan='2'>__[ReadDeploymentsCombined](#readdeploymentscombined)__</td></tr><tr><td>PEP 8</td><td>[search_scan_jobs](#readdeploymentscombined)</td></tr></table> | Search for snapshot jobs identified by the provided filter. |
-| <table><tr><td colspan='2'>__[ReadDeploymentsEntities](#readdeploymentsentities)__</td></tr><tr><td>PEP 8</td><td>[get_scan_jobs](#readdeploymentsentities)</td></tr></table> | Retrieve snapshot jobs identified by the provided IDs. |
 | <table><tr><td colspan='2'>__[RegisterCspmSnapshotAccount](#registercspmsnapshotaccount)__</td></tr><tr><td>PEP 8</td><td>[register_account](#registercspmsnapshotaccount)</td></tr></table> | Register customer cloud account for snapshot scanning. |
+| <table><tr><td colspan='2'>__[ReadDeploymentsEntities](#readdeploymentsentities)__</td></tr><tr><td>PEP 8</td><td>[get_scan_jobs](#readdeploymentsentities)</td></tr></table> | Retrieve snapshot jobs identified by the provided IDs. |
+| <table><tr><td colspan='2'>__[CreateDeploymentEntity](#createdeploymententity)__</td></tr><tr><td>PEP 8</td><td>[launch_scan_job](#createdeploymententity)</td></tr></table> | Launch a snapshot scan for a given cloud asset. |
+| <table><tr><td colspan='2'>__[GetCredentialsMixin0](#getcredentialsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_credentials](#getcredentialsmixin0)</td></tr></table> | Gets the registry credentials. |
+| <table><tr><td colspan='2'>__[GetCredentialsIAC](#getcredentialsiac)__</td></tr><tr><td>PEP 8</td><td>[get_iac_credentials](#getcredentialsiac)</td></tr></table> | Gets the registry credentials (external endpoint). |
+| <table><tr><td colspan='2'>__[GetScanReport](#getscanreport)__</td></tr><tr><td>PEP 8</td><td>[get_scan_reports](#getscanreport)</td></tr></table> | Retrieve the scan report for an instance. |
+| <table><tr><td colspan='2'>__[CreateInventory](#createinventory)__</td></tr><tr><td>PEP 8</td><td>[create_inventory](#createinventory)</td></tr></table> | Create inventory from data received from a snapshot. |
 
 
 #### Passing credentials
@@ -479,7 +480,7 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### GetCredentialsMixin0Mixin54
+### GetCredentialsMixin0
 Gets the registry credentials
 
 #### PEP8 method name
@@ -526,7 +527,7 @@ falcon = CloudSnapshots(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-response = falcon.GetCredentialsMixin0Mixin54()
+response = falcon.GetCredentialsMixin0()
 
 print(response)
 ```
@@ -541,7 +542,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-response = falcon.command("GetCredentialsMixin0Mixin54")
+response = falcon.command("GetCredentialsMixin0")
 
 print(response)
 ```
@@ -695,7 +696,7 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-<!---### CreateInventory
+### CreateInventory
 Create inventory from data received from a snapshot.
 
 #### PEP8 method name
@@ -706,6 +707,9 @@ Create inventory from data received from a snapshot.
 | :-: | :-- |
 | ![POST](https://img.shields.io/badge/-POST-blue) | `/snapshots/entities/inventories/v1`|
 
+#### Required Scope
+![snapshot:write](https://img.shields.io/badge/Snapshot-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
 #### Content-Type
 - Consumes: _application/json_
 - Produces: _application/json_
@@ -713,27 +717,7 @@ Create inventory from data received from a snapshot.
 #### Keyword Arguments
 | Name | Service | Uber | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _list of dictionaries_ | Full body payload in JSON format. |
-| __cloud_provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Name of the cloud provider. Overriden if `job_metadata` keyword is provided. |
-| __instance_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | ID of the instance. Overriden if `job_metadata` keyword is provided. |
-| __job_end_time__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | End time for the job. UTC date format. Overriden if `job_metadata` keyword is provided. |
-| __job_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Job ID. Overriden if `job_metadata` keyword is provided. |
-| __job_start_time__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Start time for the job. UTC date format. Overriden if `job_metadata` keyword is provided. |
-| __message__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Message received upon job completion. Overriden if `job_metadata` keyword is provided. |
-| __scanner_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Version identifier for the scanner used. Overriden if `job_metadata` keyword is provided. |
-| __status__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Job completion status. Overriden if `job_metadata` keyword is provided. |
-| __results__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _dictionary_ | Full results payload. |
-| __os_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Operating system version. Overriden if `results` keyword is specified. |
-| __applications__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _list of dictionaries_ | Complete application list. Overriden if `results` keyword is specified. |
-| __major_version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application major version. Overriden if `results` or `applications` keywords are specified. |
-| __package_hash__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Package hash. Overriden if `results` or `applications` keywords are specified. |
-| __package_provider__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Package provider. Overriden if `results` or `applications` keywords are specified. |
-| __path__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application path. Overriden if `results` or `applications` keywords are specified. |
-| __product__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application product name. Overriden if `results` or `applications` keywords are specified. |
-| __software_architecture__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Running architecture for the application. Overriden if `results` or `applications` keywords are specified. |
-| __type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application type. Overriden if `results` or `applications` keywords are specified. |
-| __vendor__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _string_ | Application vendor. Overriden if `results` or `applications` keywords are specified. |
-| __job_metadata__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="40"> | body | _dictionary_ | Complete job metadata. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _dictionary_ | Full body payload as a JSON formatted dictionary. |
 
 
 #### Usage
@@ -748,24 +732,36 @@ falcon = CloudSnapshots(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-response = falcon.create_inventory(cloud_provider="string",
-                                   instance_id="string",
-                                   job_end_time="string",
-                                   job_id="string",
-                                   job_start_time="string",
-                                   message="string",
-                                   scanner_version="string",
-                                   status="string",
-                                   os_version="string",
-                                   major_version="string",
-                                   package_hash="string",
-                                   package_provider="string",
-                                   path="string",
-                                   product="string",
-                                   software_architecture="string",
-                                   type="string",
-                                   vendor="string"
-                                   )
+body_payload = {
+    "job_metadata": {
+        "cloud_provider": "string",
+        "instance_id": "string",
+        "job_end_time": "string",
+        "job_id": "string",
+        "job_start_time": "string",
+        "message": "string",
+        "scanner_version": "string",
+        "status": "string"
+    },
+    "results": {
+        "applications": [
+            {
+                "major_version": "string",
+                "package_hash": "string",
+                "package_provider": "string",
+                "package_source": "string",
+                "path": "string",
+                "product": "string",
+                "software_architecture": "string",
+                "type": "string",
+                "vendor": "string"
+            }
+        ],
+        "os_version": "string"
+    }
+}
+
+response = falcon.create_inventory(body=body_payload)
 print(response)
 ```
 
@@ -776,27 +772,39 @@ from falconpy import CloudSnapshots
 
 # Do not hardcode API credentials!
 falcon = CloudSnapshots(client_id=CLIENT_ID,
-                     client_secret=CLIENT_SECRET
-                     )
+                        client_secret=CLIENT_SECRET
+                        )
 
-response = falcon.CreateInventory(cloud_provider="string",
-                                  instance_id="string",
-                                  job_end_time="string",
-                                  job_id="string",
-                                  job_start_time="string",
-                                  message="string",
-                                  scanner_version="string",
-                                  status="string",
-                                  os_version="string",
-                                  major_version="string",
-                                  package_hash="string",
-                                  package_provider="string",
-                                  path="string",
-                                  product="string",
-                                  software_architecture="string",
-                                  type="string",
-                                  vendor="string"
-                                  )
+body_payload = {
+    "job_metadata": {
+        "cloud_provider": "string",
+        "instance_id": "string",
+        "job_end_time": "string",
+        "job_id": "string",
+        "job_start_time": "string",
+        "message": "string",
+        "scanner_version": "string",
+        "status": "string"
+    },
+    "results": {
+        "applications": [
+            {
+                "major_version": "string",
+                "package_hash": "string",
+                "package_provider": "string",
+                "package_source": "string",
+                "path": "string",
+                "product": "string",
+                "software_architecture": "string",
+                "type": "string",
+                "vendor": "string"
+            }
+        ],
+        "os_version": "string"
+    }
+}
+
+response = falcon.CreateInventory(body=body_payload)
 print(response)
 ```
 
@@ -840,7 +848,6 @@ body_payload = {
 }
 
 response = falcon.command("CreateInventory", body=body_payload)
-
 print(response)
-```--->
+```
 
