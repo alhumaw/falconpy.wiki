@@ -493,11 +493,8 @@ Download sensor installer by SHA256 ID
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __download_path__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | File path to use for the saved file. Must be present to trigger a file download. |
-| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | SHA256 of the installer to download |
-| __file_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | query | _string_ | File name to use for the saved file. Must be present to trigger a file download. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | SHA256 of the installer to download. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __stream__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _boolean_ | Enable streaming download of the returned file. |
 
 #### Usage
 
@@ -511,12 +508,7 @@ falcon = SensorDownload(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-# Also ask the service class to go ahead and download the file for us
-response = falcon.download_sensor_installer_v3(id="string",
-                                               download_path="/tmp/",
-                                               file_name="cs_installer.bin",
-                                               stream=boolean
-                                               )
+response = falcon.download_sensor_installer_v3(id="string")
 print(response)
 ```
 
@@ -530,12 +522,7 @@ falcon = SensorDownload(client_id=CLIENT_ID,
                         client_secret=CLIENT_SECRET
                         )
 
-# Also ask the service class to go ahead and download the file for us
-response = falcon.DownloadSensorInstallerByIdV3(id="string",
-                                                download_path="C:\Temp",
-                                                file_name="cs_installer.exe",
-                                                stream=boolean
-                                                )
+response = falcon.DownloadSensorInstallerByIdV3(id="string")
 print(response)
 ```
 
@@ -549,12 +536,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
-filename = "cs_installer.exe"
-response = falcon.command("DownloadSensorInstallerByIdV3", id="string", stream=boolean)
-if not isinstance(response, dict):
-    # If our response is a dictionary, there is an error
-    with open(filename, "wb") as download_file:
-        download_file.write(response)
+response = falcon.command("DownloadSensorInstallerByIdV3", id="string")
+print(response)
 ```
 
 > Back to [Table of Contents](#table-of-contents)
