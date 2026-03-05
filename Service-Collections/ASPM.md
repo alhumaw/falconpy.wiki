@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg) 
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -29,7 +29,7 @@
 | <table><tr><td colspan='2'>__[CreateExecutorNode](#createexecutornode)__</td></tr><tr><td>PEP 8</td><td>[create_executor_node](#createexecutornode)</td></tr></table> | Create a new relay node |
 | <table><tr><td colspan='2'>__[GetExecutorNodesMetadata](#getexecutornodesmetadata)__</td></tr><tr><td>PEP 8</td><td>[get_executor_nodes_metadata](#getexecutornodesmetadata)</td></tr></table> | Get metadata about all executor nodes. |
 | <table><tr><td colspan='2'>__[DeleteExecutorNode](#deleteexecutornode)__</td></tr><tr><td>PEP 8</td><td>[delete_node](#deleteexecutornode)</td></tr></table> | Delete a relay node |
-| <table><tr><td colspan='2'>__[RetrieveRelayInstances](#retrieverelayinstances)__</td></tr><tr><td>PEP 8</td><td>[retrieve_relay_instances](#retrieverelayinstances)</td></tr></table> | Retrieve the relay instances in CSV format. |
+| <table><tr><td colspan='2'>__[get_/executor_nodes/{ID:[0_9]+}/instances/csv](#get_executor_nodesid0_9instancescsv)__</td></tr><tr><td>PEP 8</td><td>[get_executor_node_instances_csv](#get_executor_nodesid0_9instancescsv)</td></tr></table> | Retrieve the relay instances in CSV format. |
 | <table><tr><td colspan='2'>__[GetIntegrationTasks](#getintegrationtasks)__</td></tr><tr><td>PEP 8</td><td>[get_integration_tasks](#getintegrationtasks)</td></tr></table> | Get all the integration tasks. |
 | <table><tr><td colspan='2'>__[CreateIntegrationTask](#createintegrationtask)__</td></tr><tr><td>PEP 8</td><td>[create_integration_task](#createintegrationtask)</td></tr></table> | Create new integration task. |
 | <table><tr><td colspan='2'>__[GetIntegrationTasksMetadata](#getintegrationtasksmetadata)__</td></tr><tr><td>PEP 8</td><td>[get_integration_tasks_metadata](#getintegrationtasksmetadata)</td></tr></table> | Get metadata about all integration tasks. |
@@ -53,6 +53,14 @@
 | <table><tr><td colspan='2'>__[GetTags](#gettags)__</td></tr><tr><td>PEP 8</td><td>[get_tags](#gettags)</td></tr></table> | Get all the tags. |
 | <table><tr><td colspan='2'>__[UpsertTags](#upserttags)__</td></tr><tr><td>PEP 8</td><td>[update_tags](#upserttags)</td></tr></table> | Create new or update existing tag. You can update unique tags table or regular tags table. |
 | <table><tr><td colspan='2'>__[DeleteTags](#deletetags)__</td></tr><tr><td>PEP 8</td><td>[delete_tags](#deletetags)</td></tr></table> | Remove existing tags. |
+| <table><tr><td colspan='2'>__[PostGroupV2](#postgroupv2)__</td></tr><tr><td>PEP 8</td><td>[create_group](#postgroupv2)</td></tr></table> | Create group. |
+| <table><tr><td colspan='2'>__[DeleteGroup](#deletegroup)__</td></tr><tr><td>PEP 8</td><td>[delete_group](#deletegroup)</td></tr></table> | Delete a group. |
+| <table><tr><td colspan='2'>__[UpdateDefaultGroup](#updatedefaultgroup)__</td></tr><tr><td>PEP 8</td><td>[update_default_group](#updatedefaultgroup)</td></tr></table> | Update default group. |
+| <table><tr><td colspan='2'>__[GetGroupV2](#getgroupv2)__</td></tr><tr><td>PEP 8</td><td>[get_group_details](#getgroupv2)</td></tr></table> | Get group details. |
+| <table><tr><td colspan='2'>__[UpdateGroup](#updategroup)__</td></tr><tr><td>PEP 8</td><td>[update_group](#updategroup)</td></tr></table> | Update group. |
+| <table><tr><td colspan='2'>__[GetGroupHierarchy](#getgrouphierarchy)__</td></tr><tr><td>PEP 8</td><td>[get_groups_hierarchy](#getgrouphierarchy)</td></tr></table> | Get group hierarchy. |
+| <table><tr><td colspan='2'>__[GetGroupsV2](#getgroupsv2)__</td></tr><tr><td>PEP 8</td><td>[get_groups_list](#getgroupsv2)</td></tr></table> | List groups. |
+| <table><tr><td colspan='2'>__[GetUsersV2](#getusersv2)__</td></tr><tr><td>PEP 8</td><td>[get_users](#getusersv2)</td></tr></table> | List users. |
 
 #### Passing credentials
 > **WARNING**
@@ -1742,11 +1750,11 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### RetrieveRelayInstances
+### get_/executor_nodes/{ID:[0_9]+}/instances/csv
 Retrieve the relay instances in CSV format.
 
 #### PEP8 method name
-*retrieve_relay_instances*
+*get_executor_node_instances_csv*
 
 #### Endpoint
 | Method | Route |
@@ -1810,20 +1818,20 @@ status = {
   "StateReason": integer
 }
 
-response = falcon.retrieve_relay_instances(additional_header="string",
-                                           current_aws_arn="string",
-                                           dashboard_url="string",
-                                           id=integer,
-                                           last_health_check=integer,
-                                           name="string",
-                                           node_type="string",
-                                           pod_settings=pod_settings,
-                                           proxy_address="string",
-                                           status=status,
-                                           type="string",
-                                           use_jobs=boolean,
-                                           username="string"
-                                           )
+response = falcon.get_executor_node_instances_csv(additional_header="string",
+                                                   current_aws_arn="string",
+                                                   dashboard_url="string",
+                                                   id=integer,
+                                                   last_health_check=integer,
+                                                   name="string",
+                                                   node_type="string",
+                                                   pod_settings=pod_settings,
+                                                   proxy_address="string",
+                                                   status=status,
+                                                   type="string",
+                                                   use_jobs=boolean,
+                                                   username="string"
+                                                   )
 print(response)
 ```
 
@@ -1915,7 +1923,7 @@ body_payload = {
   "username": "string"
 }
 
-response = falcon.command("RetrieveRelayInstances", body=body_payload)
+response = falcon.command("get_/executor_nodes/{ID:[0_9]+}/instances/csv", body=body_payload)
 
 print(response)
 ```
@@ -6539,6 +6547,631 @@ body_payload = {
 }
 
 response = falcon.command("DeleteTags", body=body_payload)
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### PostGroupV2
+Create group.
+
+#### PEP8 method name
+*create_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/aspm-api-gateway/api/v1/group/v2`|
+
+#### Required Scope
+![aspm-analyst:write](https://img.shields.io/badge/ASPM_Analyst-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __children__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of integers_ | List of child group IDs. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Description of the group. |
+| __group_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Type of group. |
+| __is_default__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this is a default group. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name of the group. |
+| __parent_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Parent group ID. |
+| __scope__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Scope of the group. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.create_group(children=[0],
+                               description="string",
+                               group_type="string",
+                               is_default=boolean,
+                               name="string",
+                               parent_id=integer,
+                               scope="string"
+                               )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.PostGroupV2(children=[0],
+                              description="string",
+                              group_type="string",
+                              is_default=boolean,
+                              name="string",
+                              parent_id=integer,
+                              scope="string"
+                              )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "children": [0],
+    "description": "string",
+    "groupType": "string",
+    "isDefault": boolean,
+    "name": "string",
+    "parentId": integer,
+    "scope": "string"
+}
+
+response = falcon.command("PostGroupV2", body=body_payload)
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### DeleteGroup
+Delete a group.
+
+#### PEP8 method name
+*delete_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![DELETE](https://img.shields.io/badge/-DELETE-red) | `/aspm-api-gateway/api/v1/group/{ID}`|
+
+#### Required Scope
+![aspm-analyst:write](https://img.shields.io/badge/ASPM_Analyst-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _integer_ | Group ID. Required. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.delete_group(id=integer)
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.DeleteGroup(id=integer)
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("DeleteGroup", id=integer)
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### UpdateDefaultGroup
+Update default group.
+
+#### PEP8 method name
+*update_default_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/aspm-api-gateway/api/v1/group/{ID}/update_default`|
+
+#### Required Scope
+![aspm-analyst:write](https://img.shields.io/badge/ASPM_Analyst-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _integer_ | Group ID. Required. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.update_default_group(id=integer)
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.UpdateDefaultGroup(id=integer)
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("UpdateDefaultGroup", id=integer)
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetGroupV2
+Get group details.
+
+#### PEP8 method name
+*get_group_details*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/group/{ID}/v2`|
+
+#### Required Scope
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _integer_ | Group ID. Required. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_group_details(id=integer)
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.GetGroupV2(id=integer)
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetGroupV2", id=integer)
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### UpdateGroup
+Update group.
+
+#### PEP8 method name
+*update_group*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![POST](https://img.shields.io/badge/-POST-blue) | `/aspm-api-gateway/api/v1/group/{ID}/v2`|
+
+#### Required Scope
+![aspm-analyst:write](https://img.shields.io/badge/ASPM_Analyst-WRITE-maroon?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
+| __children__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list of integers_ | List of child group IDs. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Description of the group. |
+| __group_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | ID of the group within the body payload. |
+| __group_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Type of group. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _integer_ | ID of the group to update. Required. |
+| __is_default__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this is a default group. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Name of the group. |
+| __parent_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Parent group ID. |
+| __scope__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Scope of the group. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.update_group(children=[0],
+                               description="string",
+                               group_id=integer,
+                               group_type="string",
+                               id=integer,
+                               is_default=boolean,
+                               name="string",
+                               parent_id=integer,
+                               scope="string"
+                               )
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.UpdateGroup(children=[0],
+                              description="string",
+                              group_id=integer,
+                              group_type="string",
+                              id=integer,
+                              is_default=boolean,
+                              name="string",
+                              parent_id=integer,
+                              scope="string"
+                              )
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+body_payload = {
+    "children": [0],
+    "description": "string",
+    "groupId": integer,
+    "groupType": "string",
+    "isDefault": boolean,
+    "name": "string",
+    "parentId": integer,
+    "scope": "string"
+}
+
+response = falcon.command("UpdateGroup", id=integer, body=body_payload)
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetGroupHierarchy
+Get group hierarchy.
+
+#### PEP8 method name
+*get_groups_hierarchy*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/groups/hier/v2`|
+
+#### Required Scope
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+No keywords or arguments accepted.
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_groups_hierarchy()
+
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.GetGroupHierarchy()
+
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetGroupHierarchy")
+
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetGroupsV2
+List groups.
+
+#### PEP8 method name
+*get_groups_list*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/groups/list/v2`|
+
+#### Required Scope
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+| __type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Group types to query. Can be empty (all), parents, or children. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_groups_list(type="string")
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.GetGroupsV2(type="string")
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetGroupsV2", type="string")
+print(response)
+```
+
+> Back to [Table of Contents](#table-of-contents)
+
+### GetUsersV2
+List users.
+
+#### PEP8 method name
+*get_users*
+
+#### Endpoint
+| Method | Route |
+| :-: | :-- |
+| ![GET](https://img.shields.io/badge/-GET-green) | `/aspm-api-gateway/api/v1/users/v2`|
+
+#### Required Scope
+![aspm-read-only:read](https://img.shields.io/badge/ASPM_Read_Only-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCGB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Kukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
+
+#### Content-Type
+- Consumes: _application/json_
+- Produces: _application/json_
+
+#### Keyword Arguments
+| Name | Service  |  Uber  | Type  | Data type | Description |
+| :---- | :---: | :---: | :---- | :-------- | :---------- |
+| __pagination__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | URL encoded pagination JSON containing limit, offset, direction, and orderBy. |
+| __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
+
+#### Usage
+
+##### Service class example (PEP8 syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.get_users(pagination="string")
+print(response)
+```
+
+##### Service class example (Operation ID syntax)
+
+```python
+from falconpy import ASPM
+
+# Do not hardcode API credentials!
+falcon = ASPM(client_id=CLIENT_ID,
+              client_secret=CLIENT_SECRET
+              )
+
+response = falcon.GetUsersV2(pagination="string")
+print(response)
+```
+
+##### Uber class example
+
+```python
+from falconpy import APIHarnessV2
+
+# Do not hardcode API credentials!
+falcon = APIHarnessV2(client_id=CLIENT_ID,
+                      client_secret=CLIENT_SECRET
+                      )
+
+response = falcon.command("GetUsersV2", pagination="string")
 print(response)
 ```
 
