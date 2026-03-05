@@ -24,7 +24,7 @@
 | <table><tr><td colspan='2'>__[QueryAlertIdsByFilter](#queryalertidsbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_alert_ids_by_filter_v1](#queryalertidsbyfilter)</td></tr></table> | Retrieve Alert IDs that match the provided FQL filter criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[QueryAlertIdsByFilterV2](#queryalertidsbyfilterv2)__</td></tr><tr><td>PEP 8</td><td>[query_alert_ids_by_filter](#queryalertidsbyfilterv2)</td></tr></table> | Retrieve Alert IDs that match the provided FQL filter criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[QueryAllowListFilter](#queryallowlistfilter)__</td></tr><tr><td>PEP 8</td><td>[query_allow_list_filter](#queryallowlistfilter)</td></tr></table> | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
-| <table><tr><td colspan='2'>__[QueryBlockListFilter](#queryblocklistfilter)__</td></tr><tr><td>PEP 8</td><td>[query_block_list_filter](#queryblocklistfilter)</td></tr></table> | Retrieve block list tickets that match the provided filter criteria with scrolling enabled |
+| <table><tr><td colspan='2'>__[QueryBlockListFilter](#queryblocklistfilter)__</td></tr><tr><td>PEP 8</td><td>[query_block_list_filter](#queryblocklistfilter)</td></tr></table> | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[GetDeviceCountCollectionQueriesByFilter](#getdevicecountcollectionqueriesbyfilter)__</td></tr><tr><td>PEP 8</td><td>[get_device_count_collection_queries_by_filter](#getdevicecountcollectionqueriesbyfilter)</td></tr></table> | Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[QueryEscalationsFilter](#queryescalationsfilter)__</td></tr><tr><td>PEP 8</td><td>[query_escalations_filter](#queryescalationsfilter)</td></tr></table> | Retrieve escalation tickets that match the provided filter criteria with scrolling enabled |
 | <table><tr><td colspan='2'>__[QueryIncidentIdsByFilter](#queryincidentidsbyfilter)__</td></tr><tr><td>PEP 8</td><td>[query_incident_ids_by_filter](#queryincidentidsbyfilter)</td></tr></table> | Retrieve incidents that match the provided filter criteria with scrolling enabled |
@@ -602,8 +602,6 @@ response = falcon.command("AggregateBlockList", body=BODY)
 print(response)
 
 ```
-
-> Back to [Table of Contents](#table-of-contents)
 
 ### AggregateDeviceCountCollection
 Retrieve aggregate host/devices count based on the matched filter
@@ -2462,8 +2460,6 @@ response = falcon.command("QueryBlockListFilter",
 print(response)
 
 ```
-
-> Back to [Table of Contents](#table-of-contents)
 
 ### GetDeviceCountCollectionQueriesByFilter
 Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled
