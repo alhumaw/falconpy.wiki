@@ -16,7 +16,6 @@
 | <table><tr><td colspan='2'>__[entities_file_details_patch_v1](#entities_file_details_patch_v1)__</td></tr><tr><td>PEP 8</td><td>[update_file_details](#entities_file_details_patch_v1)</td></tr></table> | Update file details |
 | <table><tr><td colspan='2'>__[entities_files_bulk_download_post_v1](#entities_files_bulk_download_post_v1)__</td></tr><tr><td>PEP 8</td><td>[bulk_download_files](#entities_files_bulk_download_post_v1)</td></tr></table> | Download multiple existing file from case as a ZIP |
 | <table><tr><td colspan='2'>__[entities_files_download_get_v1](#entities_files_download_get_v1)__</td></tr><tr><td>PEP 8</td><td>[download_existing_files](#entities_files_download_get_v1)</td></tr></table> | Download existing file from case |
-| <table><tr><td colspan='2'>__[entities_files_download_post_v1](#entities_files_download_post_v1)__</td></tr><tr><td>PEP 8</td><td>[entities_files_download_post_v1](#entities_files_download_post_v1)</td></tr></table> | Download existing files from case |
 | <table><tr><td colspan='2'>__[entities_files_upload_post_v1](#entities_files_upload_post_v1)__</td></tr><tr><td>PEP 8</td><td>[upload_file](#entities_files_upload_post_v1)</td></tr></table> | Upload file for case |
 | <table><tr><td colspan='2'>__[entities_files_delete_v1](#entities_files_delete_v1)__</td></tr><tr><td>PEP 8</td><td>[delete_file_details](#entities_files_delete_v1)</td></tr></table> | Delete file details by id |
 | <table><tr><td colspan='2'>__[queries_file_details_get_v1](#queries_file_details_get_v1)__</td></tr><tr><td>PEP 8</td><td>[query_file_detail_ids](#queries_file_details_get_v1)</td></tr></table> | Query for ids of file details |
@@ -196,7 +195,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.query_file_details(filter="string",
                                      limit=10,
-                                     offset=0
+                                     offset=integer
                                      )
 print(response)
 ```
@@ -213,7 +212,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.combined_file_details_get_v1(filter="string",
                                                limit=10,
-                                               offset=0
+                                               offset=integer
                                                )
 print(response)
 ```
@@ -231,7 +230,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("combined_file_details_get_v1",
                           filter="string",
                           limit=10,
-                          offset=0
+                          offset=integer
                           )
 
 print(response)
@@ -626,48 +625,6 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### entities_files_download_post_v1
-Download existing files from case.
-
-#### PEP8 method name
-*entities_files_download_post_v1*
-
-#### Endpoint
-| Method | Route |
-| :-: | :-- |
-| ![POST](https://img.shields.io/badge/-POST-blue) | `/case-files/entities/files/download/v1`|
-
-#### Required Scope
-![case-templates:read](https://img.shields.io/badge/Case_Templates-READ-red?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAOCAYAAAAi2ky3AAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBzuIOGSoDmJBVEQ3rUIRKoRaoVUHk5f+CE0akhQXR8G14ODPYtXBxVlXB1dBEPwBcXNzUnSREu9LCi1ifPB4H+e9c7jvXkColZhmtY0Cmm6bqURczGRXxNAruhAEMI1hmVnGrCQl4bu+7hHg512MZ/m/+3N1qzmLAQGReIYZpk28Tjy5aRuc94kjrCirxOfEIyYVSPzIdcXjN84FlwWeGTHTqTniCLFYaGGlhVnR1IgniKOqplO+kPFY5bzFWStVWKNO/sNwTl9e4jrtASSwgEVIEKGggg2UYCNGp06KhRTdx338/a5fIpdCrg0wcsyjDA2y6wefwe/eWvnxMS8pHAfaXxznYxAI7QL1quN8HztO/QQIPgNXetNfrgFTn6RXm1r0COjZBi6um5qyB1zuAH1PhmzKrsTnL+TzwPsZjSkL9N4Cnate3xr3OH0A0tSr5A1wcAgMFSh7zeffHa19+/dNo38/hq9yr+iELI0AAAAGYktHRAAAAAAAAPlDu38AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQflDAsTByz7Va2cAAAAGXRFWHRDb21tZW50AENyZWF0ZWQgd2l0aCBHSU1QV4EOFwAAAYBJREFUKM+lkjFIlVEYht/zn3sFkYYUyUnIRcemhCtCU6JQOLiIU+QeJEQg6BBIm0s4RBCBLjq5OEvgJC1uOniJhivesLx17/97/vO9b4NK4g25157hfHCEB773/cA0HZIEAKiMj+LWiOxljG/i96pnCFP58XHnrWX2+9cj0dYl9Yu2FE9/9rXrcAAgs2eSyiBfOe/XRD503h/CuffOubQVUXL+Jh9BllzBbyJJBgDclVkO4Bukd8zzkXJbeUljIldFTstsmSHM6S81ma2KfPKlFdkGAMY4wzx/bbXapMy21My+YizdKNq5mDzLkrxafSxySFKjSWX2oTmjKzz4vN0r2lOFcL/Q3V0/mX95ILMXTTGYVfaut/aP2+oCMAvnZgCcsF5fcR0dg65YHAdwB+QApADvu0AuOe/ftlJAD7Nsgmm6yBjDtfWORJZlNtFyo/lR5Z7MyheKA5ktSur7sTAHazSG27pehjAiaVfkN8b4XFIJ/wOzbOx07VNRUuHy7w98CzCcGPyWywAAAABJRU5ErkJggg==)
-
-#### Content-Type
-- Consumes: _application/json_
-- Produces: _application/octet-stream_
-
-#### Keyword Arguments
-| Name | Service  |  Uber  | Type  | Data type | Description |
-| :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | ![No Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
-
-#### Usage
-
-##### Uber class example
-
-```python
-from falconpy import APIHarnessV2
-
-# Do not hardcode API credentials!
-falcon = APIHarnessV2(client_id=CLIENT_ID,
-                      client_secret=CLIENT_SECRET
-                      )
-
-response = falcon.command("entities_files_download_post_v1", body={})
-
-print(response)
-```
-
-> Back to [Table of Contents](#table-of-contents)
-
 ### entities_files_delete_v1
 Delete file details by id
 
@@ -783,7 +740,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.query_file_detail_ids(filter="string",
                                         limit=10,
-                                        offset=0
+                                        offset=integer
                                         )
 print(response)
 ```
@@ -800,7 +757,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.queries_file_details_get_v1(filter="string",
                                               limit=10,
-                                              offset=0
+                                              offset=integer
                                               )
 print(response)
 ```
@@ -818,7 +775,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_file_details_get_v1",
                           filter="string",
                           limit=10,
-                          offset=0
+                          offset=integer
                           )
 
 print(response)
@@ -1139,7 +1096,7 @@ response = falcon.get_notification_groups_aggregation(date_ranges=[
                                                       field="status",
                                                       filter="string",
                                                       name="string",
-                                                      size=0,
+                                                      size=integer,
                                                       sort="string",
                                                       type="terms"
                                                       )
@@ -1165,7 +1122,7 @@ response = falcon.aggregates_notification_groups_post_v1(date_ranges=[
                                                          field="status",
                                                          filter="string",
                                                          name="string",
-                                                         size=0,
+                                                         size=integer,
                                                          sort="string",
                                                          type="terms"
                                                          )
@@ -1191,9 +1148,9 @@ body_payload = {
     ],
     "field": "status",
     "filter": "string",
-    "from": 0,
+    "from": integer,
     "name": "string",
-    "size": 0,
+    "size": integer,
     "sort": "string",
     "type": "terms"
 }
@@ -1257,7 +1214,7 @@ response = falcon.get_notification_groups_aggregation_v2(date_ranges=[
                                                          field="status",
                                                          filter="string",
                                                          name="string",
-                                                         size=0,
+                                                         size=integer,
                                                          sort="string",
                                                          type="terms"
                                                          )
@@ -1283,7 +1240,7 @@ response = falcon.aggregates_notification_groups_post_v2(date_ranges=[
                                                          field="status",
                                                          filter="string",
                                                          name="string",
-                                                         size=0,
+                                                         size=integer,
                                                          sort="string",
                                                          type="terms"
                                                          )
@@ -1309,9 +1266,9 @@ body_payload = {
     ],
     "field": "status",
     "filter": "string",
-    "from": 0,
+    "from": integer,
     "name": "string",
-    "size": 0,
+    "size": integer,
     "sort": "string",
     "type": "terms"
 }
@@ -1375,7 +1332,7 @@ response = falcon.get_sla_aggregations(date_ranges=[
                                        field="status",
                                        filter="string",
                                        name="string",
-                                       size=0,
+                                       size=integer,
                                        sort="string",
                                        type="terms"
                                        )
@@ -1401,7 +1358,7 @@ response = falcon.aggregates_slas_post_v1(date_ranges=[
                                           field="status",
                                           filter="string",
                                           name="string",
-                                          size=0,
+                                          size=integer,
                                           sort="string",
                                           type="terms"
                                           )
@@ -1427,9 +1384,9 @@ body_payload = {
     ],
     "field": "status",
     "filter": "string",
-    "from": 0,
+    "from": integer,
     "name": "string",
-    "size": 0,
+    "size": integer,
     "sort": "string",
     "type": "terms"
 }
@@ -1493,7 +1450,7 @@ response = falcon.get_template_aggregations(date_ranges=[
                                             field="status",
                                             filter="string",
                                             name="string",
-                                            size=0,
+                                            size=integer,
                                             sort="string",
                                             type="terms"
                                             )
@@ -1519,7 +1476,7 @@ response = falcon.aggregates_templates_post_v1(date_ranges=[
                                                field="status",
                                                filter="string",
                                                name="string",
-                                               size=0,
+                                               size=integer,
                                                sort="string",
                                                type="terms"
                                                )
@@ -1545,9 +1502,9 @@ body_payload = {
     ],
     "field": "status",
     "filter": "string",
-    "from": 0,
+    "from": integer,
     "name": "string",
-    "size": 0,
+    "size": integer,
     "sort": "string",
     "type": "terms"
 }
@@ -1611,7 +1568,7 @@ response = falcon.get_access_tag_aggregations(date_ranges=[
                                               field="status",
                                               filter="string",
                                               name="string",
-                                              size=0,
+                                              size=integer,
                                               sort="string",
                                               type="terms"
                                               )
@@ -1637,7 +1594,7 @@ response = falcon.aggregates_access_tags_post_v1(date_ranges=[
                                                   field="status",
                                                   filter="string",
                                                   name="string",
-                                                  size=0,
+                                                  size=integer,
                                                   sort="string",
                                                   type="terms"
                                                   )
@@ -1663,9 +1620,9 @@ body_payload = {
     ],
     "field": "status",
     "filter": "string",
-    "from": 0,
+    "from": integer,
     "name": "string",
-    "size": 0,
+    "size": integer,
     "sort": "string",
     "type": "terms"
 }
@@ -2715,11 +2672,11 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 goals = [
     {
-        "duration_seconds": 0,
+        "duration_seconds": integer,
         "escalation_policy": {
             "steps": [
                 {
-                    "escalate_after_seconds": 0,
+                    "escalate_after_seconds": integer,
                     "notification_group_id": "string"
                 }
             ]
@@ -2747,11 +2704,11 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 goals = [
     {
-        "duration_seconds": 0,
+        "duration_seconds": integer,
         "escalation_policy": {
             "steps": [
                 {
-                    "escalate_after_seconds": 0,
+                    "escalate_after_seconds": integer,
                     "notification_group_id": "string"
                 }
             ]
@@ -2781,11 +2738,11 @@ body_payload = {
     "description": "string",
     "goals": [
         {
-        "duration_seconds": 0,
+        "duration_seconds": integer,
         "escalation_policy": {
             "steps": [
             {
-                "escalate_after_seconds": 0,
+                "escalate_after_seconds": integer,
                 "notification_group_id": "string"
             }
             ]
@@ -2844,11 +2801,11 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 goals = [
     {
-        "duration_seconds": 0,
+        "duration_seconds": integer,
         "escalation_policy": {
             "steps": [
                 {
-                    "escalate_after_seconds": 0,
+                    "escalate_after_seconds": integer,
                     "notification_group_id": "string"
                 }
             ]
@@ -2876,11 +2833,11 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 goals = [
     {
-        "duration_seconds": 0,
+        "duration_seconds": integer,
         "escalation_policy": {
             "steps": [
                 {
-                    "escalate_after_seconds": 0,
+                    "escalate_after_seconds": integer,
                     "notification_group_id": "string"
                 }
             ]
@@ -2910,11 +2867,11 @@ body_payload = {
     "description": "string",
     "goals": [
         {
-        "duration_seconds": 0,
+        "duration_seconds": integer,
         "escalation_policy": {
             "steps": [
             {
-                "escalate_after_seconds": 0,
+                "escalate_after_seconds": integer,
                 "notification_group_id": "string"
             }
             ]
@@ -3233,7 +3190,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         )
 
 response = falcon.import_template(file=("template.yaml", open("template.yaml", "rb")),
-                                  dry_run=False
+                                  dry_run=boolean
                                   )
 print(response)
 ```
@@ -3249,7 +3206,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         )
 
 response = falcon.entities_templates_import_post_v1(file=("template.yaml", open("template.yaml", "rb")),
-                                                    dry_run=False
+                                                    dry_run=boolean
                                                     )
 print(response)
 ```
@@ -3266,7 +3223,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("entities_templates_import_post_v1",
                           file=("template.yaml", open("template.yaml", "rb")),
-                          dry_run=False
+                          dry_run=boolean
                           )
 
 print(response)
@@ -3394,14 +3351,14 @@ fields = [
         "data_type": "string",
         "default_value": "string",
         "input_type": "string",
-        "multivalued": True,
+        "multivalued": boolean,
         "name": "string",
         "options": [
             {
                 "value": "string"
             }
         ],
-        "required": True
+        "required": boolean
     }
 ]
 
@@ -3428,14 +3385,14 @@ fields = [
         "data_type": "string",
         "default_value": "string",
         "input_type": "string",
-        "multivalued": True,
+        "multivalued": boolean,
         "name": "string",
         "options": [
             {
                 "value": "string"
             }
         ],
-        "required": True
+        "required": boolean
     }
 ]
 
@@ -3464,14 +3421,14 @@ body_payload = {
         "data_type": "string",
         "default_value": "string",
         "input_type": "string",
-        "multivalued": True,
+        "multivalued": boolean,
         "name": "string",
         "options": [
             {
             "value": "string"
             }
         ],
-        "required": True
+        "required": boolean
         }
     ],
     "name": "string",
@@ -3531,14 +3488,14 @@ fields = [
         "data_type": "string",
         "default_value": "string",
         "input_type": "string",
-        "multivalued": True,
+        "multivalued": boolean,
         "name": "string",
         "options": [
             {
                 "value": "string"
             }
         ],
-        "required": True
+        "required": boolean
     }
 ]
 
@@ -3566,14 +3523,14 @@ fields = [
         "data_type": "string",
         "default_value": "string",
         "input_type": "string",
-        "multivalued": True,
+        "multivalued": boolean,
         "name": "string",
         "options": [
             {
                 "value": "string"
             }
         ],
-        "required": True
+        "required": boolean
     }
 ]
 
@@ -3603,14 +3560,14 @@ body_payload = {
         "data_type": "string",
         "default_value": "string",
         "input_type": "string",
-        "multivalued": True,
+        "multivalued": boolean,
         "name": "string",
         "options": [
             {
             "value": "string"
             }
         ],
-        "required": True
+        "required": boolean
         }
     ],
     "id": "string",
@@ -3740,7 +3697,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.query_access_tags(filter="string",
                                     sort="string",
-                                    limit=200,
+                                    limit=integer,
                                     after="string"
                                     )
 print(response)
@@ -3758,7 +3715,7 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.queries_access_tags_get_v1(filter="string",
                                              sort="string",
-                                             limit=200,
+                                             limit=integer,
                                              after="string"
                                              )
 print(response)
@@ -3777,7 +3734,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_access_tags_get_v1",
                           filter="string",
                           sort="string",
-                          limit=200,
+                          limit=integer,
                           after="string"
                           )
 
@@ -3824,8 +3781,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         )
 
 response = falcon.query_fields(filter="string",
-                               limit=200,
-                               offset=0
+                               limit=integer,
+                               offset=integer
                                )
 print(response)
 ```
@@ -3841,8 +3798,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         )
 
 response = falcon.queries_fields_get_v1(filter="string",
-                                        limit=200,
-                                        offset=0
+                                        limit=integer,
+                                        offset=integer
                                         )
 print(response)
 ```
@@ -3859,8 +3816,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("queries_fields_get_v1",
                           filter="string",
-                          limit=200,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 
 print(response)
@@ -3908,8 +3865,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.query_notification_groups(filter="string",
                                             sort="string",
-                                            limit=200,
-                                            offset=0
+                                            limit=integer,
+                                            offset=integer
                                             )
 print(response)
 ```
@@ -3926,8 +3883,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.queries_notification_groups_get_v1(filter="string",
                                                      sort="string",
-                                                     limit=200,
-                                                     offset=0
+                                                     limit=integer,
+                                                     offset=integer
                                                      )
 print(response)
 ```
@@ -3945,8 +3902,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_notification_groups_get_v1",
                           filter="string",
                           sort="string",
-                          limit=200,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 
 print(response)
@@ -3994,8 +3951,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.query_notification_groups_v2(filter="string",
                                                sort="string",
-                                               limit=200,
-                                               offset=0
+                                               limit=integer,
+                                               offset=integer
                                                )
 print(response)
 ```
@@ -4012,8 +3969,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.queries_notification_groups_get_v2(filter="string",
                                                      sort="string",
-                                                     limit=200,
-                                                     offset=0
+                                                     limit=integer,
+                                                     offset=integer
                                                      )
 print(response)
 ```
@@ -4031,8 +3988,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_notification_groups_get_v2",
                           filter="string",
                           sort="string",
-                          limit=200,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 
 print(response)
@@ -4080,8 +4037,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.query_slas(filter="string",
                              sort="string",
-                             limit=200,
-                             offset=0
+                             limit=integer,
+                             offset=integer
                              )
 print(response)
 ```
@@ -4098,8 +4055,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.queries_slas_get_v1(filter="string",
                                       sort="string",
-                                      limit=200,
-                                      offset=0
+                                      limit=integer,
+                                      offset=integer
                                       )
 print(response)
 ```
@@ -4117,8 +4074,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_slas_get_v1",
                           filter="string",
                           sort="string",
-                          limit=200,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 
 print(response)
@@ -4164,8 +4121,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         )
 
 response = falcon.query_template_snapshots(filter="string",
-                                           limit=200,
-                                           offset=0
+                                           limit=integer,
+                                           offset=integer
                                            )
 print(response)
 ```
@@ -4181,8 +4138,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         )
 
 response = falcon.queries_template_snapshots_get_v1(filter="string",
-                                                    limit=200,
-                                                    offset=0
+                                                    limit=integer,
+                                                    offset=integer
                                                     )
 print(response)
 ```
@@ -4199,8 +4156,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("queries_template_snapshots_get_v1",
                           filter="string",
-                          limit=200,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 
 print(response)
@@ -4248,8 +4205,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.query_templates(filter="string",
                                   sort="string",
-                                  limit=200,
-                                  offset=0
+                                  limit=integer,
+                                  offset=integer
                                   )
 print(response)
 ```
@@ -4266,8 +4223,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
 
 response = falcon.queries_templates_get_v1(filter="string",
                                            sort="string",
-                                           limit=200,
-                                           offset=0
+                                           limit=integer,
+                                           offset=integer
                                            )
 print(response)
 ```
@@ -4285,8 +4242,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_templates_get_v1",
                           filter="string",
                           sort="string",
-                          limit=200,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 
 print(response)
@@ -4604,7 +4561,7 @@ response = falcon.create_case(assigned_to_user_uuid="12345678-1234-1234-1234-123
                               description="Detailed description of the case",
                               evidence=evidence,
                               name="New Security Case",
-                              severity=3,
+                              severity=integer,
                               status="new",
                               tags=["security", "incident"],
                               template={"id": "template_id_abc"}
@@ -4644,7 +4601,7 @@ response = falcon.entities_cases_put_v2(assigned_to_user_uuid="12345678-1234-123
                                         description="Detailed description of the case",
                                         evidence=evidence,
                                         name="New Security Case",
-                                        severity=3,
+                                        severity=integer,
                                         status="new",
                                         tags=["security", "incident"],
                                         template={"id": "template_id_abc"}
@@ -4828,16 +4785,16 @@ fields = {
     ],
     "description": "Updated case description",
     "name": "Updated Case Name",
-    "remove_user_assignment": false,
+    "remove_user_assignment": boolean,
     "severity": 2,
-    "slas_active": true,
+    "slas_active": boolean,
     "status": "in_progress",
     "template": {
         "id": "template_id_abc"
     }
 }
 
-response = falcon.update_case_fields(expected_consistency_version=0,
+response = falcon.update_case_fields(expected_consistency_version=integer,
                                      expected_version=1,
                                      fields=fields,
                                      id="case_id_here"
@@ -4868,16 +4825,16 @@ fields = {
     ],
     "description": "Updated case description",
     "name": "Updated Case Name",
-    "remove_user_assignment": false,
+    "remove_user_assignment": boolean,
     "severity": 2,
-    "slas_active": true,
+    "slas_active": boolean,
     "status": "in_progress",
     "template": {
         "id": "template_id_abc"
     }
 }
 
-response = falcon.entities_cases_patch_v2(expected_consistency_version=0,
+response = falcon.entities_cases_patch_v2(expected_consistency_version=integer,
                                           expected_version=1,
                                           fields=fields,
                                           id="case_id_here"
@@ -4896,7 +4853,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 body_payload = {
-    "expected_consistency_version": 0,
+    "expected_consistency_version": integer,
     "expected_version": 1,
     "fields": {
         "assigned_to_user_uuid": "12345678-1234-1234-1234-123456789012",
@@ -4911,9 +4868,9 @@ body_payload = {
         ],
         "description": "Updated case description",
         "name": "Updated Case Name",
-        "remove_user_assignment": false,
+        "remove_user_assignment": boolean,
         "severity": 2,
-        "slas_active": true,
+        "slas_active": boolean,
         "status": "in_progress",
         "template": {
             "id": "template_id_abc"
@@ -5054,8 +5011,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         )
 
 response = falcon.query_case_ids(filter="status:'new'",
-                                 limit=100,
-                                 offset=0,
+                                 limit=integer,
+                                 offset=integer,
                                  sort="created_timestamp|desc",
                                  q="search_term"
                                  )
@@ -5073,8 +5030,8 @@ falcon = CaseManagement(client_id=CLIENT_ID,
                         )
 
 response = falcon.queries_cases_get_v1(filter="status:'new'",
-                                       limit=100,
-                                       offset=0,
+                                       limit=integer,
+                                       offset=integer,
                                        sort="created_timestamp|desc",
                                        q="search_term"
                                        )
@@ -5093,8 +5050,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("queries_cases_get_v1",
                           filter="status:'new'",
-                          limit=100,
-                          offset=0,
+                          limit=integer,
+                          offset=integer,
                           sort="created_timestamp|desc",
                           q="search_term"
                           )
