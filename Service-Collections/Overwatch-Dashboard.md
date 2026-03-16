@@ -7,6 +7,10 @@
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
 ![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
 
+![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)
+
+> This service collection is now deprecated.
+
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
