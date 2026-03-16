@@ -416,22 +416,22 @@ Initiate a NGSIEM search.
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __allow_event_skipping__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if event skipping is allowed. |
-| __arguments__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search arguments in JSON format. |
-| __around__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search proximity arguments. |
-| __autobucket_count__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Number of events per bucket. |
+| __allow_event_skipping__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if event skipping is allowed. |
+| __arguments__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search arguments in JSON format. |
+| __around__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search proximity arguments. |
+| __autobucket_count__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Number of events per bucket. |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload provided as a dictionary. |
-| __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Last event limit. |
-| __ingest_end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Ingest maximum. |
-| __ingest_start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Ingest start. |
-| __is_live__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this is a live search. |
-| __query_string__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search query string. |
+| __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Last event limit. |
+| __ingest_end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Ingest maximum. |
+| __ingest_start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Ingest start. |
+| __is_live__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if this is a live search. |
+| __query_string__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search query string. |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | path | _string_ | Name of the repository. |
-| __search__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search query to perform. Can be used in replace of other keywords. |
-| __start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search starting time range. |
-| __timezone__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Timezone applied to the search. |
-| __timezone_offset_minutes__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Timezone offset. |
-| __use_ingest_time__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if ingest time should be used. |
+| __search__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search query to perform. Can be used in replace of other keywords. |
+| __start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search starting time range. |
+| __timezone__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Timezone applied to the search. |
+| __timezone_offset_minutes__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _integer_ | Timezone offset. |
+| __use_ingest_time__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Flag indicating if ingest time should be used. |
 
 
 #### Usage
@@ -447,7 +447,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 )
 
 response = falcon.start_search(repository="string",
-                               is_live=False,
+                               is_live=boolean,
                                start="1d",
                                query_string="#event_simpleName=*"
                                )
@@ -465,7 +465,7 @@ falcon = NGSIEM(client_id=CLIENT_ID,
                 )
 
 response = falcon.StartSearchV1(repository="string",
-                                is_live=False,
+                                is_live=boolean,
                                 start="1d",
                                 query_string="#event_simpleName=*"
                                 )
@@ -1601,12 +1601,12 @@ Create Parser in NGSIEM.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
-| __fields_to_be_removed_before_parsing__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to remove before parsing. String or list of strings. |
-| __fields_to_tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to tag. String or list of strings. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser name. |
-| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser repository. |
-| __script__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser script. |
-| __test_cases__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list_ | List of test cases to apply to the parser. List of dictionaries. |
+| __fields_to_be_removed_before_parsing__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to remove before parsing. String or list of strings. |
+| __fields_to_tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to tag. String or list of strings. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser name. |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser repository. |
+| __script__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser script. |
+| __test_cases__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list_ | List of test cases to apply to the parser. List of dictionaries. |
 
 #### Usage
 
@@ -1694,13 +1694,13 @@ Update Parser in NGSIEM. Please note that name changes are not supported, but ra
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format |
-| __fields_to_be_removed_before_parsing__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to remove before parsing. String or list of strings. |
-| __fields_to_tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to tag. String or list of strings. |
-| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | ID of the parser to be updated. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser name. |
-| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser repository. |
-| __script__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser script. |
-| __test_cases__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list_ | List of test cases to apply to the parser. List of dictionaries. |
+| __fields_to_be_removed_before_parsing__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to remove before parsing. String or list of strings. |
+| __fields_to_tag__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ or _list_ | List of fields to tag. String or list of strings. |
+| __id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | ID of the parser to be updated. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser name. |
+| __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser repository. |
+| __script__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser script. |
+| __test_cases__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list_ | List of test cases to apply to the parser. List of dictionaries. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -1868,8 +1868,8 @@ Enables or disables auto-updates for parsers.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
-| __autoupdate_policy__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The auto update policy setting ('on' or 'off'). |
-| __reason__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Reason for changing the auto update policy. |
+| __autoupdate_policy__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The auto update policy setting ('on' or 'off'). |
+| __reason__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Reason for changing the auto update policy. |
 
 #### Usage
 
@@ -1953,8 +1953,8 @@ Provisions a pre-built parser with a specific version for the requesting custome
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
-| __parser_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The unique identifier of the parser to install. |
-| __version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The version of the parser to install. |
+| __parser_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The unique identifier of the parser to install. |
+| __version__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | The version of the parser to install. |
 
 #### Usage
 
@@ -2038,7 +2038,7 @@ Provisions multiple pre-built parsers with their specific versions for the reque
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
-| __parsers__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list_ | List of parser objects containing parser_id and version. List of dictionaries. |
+| __parsers__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _list_ | List of parser objects containing parser_id and version. List of dictionaries. |
 
 #### Usage
 
@@ -2637,7 +2637,7 @@ List parsers.
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Number of results to offset the returned results by (default: 0, max: 9999) |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter to apply to the name of the content, only currently support text match on name field: name:~'value' |
 | __repository__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Name of repository, options; parsers-repository |
-| __update_available__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter parsers by update availability. Allowed values: true, false |
+| __update_available__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter parsers by update availability. Allowed values: boolean, false |
 | __parser_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter parsers by type. Allowed values: ootb, custom |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -3167,7 +3167,7 @@ Update data connection status.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Unique identifier of the data connection. |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
-| __status__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Status value. |
+| __status__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Status value. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -3468,17 +3468,17 @@ Create a new data connection.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
-| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration dictionary. |
-| __config_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Configuration ID. |
-| __connector_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connector ID. |
-| __connector_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connector type. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connection description. |
-| __enable_host_enrichment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable host enrichment. |
-| __enable_user_enrichment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable user enrichment. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connection name. |
-| __parser__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser. |
-| __vendor_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Vendor name. |
-| __vendor_product_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Vendor product name. |
+| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration dictionary. |
+| __config_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Configuration ID. |
+| __connector_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connector ID. |
+| __connector_type__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connector type. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connection description. |
+| __enable_host_enrichment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable host enrichment. |
+| __enable_user_enrichment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable user enrichment. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connection name. |
+| __parser__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser. |
+| __vendor_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Vendor name. |
+| __vendor_product_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Vendor product name. |
 
 #### Usage
 
@@ -3503,8 +3503,8 @@ response = falcon.create_data_connection(config=config,
                                          connector_id="string",
                                          connector_type="string",
                                          description="string",
-                                         enable_host_enrichment=True,
-                                         enable_user_enrichment=True,
+                                         enable_host_enrichment=boolean,
+                                         enable_user_enrichment=boolean,
                                          name="string",
                                          parser="string",
                                          vendor_name="string",
@@ -3535,8 +3535,8 @@ response = falcon.ExternalCreateDataConnection(config=config,
                                                connector_id="string",
                                                connector_type="string",
                                                description="string",
-                                               enable_host_enrichment=True,
-                                               enable_user_enrichment=True,
+                                               enable_host_enrichment=boolean,
+                                               enable_user_enrichment=boolean,
                                                name="string",
                                                parser="string",
                                                vendor_name="string",
@@ -3566,8 +3566,8 @@ body_payload = {
     "connector_id": "string",
     "connector_type": "string",
     "description": "string",
-    "enable_host_enrichment": True,
-    "enable_user_enrichment": True,
+    "enable_host_enrichment": boolean,
+    "enable_user_enrichment": boolean,
     "name": "string",
     "parser": "string",
     "vendor_name": "string",
@@ -3604,13 +3604,13 @@ Update a data connection.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Unique identifier of the data connection. |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
-| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration dictionary. |
-| __config_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Configuration ID. |
-| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connection description. |
-| __enable_host_enrichment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable host enrichment. |
-| __enable_user_enrichment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable user enrichment. |
-| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connection name. |
-| __parser__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser. |
+| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration dictionary. |
+| __config_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Configuration ID. |
+| __description__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connection description. |
+| __enable_host_enrichment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable host enrichment. |
+| __enable_user_enrichment__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _boolean_ | Enable user enrichment. |
+| __name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Connection name. |
+| __parser__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Parser. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-No-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -3635,8 +3635,8 @@ response = falcon.update_data_connection(ids="string",
                                          config=config,
                                          config_id="string",
                                          description="string",
-                                         enable_host_enrichment=True,
-                                         enable_user_enrichment=True,
+                                         enable_host_enrichment=boolean,
+                                         enable_user_enrichment=boolean,
                                          name="string",
                                          parser="string"
                                          )
@@ -3664,8 +3664,8 @@ response = falcon.ExternalUpdateDataConnection(ids="string",
                                                config=config,
                                                config_id="string",
                                                description="string",
-                                               enable_host_enrichment=True,
-                                               enable_user_enrichment=True,
+                                               enable_host_enrichment=boolean,
+                                               enable_user_enrichment=boolean,
                                                name="string",
                                                parser="string"
                                                )
@@ -3691,8 +3691,8 @@ body_payload = {
     },
     "config_id": "string",
     "description": "string",
-    "enable_host_enrichment": True,
-    "enable_user_enrichment": True,
+    "enable_host_enrichment": boolean,
+    "enable_user_enrichment": boolean,
     "name": "string",
     "parser": "string"
 }
@@ -3873,8 +3873,8 @@ Create a new configuration for a data connector.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
-| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration details for the connector including authentication and parameters. |
-| __connector_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Unique identifier of the data connector. |
+| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration details for the connector including authentication and parameters. |
+| __connector_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Unique identifier of the data connector. |
 
 #### Usage
 
@@ -3973,8 +3973,8 @@ Patch configurations for a data connector.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __ids__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Unique id of the config to update. |
 | __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format. |
-| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration details for the connector including authentication and parameters. |
-| __connector_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Unique identifier of the data connector. |
+| __config__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Configuration details for the connector including authentication and parameters. |
+| __connector_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Unique identifier of the data connector. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage

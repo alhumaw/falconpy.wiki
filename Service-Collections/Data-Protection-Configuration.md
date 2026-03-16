@@ -177,7 +177,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 classification_properties = {
     "content_patterns": ["string"],
-    "evidence_duplication_enabled": True,
+    "evidence_duplication_enabled": boolean,
     "file_types": ["string"],
     "protection_mode": "monitor",
     "rules": [
@@ -187,14 +187,14 @@ classification_properties = {
             "created_time_stamp": "string",
             "description": "string",
             "detection_severity": "informational",
-            "enable_printer_egress": True,
-            "enable_usb_devices": True,
-            "enable_web_locations": True,
+            "enable_printer_egress": boolean,
+            "enable_usb_devices": boolean,
+            "enable_web_locations": boolean,
             "id": "string",
             "modified_time_stamp": "string",
-            "notify_end_user": True,
+            "notify_end_user": boolean,
             "response_action": "allow",
-            "trigger_detection": True,
+            "trigger_detection": boolean,
             "user_scope": "all",
             "web_locations": ["string"],
             "web_locations_scope": "all"
@@ -205,8 +205,8 @@ classification_properties = {
 }
 
 response = falcon.create_classification(classification_properties=classification_properties,
-                                         name="string"
-                                         )
+                                        name="string"
+                                        )
 print(response)
 ```
 
@@ -222,7 +222,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 classification_properties = {
     "content_patterns": ["string"],
-    "evidence_duplication_enabled": True,
+    "evidence_duplication_enabled": boolean,
     "file_types": ["string"],
     "protection_mode": "monitor",
     "rules": [
@@ -232,14 +232,14 @@ classification_properties = {
             "created_time_stamp": "string",
             "description": "string",
             "detection_severity": "informational",
-            "enable_printer_egress": True,
-            "enable_usb_devices": True,
-            "enable_web_locations": True,
+            "enable_printer_egress": boolean,
+            "enable_usb_devices": boolean,
+            "enable_web_locations": boolean,
             "id": "string",
             "modified_time_stamp": "string",
-            "notify_end_user": True,
+            "notify_end_user": boolean,
             "response_action": "allow",
-            "trigger_detection": True,
+            "trigger_detection": boolean,
             "user_scope": "all",
             "web_locations": ["string"],
             "web_locations_scope": "all"
@@ -273,7 +273,7 @@ BODY = {
             "content_patterns": [
             "string"
             ],
-            "evidence_duplication_enabled": True,
+            "evidence_duplication_enabled": boolean,
             "file_types": [
             "string"
             ],
@@ -289,14 +289,14 @@ BODY = {
                 "created_time_stamp": "string",
                 "description": "string",
                 "detection_severity": "informational",
-                "enable_printer_egress": True,
-                "enable_usb_devices": True,
-                "enable_web_locations": True,
+                "enable_printer_egress": boolean,
+                "enable_usb_devices": boolean,
+                "enable_web_locations": boolean,
                 "id": "string",
                 "modified_time_stamp": "string",
-                "notify_end_user": True,
+                "notify_end_user": boolean,
                 "response_action": "allow",
-                "trigger_detection": True,
+                "trigger_detection": boolean,
                 "user_scope": "all",
                 "web_locations": [
                 "string"
@@ -363,7 +363,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 classification_properties = {
     "content_patterns": ["string"],
-    "evidence_duplication_enabled": True,
+    "evidence_duplication_enabled": boolean,
     "file_types": ["string"],
     "protection_mode": "monitor",
     "rules": [
@@ -373,14 +373,14 @@ classification_properties = {
             "created_time_stamp": "string",
             "description": "string",
             "detection_severity": "informational",
-            "enable_printer_egress": True,
-            "enable_usb_devices": True,
-            "enable_web_locations": True,
+            "enable_printer_egress": boolean,
+            "enable_usb_devices": boolean,
+            "enable_web_locations": boolean,
             "id": "string",
             "modified_time_stamp": "string",
-            "notify_end_user": True,
+            "notify_end_user": boolean,
             "response_action": "allow",
-            "trigger_detection": True,
+            "trigger_detection": boolean,
             "user_scope": "all",
             "web_locations": ["string"],
             "web_locations_scope": "all"
@@ -409,7 +409,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 classification_properties = {
     "content_patterns": ["string"],
-    "evidence_duplication_enabled": True,
+    "evidence_duplication_enabled": boolean,
     "file_types": ["string"],
     "protection_mode": "monitor",
     "rules": [
@@ -419,14 +419,14 @@ classification_properties = {
             "created_time_stamp": "string",
             "description": "string",
             "detection_severity": "informational",
-            "enable_printer_egress": True,
-            "enable_usb_devices": True,
-            "enable_web_locations": True,
+            "enable_printer_egress": boolean,
+            "enable_usb_devices": boolean,
+            "enable_web_locations": boolean,
             "id": "string",
             "modified_time_stamp": "string",
-            "notify_end_user": True,
+            "notify_end_user": boolean,
             "response_action": "allow",
-            "trigger_detection": True,
+            "trigger_detection": boolean,
             "user_scope": "all",
             "web_locations": ["string"],
             "web_locations_scope": "all"
@@ -459,7 +459,7 @@ BODY = {
             "content_patterns": [
             "string"
             ],
-            "evidence_duplication_enabled": True,
+            "evidence_duplication_enabled": boolean,
             "file_types": [
             "string"
             ],
@@ -475,14 +475,14 @@ BODY = {
                 "created_time_stamp": "string",
                 "description": "string",
                 "detection_severity": "informational",
-                "enable_printer_egress": True,
-                "enable_usb_devices": True,
-                "enable_web_locations": True,
+                "enable_printer_egress": boolean,
+                "enable_usb_devices": boolean,
+                "enable_web_locations": boolean,
                 "id": "string",
                 "modified_time_stamp": "string",
-                "notify_end_user": True,
+                "notify_end_user": boolean,
                 "response_action": "allow",
-                "trigger_detection": True,
+                "trigger_detection": boolean,
                 "user_scope": "all",
                 "web_locations": [
                 "string"
@@ -1057,7 +1057,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 response = falcon.create_content_pattern(category="pii",
                                          description="Social Security Number pattern",
                                          example="123-45-6789",
-                                         min_match_threshold=3,
+                                         min_match_threshold=integer,
                                          name="SSN Pattern",
                                          regexes=[
                                              "\\b\\d{3}-\\d{2}-\\d{4}\\b"
@@ -1080,7 +1080,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 response = falcon.entities_content_pattern_create(category="pii",
                                                   description="Social Security Number pattern",
                                                   example="123-45-6789",
-                                                  min_match_threshold=3,
+                                                  min_match_threshold=integer,
                                                   name="SSN Pattern",
                                                   regexes=[
                                                       "\\b\\d{3}-\\d{2}-\\d{4}\\b"
@@ -1166,7 +1166,7 @@ response = falcon.update_content_pattern(id="pattern_id_here",
                                          category="financial",
                                          description="Updated credit card pattern",
                                          example="4123-4567-8901-2345",
-                                         min_match_threshold=2,
+                                         min_match_threshold=integer,
                                          name="Updated CC Pattern",
                                          regexes=[
                                              "\\b\\d{4}-\\d{4}-\\d{4}-\\d{4}\\b"
@@ -1190,7 +1190,7 @@ response = falcon.entities_content_pattern_patch(id="pattern_id_here",
                                                  category="financial",
                                                  description="Updated credit card pattern",
                                                  example="4123-4567-8901-2345",
-                                                 min_match_threshold=2,
+                                                 min_match_threshold=integer,
                                                  name="Updated CC Pattern",
                                                  regexes=[
                                                      "\\b\\d{4}-\\d{4}-\\d{4}-\\d{4}\\b"
@@ -1935,13 +1935,13 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-response = falcon.create_sensitivity_label(co_authoring=True,
+response = falcon.create_sensitivity_label(co_authoring=boolean,
                                            display_name="Confidential Label",
                                            external_id="ext_id_123",
                                            label_provider="Microsoft",
                                            name="Confidential",
                                            plugins_configuration_id="plugin_config_789",
-                                           synced=True
+                                           synced=boolean
                                            )
 print(response)
 ```
@@ -1956,13 +1956,13 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-response = falcon.entities_sensitivity_label_create_v2(co_authoring=True,
+response = falcon.entities_sensitivity_label_create_v2(co_authoring=boolean,
                                                        display_name="Confidential Label",
                                                        external_id="ext_id_123",
                                                        label_provider="Microsoft",
                                                        name="Confidential",
                                                        plugins_configuration_id="plugin_config_789",
-                                                       synced=True
+                                                       synced=boolean
                                                        )
 print(response)
 ```
@@ -1978,13 +1978,13 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 BODY = {
-    "co_authoring": True,
+    "co_authoring": boolean,
     "display_name": "Confidential Label",
     "external_id": "ext_id_123",
     "label_provider": "Microsoft",
     "name": "Confidential",
     "plugins_configuration_id": "plugin_config_789",
-    "synced": True
+    "synced": boolean
 }
 
 response = falcon.command("entities_sensitivity_label_create_v2", body=BODY)
@@ -2183,9 +2183,9 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.create_local_application_group(description="string",
-                                                  local_application_ids=["string"],
-                                                  name="string"
-                                                  )
+                                                 local_application_ids=["string"],
+                                                 name="string"
+                                                 )
 print(response)
 ```
 
@@ -2200,9 +2200,9 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.entities_local_application_group_create(description="string",
-                                                           local_application_ids=["string"],
-                                                           name="string"
-                                                           )
+                                                          local_application_ids=["string"],
+                                                          name="string"
+                                                          )
 print(response)
 ```
 
@@ -2273,10 +2273,10 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.update_local_application_group(id="string",
-                                                  description="string",
-                                                  local_application_ids=["string"],
-                                                  name="string"
-                                                  )
+                                                 description="string",
+                                                 local_application_ids=["string"],
+                                                 name="string"
+                                                 )
 print(response)
 ```
 
@@ -2291,10 +2291,10 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.entities_local_application_group_patch(id="string",
-                                                          description="string",
-                                                          local_application_ids=["string"],
-                                                          name="string"
-                                                          )
+                                                         description="string",
+                                                         local_application_ids=["string"],
+                                                         name="string"
+                                                         )
 print(response)
 ```
 
@@ -2515,11 +2515,11 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-response = falcon.create_local_application(apply_rules_for_children_processes=True,
-                                            executable_name="string",
-                                            group_ids=["string"],
-                                            name="string"
-                                            )
+response = falcon.create_local_application(apply_rules_for_children_processes=boolean,
+                                           executable_name="string",
+                                           group_ids=["string"],
+                                           name="string"
+                                           )
 print(response)
 ```
 
@@ -2533,11 +2533,11 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      client_secret=CLIENT_SECRET
                                      )
 
-response = falcon.entities_local_application_create(apply_rules_for_children_processes=True,
-                                                     executable_name="string",
-                                                     group_ids=["string"],
-                                                     name="string"
-                                                     )
+response = falcon.entities_local_application_create(apply_rules_for_children_processes=boolean,
+                                                    executable_name="string",
+                                                    group_ids=["string"],
+                                                    name="string"
+                                                    )
 print(response)
 ```
 
@@ -2552,7 +2552,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 BODY = {
-    "apply_rules_for_children_processes": True,
+    "apply_rules_for_children_processes": boolean,
     "executable_name": "string",
     "group_ids": [
         "string"
@@ -2610,11 +2610,11 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.update_local_application(id="string",
-                                            apply_rules_for_children_processes=True,
-                                            executable_name="string",
-                                            group_ids=["string"],
-                                            name="string"
-                                            )
+                                           apply_rules_for_children_processes=boolean,
+                                           executable_name="string",
+                                           group_ids=["string"],
+                                           name="string"
+                                           )
 print(response)
 ```
 
@@ -2629,11 +2629,11 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.entities_local_application_patch(id="string",
-                                                    apply_rules_for_children_processes=True,
-                                                    executable_name="string",
-                                                    group_ids=["string"],
-                                                    name="string"
-                                                    )
+                                                   apply_rules_for_children_processes=boolean,
+                                                   executable_name="string",
+                                                   group_ids=["string"],
+                                                   name="string"
+                                                   )
 print(response)
 ```
 
@@ -2648,7 +2648,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 BODY = {
-    "apply_rules_for_children_processes": True,
+    "apply_rules_for_children_processes": boolean,
     "executable_name": "string",
     "group_ids": [
         "string"
@@ -2865,17 +2865,17 @@ response = falcon.create_policy(platform_name="win",
                                     "be_exclude_domains": "example.com",
                                     "be_paste_clipboard_max_size": 1048576,
                                     "be_paste_clipboard_max_size_unit": "Bytes",
-                                    "be_paste_clipboard_min_size": 0,
+                                    "be_paste_clipboard_min_size": integer,
                                     "be_paste_clipboard_min_size_unit": "Bytes",
-                                    "be_paste_clipboard_over_size_behaviour_block": True,
+                                    "be_paste_clipboard_over_size_behaviour_block": boolean,
                                     "be_paste_timeout_duration_milliseconds": 5000,
                                     "be_paste_timeout_response": "block",
                                     "be_splash_custom_message": "Data protection policy enforced",
-                                    "be_splash_enabled": True,
+                                    "be_splash_enabled": boolean,
                                     "be_splash_message_source": "default",
                                     "be_upload_timeout_duration_seconds": 30,
                                     "be_upload_timeout_response": "block",
-                                    "block_all_data_access": False,
+                                    "block_all_data_access": boolean,
                                     "block_notifications": "default",
                                     "browsers_without_active_extension": "allow",
                                     "classifications": [
@@ -2883,14 +2883,14 @@ response = falcon.create_policy(platform_name="win",
                                     ],
                                     "custom_allow_notification": "Access allowed",
                                     "custom_block_notification": "Access blocked",
-                                    "enable_clipboard_inspection": True,
-                                    "enable_content_inspection": True,
-                                    "enable_context_inspection": True,
-                                    "enable_end_user_notifications_unsupported_browser": True,
-                                    "enable_network_inspection": True,
-                                    "evidence_download_enabled": True,
-                                    "evidence_duplication_enabled_default": True,
-                                    "evidence_encrypted_enabled": True,
+                                    "enable_clipboard_inspection": boolean,
+                                    "enable_content_inspection": boolean,
+                                    "enable_context_inspection": boolean,
+                                    "enable_end_user_notifications_unsupported_browser": boolean,
+                                    "enable_network_inspection": boolean,
+                                    "evidence_download_enabled": boolean,
+                                    "evidence_duplication_enabled_default": boolean,
+                                    "evidence_encrypted_enabled": boolean,
                                     "evidence_storage_free_disk_perc": 10,
                                     "evidence_storage_max_size": 1073741824,
                                     "inspection_depth": "balanced",
@@ -2898,7 +2898,7 @@ response = falcon.create_policy(platform_name="win",
                                     "max_file_size_to_inspect_unit": "Bytes",
                                     "min_confidence_level": "medium",
                                     "network_inspection_files_exceeding_size_limit": "block",
-                                    "similarity_detection": True,
+                                    "similarity_detection": boolean,
                                     "similarity_threshold": "10",
                                     "unsupported_browsers_action": "allow"
                                 },
@@ -2922,8 +2922,8 @@ response = falcon.entities_policy_post_v2(platform_name="win",
                                           name="Windows DLP Policy",
                                           policy_properties={
                                               "allow_notifications": "default",
-                                              "enable_content_inspection": True,
-                                              "enable_network_inspection": True,
+                                              "enable_content_inspection": boolean,
+                                              "enable_network_inspection": boolean,
                                               "min_confidence_level": "medium"
                                           },
                                           precedence=1
@@ -2948,8 +2948,8 @@ BODY = {
             "name": "Windows DLP Policy",
             "policy_properties": {
                 "allow_notifications": "default",
-                "enable_content_inspection": True,
-                "enable_network_inspection": True,
+                "enable_content_inspection": boolean,
+                "enable_network_inspection": boolean,
                 "min_confidence_level": "medium"
             },
             "precedence": 1
@@ -3014,18 +3014,18 @@ response = falcon.update_policies(platform_name="mac",
                                       "allow_notifications": "custom",
                                       "custom_allow_notification": "Updated: Access granted",
                                       "custom_block_notification": "Updated: Access denied",
-                                      "enable_content_inspection": True,
-                                      "enable_network_inspection": True,
-                                      "enable_clipboard_inspection": False,
+                                      "enable_content_inspection": boolean,
+                                      "enable_network_inspection": boolean,
+                                      "enable_clipboard_inspection": boolean,
                                       "min_confidence_level": "high",
                                       "max_file_size_to_inspect": 5242880,
                                       "max_file_size_to_inspect_unit": "Bytes",
-                                      "evidence_download_enabled": False,
-                                      "evidence_encrypted_enabled": True,
-                                      "similarity_detection": False,
+                                      "evidence_download_enabled": boolean,
+                                      "evidence_encrypted_enabled": boolean,
+                                      "similarity_detection": boolean,
                                       "similarity_threshold": "15"
                                   },
-                                  precedence=2
+                                  precedence=integer,
                                   )
 print(response)
 ```
@@ -3045,11 +3045,11 @@ response = falcon.entities_policy_patch_v2(platform_name="mac",
                                            name="Updated Mac DLP Policy",
                                            policy_properties={
                                                "allow_notifications": "custom",
-                                               "enable_content_inspection": True,
-                                               "enable_network_inspection": True,
+                                               "enable_content_inspection": boolean,
+                                               "enable_network_inspection": boolean,
                                                "min_confidence_level": "high"
                                            },
-                                           precedence=2
+                                           precedence=integer,
                                            )
 print(response)
 ```
@@ -3071,8 +3071,8 @@ BODY = {
             "name": "Updated Mac DLP Policy",
             "policy_properties": {
                 "allow_notifications": "custom",
-                "enable_content_inspection": True,
-                "enable_network_inspection": True,
+                "enable_content_inspection": boolean,
+                "enable_network_inspection": boolean,
                 "min_confidence_level": "high"
             },
             "precedence": 2
@@ -3287,7 +3287,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.create_web_location(application_id="app_123",
-                                      deleted=False,
+                                      deleted=boolean,
                                       enterprise_account_id="enterprise_456",
                                       location_type="custom",
                                       name="SharePoint Site",
@@ -3309,7 +3309,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.entities_web_location_create_v2(application_id="app_123",
-                                                  deleted=False,
+                                                  deleted=boolean,
                                                   enterprise_account_id="enterprise_456",
                                                   location_type="custom",
                                                   name="SharePoint Site",
@@ -3334,7 +3334,7 @@ BODY = {
     "web_locations": [
         {
             "application_id": "app_123",
-            "deleted": False,
+            "deleted": boolean,
             "enterprise_account_id": "enterprise_456",
             "location_type": "custom",
             "name": "SharePoint Site",
@@ -3398,7 +3398,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.update_web_location(id="string",
                                       application_id="app_123",
-                                      deleted=False,
+                                      deleted=boolean,
                                       enterprise_account_id="updated_enterprise_456",
                                       location_type="predefined",
                                       name="Updated SharePoint Site",
@@ -3421,7 +3421,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.entities_web_location_patch_v2(id="string",
                                                  application_id="app_123",
-                                                 deleted=False,
+                                                 deleted=boolean,
                                                  enterprise_account_id="updated_enterprise_456",
                                                  location_type="predefined",
                                                  name="Updated SharePoint Site",
@@ -3446,7 +3446,7 @@ BODY = {
     "web_locations": [
         {
             "application_id": "app_123",
-            "deleted": False,
+            "deleted": boolean,
             "enterprise_account_id": "updated_enterprise_456",
             "location_type": "predefined",
             "name": "Updated SharePoint Site",
@@ -3567,8 +3567,8 @@ Search for classifications that match the provided criteria.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter results by specific attributes. Allowed attributes are: `name`, `created_at`, `modified_at`, `properties.content_patterns`, `properties.content_patterns_operator`, `properties.file_types`, `properties.sensitivity_labels`, `created_by`, `modified_by`, `properties.evidence_duplication_enabled`, `properties.protection_mode`, `properties.web_sources`. |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. Allowed fields are: `name`, `created_at`, `modified_at`. |
-| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. [maximum: 500, minimum: 0, default: 100] |
-| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. [maximum: 10000, minimum: 0] |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. [maximum: 500, minimum: integer, default: 100] |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. [maximum: 10000, minimum: integer] |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
 #### Usage
@@ -3585,8 +3585,8 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.query_classifications(filter="string",
                                         sort="name.asc",
-                                        limit=25,
-                                        offset=0
+                                        limit=integer,
+                                        offset=integer
                                         )
 print(response)
 ```
@@ -3603,8 +3603,8 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.queries_classification_get_v2(filter="string",
                                                 sort="name.asc",
-                                                limit=25,
-                                                offset=0
+                                                limit=integer,
+                                                offset=integer
                                                 )
 print(response)
 ```
@@ -3622,8 +3622,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_classification_get_v2",
                           filter="string",
                           sort="name.asc",
-                          limit=25,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 print(response)
 ```
@@ -3671,8 +3671,8 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.query_cloud_applications(filter="name:'*sharepoint*'",
                                            sort="name.asc",
-                                           limit=25,
-                                           offset=0
+                                           limit=integer,
+                                           offset=integer
                                            )
 print(response)
 ```
@@ -3688,10 +3688,10 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.queries_cloud_application_get_v2(filter="name:'*sharepoint*'",
-                                                    sort="name.asc",
-                                                    limit=25,
-                                                    offset=0
-                                                    )
+                                                   sort="name.asc",
+                                                   limit=integer,
+                                                   offset=integer
+                                                   )
 print(response)
 ```
 
@@ -3708,8 +3708,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_cloud_application_get_v2",
                           filter="name:'*sharepoint*'",
                           sort="name.asc",
-                          limit=25,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 print(response)
 ```
@@ -3773,9 +3773,9 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.queries_content_pattern_get_v2(filter="category:'pii'",
-                                                  sort="created_at.desc",
-                                                  limit=50
-                                                  )
+                                                 sort="created_at.desc",
+                                                 limit=50
+                                                 )
 print(response)
 ```
 
@@ -3840,7 +3840,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.query_enterprise_accounts(filter="name:'*corporate*'",
                                             sort="created_at.desc",
-                                            limit=20
+                                            limit=integer,
                                             )
 print(response)
 ```
@@ -3856,9 +3856,9 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.queries_enterprise_account_get_v2(filter="name:'*corporate*'",
-                                                     sort="created_at.desc",
-                                                     limit=20
-                                                     )
+                                                    sort="created_at.desc",
+                                                    limit=integer,
+                                                    )
 print(response)
 ```
 
@@ -3875,7 +3875,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_enterprise_account_get_v2",
                           filter="name:'*corporate*'",
                           sort="created_at.desc",
-                          limit=20
+                          limit=integer,
                           )
 print(response)
 ```
@@ -3923,7 +3923,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.query_file_type(filter="name:'*.pdf'",
                                   sort="name.asc",
-                                  limit=100
+                                  limit=integer
                                   )
 print(response)
 ```
@@ -3940,7 +3940,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.queries_file_type_get_v2(filter="name:'*.pdf'",
                                            sort="name.asc",
-                                           limit=100
+                                           limit=integer
                                            )
 print(response)
 ```
@@ -3958,7 +3958,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_file_type_get_v2",
                           filter="name:'*.pdf'",
                           sort="name.asc",
-                          limit=100
+                          limit=integer
                           )
 print(response)
 ```
@@ -4006,7 +4006,7 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.query_sensitivity_label(filter="display_name:'*confidential*'",
                                           sort="display_name.asc",
-                                          limit=25
+                                          limit=integer
                                           )
 print(response)
 ```
@@ -4022,9 +4022,9 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.queries_sensitivity_label_get_v2(filter="display_name:'*confidential*'",
-                                                    sort="display_name.asc",
-                                                    limit=25
-                                                    )
+                                                   sort="display_name.asc",
+                                                   limit=integer
+                                                   )
 print(response)
 ```
 
@@ -4041,7 +4041,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_sensitivity_label_get_v2",
                           filter="display_name:'*confidential*'",
                           sort="display_name.asc",
-                          limit=25
+                          limit=integer
                           )
 print(response)
 ```
@@ -4087,9 +4087,9 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.query_local_application_groups(filter="name:'*group*'",
-                                                  limit=100,
-                                                  offset=0
-                                                  )
+                                                 limit=integer,
+                                                 offset=integer
+                                                 )
 print(response)
 ```
 
@@ -4104,9 +4104,9 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.queries_local_application_group_get(filter="name:'*group*'",
-                                                       limit=100,
-                                                       offset=0
-                                                       )
+                                                      limit=integer,
+                                                      offset=integer
+                                                      )
 print(response)
 ```
 
@@ -4122,8 +4122,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("queries_local_application_group_get",
                           filter="name:'*group*'",
-                          limit=100,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 print(response)
 ```
@@ -4169,9 +4169,9 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.query_local_applications(filter="name:'*app*'",
-                                            limit=100,
-                                            offset=0
-                                            )
+                                           limit=integer,
+                                           offset=integer
+                                           )
 print(response)
 ```
 
@@ -4186,9 +4186,9 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.queries_local_application_get(filter="name:'*app*'",
-                                                 limit=100,
-                                                 offset=0
-                                                 )
+                                                limit=integer,
+                                                offset=integer
+                                                )
 print(response)
 ```
 
@@ -4204,8 +4204,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("queries_local_application_get",
                           filter="name:'*app*'",
-                          limit=100,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 print(response)
 ```
@@ -4235,8 +4235,8 @@ Search for policies that match the provided criteria.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __platform_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | platform name of the policies to search, either 'win' or 'mac'. |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter results by specific attributes. Allowed attributes are: `name`, `properties.enable_content_inspection`, `properties.be_exclude_domains`, `properties.be_upload_timeout_response`, `properties.be_paste_clipboard_max_size`, `properties.evidence_storage_max_size`, `precedence`, `created_at`, `modified_at`, `properties.similarity_threshold`, `properties.enable_clipboard_inspection`, `properties.evidence_encrypted_enabled`, `properties.enable_network_inspection`, `properties.besplash_message_source`, `properties.min_confidence_level`, `properties.unsupported_browsers_action`, `properties.similarity_detection`, `properties.classifications`, `properties.besplash_enabled`, `properties.be_paste_timeout_response`, `properties.be_paste_clipboard_min_size_unit`, `properties.be_paste_clipboard_over_size_behaviour_block`, `properties.browsers_without_active_extension`, `description`, `is_enabled`, `created_by`, `properties.max_file_size_to_inspect_unit`, `properties.block_all_data_access`, `properties.be_paste_timeout_duration_milliseconds`, `properties.be_paste_clipboard_min_size`, `is_default`, `modified_by`, `properties.enable_context_inspection`, `properties.inspection_depth`, `properties.evidence_download_enabled`, `properties.besplash_custom_message`, `properties.be_upload_timeout_duration_seconds`, `properties.enable_end_user_notifications_unsupported_browser`, `properties.custom_allow_notification`, `properties.custom_block_notification`, `properties.be_paste_clipboard_max_size_unit`, `properties.evidence_storage_free_disk_perc`, `properties.max_file_size_to_inspect`, `properties.allow_notifications`, `properties.block_notifications`, `properties.evidence_duplication_enabled_default`, `properties.network_inspection_files_exceeding_size_limit`. |
-| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. [maximum: 10000, minimum: 0] |
-| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. [maximum: 500, minimum: 0, default: 100] |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset to start retrieving records from. [maximum: 10000, minimum: integer] |
+| __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum records to return. [maximum: 500, minimum: integer, default: 100] |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | The property to sort by. Allowed fields are: `modified_at`, `name`, `precedence`, `created_at`. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -4340,8 +4340,8 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
 
 response = falcon.query_web_locations(filter="name:'*sharepoint*'",
                                       type="predefined",
-                                      limit=100,
-                                      offset=0
+                                      limit=integer,
+                                      offset=integer
                                       )
 print(response)
 ```
@@ -4357,10 +4357,10 @@ falcon = DataProtectionConfiguration(client_id=CLIENT_ID,
                                      )
 
 response = falcon.queries_web_location_get_v2(filter="name:'*sharepoint*'",
-                                               type="predefined",
-                                               limit=100,
-                                               offset=0
-                                               )
+                                              type="predefined",
+                                              limit=integer,
+                                              offset=integer
+                                              )
 print(response)
 ```
 
@@ -4377,8 +4377,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 response = falcon.command("queries_web_location_get_v2",
                           filter="name:'*sharepoint*'",
                           type="predefined",
-                          limit=100,
-                          offset=0
+                          limit=integer,
+                          offset=integer
                           )
 print(response)
 ```

@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -58,7 +58,7 @@ falcon = IntelligenceFeeds(client_id=CLIENT_ID_HERE,
                            client_secret=CLIENT_SECRET
                            )
 
-response = falcon.device_enroll(feed_item_id="string", stream=boolean)
+response = falcon.download_feed(feed_item_id="string", stream=boolean)
 
 print(response)
 ```
@@ -92,8 +92,6 @@ response = falcon.command("DownloadFeedArchive", feed_item_id="string", stream=b
 
 print(response)
 ```
-
-> Back to [Table of Contents](#table-of-contents)
 
 ### ListFeedTypes
 List the accessible feeds for a given customer.
@@ -162,8 +160,6 @@ response = falcon.command("ListFeedTypes")
 print(response)
 ```
 
-> Back to [Table of Contents](#table-of-contents)
-
 ### QueryFeedArchives
 Query the accessible feeds for a customer.
 
@@ -185,7 +181,7 @@ Query the accessible feeds for a customer.
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __feed_name__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Feed name. |
-| __feed_interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Feed interval.<BR/>Allowed values: `dump`, `daily`, `hourly`, `minutely`, `any`. |
+| __feed_interval__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Feed interval.<BR/>Allowed values: `dump`, `daily`, `hourly`, `minutely`. |
 | __since__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="100"> | query | _string_ | Valid timestamp in RFC3399 format.<BR/>Restrictions:<ul><li>Minutely: `now()-2h`</li><li>Hourly: `now()-2d`</li><li>Daily: `now()-5d`</li><li>Dump: `now()-7d`</li></ul> |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="50"> | query | _dictionary_ | Full query parameters payload as a dictionary, not required when using other keywords. |
 
@@ -239,5 +235,3 @@ response = falcon.command("QueryFeedArchives",
 
 print(response)
 ```
-
-> Back to [Table of Contents](#table-of-contents)

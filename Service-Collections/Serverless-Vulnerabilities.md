@@ -5,12 +5,12 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.5-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.4.8-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
 | :--- | :--- |
-| <table><tr><td colspan='2'>__[GetCombinedVulnerabilitiesSARIF](#getcombinedvulnerabilitiessarif)__</td></tr><tr><td>PEP 8</td><td>[get_vulnerabilities](#getcombinedvulnerabilitiessarif)</td></tr></table> | Retrieve all lambda vulnerabilities that match the given query and return in the SARIF format. |
+| <table><tr><td colspan='2'>__[GetCombinedVulnerabilitiesSARIF](#getcombinedvulnerabilitiessarif)__</td></tr><tr><td>PEP8</td><td>[get_vulnerabilities](#getcombinedvulnerabilitiessarif)</td></tr></table> | Retrieve all lambda vulnerabilities that match the given query and return in the SARIF format. |
 
 #### Passing credentials
 > **WARNING**
@@ -40,7 +40,7 @@ Retrieve all lambda vulnerabilities that match the given query and return in the
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter lambda vulnerabilities using a query in Falcon Query Language (FQL).Supported filters:  application_name,application_name_version,cid,cloud_account_id,cloud_account_name,cloud_provider,cve_id,cve_reachable,cvss_base_score,exprt_rating,first_seen_timestamp,function_name,function_resource_id,is_supported,is_valid_asset_id,layer,region,runtime,severity,timestamp,type |
+| __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Filter lambda vulnerabilities using a query in Falcon Query Language (FQL).Supported filters:  application_name,application_name_version,cid,cloud_account_id,cloud_account_name,cloud_provider,cve_id,cvss_base_score,exprt_rating,first_seen_timestamp,function_name,function_resource_id,is_supported,is_valid_asset_id,layer,region,runtime,severity,timestamp,type |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The upper-bound on the number of records to retrieve. |
 | __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The offset from where to begin. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
@@ -53,7 +53,6 @@ Retrieve all lambda vulnerabilities that match the given query and return in the
 ```python
 from falconpy import ServerlessVulnerabilities
 
-# Do not hardcode API credentials!
 falcon = ServerlessVulnerabilities(client_id=CLIENT_ID,
                                    client_secret=CLIENT_SECRET
                                    )
@@ -71,7 +70,6 @@ print(response)
 ```python
 from falconpy import ServerlessVulnerabilities
 
-# Do not hardcode API credentials!
 falcon = ServerlessVulnerabilities(client_id=CLIENT_ID,
                                    client_secret=CLIENT_SECRET
                                    )
@@ -89,7 +87,6 @@ print(response)
 ```python
 from falconpy import APIHarnessV2
 
-# Do not hardcode API credentials!
 falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
@@ -100,8 +97,6 @@ response = falcon.command("GetCombinedVulnerabilitiesSARIF",
                           offset=integer,
                           sort="string"
                           )
-
 print(response)
 ```
 
-> Back to [Table of Contents](#table-of-contents)

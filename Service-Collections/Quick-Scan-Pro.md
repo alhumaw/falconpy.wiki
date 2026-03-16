@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.3-19F?logo=gitbook&logoColor=white)
 
 ## Table of Contents
 | Operation ID | Description |
@@ -46,11 +46,8 @@ Uploads a file to be further analyzed with QuickScan Pro. The samples expire aft
 #### Keyword Arguments
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __file__ | ![Service Class Support](https://img.shields.io/badge/-Required-red) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _file_ | Binary file to be uploaded. Max file size: 256 MB. |
-| __file_name__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | query | _string_ | Name of the file being uploaded. |
-| __scan__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _boolean_ | If `True`, after upload, it starts scanning immediately. Default scan mode is `False`. |
-| __password__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | formData | _string_ | MULTIPART ONLY - Password for encrypted archives (use for multipart/form-data uploads). If `scan` is true, the value is used for the scan just starting. |
-| __X-File-Password__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | header | _string_ | OCTET-STREAM ONLY - Password for encrypted archives (use for octet-stream uploads). If `scan` is true, the value is used for the scan just starting. |
+| __file__ | ![Service Class Support](https://img.shields.io/badge/-Required-red) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _file_ | Binary file to be uploaded. Max file size: 256 MB. |
+| __scan__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | formData | _boolean_ | If `True`, after upload, it starts scanning immediately. Default scan mode is `False`. |
 
 #### Usage
 

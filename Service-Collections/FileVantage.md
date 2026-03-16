@@ -1636,7 +1636,7 @@ body_payload = {
     "include_processes": "string",
     "include_users": "string",
     "path": "string",
-    "precedence": 0,
+    "precedence": integer,
     "rule_group_id": "string",
     "severity": "string",
     "content_files": "string",
@@ -1924,7 +1924,7 @@ body_payload = {
     "include_processes": "string",
     "include_users": "string",
     "path": "string",
-    "precedence": 0,
+    "precedence": integer,
     "rule_group_id": "string",
     "severity": "string",
     "content_files": "string",
@@ -2351,9 +2351,13 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       client_secret=CLIENT_SECRET
                       )
 
+body = {
+	"ids": ["ID1"]
+}
+	
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("signalChangesExternal", ids=id_list)
+response = falcon.command("signalChangesExternal", body=ids)
 
 print(response)
 ```

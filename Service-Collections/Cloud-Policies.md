@@ -575,7 +575,7 @@ Query for compliance controls by various parameters.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter, allowed props: `compliance_control_name`, `compliance_control_authority`, `compliance_control_type`, `compliance_control_section`, `compliance_control_requirement`, `compliance_control_benchmark_name`, `compliance_control_benchmark_version`. |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum number of resources to return. The maximum allowed is 500. Default: 100. |
-| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: 0. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: integer. |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to sort on. Sortable fields: `compliance_control_name`, `compliance_control_authority`, `compliance_control_type`, `compliance_control_section`, `compliance_control_requirement`, `compliance_control_benchmark_name`, `compliance_control_benchmark_version`. Use the \|asc or \|desc suffix to specify sort direction. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -922,7 +922,7 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-response = falcon.create_compliance_framework(active=True,
+response = falcon.create_compliance_framework(active=boolean,
                                               description="Custom compliance framework description",
                                               name="My Custom Framework"
                                               )
@@ -939,7 +939,7 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        client_secret=CLIENT_SECRET
                        )
 
-response = falcon.CreateComplianceFramework(active=True,
+response = falcon.CreateComplianceFramework(active=boolean,
                                             description="Custom compliance framework description",
                                             name="My Custom Framework"
                                             )
@@ -957,7 +957,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 BODY = {
-    "active": True,
+    "active": boolean,
     "description": "Custom compliance framework description",
     "name": "My Custom Framework"
 }
@@ -1009,7 +1009,7 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        )
 
 response = falcon.update_compliance_framework(ids="framework_uuid",
-                                              active=False,
+                                              active=boolean,
                                               description="Updated compliance framework description",
                                               name="Updated Framework Name"
                                               )
@@ -1027,7 +1027,7 @@ falcon = CloudPolicies(client_id=CLIENT_ID,
                        )
 
 response = falcon.UpdateComplianceFramework(ids="framework_uuid",
-                                            active=False,
+                                            active=boolean,
                                             description="Updated compliance framework description",
                                             name="Updated Framework Name"
                                             )
@@ -1045,7 +1045,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
                       )
 
 BODY = {
-    "active": False,
+    "active": boolean,
     "description": "Updated compliance framework description",
     "name": "Updated Framework Name"
 }
@@ -1749,7 +1749,7 @@ response = falcon.create_rule(alert_info="Alert information",
                               remediation_info="Add Environment tag",
                               remediation_url="https://docs.aws.amazon.com/",
                               resource_type="ec2-instance",
-                              severity=2,
+                              severity=integer,
                               subdomain="Compute"
                               )
 print(response)
@@ -1782,7 +1782,7 @@ response = falcon.CreateRuleMixin0(alert_info="Alert information",
                                    remediation_info="Add Environment tag",
                                    remediation_url="https://docs.aws.amazon.com/",
                                    resource_type="ec2-instance",
-                                   severity=2,
+                                   severity=integer,
                                    subdomain="Compute"
                                    )
 print(response)
@@ -1889,7 +1889,7 @@ response = falcon.update_rule(alert_info="Updated alert information",
                                       "remediation_url": "https://docs.aws.amazon.com/tagging/"
                                   }
                               ],
-                              severity=3,
+                              severity=integer,
                               uuid="rule_uuid_here"
                               )
 print(response)
@@ -1924,7 +1924,7 @@ response = falcon.UpdateRule(alert_info="Updated alert information",
                                      "remediation_url": "https://docs.aws.amazon.com/tagging/"
                                  }
                              ],
-                             severity=3,
+                             severity=integer,
                              uuid="rule_uuid_here"
                              )
 print(response)
@@ -2072,7 +2072,7 @@ Query for compliance frameworks by various parameters.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter, allowed props: `compliance_framework_name`, `compliance_framework_version`, `compliance_framework_authority`. |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum number of resources to return. The maximum allowed is 500. Default: 100. |
-| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: 0. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: integer. |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to sort on. Sortable fields: `compliance_framework_name`, `compliance_framework_version`, `compliance_framework_authority`. Use the \|asc or \|desc suffix to specify sort direction. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -2158,7 +2158,7 @@ Query for rules by various parameters.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL filter, allowed props: `rule_auto_remediable`, `rule_category`, `rule_cloneable`, `rule_compliance_benchmark`, `rule_compliance_benchmark_uuid`, `rule_compliance_framework`, `rule_control_requirement`, `rule_control_section`, `rule_created_at`, `rule_description`, `rule_domain`, `rule_mitre_tactic`, `rule_mitre_technique`, `rule_name`, `rule_origin`, `rule_parent_uuid`, `rule_provider`, `rule_resource_type`, `rule_resource_type_name`, `rule_risk_factor`, `rule_service`, `rule_severity`, `rule_short_code`, `rule_status`, `rule_subdomain`, `rule_updated_at`, `rule_updated_by`. |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum number of resources to return. The maximum allowed is 500. Default: 100. |
-| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: 0. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: integer. |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to sort on. Sortable fields: `rule_auto_remediable`, `rule_category`, `rule_cloneable`, `rule_compliance_benchmark`, `rule_compliance_benchmark_uuid`, `rule_compliance_framework`, `rule_control_requirement`, `rule_control_section`, `rule_created_at`, `rule_description`, `rule_domain`, `rule_mitre_tactic`, `rule_mitre_technique`, `rule_name`, `rule_origin`, `rule_parent_uuid`, `rule_provider`, `rule_resource_type`, `rule_resource_type_name`, `rule_risk_factor`, `rule_service`, `rule_severity`, `rule_short_code`, `rule_status`, `rule_subdomain`, `rule_updated_at`, `rule_updated_by`. Use the \|asc or \|desc suffix to specify sort direction. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 
@@ -2756,7 +2756,7 @@ Query suppression rules with filtering, sorting and pagination.
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __filter__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | FQL expression to filter suppression rules. Allowed properties: `name`, `description`, `domain`, `subdomain`, `suppression_reason`, `suppression_expiration_date`, `created_by`, `created_at`, `last_modified_at`, `disabled`, `groups`. |
 | __limit__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The maximum number of resources to return. The maximum allowed is 50. Default: 20. |
-| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: 0. |
+| __offset__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _integer_ | The number of results to skip before starting to return results. Default: integer. |
 | __sort__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Field to sort on. Sortable fields: `name`, `description`, `domain`, `subdomain`, `suppression_reason`, `suppression_expiration_date`, `created_by`, `created_at`, `last_modified_at`, `disabled`, `groups`. Use the .asc or .desc suffix to specify sort direction. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
 

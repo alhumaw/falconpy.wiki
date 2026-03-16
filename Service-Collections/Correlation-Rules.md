@@ -1090,7 +1090,7 @@ body_payload = {
         "outcome": "string",
         "trigger_mode": "string"
     },
-    "severity": 0,
+    "severity": integer,
     "status": "string",
     "tactic": "string",
     "technique": "string",
@@ -1392,7 +1392,7 @@ body_payload = [{
         "outcome": "string",
         "trigger_mode": "string"
     },
-    "severity": 0,
+    "severity": integer,
     "status": "string",
     "tactic": "string",
     "technique": "string",
@@ -1621,11 +1621,11 @@ falcon = CorrelationRules(client_id=CLIENT_ID,
                           client_secret=CLIENT_SECRET
                           )
 
-response = falcon.query_templates(filter="string",
-                                  sort="string",
-                                  offset=integer,
-                                  limit=integer
-                                  )
+response = falcon.search_rule_template_ids(filter="string",
+	                                   sort="string",
+	                                   offset=integer,
+	                                   limit=integer
+	                                   )
 print(response)
 ```
 
@@ -1640,10 +1640,10 @@ falcon = CorrelationRules(client_id=CLIENT_ID,
                           )
 
 response = falcon.queries_templates_get_v1Mixin0(filter="string",
-                                                  sort="string",
-                                                  offset=integer,
-                                                  limit=integer
-                                                  )
+						 sort="string",
+                                                 offset=integer,
+                                                 limit=integer
+                                                 )
 print(response)
 ```
 
@@ -1804,7 +1804,7 @@ print(response)
 Retrieve rule templates by IDs.
 
 #### PEP8 method name
-*get_templates*
+*get_rule_templates_by_id*
 
 #### Endpoint
 | Method | Route |
@@ -1837,7 +1837,7 @@ falcon = CorrelationRules(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.get_templates(ids=id_list)
+response = falcon.get_rule_templates_by_id(ids=id_list)
 
 print(response)
 ```

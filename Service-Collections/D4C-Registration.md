@@ -5,7 +5,7 @@
 ![Uber class support](https://img.shields.io/badge/Uber%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Service class support](https://img.shields.io/badge/Service%20class%20support-%E2%9C%93%20Yes-green.svg)
 ![Documentation Version](https://img.shields.io/endpoint?url=https%3A%2F%2Ffalconpy.io%2F_version.json)
-![Page Updated](https://img.shields.io/badge/Page_Updated-1.6.1-19F?logo=gitbook&logoColor=white)
+![Page Updated](https://img.shields.io/badge/Page_Updated-1.5.0-19F?logo=gitbook&logoColor=white)
 
 [![DEPRECATED](https://img.shields.io/badge/-DEPRECATED-red)](CSPM-Registration.html)
 
@@ -994,7 +994,7 @@ subscriptions = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
 response = falcon.get_azure_user_scripts_attachment(subscription_ids=subscriptions,
-                                                    azure_management_group=True,
+                                                    azure_management_group=boolean,
                                                     tenant_id=tenants,
                                                     template="string"
                                                     )
@@ -1017,7 +1017,7 @@ subscriptions = 'SUB1,SUB2,SUB3'  # Can also pass a list here: ['SUB1', 'SUB2', 
 tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'TENANT2', 'TENANT3']
 
 response = falcon.GetDiscoverCloudAzureUserScriptsAttachment(subscription_ids=subscriptions,
-                                                             azure_management_group=True,
+                                                             azure_management_group=boolean,
                                                              tenant_id=tenants,
                                                              template="string"
                                                              )
@@ -1041,7 +1041,7 @@ tenants = 'TENANT1,TENANT2,TENANT3'  # Can also pass a list here: ['TENANT1', 'T
 
 response = falcon.command("GetDiscoverCloudAzureUserScriptsAttachment",
                           subscription_ids=subscriptions,
-                          azure_management_group=True,
+                          azure_management_group=boolean,
                           tenant_id=tenants,
                           template="string"
                           )

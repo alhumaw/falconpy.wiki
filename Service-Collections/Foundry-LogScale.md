@@ -505,19 +505,19 @@ Execute a dynamic saved search
 | Name | Service  |  Uber  | Type  | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
 | __app_id__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Application ID |
-| __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Dynamic search end |
+| __end__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Dynamic search end |
 | __include_schema_generation__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Include generated schemas in the response |
 | __include_test_data__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Include test data when executing searches |
 | __infer_json_types__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to try to infer data types in json event response instead of returning map[string]string. |
 | __match_response_schema__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to validate search results against their schema. |
 | __metadata__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _boolean_ | Whether to include metadata in the response |
 | __mode__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _string_ | Mode to execute the query under. |
-| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _string_ | Full body payload in JSON format, not required if using other keywords. |
+| __body__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Required-red) | body | _dictionary_ | Full body payload in JSON format, not required if using other keywords. |
 | __parameters__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-Yes-green) | query | _dictionary_ | Full query string parameters payload in JSON format. |
-| __repo_or_view__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Repository or view to search |
-| __search_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search query to perform |
-| __search_query_args__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search query arguments to leverage when processing the query |
-| __start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Dynamic search start |
+| __repo_or_view__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Repository or view to search |
+| __search_query__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Search query to perform |
+| __search_query_args__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _dictionary_ | Search query arguments to leverage when processing the query |
+| __start__ | ![Service Class Support](https://img.shields.io/badge/-Yes-green) | ![No Uber Class Support](https://img.shields.io/badge/-No-inactive) | body | _string_ | Dynamic search start |
 
 #### Usage
 
@@ -773,7 +773,7 @@ with_in_dictionary = {
 }
 with_limit_dictionary = {
     "from": "string",
-    "limit": 0
+    "limit": integer
 }
 with_renames_list =  [
     {
@@ -785,7 +785,7 @@ with_sort_dictionary = {
     "fields": [
         "string"
     ],
-    "limit": 0,
+    "limit": integer,
     "order": [
         "string"
     ],
@@ -834,7 +834,7 @@ with_in_dictionary = {
 }
 with_limit_dictionary = {
     "from": "string",
-    "limit": 0
+    "limit": integer
 }
 with_renames_list =  [
     {
@@ -846,7 +846,7 @@ with_sort_dictionary = {
     "fields": [
         "string"
     ],
-    "limit": 0,
+    "limit": integer,
     "order": [
         "string"
     ],
@@ -895,7 +895,7 @@ with_in_dictionary = {
 }
 with_limit_dictionary = {
     "from": "string",
-    "limit": 0
+    "limit": integer
 }
 with_renames_list =  [
     {
@@ -907,7 +907,7 @@ with_sort_dictionary = {
     "fields": [
         "string"
     ],
-    "limit": 0,
+    "limit": integer,
     "order": [
         "string"
     ],

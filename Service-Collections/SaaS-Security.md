@@ -258,8 +258,8 @@ response = falcon.get_activity_monitor(integration_id="string",
                                        projection="string",
                                        from_date="2023-01-01T00:00:00Z",
                                        to_date="2023-01-31T23:59:59Z",
-                                       limit=100,
-                                       skip=0
+                                       limit=integer,
+                                       skip=integer
                                        )
 print(response)
 ```
@@ -280,8 +280,8 @@ response = falcon.GetActivityMonitorV3(integration_id="string",
                                        projection="string",
                                        from_date="2023-01-01T00:00:00Z",
                                        to_date="2023-01-31T23:59:59Z",
-                                       limit=100,
-                                       skip=0
+                                       limit=integer,
+                                       skip=integer
                                        )
 print(response)
 ```
@@ -303,8 +303,8 @@ response = falcon.command("GetActivityMonitorV3",
                           projection="string",
                           from_date="2023-01-01T00:00:00Z",
                           to_date="2023-01-31T23:59:59Z",
-                          limit=100,
-                          skip=0
+                          limit=integer,
+                          skip=integer
                           )
 print(response)
 ```
@@ -355,14 +355,14 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                              )
 
 response = falcon.get_alerts(id="string",
-                             limit=100,
-                             offset=0,
+                             limit=integer,
+                             offset=integer,
                              last_id="string",
                              type="configuration_drift",
                              integration_id="string",
                              from_date="2023-01-01",
                              to_date="2023-01-31",
-                             ascending=True
+                             ascending=boolean
                              )
 print(response)
 ```
@@ -378,14 +378,14 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                              )
 
 response = falcon.GetAlertsV3(id="string",
-                              limit=100,
-                              offset=0,
+                              limit=integer,
+                              offset=integer,
                               last_id="string",
                               type="configuration_drift",
                               integration_id="string",
                               from_date="2023-01-01",
                               to_date="2023-01-31",
-                              ascending=True
+                              ascending=boolean
                               )
 print(response)
 ```
@@ -402,14 +402,14 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetAlertsV3",
                          id="string",
-                         limit=100,
-                         offset=0,
+                         limit=integer,
+                         offset=integer,
                          last_id="string",
                          type="configuration_drift",
                          integration_id="string",
                          from_date="2023-01-01",
                          to_date="2023-01-31",
-                         ascending=True
+                         ascending=boolean
                          )
 print(response)
 ```
@@ -461,8 +461,8 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.get_application_inventory(type="string",
-                                  limit=100,
-                                  offset=0,
+                                  limit=integer,
+                                  offset=integer,
                                   status="approved,in review",
                                   access_level="string",
                                   scopes="string",
@@ -485,8 +485,8 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.GetAppInventory(type="string",
-                                limit=100,
-                                offset=0,
+                                limit=integer,
+                                offset=integer,
                                 status="approved,in review",
                                 access_level="string",
                                 scopes="string",
@@ -510,8 +510,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetAppInventory",
                          type="string",
-                         limit=100,
-                         offset=0,
+                         limit=integer,
+                         offset=integer,
                          status="approved,in review",
                          access_level="string",
                          scopes="string",
@@ -545,7 +545,7 @@ Get application inventory users for a specific application.
 #### Parameters
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __item_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | query | _string_ | Item ID in format: 'integration_id\|\|\|app_id' (item_id). |
+| __item_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | query | _string_ | Item ID in format: 'integration_id\|\|\|app_id' (item_id). |
 
 #### Usage
 
@@ -642,16 +642,16 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                              )
 
 response = falcon.get_asset_inventory(integration_id="string",
-                                      limit=100,
-                                      offset=0,
+                                      limit=integer,
+                                      offset=integer,
                                       resource_type="string",
                                       access_level="string",
                                       last_accessed="was 30",
                                       last_modified="was 30",
                                       resource_name="string",
-                                      password_protected=True,
+                                      password_protected=boolean,
                                       resource_owner="string",
-                                      resource_owner_enabled=True,
+                                      resource_owner_enabled=boolean,
                                       unmanaged_domain="string"
                                       )
 print(response)
@@ -668,16 +668,16 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                              )
 
 response = falcon.GetAssetInventoryV3(integration_id="string",
-                                      limit=100,
-                                      offset=0,
+                                      limit=integer,
+                                      offset=integer,
                                       resource_type="string",
                                       access_level="string",
                                       last_accessed="was 30",
                                       last_modified="was 30",
                                       resource_name="string",
-                                      password_protected=True,
+                                      password_protected=boolean,
                                       resource_owner="string",
-                                      resource_owner_enabled=True,
+                                      resource_owner_enabled=boolean,
                                       unmanaged_domain="string"
                                       )
 print(response)
@@ -695,16 +695,16 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetAssetInventoryV3",
                           integration_id="string",
-                          limit=100,
-                          offset=0,
+                          limit=integer,
+                          offset=integer,
                           resource_type="string",
                           access_level="string",
                           last_accessed="was 30",
                           last_modified="was 30",
                           resource_name="string",
-                          password_protected=True,
+                          password_protected=boolean,
                           resource_owner="string",
-                          resource_owner_enabled=True,
+                          resource_owner_enabled=boolean,
                           unmanaged_domain="string"
                           )
 print(response)
@@ -753,11 +753,11 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.get_device_inventory(integration_id="string",
-                                        limit=100,
-                                        offset=0,
+                                        limit=integer,
+                                        offset=integer,
                                         email="user@example.com",
-                                        privileged_only=True,
-                                        unassociated_devices=False
+                                        privileged_only=boolean,
+                                        unassociated_devices=boolean
                                         )
 print(response)
 ```
@@ -773,11 +773,11 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.GetDeviceInventoryV3(integration_id="string",
-                                     limit=100,
-                                     offset=0,
+                                     limit=integer,
+                                     offset=integer,
                                      email="user@example.com",
-                                     privileged_only=True,
-                                     unassociated_devices=False
+                                     privileged_only=boolean,
+                                     unassociated_devices=boolean
                                      )
 print(response)
 ```
@@ -794,11 +794,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetDeviceInventoryV3",
                          integration_id="string",
-                         limit=100,
-                         offset=0,
+                         limit=integer,
+                         offset=integer,
                          email="user@example.com",
-                         privileged_only=True,
-                         unassociated_devices=False
+                         privileged_only=boolean,
+                         unassociated_devices=boolean
                          )
 print(response)
 ```
@@ -918,11 +918,11 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.get_metrics(status="Failed",
-                               limit=100,
-                               offset=0,
+                               limit=integer,
+                               offset=integer,
                                integration_id="string",
                                impact="1",
-                               compliance=True,
+                               compliance=boolean,
                                check_type="apps"
                                )
 print(response)
@@ -939,11 +939,11 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.GetMetricsV3(status="Failed",
-                             limit=100,
-                             offset=0,
+                             limit=integer,
+                             offset=integer,
                              integration_id="string",
                              impact="1",
-                             compliance=True,
+                             compliance=boolean,
                              check_type="apps"
                              )
 print(response)
@@ -961,11 +961,11 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetMetricsV3",
                          status="Failed",
-                         limit=100,
-                         offset=0,
+                         limit=integer,
+                         offset=integer,
                          integration_id="string",
                          impact="1",
-                         compliance=True,
+                         compliance=boolean,
                          check_type="apps"
                          )
 print(response)
@@ -993,7 +993,7 @@ Get affected resources for security checks.
 #### Parameters
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | query | _string_ | Security Check ID. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | query | _string_ | Security Check ID. |
 | __limit__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The maximum number of objects to return. |
 | __offset__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _integer_ | The starting index of the results. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full parameters payload in JSON format. |
@@ -1011,8 +1011,8 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.get_security_check(id="string",
-                                               limit=100,
-                                               offset=0
+                                               limit=integer,
+                                               offset=integer
                                                )
 print(response)
 ```
@@ -1028,8 +1028,8 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.GetSecurityCheckAffectedV3(id="string",
-                                           limit=100,
-                                           offset=0
+                                           limit=integer,
+                                           offset=integer
                                            )
 print(response)
 ```
@@ -1046,8 +1046,8 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetSecurityCheckAffectedV3",
                          id="string",
-                         limit=100,
-                         offset=0
+                         limit=integer,
+                         offset=integer
                          )
 print(response)
 ```
@@ -1074,7 +1074,7 @@ Get security check compliance information.
 #### Parameters
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | query | _string_ | Security Check ID. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | query | _string_ | Security Check ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full parameters payload in JSON format. |
 
 #### Usage
@@ -1169,12 +1169,12 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.get_security_checks(id="string",
-                                      limit=100,
-                                      offset=0,
+                                      limit=integer,
+                                      offset=integer,
                                       status="Failed",
                                       integration_id="string",
                                       impact="High",
-                                      compliance=True,
+                                      compliance=boolean,
                                       check_type="apps",
                                       check_tags="string"
                                       )
@@ -1192,12 +1192,12 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                              )
 
 response = falcon.GetSecurityChecksV3(id="string",
-                                      limit=100,
-                                      offset=0,
+                                      limit=integer,
+                                      offset=integer,
                                       status="Failed",
                                       integration_id="string",
                                       impact="High",
-                                      compliance=True,
+                                      compliance=boolean,
                                       check_type="apps",
                                       check_tags="string"
                                       )
@@ -1216,12 +1216,12 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetSecurityChecksV3",
                           id="string",
-                          limit=100,
-                          offset=0,
+                          limit=integer,
+                          offset=integer,
                           status="Failed",
                           integration_id="string",
                           impact="High",
-                          compliance=True,
+                          compliance=boolean,
                           check_type="apps",
                           check_tags="string"
                           )
@@ -1339,10 +1339,10 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.get_system_logs(from_date="2023-01-01",
-                                  limit=100,
-                                  offset=0,
+                                  limit=integer,
+                                  offset=integer,
                                   to_date="2023-01-31",
-                                  total_count=True
+                                  total_count=boolean
                                   )
 print(response)
 ```
@@ -1358,10 +1358,10 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                              )
 
 response = falcon.GetSystemLogsV3(from_date="2023-01-01",
-                                  limit=100,
-                                  offset=0,
+                                  limit=integer,
+                                  offset=integer,
                                   to_date="2023-01-31",
-                                  total_count=True
+                                  total_count=boolean
                                   )
 print(response)
 ```
@@ -1378,10 +1378,10 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetSystemLogsV3",
                           from_date="2023-01-01",
-                          limit=100,
-                          offset=0,
+                          limit=integer,
+                          offset=integer,
                           to_date="2023-01-31",
-                          total_count=True
+                          total_count=boolean
                           )
 print(response)
 ```
@@ -1496,10 +1496,10 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.get_user_inventory(integration_id="string",
-                                     limit=100,
-                                     offset=0,
+                                     limit=integer,
+                                     offset=integer,
                                      email="user@example.com",
-                                     privileged_only=True
+                                     privileged_only=boolean
                                      )
 print(response)
 ```
@@ -1515,10 +1515,10 @@ falcon = SaasSecurity(client_id=CLIENT_ID,
                             )
 
 response = falcon.GetUserInventoryV3(integration_id="string",
-                                     limit=100,
-                                     offset=0,
+                                     limit=integer,
+                                     offset=integer,
                                      email="user@example.com",
-                                     privileged_only=True
+                                     privileged_only=boolean
                                      )
 print(response)
 ```
@@ -1535,10 +1535,10 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 response = falcon.command("GetUserInventoryV3",
                           integration_id="string",
-                          limit=100,
-                          offset=0,
+                          limit=integer,
+                          offset=integer,
                           email="user@example.com",
-                          privileged_only=True
+                          privileged_only=boolean
                           )
 print(response)
 ```
@@ -1565,7 +1565,7 @@ End data upload transaction for custom integration.
 #### Parameters
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | query | _string_ | Integration ID. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | query | _string_ | Integration ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full parameters payload in JSON format. |
 
 #### Usage
@@ -1636,7 +1636,7 @@ Get status of custom integration builder.
 #### Parameters
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | query | _string_ | Integration ID. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | query | _string_ | Integration ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full parameters payload in JSON format. |
 
 #### Usage
@@ -1707,7 +1707,7 @@ Reset custom integration builder.
 #### Parameters
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | query | _string_ | Integration ID. |
+| __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | query | _string_ | Integration ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full parameters payload in JSON format. |
 
 #### Usage
@@ -1779,8 +1779,8 @@ Upload data for custom integration builder.
 #### Parameters
 | Name | Service | Uber | Type | Data type | Description |
 | :---- | :---: | :---: | :---- | :-------- | :---------- |
-| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="40"> | body | _dictionary_ | Full body payload in JSON format. |
-| __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Data. |
+| __body__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Required-red)<BR/><img width="20"> | body | _dictionary_ | Full body payload in JSON format. |
+| __data__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![No Uber Class Support](https://img.shields.io/badge/-No-inactive)<BR/><img width="20"> | body | _string_ | Data. |
 | __id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Integration ID. |
 | __source_id__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _string_ | Source ID. |
 | __parameters__ | <img width="20"><BR/>![Service Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | <img width="20"><BR/>![Uber Class Support](https://img.shields.io/badge/-Yes-green)<BR/><img width="20"> | query | _dictionary_ | Full parameters payload in JSON format. |

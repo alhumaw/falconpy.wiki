@@ -13,6 +13,7 @@
 | <table><tr><td colspan='2'>__[ReadExportJobsMixin0](#readexportjobsmixin0)__</td></tr><tr><td>PEP 8</td><td>[read_export_jobs](#readexportjobsmixin0)</td></tr></table> | Read export jobs entities. |
 | <table><tr><td colspan='2'>__[QueryExportJobsMixin0](#queryexportjobsmixin0)__</td></tr><tr><td>PEP 8</td><td>[query_export_jobs](#queryexportjobsmixin0)</td></tr></table> | Query export jobs entities. |
 | <table><tr><td colspan='2'>__[DownloadExportFileMixin0](#downloadexportfilemixin0)__</td></tr><tr><td>PEP 8</td><td>[download_export_file](#downloadexportfilemixin0)</td></tr></table> | Download an export file. |
+| <table><tr><td colspan='2'>__[GetCombinedVulnerabilitiesSARIF](#getcombinedvulnerabilitiessarif)__</td></tr><tr><td>PEP 8</td><td>[get_vulnerabilities](#getcombinedvulnerabilitiessarif)</td></tr></table> | Retrieve all lambda vulnerabilities that match the given query and return in the SARIF format. |
 | <table><tr><td colspan='2'>__[LaunchExportJobMixin0](#launchexportjobmixin0)__</td></tr><tr><td>PEP 8</td><td>[launch_export_job](#launchexportjobmixin0)</td></tr></table> | Launch an export job of a Lambda Security resource. |
 
 #### Passing credentials
@@ -237,7 +238,7 @@ print(response)
 > Back to [Table of Contents](#table-of-contents)
 
 ### LaunchExportJobMixin0
-Launch an export job of a Lambda Security resource. Maximum of 1 job in progress per resource. Use expand_vulnerabilities=true to get detailed vulnerability information.
+Launch an export job of a Lambda Security resource. Maximum of 1 job in progress per resource. Use expand_vulnerabilities=boolean to get detailed vulnerability information.
 
 #### PEP8 method name
 *launch_export_job*

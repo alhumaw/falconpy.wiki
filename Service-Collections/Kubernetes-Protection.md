@@ -54,9 +54,9 @@
 | <table><tr><td colspan='2'>__[ReadPodCombined](#readpodcombined)__</td></tr><tr><td>PEP 8</td><td>[read_pods_combined](#readpodcombined)</td></tr></table> | Retrieve kubernetes pods identified by the provided filter criteria |
 | <table><tr><td colspan='2'>__[ReadKubernetesIomEntities](#readkubernetesiomentities)__</td></tr><tr><td>PEP 8</td><td>[read_iom_entities](#readkubernetesiomentities)</td></tr></table> | Retrieve Kubernetes IOM entities identified by the provided IDs |
 | <table><tr><td colspan='2'>__[SearchKubernetesIoms](#searchkubernetesioms)__</td></tr><tr><td>PEP 8</td><td>[search_ioms](#searchkubernetesioms)</td></tr></table> | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
-| <table><tr><td colspan='2'>__[GetAWSAccountsMixin0](#getawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccountsmixin0)</td></tr></table> | Provides a list of AWS accounts. |
+| <table><tr><td colspan='2'>__[GetAWSAccounts](#getawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[get_aws_accounts](#getawsaccounts)</td></tr></table> | Provides a list of AWS accounts. |
 | <table><tr><td colspan='2'>__[CreateAWSAccount](#createawsaccount)__</td></tr><tr><td>PEP 8</td><td>[create_aws_account](#createawsaccount)</td></tr></table> | Creates a new AWS account in our system for a customer and generates the installation script. |
-| <table><tr><td colspan='2'>__[DeleteAWSAccountsMixin0](#deleteawsaccountsmixin0)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccountsmixin0)</td></tr></table> | Delete AWS accounts. |
+| <table><tr><td colspan='2'>__[DeleteAWSAccounts](#deleteawsaccounts)__</td></tr><tr><td>PEP 8</td><td>[delete_aws_accounts](#deleteawsaccounts)</td></tr></table> | Delete AWS accounts. |
 | <table><tr><td colspan='2'>__[UpdateAWSAccount](#updateawsaccount)__</td></tr><tr><td>PEP 8</td><td>[update_aws_account](#updateawsaccount)</td></tr></table> | Updates the AWS account per the query parameters provided. |
 | <table><tr><td colspan='2'>__[ListAzureAccounts](#listazureaccounts)__</td></tr><tr><td>PEP 8</td><td>[list_azure_accounts](#listazureaccounts)</td></tr></table> | Provides the azure subscriptions registered to Kubernetes Protection. |
 | <table><tr><td colspan='2'>__[CreateAzureSubscription](#createazuresubscription)__</td></tr><tr><td>PEP 8</td><td>[create_azure_subscription](#createazuresubscription)</td></tr></table> | Create Azure Subscriptions. |
@@ -3398,7 +3398,7 @@ print(response)
 
 > Back to [Table of Contents](#table-of-contents)
 
-### GetAWSAccountsMixin0
+### GetAWSAccounts
 Provides a list of AWS accounts.
 
 #### PEP8 method name
@@ -3462,7 +3462,7 @@ falcon = KubernetesProtection(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.GetAWSAccountsMixin0(status="string",
+response = falcon.GetAWSAccounts(status="string",
                                        limit=integer,
                                        offset=integer,
                                        ids=id_list,
@@ -3484,7 +3484,7 @@ falcon = APIHarnessV2(client_id=CLIENT_ID,
 
 id_list = 'ID1,ID2,ID3'  # Can also pass a list here: ['ID1', 'ID2', 'ID3']
 
-response = falcon.command("GetAWSAccountsMixin0",
+response = falcon.command("GetAWSAccounts",
                           status="string",
                           limit=integer,
                           offset=integer,
