@@ -571,7 +571,6 @@
 | <a href='CSPM-Registration#getcspmazuremanagementgroup' title='GetCSPMAzureManagementGroup'>GetCSPMAzureManagementGroup</a> | Return information about Azure management group registration |
 | <a href='CSPM-Registration#deletecspmazuremanagementgroup' title='DeleteCSPMAzureManagementGroup'>DeleteCSPMAzureManagementGroup</a> | Deletes Azure management groups from the system. |
 | <a href='CSPM-Registration#createcspmazuremanagementgroup' title='CreateCSPMAzureManagementGroup'>CreateCSPMAzureManagementGroup</a> | Creates a new management group in our system for a customer. |
-| <a href='CSPM-Registration#getcspmcgpaccount' title='GetCSPMCGPAccount'>GetCSPMCGPAccount</a> | Returns information about the current status of an GCP account. |
 | <a href='CSPM-Registration#createcspmgcpaccount' title='CreateCSPMGCPAccount'>CreateCSPMGCPAccount</a> | Creates a new account in our system for a customer and generates a new service account for them to add access to in their GCP environment to grant us access. |
 | <a href='CSPM-Registration#deletecspmgcpaccount' title='DeleteCSPMGCPAccount'>DeleteCSPMGCPAccount</a> | Deletes a GCP account from the system. |
 | <a href='CSPM-Registration#updatecspmgcpaccount' title='UpdateCSPMGCPAccount'>UpdateCSPMGCPAccount</a> | Patches a existing account in our system for a customer. |
@@ -899,7 +898,6 @@
 | <a href='Falcon-Complete-Dashboard#aggregatealerts' title='AggregateAlerts'>AggregateAlerts</a> | Retrieve aggregate alerts values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateallowlist' title='AggregateAllowList'>AggregateAllowList</a> | Retrieve aggregate allowlist ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateblocklist' title='AggregateBlockList'>AggregateBlockList</a> | Retrieve aggregate blocklist ticket values based on the matched filter |
-| <a href='Falcon-Complete-Dashboard#aggregatedetections' title='AggregateDetections'>AggregateDetections</a> | Retrieve aggregate detection values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregatedevicecountcollection' title='AggregateDeviceCountCollection'>AggregateDeviceCountCollection</a> | Retrieve aggregate host/devices count based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregateescalations' title='AggregateEscalations'>AggregateEscalations</a> | Retrieve aggregate escalation ticket values based on the matched filter |
 | <a href='Falcon-Complete-Dashboard#aggregatefcincidents' title='AggregateFCIncidents'>AggregateFCIncidents</a> | Retrieve aggregate incident values based on the matched filter |
@@ -910,7 +908,6 @@
 | <a href='Falcon-Complete-Dashboard#queryalertidsbyfilter' title='QueryAlertIdsByFilter'>QueryAlertIdsByFilter</a> | Retrieve alert IDs that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryallowlistfilter' title='QueryAllowListFilter'>QueryAllowListFilter</a> | Retrieve allowlist tickets that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryblocklistfilter' title='QueryBlockListFilter'>QueryBlockListFilter</a> | Retrieve block listtickets that match the provided filter criteria with scrolling enabled |
-| <a href='Falcon-Complete-Dashboard#querydetectionidsbyfilter' title='QueryDetectionIdsByFilter'>QueryDetectionIdsByFilter</a> | Retrieve DetectionsIds that match the provided FQL filter, criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#getdevicecountcollectionqueriesbyfilter' title='GetDeviceCountCollectionQueriesByFilter'>GetDeviceCountCollectionQueriesByFilter</a> | Retrieve device count collection Ids that match the provided FQL filter, criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryescalationsfilter' title='QueryEscalationsFilter'>QueryEscalationsFilter</a> | Retrieve escalation tickets that match the provided filter criteria with scrolling enabled |
 | <a href='Falcon-Complete-Dashboard#queryincidentidsbyfilter' title='QueryIncidentIdsByFilter'>QueryIncidentIdsByFilter</a> | Retrieve incidents that match the provided filter criteria with scrolling enabled |
@@ -1384,9 +1381,9 @@
 | <a href='Kubernetes-Protection#postsearchkubernetesiomentities' title='PostSearchKubernetesIOMEntities'>PostSearchKubernetesIOMEntities</a> | Search for Kubernetes IOM entities using POST request with filter criteria. |
 | <a href='Kubernetes-Protection#readkubernetesiomentities' title='ReadKubernetesIomEntities'>ReadKubernetesIomEntities</a> | Retrieve Kubernetes IOM entities identified by the provided IDs |
 | <a href='Kubernetes-Protection#searchkubernetesioms' title='SearchKubernetesIoms'>SearchKubernetesIoms</a> | Search Kubernetes IOMs by the provided search criteria. this endpoint returns a list of Kubernetes IOM UUIDs matching the query |
-| <a href='Kubernetes-Protection#getawsaccounts' title='GetAWSAccounts'>GetAWSAccounts</a> | Provides a list of AWS accounts. |
+| <a href='Kubernetes-Protection#getawsaccountsmixin0' title='GetAWSAccountsMixin0'>GetAWSAccountsMixin0</a> | Provides a list of AWS accounts. |
 | <a href='Kubernetes-Protection#createawsaccount' title='CreateAWSAccount'>CreateAWSAccount</a> | Creates a new AWS account in our system for a customer and generates the installation script |
-| <a href='Kubernetes-Protection#deleteawsaccounts' title='DeleteAWSAccounts'>DeleteAWSAccounts</a> | Delete AWS accounts. |
+| <a href='Kubernetes-Protection#deleteawsaccountsmixin0' title='DeleteAWSAccountsMixin0'>DeleteAWSAccountsMixin0</a> | Delete AWS accounts. |
 | <a href='Kubernetes-Protection#updateawsaccount' title='UpdateAWSAccount'>UpdateAWSAccount</a> | Updates the AWS account per the query parameters provided |
 | <a href='Kubernetes-Protection#listazureaccounts' title='ListAzureAccounts'>ListAzureAccounts</a> | Provides the azure subscriptions registered to Kubernetes Protection |
 | <a href='Kubernetes-Protection#createazuresubscription' title='CreateAzureSubscription'>CreateAzureSubscription</a> | Creates a new Azure Subscription in our system |
