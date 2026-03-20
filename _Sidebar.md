@@ -102,7 +102,6 @@
     + [NGSIEM](NGSIEM)
     + [OAuth2](OAuth2)
     + [ODS (On Demand Scan)](ODS)
-    + [Overwatch Dashboard](Overwatch-Dashboard)
     + [Prevention Policy](Prevention-Policy)
     + [Quarantine](Quarantine)
     + [Quick Scan](Quick-Scan)

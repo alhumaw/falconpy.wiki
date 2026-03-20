@@ -110,7 +110,6 @@ There are currently 106 Service Classes defined that provide an interface to ind
 | NGSIEM | [NGSIEM](NGSIEM) | CrowdStrike Next-Gen SIEM |
 | OAuth2 | [OAuth2](OAuth2) | CrowdStrike Falcon OAuth2 Token |
 | On Demand Scan | [ODS](ODS) | CrowdStrike Falcon On Demand Scan |
-| Overwatch Dashboard | [OverwatchDashboard](Overwatch-Dashboard) | CrowdStrike Falcon Overwatch Dashboard |
 | Prevention Policy | [PreventionPolicy](Prevention-Policy) | CrowdStrike Falcon Prevention Policy |
 | Quarantine | [Quarantine](Quarantine) | CrowdStrike Falcon Quarantine |
 | Quick Scan | [QuickScan](Quick-Scan) | CrowdStrike Falcon Quick Scan |

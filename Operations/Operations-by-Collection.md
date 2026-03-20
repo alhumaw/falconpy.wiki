@@ -31,7 +31,7 @@
 | [IOC](#ioc) | [IOCs](#iocs)<BR/>![Deprecated](https://img.shields.io/badge/-deprecated-red) | [IT Automation](#it-automation) | [Kubernetes Container Compliance](#kubernetes-container-compliance) |
 | [Kubernetes Protection](#kubernetes-protection) | [Maintenance Token](#maintenance-token) | [MalQuery](#malquery) | [Message Center](#message-center) |
 | [ML Exclusions](#ml-exclusions) | [Mobile Enrollment](#mobile-enrollment) | [MSSP (Flight Control)](#mssp-flight-control) | [NGSIEM](#ngsiem) |
-| [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) | [Overwatch Dashboard](#overwatch-dashboard) | [Prevention Policies](#prevention-policies) |
+| [OAuth2](#oauth2) | [ODS (On Demand Scan)](#ods-on-demand-scan) | [Prevention Policies](#prevention-policies) |
 | [Quarantine](#quarantine) | [Quick Scan](#quick-scan) | [Quick Scan Pro](#quick-scan-pro) | [Real Time Response](#real-time-response) |
 | [Real Time Response Admin](#real-time-response-admin) | [Real Time Response Audit](#real-time-response-audit) | [Recon](#recon) | [Report Executions](#report-executions) |
 | [Response Policies](#response-policies) | [SaaS Security](#saas-security) | [Sample Uploads](#sample-uploads) | [Scheduled Reports](#scheduled-reports) |
@@ -1602,16 +1602,6 @@
 | <a href='ODS#query_scans' title='query_scans'>query_scans</a> | Query Scans. |
 | <a href='ODS#query_scheduled_scans' title='query_scheduled_scans'>query_scheduled_scans</a> | Query ScheduledScans. |
 
-> Back to [Table of Contents](#table-of-contents)
-
-## Overwatch Dashboard
-| Operation ID | Description |
-| :--- | :--- |
-| <a href='Overwatch-Dashboard#aggregatesdetectionsglobalcounts' title='AggregatesDetectionsGlobalCounts'>AggregatesDetectionsGlobalCounts</a> | Get the total number of detections pushed across all customers |
-| <a href='Overwatch-Dashboard#aggregateseventscollections' title='AggregatesEventsCollections'>AggregatesEventsCollections</a> | Get OverWatch detection event collection info by providing an aggregate query |
-| <a href='Overwatch-Dashboard#aggregatesevents' title='AggregatesEvents'>AggregatesEvents</a> | Get aggregate OverWatch detection event info by providing an aggregate query |
-| <a href='Overwatch-Dashboard#aggregatesincidentsglobalcounts' title='AggregatesIncidentsGlobalCounts'>AggregatesIncidentsGlobalCounts</a> | Get the total number of incidents pushed across all customers |
-| <a href='Overwatch-Dashboard#aggregatesoweventsglobalcounts' title='AggregatesOWEventsGlobalCounts'>AggregatesOWEventsGlobalCounts</a> | Get the total number of OverWatch events across all customers |
 
 > Back to [Table of Contents](#table-of-contents)
 
